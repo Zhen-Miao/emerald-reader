@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-11-27T23:49:59.229Z",
- "builtFor": "2026-11-27",
- "builtHour": "15",
- "count": 80,
+ "builtAt": "2026-11-28T22:17:56.990Z",
+ "builtFor": "2026-11-28",
+ "builtHour": "14",
+ "count": 81,
  "sources": [
   {
    "source": "bbc",
@@ -31,7 +31,7 @@
   },
   {
    "source": "emerald",
-   "count": 4,
+   "count": 2,
    "via": "google-news"
   },
   {
@@ -51,7 +51,7 @@
   },
   {
    "source": "invw",
-   "count": 3,
+   "count": 6,
    "via": "google-news"
   },
   {
@@ -86,6 +86,449 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-ranandhissonlaunchskiresortsimpowderpark",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Defying the industry slump, a video game veteran and his son launch ski resort sim ‘Powder Park’",
+   "author": "Thomas Wilde",
+   "date": "2026-11-28",
+   "url": "https://www.geekwire.com/2026/defying-the-industry-slump-a-video-game-veteran-and-his-son-launch-ski-resort-sim-powder-park/",
+   "paras": [
+    "2026 has been the latest in a series of bad years for the video game industry. Despite the current success of Grand Theft Auto 6, it came out after months of studio closures, canceled projects, dried-up funding, and multiple waves of layoffs. This was the year when we had to confront the idea that a crash was not just coming, but was already here .",
+    "It’s hard to imagine a worse environment in which to start a studio, let alone release a video game. Even so, that’s the backstory behind the recent release Powder Park: Ski Resort Builder .",
+    "Developed in Woodinville, Wash., Powder Park began as a collaboration between retired game developer Patrick Wilkinson and his son Maverick.",
+    "In Powder Park, built with the Unreal Engine, players build and manage both a virtual ski resort and the mountain it’s on, including all of its skiing courses. You can freely reshape the local terrain, then go ski or snowboard down your own custom tracks. In addition, you can play Powder Park by yourself or cooperatively with friends via Steam, whether you’re in a downhill race or teaming up to build the resort.",
+    "The senior Wilkinson is a veteran of the games industry. He retired in 2025 after almost 30 years as a co-founder and studio head at Cat Daddy Games in Kirkland. (The studio’s name is a borrowed term from the timber industry, used to refer to people who climb cut trees to untangle them from other trees’ branches.)",
+    "Patrick co-founded Cat Daddy in 1996 with Harley Howe and Ryan Haveson, after nearly four years as a software engineer in Microsoft’s early games group, where he worked on titles including Microsoft Flight Simulator , Microsoft Golf and the Windows Entertainment Packs. At Cat Daddy, which was acquired by Take-Two Interactive in 2003, Patrick co-developed games like the Ski Resort Tycoon series, the Carnival Games franchise for the Nintendo Wii, and WWE Supercard on mobile.",
+    "“I was going to retire and just start getting back into my hardware projects,” Patrick told GeekWire. “Then my son graduated with his game degree [ in 2025 ] and all the game jobs dried up. There was nobody in his graduating class by that December who had a game job.”",
+    "Given current industry conditions, the Wilkinsons opted to start The Cat’s Eye Studio in Woodinville. The game combines Maverick’s programming (he borrowed the snowboarding physics from a parkour action game he’d made as a senior project) with Patrick’s experience on Ski Resort Tycoon at Cat Daddy.",
+    "“How could I say no?” Patrick said. “There are all these resources at my fingertips. I’d hate myself if I walked away. I’ve got somebody who really wants to build a game, he has friends, and I know people who were laid off that are just begging to work. Let’s do a game.”",
+    "Development on Powder Park started in December 2025. By the time of its release earlier this month, the Cat’s Eye Studio team had grown to 12, which includes several recent graduates, a college student, and some professional developers who’d recently gotten laid off. Patrick has funded the project out of pocket.",
+    "“There’s no downside, really, aside from the financial risk and the time investment, of course,” Patrick said. “For me, it doesn’t have to make money. I’m retired enough that I don’t have to make money.”",
+    "He continued, “So being able to do a game effectively for fun, that’s an excellent experience for my son. He learns Unreal. He sees what it takes to do a game from start to finish, and it’s a lot, and when to reach out for help, because we started with just the two of us.”",
+    "The resulting game is a spiritual sequel to Ski Resort Tycoon . You can build an entire town for your ski resort, complete with rides and attractions, then drop down into it and explore it at ground level. In addition to skiing or snowboarding down user-created courses, you can get on your park’s Ferris wheel, use its skating rink, or fire yourself or your friends out of a cannon.",
+    "“It felt strange that you would have a game that’s about building a ski resort, that you can actually ski and snowboard in, and then not have the tools to bring other people into it to enjoy it with you,” Maverick said. “That’s a big community aspect that we try to push.”",
+    "Powder Park: Ski Resort Builder is currently available for PC on Steam for $19.99. Cat’s Eye Studio’s plan for Powder Park is to continue to support it with post-launch content for the foreseeable future."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Patrick-Maverick-Wilkinson-SLICE-2026-edited-1260x869.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-banistorgwashingtonsenateprohousingchair",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
+   "author": "Ryan Packer",
+   "date": "2026-11-28",
+   "url": "https://www.theurbanist.org/washington-senate-pro-housing-chair/",
+   "paras": [
+    "Housing wonks around Washington state are rejoicing.",
+    "In preparation for the 2027 legislative session, Senate Democrats have rolled out committee assignments that consolidate two existing committees tasked with dealing with land use issues. The new Housing & Local Government Committee will be chaired by Senator Jessica Bateman (D-22nd LD, Olympia), the author of some of Washington's most substantive supply-side housing laws including 2023's Middle Housing Law and 2025's Housing Accountability Act .",
+    "Bateman, who joined the state Senate in 2025 after four years in the House, was already chair of the standalone Housing Committee. But this new committee structure means most urbanist policy proposals introduced in Olympia will fall under one umbrella on the Senate side, sidestepping the old Local Government Committee that had become infamous as a place where legislation gets watered down or dies.",
+    "One of the highest-profile examples of that dynamic was the push to legalize neighborhood cafes and corner stores, with a bill from Rep. Mark Klicker (R-16th LD, Walla Walla) failing to advance out of Senate Local Government earlier this year, the third year in a row that the idea has died . Jesse Salomon (D-32nd LD, Shoreline), the current Local Government chair, lost his seat in November to Rep. Cindy Ryu and won't be returning to Olympia next session.",
+    "Joining Bateman in the Housing & Local Government Committee will be Senators Emily Alvarado (D-34th LD, West Seattle), Liz Lovelett (D-40th LD, Anacortes)sand June Robinson (D-38th LD, Everett). Alvarado will be vice-chair for housing, while Lovelett – a former Anacortes City Councilmember – will be vice chair for local government. Senate Republicans have not yet announced who will take the remaining three seats on the committee.",
+    "With many big-ticket housing policies ticked off the legislature's to-do list in recent years – heavy lifts like transit-oriented development, rent stabilization, and parking reform – the next few sessions will likely be focused around how to tweak existing frameworks to maximize the number of housing units that get built.",
+    "One item certain to be on the agenda is the creation of a standalone housing department in state government, a recommendation bolstered by a taskforce assembled by Governor Bob Ferguson that wrapped up its work a few weeks ago.",
+    "“This unified committee will help Washington lead the way in expanding our housing supply and making our cities livable, vibrant, and more affordable places where workers, families, businesses, and communities of all types can thrive,\" Bateman said in a statement timed with the release of a full slate of Democratic committee assignments.",
+    "She noted rprogress on housing issues, while acknowledging that obstacles remain that need to be cleared to ensure ample homebuilding.",
+    "\"The work we have already done is bearing fruit, with more new homes being built every day,\" Bateman added. \"However, new permit filings for the homes that will be completed in years to come are not rising as quickly as we need. We must be diligent in our efforts to make it feasible for homes and businesses of all shapes and sizes to be viable in communities across the state. Washington policymakers will continue our work to make our cities and towns the best places they can be, with abundant housing, and this committee will be at the center of that effort in the 2027 session.”",
+    "Among the legislative battles that likely lie ahead this session when it comes to housing: reforms to how cities implement affordable housing mandates via inclusionary zoning , potential changes to how cities are required to accommodate future residents across income levels as part of 2021's House Bill 1220 , and likely the return of a bill legalizing mobile dwelling units statewide. 2027 might even see the introduction of a land value tax .",
+    "But as Democrats continue to battle bleak budget forecasts even after voters provided them with a clear mandate to tax state residents earning more than $1 million annually , housing is unlikely to garner most of the headlines next year.",
+    "Lawmakers have definite momentum on their side heading into 2027. The incoming state Senate's Democratic caucus will be more static than the House caucus, which will have 20 new members next year including 10 seats flipped from Republicans . Though the size of the Senate majority remains fully unchanged, at 30 D seats to 19 R, there is some notable turnover within the ranks.",
+    "Along with Ryu joining the upper chamber, Rep. Chipalo Street (37th LD, Rainier Valley) will replace Rebecca Saldaña (now a member of the King County Council), Rep. Sharlett Mena will replace retiring Steve Conway (29th LD, Tacoma), and newly elected Michael Shepard (42nd LD, Bellingham) will replace Sharon Shewmake, also retiring.",
+    "Among leadership, there aren't as many changes heading into 2027, with Jamie Pedersen (43rd LD, Capitol Hill) returning as Majority Leader after easily fending off a left-wing electoral challenge from urbanist labor organizer Hannah Sabio-Howell. Vandana Slatter (48th LD, Bellevue) will replace Shewmake as assistant floor leader and Lovelett will become the caucus chair, but all other leadership positions remain unchanged.",
+    "The 105-legislative session kicks off on January 11, with pre-filed bills starting to drop on Monday, December 7."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/11/Screenshot-2026-11-26-11.29.17-AM-1.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-sorgshownewshourextrasnewswrap1795813587",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "News Wrap: Crews work to restore power after storm",
+   "author": "Cascade PBS Staff",
+   "date": "2026-11-28",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1795813587/",
+   "paras": [
+    "In our news wrap Friday, crews are still working to restore power for hundreds of thousands of homes a day after a massive Thanksgiving storm forced some on the East Coast to dine in the dark, Ukrainian President Zelenskyy pushes back on President Trump, U.S. forces disabled ​a commercial ship in the Gulf of Oman and the U.N. says hunger is expected to worsen in 16 global countries and regions."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/11/2f7b4e60-1a00-49ab-974c-6d23bd566c8b.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ownewshourextrasbuynowpaylater1795813747",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "American consumers face pitfalls with 'buy now, pay later'",
+   "author": "Cascade PBS Staff",
+   "date": "2026-11-28",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/buy-now-pay-later-1795813747/",
+   "paras": [
+    "Black Friday is no longer limited to just a single day, yet it remains one of the busiest days of the year for brick-and-mortar stores, where shoppers can still stand in long lines. Now, 90 million of those consumers have turned to “buy now, pay later” financing programs. Economics correspondent Paul Solman looks at how this form of financing is becoming pervasive, and for many, a problem."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/11/d88ec611-6c05-4df8-b8f7-49292dc2b2ce.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-hownewshourextrassportsbetting1795813783",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "How online gambling is changing the game",
+   "author": "Cascade PBS Staff",
+   "date": "2026-11-28",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/sports-betting-1795813783/",
+   "paras": [
+    "Revenue from sports betting has now reached $17 billion. The enormous rise of legalized betting has some worried about where it's all heading, especially after a series of high-profile cases involving athletes betting on their own performance. Nick Berardini of The New Yorker joins William Brangham to break down the trajectory of the industry and its impact on one athlete."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/11/3b393b22-6408-40b9-ba40-a8812e042b87.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-tariffsanddemocraticleadership1795822927",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Brooks and Capehart on new tariffs and Democratic leadership",
+   "author": "Cascade PBS Staff",
+   "date": "2026-11-28",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/brooks-and-capehart-on-new-tariffs-and-democratic-leadership-1795822927/",
+   "paras": [
+    "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/11/52c1ca3c-4418-4f9c-a8f9-0a79911c3cf9.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-hourextrasrebootingthemachines1795813861",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Exploring an AI reboot and the ethics that surround it",
+   "author": "Cascade PBS Staff",
+   "date": "2026-11-28",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/rebooting-the-machines-1795813861/",
+   "paras": [
+    "As artificial intelligence reshapes industries and our daily lives, questions about its use in drones, robots, and machines and the ethics behind how it's utilized has never been more urgent. Geoff Bennett spoke with Dr. Ayanna Howard, who began her career with NASA and is now the president of Spelman College. She tackles many of these questions in her new book \"Rebooting the Machines.\""
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/11/3f94db4f-d23b-4c72-adf8-9edb30a9a2dd.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-sorgshownewshourextrassettlein1795814016",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Rachel Maddow on how the DOJ has strayed from its mission",
+   "author": "Cascade PBS Staff",
+   "date": "2026-11-28",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/settle-in-1795814016/",
+   "paras": [
+    "Journalist and MS NOW anchor Rachel Maddow’s fifth book, “Department of Fate,” explores the history of the Department of Justice. Maddow argues the DOJ is “America’s most consequential institution,” but says it has now strayed dramatically from its mission. Amna Nawaz spoke with Maddow about all of this and more in a recent episode of our PBS News podcast, \"Settle in.\""
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/11/0c6721e3-3a64-46d0-b901-fa509dc0e36a.jpeg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-1128nxs16056359eparesultsiowaleadtesting",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+   "author": "Kat Lonsdorf",
+   "date": "2026-11-28",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+   "paras": [
+    "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+    "(Image credit: U.S. Environmental Protection Ag)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2472x1649+0+0/resize/2472x1649!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F29%2Fe474c01f4d51b84093fe7240cf95%2Fap26331722157715.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-rg20261128nxs16050187cop31talksfallapart",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+   "author": "Rachel Waldholz",
+   "date": "2026-11-28",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+   "paras": [
+    "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-8nxs16045586perspectiveaherosnameliveson",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Perspective: A hero's name lives on",
+   "author": "Scott Simon",
+   "date": "2026-11-28",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+   "paras": [
+    "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/843x1024+0+0/resize/843x1024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F73%2Ff95434574849b1a0d80d1b9e7db3%2Fdoris-miller.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-6056284explosionschooleasternafghanistan",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "author": "The Associated Press",
+   "date": "2026-11-28",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "paras": [
+    "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-craticattorneysgeneraljusticesystemtexas",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "New wave of Democratic attorneys general may reshape the justice system",
+   "author": "Matthew Brown",
+   "date": "2026-11-28",
+   "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+   "paras": [
+    "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5966x3977+0+0/resize/5966x3977!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fac%2F5997b06047b288aee65e30c7da98%2Fap26078063733457.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-tswreakhavocukrestaurantbookingsmetamuse",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+   "author": "Helena Horton",
+   "date": "2026-11-28",
+   "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "paras": [
+    "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue",
+    "Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to stop them.",
+    "This week, Mark Zuckerberg’s Meta launched its Muse AI assistant in the UK and is encouraging users to let it shop and make restaurant reservations. The bot is given access to the user’s email if they give it permission, and it can make restaurant bookings and go shopping on the user’s behalf."
+   ],
+   "img": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=140&quality=85&auto=format&fit=max&s=329230a8f87826f26a67384e3474ff66",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-terus2026nov28bestblackfridaypajamadeals",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Pajama season is here. I found the coziest Black Friday deals on sleepwear",
+   "author": "Carolin Lehmann",
+   "date": "2026-11-28",
+   "url": "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals",
+   "paras": [
+    "I’ve tested tons of sleepwear – here are the best Black Friday deals on women’s pajama sets from Cozy Earth, Djerf Avenue and more",
+    "I’ve tried just about every splurge-worthy sleepwear brand, and I firmly believe that a good pair of pajamas is worth the investment.",
+    "But I’m particular about what I wear to bed. I run hot, so breathable fabrics are a must. At 5ft 10in, I’m also always looking for brands that cater to taller women (no cropped PJ pants, please). And while comfort is obviously important, I want my sleepwear to look cute, too. Give me a matching set over an oversized old T-shirt any day."
+   ],
+   "img": "https://i.guim.co.uk/img/media/5aa008d1106606623c1fcd8a0c3536c5ba741830/1_0_3998_3200/master/3998.jpg?width=140&quality=85&auto=format&fit=max&s=685399b5a4d87abd9a305b3ee80f251b",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-grandtheftanthropicgtafightbackagainstai",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
+   "author": "Alexander Hurst",
+   "date": "2026-11-28",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
+   "paras": [
+    "Tech billionaires are taking us for a ride. But new ‘poison pill’ software could help shield human-made creative output from hijacking",
+    "Grand Theft Auto VI came out on the same day that Anthropic made its stock market debut. I keep thinking about that coincidence. As more than one tech writer has pointed out, the new GTA took 13 years to make, more than $1bn of investment and involved 9,000 sets of human hands, and it will probably be the last blockbuster video game to be fully free of generative AI.",
+    "On the day of its release, a group chat with my most gaming-minded male friends erupted in discussion about whether or not video games, and GTA VI specifically, rose to the level of art. Exploring a national park? Yes, that’s there . Badly assemble a coffee table from “Krapea” (the game’s fictional furniture company)? Ditto. Eating a hot dog? Why not. All of it gloriously human in origin. Perhaps that in itself is an argument for how GTA VI crosses the blurry line from entertainment to something more. It is a medium by which human beings offer others a (necessarily incomplete) interpretation of what it’s like to be them in the world, or to try to transcend it.",
+    "Alexander Hurst writes for Guardian Europe from Paris"
+   ],
+   "img": "https://i.guim.co.uk/img/media/2122b6767c4f00241ae28941d7083ad487bff8c5/329_0_2428_1942/master/2428.jpg?width=140&quality=85&auto=format&fit=max&s=ef5f503eaa4a040eaf644813a67f1530",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ews2026nov28californiapantherbeachdanger",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The picture-perfect California beach where visitors keep dying",
+   "author": "Katharine Gammon in Los Angeles",
+   "date": "2026-11-28",
+   "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+   "paras": [
+    "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people safer",
+    "Panther state beach in California looks like something out of a dream: it lies among the coastal coves between Santa Cruz and Half Moon Bay, open directly to the Pacific. Dramatic shale cliffs climb 50ft into the air, while tiny pocket beaches sit between them, pummeled by large waves.",
+    "In this wild-seeming place, young people flock to escape city life: take pictures, build fires, and have colorful adventures that drip from postcards and Instagram carousels."
+   ],
+   "img": "https://i.guim.co.uk/img/media/344d33176ec19707c8d73f267e291c539e373f76/474_0_4640_3714/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=fdfa650b66b7cecb735e18e6457fe6ed",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-26nov2910chaoticquestionsjohngreenauthor",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
+   "author": "Sian Cain",
+   "date": "2026-11-28",
+   "url": "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author",
+   "paras": [
+    "The Fault in Our Stars author shares why he loves Twilight ‘without apology’ and the strangest thing he’s done for love",
+    "Your latest novel – Hollywood, Ending – is about a movie set in the art world. Which of those is the more fascinating for you: Hollywood or the art industry?",
+    "Oh, they’re both so corrupt in their own special ways! I personally am more fascinated by Hollywood but I live with an art historian who studies contemporary art, so the art world is very present in my life. I love contemporary art. I don’t have as strong a background in it as [my wife] Sarah does, but I certainly spend a lot of time thinking about it. When Sarah and I first met, she invited me to the gallery where she was working to see a show, so I read two books about contemporary art to prepare. I’d never been to a gallery show before. Years later, Sarah rather gently said, “You know, you could have just asked questions.” But I really liked her. I was such a fan."
+   ],
+   "img": "https://i.guim.co.uk/img/media/b960677787433f12c89659d8487ce1b142640e97/1015_341_4323_3459/master/4323.jpg?width=140&quality=85&auto=format&fit=max&s=bf925fd5f1f4858f1691b5246bc2bf4b",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-vewomenfinallyhadenoughofthecaringburden",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Sisters strike back: have women finally had enough of the caring burden?",
+   "author": "Gaby Hinsliff",
+   "date": "2026-11-28",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sisters-strike-back-have-women-finally-had-enough-of-the-caring-burden",
+   "paras": [
+    "When elderly parents need looking after, it’s usually their daughters who do the bulk of the work – as highlighted by a viral Saturday Night Live skit. Here, siblings share how to spread the load more evenly",
+    "When Simran and her older brother were growing up, he was always the golden boy. He brought home A* grades and basked in their parents’ praise, while she was the rebel, scolded for bunking off school. So it’s ironic, she says, that in middle age she became the dutiful daughter, giving up a career she loved to care for their ailing parents while her brother lives what seems to her a remarkably carefree life overseas.",
+    "“It’s funny how the tables have turned,” she says. “The person they spoiled is the person who has never been there for them, never even bought my mum and dad a birthday card. I had dreams and ambitions of things I wanted to do, but I can’t pursue them now.”"
+   ],
+   "img": "https://i.guim.co.uk/img/media/f98da5336441f9ea2cd5199abae009f561a9b27e/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=a12e2c65f236ea98e71d920071d1f5a2",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmlyeqd14d7qoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+   "author": "",
+   "date": "2026-11-28",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmd7122nrnygoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "author": "",
+   "date": "2026-11-28",
+   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqm25dee40zxoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+   "author": "",
+   "date": "2026-11-28",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc6074pyreg2eoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+   "author": "",
+   "date": "2026-11-28",
+   "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc84gnq3qq9rnoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "author": "",
+   "date": "2026-11-28",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm752q30q5leoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "author": "",
+   "date": "2026-11-28",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
   {
    "id": "f-geekwire-erglobalhiringpolicyontariotribunalrules",
    "srcKey": "geekwire",
@@ -430,118 +873,6 @@
    "annos": null
   },
   {
-   "id": "f-cascade-filingshitrecordhighintraviscounty2i9hx5",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Eviction Filings Hit Record High In Travis County",
-   "author": "Cascade PBS Staff",
-   "date": "2026-11-27",
-   "url": "https://www.cascadepbs.org/show/decibel/extras/eviction-filings-hit-record-high-in-travis-county-2i9hx5/",
-   "paras": [
-    "A new report shows that eviction filing rates hit a record high last year in Travis County."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/11/31cf83f7-bfcd-4efb-be5b-8e27302fcbf8.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-snorthwestabbyhillhavepaintboxwilltravel",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Mossback's Northwest: Abby Hill. Have Paintbox, Will Travel.",
-   "author": "Knute Berger",
-   "date": "2026-11-27",
-   "url": "https://www.cascadepbs.org/mossbacks-northwest-2/2026/11/mossbacks-northwest-abby-hill-have-paintbox-will-travel/",
-   "paras": [
-    "This scratched paint box was a ticket to freedom for one woman. It was filled—and is still filled—with some of the tools of the artist who carried it with her into the Western wilderness to capture its beauty and wildness on canvas for posterity: her tubes of paint, a brush, a palette for mixing colors. It traveled with her deep into the mountains, it sat with her easel on precipitous cliffs, it banged along on horseback on remote trails.",
-    "Abby Williams Hill moved to the Northwest—to Tacoma—in 1889. She was a white, Iowa-raised middle class woman who was a trained artist. Her husband Frank Hill was a respectable doctor who set up a practice there. But Abby eschewed city life in the budding “City of Destiny.” She refused to wear corsets and bustles. She wanted to dress in practical garb, like a man. She refused to let domestic life or her husband or her stuffy Victorian peers hold her back from places where her spirit soared.",
-    "From her first hike to Mount Rainier she knew her art and inspiration—and she herself—belonged in wild country. And that she could capture it for the rest of us on canvas.",
-    "This battered tin box helped make that possible.",
-    "Abby Williams Hill was a woman of her time, though she often felt out of step with the mainstream. She wanted change and reform. She was devoted to social progress and to conservation. She met President Teddy Roosevelt at the White House in 1902 while visiting with a delegation from the Congress of Mothers and he gave her a white rose which she later painted. She advocated creating a safety net for the poor. She devoted time to childhood education—she was a founder the PTA in Washington. She homeschooled her own children, four of them--a disabled son and three adopted daughters.",
-    "She wanted the freedom from being a prisoner of fashion. When her husband encouraged her to wear a corset, she dared him to wear one for a day and then ask her. He did, and afterwards he dropped the subject. Some believe she was not enthusiastic about women’s suffrage, though she was strong-minded, an independent spirit.",
-    "A turning point in her life, after years of caring for her son who was born with a disability, was to experience the grand nature of the West. In July of 1895, she signed up for a group hike on Mt. Rainier, or Mt. Tacoma as she called it. Her co-ed group spent six days just getting there by wagon, then some continued on horseback up to Camp of the Clouds at Paradise. It was cold, the ground was rough, the sound of calving glaciers and rushing water were the trip’s soundtrack.",
-    "She did not want her time at Camp of the Clouds to end. “The night was bitter cold,” she wrote in her journal. “All were quite ready to go home in the morning but me. I felt I could endure much more for a few days of such grandeur.”",
-    "Within two weeks of returning home, she set out on a 12-day camping expedition to Hood Canal. Later, she had a routine of rowing to Vashon Island where she set up camp with her kids and spent summers. “I was cut out for the wilds,” she reflected.",
-    "Abby the painter wanted to be in nature but also wanted to share it with those who couldn’t be there in person. She had a growing reputation—she had done an image of George Washington exhibited at the World’s Columbian Exposition of 1893 in Chicago and later exhibited her works at other major expositions including ones at Jamestown, St. Louis, Portland, and Seattle.",
-    "From 1903 to 1906, she made the first of an incredible series of arrangements—especially for a woman artist—with the Great Northern and Northern Pacific Railroads. In exchange for 1,000 miles of free tickets, leaving her husband behind, she and her children would travel to parks and wild areas the railroads wanted to promote and paint landscapes that could be used to bring views of the rugged West to the public and promote tourism. Have paintbox, will travel.",
-    "Abby was what is called an \"en plein air\" painter who worked not in a studio but outdoors where nature’s light, shifting weather and textures were part of the landscape she tried to capture. Her training was both traditional and contemporary. One of her teacher’s was William Merritt Chase who she studied with in New York. He was a leading American proponent of Impressionism which influenced her work. He was impressed with her talent and “her genius for work.” She and her husband also traveled extensively in Europe on a tandem bike.",
-    "Her work came at a time when photography was in ascendence. But her landscapes could capture color, magic moments, rare and spectacular views. She chased morning and evening light to catch transcendent moments. Her train commissions took her from Mt. Rainier to the North Cascades and Chelan, to Yellowstone, Flathead Lake and the Clark Fork in Montana, and gorges in Idaho. She could paint when and how she chose, including roughing it in the back country where the Hills might be plagued by rain, wind, biting bugs and rattlesnakes.",
-    "An example of the dangers: while painting on a cliff’s edge at Yellowstone Falls, a sudden squall caused her and her daughter Eulalie to scramble to get their gear and themselves to safety. Te whirlwind took the canvas she was painting and sailed it over the cliff’s edge—a precious work lost. The next day, a local guide tied a rope to a tree and around his waist and climbed 100 feet down a 400-foot chasm and recovered the picture. It was worse for wear: wet, covered with sand and dust. Abby reckoned it was worth a $1,000 and a difficult image to capture. To the railroad it might be worth $10,000 in advertising.",
-    "It has been noted that her work was a kind of contradiction. The nature she sought to capture was being transformed by the railroads that paid her fares. Still, they enabled her access and art.",
-    "After her days of railroading, she traveled the country, painting largely in the southwest at places like Zion, Bryce, the Grand Canyon, Yosemite, the beaches and redwoods of California. She and Frank took a multi-year road trip across America in 1924, and settled in southern California, but maintained a residence in Tacoma.",
-    "Her work is a marvelous window on the West and her vigorous life. An exceptional thing she did left a mark on the map. While working for the Great Northern in 1903 she ventured into the North Cascades along the Stehekin River above Lake Chelan where she came across an impressive peak that she discovered had no official name. Abby decided to name it—which she did successfully. It’s Mt. Booker, named for Booker T. Washington, a Black educator who Abby knew and admired. She painted the peak for posterity, a tribute to the wild land and the better world she worked for."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/11/MBS12_EP07_Hero.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-sorgshownewshourextrasnewswrap1795721162",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "News Wrap: EPA reports ‘zero’ airborne lead in Iowa",
-   "author": "Cascade PBS Staff",
-   "date": "2026-11-27",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1795721162/",
-   "paras": [
-    "In our news wrap Thursday, the EPA is reporting \"zero\" airborne lead in Middletown, Iowa, a day after the Army detonated nearly five tons of toxic explosives, the Trump administration is planning for new, sharp tariffs on 14 countries, and President Trump says he told Russian president Vladimir Putin to \"pull back on military aggression\" in Europe."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/11/53cde05a-40ff-4a81-9f3a-fcc1d38c2b67.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-wnewshourextrasholidayshopping1795733300",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "The best strategies for holiday shopping in the age of AI",
-   "author": "Cascade PBS Staff",
-   "date": "2026-11-27",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/holiday-shopping-1795733300/",
-   "paras": [
-    "The best strategies for holiday shopping in the age of AI"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/11/ee2189ce-f003-42ad-be1e-3986a166a710.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-sorgshownewshourextrassettlein1795721813",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "New book focuses on how to get through life's hardest days",
-   "author": "Cascade PBS Staff",
-   "date": "2026-11-27",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/settle-in-1795721813/",
-   "paras": [
-    "Today much of the country is focusing on life away from work, but most of us struggle daily with the demands of work, home and the constant pings of electronics. In this episode of our “Settle In” podcast, speaker and executive coach Jovian Zayne talks with Geoff Bennett about her new book, “Soft Landings for Hard Days,\" a guide for how individuals can find small moments of respite and joy."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/11/bbcca279-cc5d-42eb-80a4-50e09811d595.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-ighlightslifeoffamilycaregiver1795737698",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Journalist's experiences highlights life of family caregiver",
-   "author": "Cascade PBS Staff",
-   "date": "2026-11-27",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/journalist-s-experiences-highlights-life-of-family-caregiver-1795737698/",
-   "paras": [
-    "Journalist's experiences highlight challenges of being a family caregiver"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/11/2b43434f-29ec-448e-a966-84c8136b7dca.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-kuow-hEdUUwcWhEcGdjVTJNUVBqUnNYMXBsSko2eHAoc5",
    "srcKey": "kuow",
    "cat": "local",
@@ -559,335 +890,19 @@
    "annos": null
   },
   {
-   "id": "f-bbc-lesc8wy5p6pv2e2oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Millions lose access to benefits and pensions services after 'cyber incident'",
-   "author": "",
-   "date": "2026-11-27",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The Department for Work and Pensions says some of its services were taken offline as a precaution."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eoscqm251rv0vyyoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Watch: What has happened to DWP online services?",
-   "author": "",
-   "date": "2026-11-27",
-   "url": "https://www.bbc.co.uk/news/videos/cqm251rv0vyyo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The work and pensions secretary has said an investigation is looking into a \"serious cyber incident\" affecting his government department."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f786/live/0a044f30-ea94-11f1-99b6-a35a62fa4264.png",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6zxvy9j0wpjoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-   "author": "",
-   "date": "2026-11-27",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daa6/live/05399b00-ea84-11f1-99a1-253766e7ad8b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc8wy5p4gdnwvoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "author": "",
-   "date": "2026-11-27",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc3pw4ypkldpzoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "'Calculating predator' who blackmailed girls into self-harm jailed for 14 and a half years",
-   "author": "",
-   "date": "2026-11-27",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4ypkldpzo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Beau-Jack Mensforth is jailed for preying on nine girls, the youngest aged 12, across the world."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/3f50b590-ea60-11f1-a094-5fdc692f3e33.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc3pw4yrr8kz9oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "author": "",
-   "date": "2026-11-27",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-ormblackfridayshoppingasylumsupremecourt",
+   "id": "f-npr-ationwarisstealingagenerationofchildhood",
    "srcKey": "npr",
    "cat": "national",
-   "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-   "author": "Suzanne Nuyen",
+   "title": "Sudan's lost generation: War is stealing the childhood of millions",
+   "author": "Kate Bartlett",
    "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
+   "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
    "paras": [
-    "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays"
+    "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom."
    ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-xs16055559gerarddepardieutrialrapefrance",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-   "author": "The Associated Press",
-   "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-   "paras": [
-    "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2888x1926+0+0/resize/2888x1926!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2Fea%2Ff523d8f84dfa9012828ba7f8a0e5%2Fap26330526061869.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-xs16054884thanksgivingweatherblackfriday",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-   "author": "NPR Staff",
-   "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-   "paras": [
-    "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's Thanksgiving Day Parade."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4496x3000+0+0/resize/4496x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe6%2F842c0c584574bebf383c85a84897%2Fap26330589214672.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-xs16026486macystriestoreinventwithluxury",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Can luxury save Macy's?",
-   "author": "Alina Selyukh",
-   "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-   "paras": [
-    "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6192x4128+0+0/resize/6192x4128!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F42%2Fe92e56684604ba12db67369743e2%2Fgettyimages-2305985820.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-4trumpeffectivelyendedasylumsupremecourt",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-   "author": "Vanessa Romo",
-   "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-   "paras": [
-    "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5079x3386+0+0/resize/5079x3386!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F2e%2Fbd2ef7014b16a3b474a9ef7aad59%2Fgettyimages-2301934612.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-nfreetweenstrytheirhandatdungeonsdragons",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Screen-free tweens try their hand at Dungeons & Dragons",
-   "author": "Sequoia Carrillo",
-   "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-   "paras": [
-    "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F2e%2F399887fb4ec881e2707d4ab12793%2Fd-d-lead-photo.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-026nov27blackfridaydealsbestholidaygifts",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The best US Black Friday deals on 23 of our absolute favorite holiday gifts",
-   "author": "Filter editors",
-   "date": "2026-11-27",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/black-friday-deals-best-holiday-gifts",
-   "paras": [
-    "We combed through our exhaustive list of the best holiday gifts to find deals on presents we’ve tested and vetted",
-    "Visit our ultimate guide to Black Friday for more deals on cozy winter clothing and buy-it-for-life products – carefully vetted by Filter US editors",
-    "Black Friday is usually the time to upgrade your cordless vacuum and stock up on toilet paper for less . It’s also an opportunity to knock out your holiday shopping in one fell swoop - preferably before December sneaks up on you (it somehow always does)."
-   ],
-   "img": "https://i.guim.co.uk/img/media/55a5d4eed009fc960d42c6b149bff5063943fcff/1_0_3998_3200/master/3998.jpg?width=140&quality=85&auto=format&fit=max&s=b6c45a73721e2e8b408e7f2cec98d5b7",
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6053049",
    "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-fextremewealthisthemajorproblemofourtime",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-   "author": "Bernie Sanders",
-   "date": "2026-11-27",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-   "paras": [
-    "At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling class",
-    "We are at a pivotal moment in history. Never before in human history have so few people held so much wealth and so much power. And never before have we seen such an unprecedented level of greed, arrogance and irresponsibility on the part of the world’s ruling class.",
-    "Here is the good news: leaders from around the world are finally starting to wake up. This week, elected officials and economists from around the world – including four Nobel prize winners – came together in Paris for a “Summit Against International Oligarchy”. As the summit’s proclamation stated, “The explosion of extreme wealth is the major social fact of our time … We are sounding the alarm: billionaires are a threat to our democracies.”",
-    "Bernie Sanders is a US senator, and ranking member of the health, education, labor and pensions committee. He represents the state of Vermont and is the longest-serving independent in the history of Congress"
-   ],
-   "img": "https://i.guim.co.uk/img/media/ebf5a271f7a37c05df6ac1f3eb3bf728d51e5332/153_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=33215f1f6faa847f34bbf9e7cfce789a",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-28whathappenswhensomeoneishitbylightning",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘I felt a zap race through my body’: what happens when someone is hit by lightning?",
-   "author": "Natalie Parletta",
-   "date": "2026-11-27",
-   "url": "https://www.theguardian.com/science/2026/nov/28/what-happens-when-someone-is-hit-by-lightning",
-   "paras": [
-    "Tens of thousands of people experience strikes each year. What are the effects of a current five times hotter than the sun – and how can you keep safe?",
-    "Caitlin Thomas recalls knowing that something terrible had happened but not fully understanding what.",
-    "She and her partner had arrived at a music festival some 270km north of Melbourne in the early afternoon and began setting up their tents and a gazebo for shade when the sky suddenly turned dark and the rain became incredibly heavy. A huge gust of wind picked up and Thomas asked her partner to hold on to the gazebo so it wouldn’t fly away. “He then asked me to hold on to it also so he could crack open his beer.”"
-   ],
-   "img": "https://i.guim.co.uk/img/media/0712db56e03295d6c07281c496004dc1a9a3e665/424_0_4242_3394/master/4242.jpg?width=140&quality=85&auto=format&fit=max&s=715f1bd47683e52557b0086b39d2f952",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-dio2026nov27chickenshopdatesfinalepisode",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘Genuinely emotional’: the world-conquering Chicken Shop Date’s final, eye-opening episode",
-   "author": "Stuart Heritage",
-   "date": "2026-11-27",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/chicken-shop-dates-final-episode",
-   "paras": [
-    "After a 12-year run, Amelia Dimoldenberg’s last episode of Chicken Shop Date – a therapy session with Esther Perel – is being shown in cinemas. It’s a fittingly grand finale for a YouTube cult favourite that far outgrew its medium",
-    "The decision to screen the full final series of Chicken Shop Date in cinemas before the finale airs on YouTube is, it could be argued, overkill. The cinema is a place where you sit rapt among like-minded people, bombarded with cutting-edge sound design and world-class visuals. On the other hand, the fun interview show that is Chicken Shop Date is the thing I watch alone on my computer while I pick my toenails. It isn’t a natural fit, is what I’m trying to say.",
-    "And yet, goddamn it if the whole thing didn’t leave me slightly choked up. After 12 years of flirting and awkwardness, Amelia Dimoldenberg’s final guest is Esther Perel, the Belgian psychotherapist and relationship guru beloved by Oprah Winfrey. It is by no means a traditional episode, almost completely dismissing the tone of everything that came before it. Dimoldenberg’s well-honed persona, alternately dismissive and needy, is nowhere to be seen. Instead, Dimoldenberg does something that Perel must be deadeningly familiar with when meeting new people: she uses the episode as a free therapy session."
-   ],
-   "img": "https://i.guim.co.uk/img/media/0d6e63500b1964c08df7b610271dbb78fac6678a/0_501_3653_2922/master/3653.jpg?width=140&quality=85&auto=format&fit=max&s=3ed06da4c891917695f5bf6d57f9c43e",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-diancomfashion2026nov27veruschkaobituary",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Veruschka obituary",
-   "author": "Veronica Horwell",
-   "date": "2026-11-27",
-   "url": "https://www.theguardian.com/fashion/2026/nov/27/veruschka-obituary",
-   "paras": [
-    "German model and artist whose bold and dynamic shoots made her one of the biggest stars of 1960s fashion",
-    "The aspiring model Vera von Lehndorff created “Veruschka” – little Vera – as a memorable alternative persona whose existence was performance art.",
-    "She used her natural resources: a 6ft-plus-tall body that, horizontal, could fill an entire glossy magazine spread; a face with magnificent bone architecture and feline eyes; and a long mane that was amenable to brutal short cuts and extraordinary coiffures. All were animated by her instinct for making shapes in air – not a model’s poses but a dancer’s movements that only a click of the lens could catch. Watch her seducing the camera of the photographer, played by David Hemmings , in Michelangelo Antonioni ’s 1966 film Blow Up to see her original act in action."
-   ],
-   "img": "https://i.guim.co.uk/img/media/bf851c6a028a5fb2c7347c94c476dd592db1e988/173_356_5555_4444/master/5555.jpg?width=140&quality=85&auto=format&fit=max&s=32dc367aaf1ad806185bffe39753f443",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-mentisfree2026nov27blackfridayinreallife",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "IRL Black Friday was a horrifying spectacle. I miss it so much | Dave Schilling",
-   "author": "Dave Schilling",
-   "date": "2026-11-27",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
-   "paras": [
-    "The days of coming to blows over a Furby before dawn are over. It was scary, but at least it was real",
-    "Congratulations. You’re alive. And for that, I applaud you.",
-    "You didn’t choke on a particularly large piece of pie or fall into a ditch on your post-Thanksgiving-meal walk. Thanksgiving is one of the more hazardous holidays on the American calendar, with all the binge eating, binge drinking and binge shopping."
-   ],
-   "img": "https://i.guim.co.uk/img/media/a6cf028c5b5b7c8083748372fc5cfb6194c51fa6/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=c82aee64377540819f96eb58eb27ee45",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-amestudiobuildsanoirdetectiverpginthesky",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "‘Aether & Iron’: Seattle-area indie game studio builds a noir detective RPG in the sky",
-   "author": "Thomas Wilde",
-   "date": "2026-11-26",
-   "url": "https://www.geekwire.com/2026/aether-iron-seattle-area-indie-game-studio-builds-a-noir-detective-rpg-in-the-sky/",
-   "paras": [
-    "Some video games exist at the confluence point between a surprising number of genres, which can make them difficult to explain to people who aren’t hip-deep in the hobby. That’s why several of the most popular categories are currently nicknamed after the most visible games in them, such as the “ Metroidvania ” or “ Soulslike .” Sure, this isn’t anywhere near the biggest problem in the video game industry at the moment, but we’re going to have to figure this out sooner or later.",
-    "Aether & Iron, created by the Issaquah, Wash.-based developer Seismic Squirrel , with co-developer Chaos Theory Games, is at one of those weird genre points. It’s described by its developers as a “narrative RPG,” which works well enough, but that also doesn’t exactly say that much.",
-    "It’s worth saying up front that Aether & Iron is on a slow boil. It’s a 30-hour game that unfolds at a careful pace, building out an elaborate science-fiction setting from first principles. If you’re looking for fast thrills, it’s not the experience for you. Instead, think of it like a long novel with points of potential failure, where every opportunity for interactivity is also a chance for you to take its story in a different direction.",
-    "Aether & Iron is set in an alternate universe where a strange substance called aether was found beneath Manhattan in 1871. Sixty-seven years later, the study and exploitation of aether has become its own branch of science, which led to a great technological leap forward. Much of New York has been transformed into a three-tiered flying city, split between the Lowers, the Uppers and the Heights. The higher a neighborhood flies, the higher its society.",
-    "You enter the story in 1938 in the role of Gia Randazzo, a smuggler from the Lowers who’s hit hard times. She’s so desperate for work that she takes a job she shouldn’t, as a driver and bodyguard for a young scientist from the Heights named Eleanor Reinhardt. It should be a milk run, but Dr. Reinhardt has enemies she doesn’t know about.",
-    "In short order, an assassin tries to kill them both, someone steals Gia’s car, and she and Dr. Reinhardt end up stuck together in the worst parts of the Lowers. With no money, a loaner vehicle and few friends left, Gia has to figure out who wants Dr. Reinhardt dead and why. That puts her on a collision course with a revolutionary movement, several of New York’s power brokers and a conspiracy that could knock the city back out of the sky.",
-    "You could call Aether & Iron something like “airship noir.” Despite its science-fiction trappings, it’s a dark detective novel at heart. Yes, humanity’s built up into the sky, but the street is always the street. Mickey Spillane meets William Gibson.",
-    "During dialogue and investigation sequences, Aether & Iron uses a pair of virtual six-sided dice to determine whether you succeed or fail at a given task. As you get further into the game, you can acquire items that let you reroll those dice on a failed check.",
-    "More importantly, you earn experience points for accomplishments and victories, which grant you skill points that can be spent in one of nine categories. You can customize Gia to follow several distinct character tracks, such as a detective, a back-alley brawler or a fast-talking con woman. That influences the path you take through the game and the options that become available to you.",
-    "No matter how you choose to play Gia, you can’t always avoid a fight. All the combat in Aether & Iron takes place behind the wheel, with Gia and her crew driving customized vehicles. You can acquire a whole fleet of cars and trucks, then kit them out with special weapons, utility devices, armored plates and matching paint jobs.",
-    "Each fight consists of a turn-based tactical battle through the streets in and around New York. In addition to simply shooting up an enemy, you can sideswipe them to force them off the road or into other cars.",
-    "Many of the city’s thoroughfares are falling apart or prone to sudden lane changes, so most fights will have their own set of additional hazards. Fortunately, they’re as dangerous to your enemies as they are to you, so you can exploit the road hazards if you think fast enough.",
-    "If I had to point at one problem I’ve got with Aether & Iron, it might be that the combat has a couple of unlabeled difficulty curves. Specifically, a few fights are built around specific types of damage to such a degree that the only real way past them is to reload an old save and modify all my vehicles for that particular encounter.",
-    "If you like the idea of constantly tweaking your vehicle collection for specific combat purposes, like heat shielding or knockback resistance, you’ll have some fun here. If you’re like me and you tend to rely on set-and-forget general-purpose builds, you’ll run into some roadblocks.",
-    "Other than that, you might know already whether or not you want to check it out. There’s a lot of care and art in Aether & Iron, mixed with a unique science-fiction setting that isn’t quite like anything else in video games at the moment.",
-    "Aether & Iron is currently available for PC and Mac via Steam for $24.99. Seismic Squirrel plans to release the game for PlayStation and Xbox in 2027."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/20261108114642_1-1260x709.jpg",
-   "fetched": true,
-   "fullText": true,
    "annos": null
   },
   {
@@ -1074,46 +1089,6 @@
     "Saldaña concluded her speech Tuesday with the motto of the United Farm Workers of America, a clear nod to the start of her own career as an organizer with Oregon's farmworkers union: \"Si se puede.\""
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/11/Screenshot-2026-11-24-4.26.23-PM-1.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-urbanist-ropushesbackseattlebusservicerestoration",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "King County Metro Pushes Back Seattle Bus Service Restoration",
-   "author": "Ryan Packer",
-   "date": "2026-11-25",
-   "url": "https://www.theurbanist.org/king-county-metro-pushes-back-seattle-bus-service-restoration/",
-   "paras": [
-    "Seattle transit riders are set to wait longer for promised bus service increases, as King County Metro pushes back planned service restorations within the city that had been on deck for 2027. Over the course of the year, 114,000 hours of new bus service has been in the works for years as part of the agency's Covid-19 service recovery plan .",
-    "But now, that service won't hit the streets until 2028, King County Metro officials confirmed with The Urbanist this week.",
-    "This Seattle service ramp-up is separate from increases planned thanks to the Seattle Transit Measure, which voters approved in a beefed-up form this month by a landslide 73% . Rather, the Seattle Service Recovery Project is set to look at routes that still remain suspended – mostly peak-only routes like the Route 15 to Ballard's Blue Ridge neighborhood and the Route 37 to Alki – and how to bring service back in those areas in a way that's more in alignment with the current vision for an all-day, frequent network across the city.",
-    "With service restorations already implemented in South King County, North King County, and on the Eastside, Seattle has remained on Metro's to-do list along with adjustments planned in Renton . Now the timeline to implement those changes is stretching.",
-    "\"Metro does intend to restore the full 114,000 hours of service in Seattle. However, we have had a shift in the timing of those hours,\" Katie Chalmers, Metro's Service Development Managing Director, told The Urbanist. \"They were initially budgeted for 2027, but since the time that that budget was developed, we have shifted the project later.\"",
-    "This delay will likely mean it takes longer to return to 2019-level bus service in Seattle, with Metro currently providing around 92% of the service hours that were provided seven years ago.",
-    "Chalmers said that implementing the Seattle Transit Measure – which will ramp up to an additional 95,000 service hours across the city – will be Metro's primary task in 2027, with engagement around which routes to invest in with the 114,000 hours set to kick off early next year.",
-    "\"The Seattle Recovery Project would have looked really different if Prop 1 had been sized differently, or if it had not passed. So, together with the City of Seattle, we made the determination that we would shift the timeline later,\" Chalmers said. \"We'll engage with the public and with the mobility board and others through the first half of next year, and we'll transmit an ordinance to the Council in early 2028, with most of the changes expected to happen in August 2028.\"",
-    "The delay to broader service restoration could lessen the sense of victory for transit advocates who fought for more funding, and didn't necessarily expect it to come at the expense of other planned service increases. Riders may prefer faster service restoration rather than two years of engagement and outreach process to dissect the particulars of the decision.",
-    "The Seattle Transit Measure hours set to roll out next year are likely to be on existing routes, beefing up all-day frequency in service of filling gaps particularly on nights and weekends.",
-    "In 2022, the Seattle Department of Transportation (SDOT) established an equity-centered \"Investment Prioritization Methodology\" in coordination with the City's Transit Advisory Board, a framework that is much more likely to prioritize areas in South Seattle and the Duwamish Valley.",
-    "A map shown to councilmembers this summer highlighted likely contenders for investments given the STM's passage, and no peak-only or suspended routes were shown.",
-    "But some City leaders have been pushing for Metro to move more quickly to restore suspended service in underserved areas. A budget amendment put forward this month by Councilmember Dan Strauss (whose District 6 includes Ballard and Magnolia) would have squirreled away $2.5 million for the Route 15, along with the Route 17, which currently only runs four roundtrips every weekday up 32nd Avenue NW. Strauss referenced the above map in making comments in support of the amendment, which would mean that SDOT couldn't be able to tab the funding for any other corridors.",
-    "\"SDOT slides themselves demonstrated that Ballard does not benefit from the same frequency that other parts of the city do, and what they didn't show was the travel times, which are comparable to traveling from downtown Seattle to Tacoma,\" Strauss said.",
-    "Strauss's statement isn't exactly true: Sound Transit's 594 bus takes around an hour to get from the start of its route in Downtown Seattle to Tacoma Dome during peak hours, while the D Line only takes around 35 minutes to reach 15th Avenue NW and NW Market Street.",
-    "\"I wouldn't bring this amendment if it wasn't a regional growth center. If it wasn't a place where the city has chosen to put density but has chosen not to put the transit service that is comparable to other parts of our city,\" Strauss added.",
-    "The amendment was defeated on a 3-6 vote, with Councilmembers Hollingworth and Kettle voting in favor. In speaking against, Councilmember Dionne Foster cited a memo produced by SDOT that outlined potential transit service investments that are likely to get STM funding, and which would otherwise be put on the back burner if Strauss's amendment passed. Notably, the list did not include any Ballard routes.",
-    "\"Seeing routes in districts 1, 2, 3, 7, 4, 5 and 6, it feels to me like we are sort of putting that ahead of the work that the department needs to do,\" Foster said. \"I think it's important that we have the [regional] transit centers as part of the prioritization criteria, but I don't believe that we should be provisoing this resource ahead of the county taking on their service realignment work.\"",
-    "Strauss's push isn't likely to go away, especially as he heads into reelection in 2027. But County Councilmembers are likely going to have opinions of their own on how transit investments should be made in their district. On Tuesday, the County Council approved an amendment from Councilmember Jorge Barón to its own budget that puts a hold on $4.16 million in funding to implement service changes next fall. That dollar amount is associated with 50,000 annual service hours.",
-    "Barón and Strauss's districts heavily overlap, with Barón also representing Queen Anne, South Lake Union, and Belltown – but their priorities may not.",
-    "\"We've been patiently waiting since the pandemic and the restoration [of] service because our region has been the last one to get the restructure,\" Barón said earlier this month in committee. \"Because our district has been, my district in particular, has been patiently waiting for years for this, and especially because of the Sound Transit decision earlier this year not to fund full construction to Ballard , there is an added level of interest and urgency in District 4 to make sure that that happens on the timeline that had been proposed before.\"",
-    "But Chalmers shied away from saying that Metro would be ready to put additional buses on the road by that timeline as part of the Seattle Service Recovery Plan.",
-    "\"If by the point that we're making decisions for the fall, we are ready to add more service administratively, Metro can use those funds that are encumbered by the legislation. So, we do feel like we that, while we can't commit to that right at this moment, we feel like we are comfortable with that restriction. And we hear the strong interest in delivering as much service as possible quickly,\" Chalmers said. \"We are just going to have to work through our engagement and figure out whether we want to go ahead and try and put some hours in in the fall, or we would hold the balance.\"",
-    "And then there's the issue of Metro's looming fiscal cliff , set to become evident in the early 2030s as the agency continues to draw down its financial reserves. Chalmers said that's not yet a part of the conversation around service restoration, which raises the question of being able to expand service without a clear long-term picture of how to maintain it.",
-    "\"Right now, Metro's financial problem is several years out in terms of when we would be looking at planning to respond. There's a lot of different elements that could change the trajectory of Metro's finances,\" Chalmers said. \"We have not begun any sort of specific service planning related to reducing the system, but it's definitely in our view as something we've got to be ready for. Right now, our commitment really is to see the service recovery through in Seattle and in Renton. These are commitments that we've made to our communities and to riders. So that is our immediate focus.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/11/20261108_150857.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1349,23 +1324,6 @@
    "img": "https://www.propublica.org/wp-content/uploads/2026/11/updated-final-michelle-urra_maxHeight_3000_maxWidth_3000.jpg?w=1149",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-paMTdqUEJZSVVUaFdpTUJqUFVDa0dGTmNtdGcoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Extreme tides start to land on Washington coast",
-   "author": "",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFRlLTJBczZvTkRsbGtTSVlTV25NUWFialRnUEN0YW5jczM4b2NZZjhNNDg2d2NXbWdMWUxtUFo2QUE2NkwyT1RzdXg5WGVyRVkwa2E4TXlyc3Y3X0taR1VTNVZsZnZiS0MzbDVGd0dtNFN6MHFxbW1jeEpaMTdqUEJZSVVUaFdpTUJqUFVDa0dGTmNtdGc?oc=5",
-   "paras": [
-    "Extreme tides start to land on Washington coast KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1730,6 +1688,23 @@
    "annos": null
   },
   {
+   "id": "f-kuow-dsZmlnNzVNVXVDejZLT2V0U3p6ZFNzM3h4MWsoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Submit ‘biological sex’ form to compete, Seattle schools tells girls",
+   "author": "",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGVfYUI3R1BXcFpuSDNORkZER0FsUUw4eGIwanV3U0tiY0dSTVQzdzFfVzB1RHFQdWxDS1B0Ty1VVWEtUEQzUkQzMVBoNEh3ZzhwalRwcU9FQkpLSG40STZWWFlYd2VVRG8wdkdnVmhEbndVeXFPb1NIN2dHcDdXVXJkc1F0YldROGhjUnY5WUdsZmlnNzVNVXVDejZLT2V0U3p6ZFNzM3h4MWs?oc=5",
+   "paras": [
+    "Submit ‘biological sex’ form to compete, Seattle schools tells girls KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-invw-jU1Q2aWVqUWdxQ3h3YzlhaWxlMFNLdDNHcG9noc5",
    "srcKey": "invw",
    "cat": "local",
@@ -1781,6 +1756,40 @@
    "annos": null
   },
   {
+   "id": "f-invw-QxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0Eoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "SpaceX fights $6,000 WA fine for toxic exposure",
+   "author": "",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEhDR2RXMFlwUUo2X3dHSnUzV3hqRkUxQk13T0FvWlJiLXVBbEpwMjVWOFpzb1BOMzlIM2phRVJCenY0V0I2NXU4MXc2aFFvNzVsSXZNdV9LUU5lNnpkSkVTLTdjbWI2VWZzMDlKSk1UUHJ3LXZ3VERSSTJsREd5LTUyeWtxQ0c1ZEFXUTYzTGIwckpNWnpDVGhJM3owcDBOZ1ZFZEw2b0RTMjQxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0E?oc=5",
+   "paras": [
+    "SpaceX fights $6,000 WA fine for toxic exposure InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-invw-hLMzFndkpRdUF4TklCVG9rZHJ4Z2NrWGYxM2coc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "InvestigateWest (Page 204)",
+   "author": "",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2OGNPQzVSSjI2blBTNHoxQnE5XzktdzZzZ1ZON2lMaFlNWE1ybkZzLUkwdWhoMkJMNzVQQUJRM2paLWhLMzFndkpRdUF4TklCVG9rZHJ4Z2NrWGYxM2c?oc=5",
+   "paras": [
+    "InvestigateWest (Page 204) InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-stb-blogcom20261122sundaymoviebicyclehistory",
    "srcKey": "stb",
    "cat": "transit",
@@ -1798,15 +1807,49 @@
    "annos": null
   },
   {
+   "id": "f-emerald-FYdnNaZEpNZFM3VnJfUF9PTS1iQTBfMzBrTHcoc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "DOOM LOOP: Winter Personality",
+   "author": "",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0cxdkdVWDEwOHJlV0dvOTJrQ0d0MGVZU0pIM1lFaURaMmZicWw3SlFtSWNlOERrZHMzRGNQbDFXUmlFZ1h0aGxJQm5BOTNIZlpEMnVOSEkzYTh3UXFqR0l5OGZueHlMa1MwMkowLS1aU3VPVUhkblk4TmJCZHYxaE5WY1DSAZIBQVVfeXFMT25VWjVDMjBXMlNNUmQtTVdwTUwzVzJsZkZ1SVl2N3Ntd2pOTVd0NkpmcFZzdHN6NWNiSnVKdDNhQW1DREYtWVpYYXU4NlVZTDcxRml0d2RWQ3dtbW9MWE0zY2NsVVMtWEp2SGJmWk9nV2VONzZCekFYdnNaZEpNZFM3VnJfUF9PTS1iQTBfMzBrTHc?oc=5",
+   "paras": [
+    "DOOM LOOP: Winter Personality South Seattle Emerald"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-invw-1CZVZmVDlpWEVxQXU1TC1UQTd1M214SThWU0ooc5",
    "srcKey": "invw",
    "cat": "local",
    "title": "Spokesman-Review nonprofit plan dies with editor's departure",
    "author": "",
-   "date": "2026-11-20",
+   "date": "2026-11-19",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBDaVlEWlJvYk9wVV9aakNtam43Z1dtckUzZ25HckxKaWZCQXFMNDZYT0lOd3hzQ1k3RTFUN0NidDlLTmJ6V2JYenEtT0dqSUNCRjUxTVVCc2lpZzBoZHpZZkdyRmxoZ0ZORHhveU5mMjVTVHBlOFIwTDFDYTVjMVlWNE9OMlBaNjFKa0YtczRoS2NjOU5JSFllMVVMOTNlMVp6TC1CZVZmVDlpWEVxQXU1TC1UQTd1M214SThWU0o?oc=5",
    "paras": [
     "Spokesman-Review nonprofit plan dies with editor's departure InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-invw-5V2h1RmFzSl9OVi1JMjV6UmhWdUFSeWpVU1dnoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "Oregon migrant farmworkers — increasingly relied upon — continue to face dangerous housing conditions",
+   "author": "",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNFB5X181R3hUS3FUVVVCbHZJZ25Vd3BOVERQenkyMlRKOElHdTl6Qkl5cXRXTDZYbmthNGFzTGhCS19MMUczOUFiTFR5V1Yyd2R4R0E4eV96Q1phUG05WjVEYWJpc3RMbDZzUUFwMWJXaEtkMXJ4dmtnbXdNYlNSbGpRcHJwZTYyZ0FZS3dSLVN4RnA5LS1XSEt1NGY5T2dBMFpLa2hhRGJncXFpbHR5V2h1RmFzSl9OVi1JMjV6UmhWdUFSeWpVU1dn?oc=5",
+   "paras": [
+    "Oregon migrant farmworkers — increasingly relied upon — continue to face dangerous housing conditions InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1843,6 +1886,23 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWjE3dHRHYS1FbzZiRWtUeXNTQm8wY1NyOXZjRVFad0VBaW9nVUROZk9oTUdocFdvODdnNjV6Mk5pdWM2NWRpdDVldWFrYjhzSnNocE04cUVlbzFVV0xZdkZYVDhEY1l1MjJGRFd3UUVPbmFVSzBLWjNHbDVOLU9BZEI1NXhjMlc2WGRLcEdvV3ZEVHhBZ3BQdllwN1ptM1JOUWw2SlFiSGd2T3hmVmN2SXFBRVdib041R2YzcGR5SnVVTTdFTXc?oc=5",
    "paras": [
     "Idaho judge orders release of police employment records to InvestigateWest, Invisible Institute InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-4M3NneW9rR2tmU0Q1YlJTX3ZudHQ1TFd0Q21Roc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "Halloween Restoration in Delridge's Pocket Forest Puts Salmon Habitat in Focus",
+   "author": "",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMElWcHB0d3RoUmR1NnZ5Wm1DTzRWTGNyamRvMG1LRXBjaE5JNGpQRlB0VjFuNnc0dzh1SzBTZFZvLXBjckdCbGxhT0xWNlp0Qk9wODFDLWxPZzBXbHIyWWpka1pwWlYxNU5oVlY4ajV6bzFIb0g4aExPTmNfUTVRanh5NkZaVDV5NmFGVHQ0UHdnTGZ1Nm5yOG9UanZxVEF6RVVEUXZrVlc2bThKUVVtS1Z3ZXZXcW1KU04zUXFjT1N0bVRGNEJKT0R30gHXAUFVX3lxTE1aUjhVX1BpSi1fbEE5NE40bElrcDhhRGV0MmNxRWk2RDlsTk4xa3NTUHRmdDh5UkVHV1FCSmlrN1FPYmxkNWZpVzJkV3RKV1N3b0R5S0VfdFpKb0I0bmlkMWcxOG5kMTlHenhTU3FLc0l0QVVtbmFEbVRVQ3Bxc2JFSTVlZERqc3U5ZTNpS1RuU0hnb29SSmNvREVERm1Pa016RzQwQ3M1cExmcFpNbnZfU0NUU1JPT3lsZTA4M3NneW9rR2tmU0Q1YlJTX3ZudHQ1TFd0Q21R?oc=5",
+   "paras": [
+    "Halloween Restoration in Delridge's Pocket Forest Puts Salmon Habitat in Focus South Seattle Emerald"
    ],
    "img": "",
    "fetched": true,
@@ -1888,74 +1948,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/05/260322-CafeLolo0576.jpg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-3M0ZwM2ZlV0VmWk15SW1JQm9mVFc1SzNMdzYtoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "At a Georgetown Museum, Young Volunteers Answer the Call to Preserve Phone History",
-   "author": "",
-   "date": "2026-10-02",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPajVHMlN0NDFYYzZfQ2Y4ZmZ6SzYzRWNvMmc1SkVaWjZrdWhfNlJScGtUNlNOSms1MWNiX2Nac1JIdW1tcEVJSE5qQkRCUTU4cmJfalItSUZpWW5VQ0JLQjVEM3ZTdEV4ZnhGaTlWbmRfeWlSVXMtWkZ4dnNNNDVwN09CT3BtWXMxeUZfWGFwNDV2TV8tMFEwQzVyNUJsZXJScWFVWktQNUQzM2U3bDlPdW5Zd3BTbHl2QkZKV1l5NzNEc2xNUlJUSVBXZm9TWnZCS0800gHgAUFVX3lxTE43N3VJZ0piSEZTekNmRDlWYlJLOWh1dHRNSjJrS2huZFdRUGs5bmFORzBpNm1TOEN6MUVZRGhxX0l0ZUtSR1h3R3RsMVJqenpUTjBVRERfLW1zSnBHb1JONXlCQXNJdGpvaFI2TnQxSmtkWWF3VXNzci1nWGZEYlAzS3dXbWJpeFpweElyVFlHd3R3S2Q1VHBRY1E5WTBrUG96dVB0clZmQ0ZaMmdUXzhfeksyNXYzWWwwSE42bDZWRW0tMU53M0ZwM2ZlV0VmWk15SW1JQm9mVFc1SzNMdzYt?oc=5",
-   "paras": [
-    "At a Georgetown Museum, Young Volunteers Answer the Call to Preserve Phone History South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-XFQcDRVWmF6Ql9VdWdINUtXYlM5VXViUWI4UQoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Seattle Seeks Community Input on Pollution Plans for South Park and Georgetown",
-   "author": "",
-   "date": "2026-09-23",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktoTFRWY0FHaEkydkNVcHBVSmZQTDhZNmhVc0p2Njhnb19uYm1TRWVXaTdOLUNoWjNnRGJQbjZySEMteVpXNjVrT21kS2NwdENxc2dkQ04zV3Y4bnhWT0JEV2RiaENNYjVNc0dOMDdRX2JuN1pKYWZ0OEJYR01tQTV6NHFnY1k1VVItdE9PQnE2dy1mWnVGNUdtUlJlZUF6cFUwdzF6cDN2S2lTOGtsWnRjYmVPOElKbWxJeFk1UWN1dlQ50gHSAUFVX3lxTFBYQUpOMzZtMjluVzQwcFZQWVlBNDVId3Uzb3dKOVh5dnd1bHJJcEJxaG1IVnl3YzF1Y1lKYmhJaDk5QmVkaXhGOWxzYWpEdWpiSkgtUGRIQWFyRkJpMHhadXA2aHphREtTUHpGaDB5YmRzLTBtdG9GbURoM09SSGtib19BTEl2dmtlcnROVjFsZER5NjVZa2NORzlrZ29HRGJXWTRuenZDd1dtUGxuZmZEV05nQzZJSXFQcDRVWmF6Ql9VdWdINUtXYlM5VXViUWI4UQ?oc=5",
-   "paras": [
-    "Seattle Seeks Community Input on Pollution Plans for South Park and Georgetown South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-jkyOUk1eWYyQzQtMzFpc3djN080VGhjV25uUQoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Beacon Hill Garden Drops Cesar Chavez's Name as South Park Weighs Park Renaming",
-   "author": "",
-   "date": "2026-08-26",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWV9CY1JaZHkyTEp1NUcxY0dqR2I1TmtaYXQwLThSdGh5dUk5TDRNV3A3VmZYTjFjeDRaTlZOMm51TXN2RThUdE4yRmpWMG0yaktyMzdWTHZ0ellHRmNfVmszWDFCblFHLW8yZ1ptNlFvSVlYWTRrX1F6UDhGWVZNZHNuWXE2RG41LXdBWktCcDU3elRFNWdlS3REREtuS1dRR0haaUpIcERHUXB3UktUM0JUX1kxNjZ0SThNdkd4M2JPdDZF0gHSAUFVX3lxTE13TW9YVjNhc29IVnl6NFFXU1pWS1dGU09fVF9reEUzaTlCY1NQRnNoZUNpb0J1M1JxZzhMaXlYNU8tOTh4Qlh0dGQwbW91Q0VrcjRfc0RIdFRyRWtHX0hCSjBvdFlJOUZBdUhCSUZiM2U0ZV9LMmFyZWh5MG1KeXVJWTVtTkxJdExrelJGU1ZKbkUwZmdqQjNzS3QtZDhvbFRxMzFZZ3VLSVdCRmZ3YVBIY29kYk1aZjkyOUk1eWYyQzQtMzFpc3djN080VGhjV25uUQ?oc=5",
-   "paras": [
-    "Beacon Hill Garden Drops Cesar Chavez's Name as South Park Weighs Park Renaming South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-VXVlFVZDhOSVREN0l2S2tVS0s2cXNSNjNoZ0Eoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Free Taiwan Music Festival Will Honor LGBTQ+ Rights and Promote HIV Awareness",
-   "author": "",
-   "date": "2026-08-24",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjFyZHpuVXk5ak9qU3dmN0I4U2JjUFZXZ0Q5cEEzQkdkS2VtVnpjS2J1TVNvODUwY1RPVXJkTm8yb2dzWnZZT1pZSUl2V1ZCZ0w2NHE5T0szUUdlUldLekplQ2dlVkVSQVVqYzlYTzJMVHlOSWJ2MHNOdmlhdFpJbzFuSEpMTVFlRl92aVk2ekhXU0stWmZrbzAyLWt3YXNjLW9lSHV2bENtdHRmU2RodHhzclNnM3gwNThDbWNxbWt4d9IBzwFBVV95cUxQUWpNbXRvUV93RjNVQzFqWVB4UDhlV2syOUtaRXhVUjJjNmMyand4SkpFUi10OFhpNTlwcXNrdFI0M0NHVUEtMFVZeW1TdFM0TTlvQUQ3dHZoM0FKUTl5TTZ2RWMwd1dKMjdVZTQxdTNpWmNDSGxvdlVZclItSlV3Y1lOMFU0TC1QZVgxdlBVd0d0Y0VMNHlBd0I3VDd3WGhMajJic1hFYTZIYmtqQTdYNFhibDVXVlFVZDhOSVREN0l2S2tVS0s2cXNSNjNoZ0E?oc=5",
-   "paras": [
-    "Free Taiwan Music Festival Will Honor LGBTQ+ Rights and Promote HIV Awareness South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   }
  ]
