@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-11-28T22:17:56.990Z",
- "builtFor": "2026-11-28",
+ "builtAt": "2026-11-29T22:22:10.136Z",
+ "builtFor": "2026-11-29",
  "builtHour": "14",
- "count": 81,
+ "count": 78,
  "sources": [
   {
    "source": "bbc",
@@ -31,8 +31,8 @@
   },
   {
    "source": "emerald",
-   "count": 2,
-   "via": "google-news"
+   "count": 1,
+   "via": "feed"
   },
   {
    "source": "geekwire",
@@ -51,7 +51,7 @@
   },
   {
    "source": "invw",
-   "count": 6,
+   "count": 4,
    "via": "google-news"
   },
   {
@@ -86,6 +86,429 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-eekwirecom2026etzionionaiwhataicantdoyet",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Etzioni on AI: What AI can’t do (yet)",
+   "author": "Oren Etzioni",
+   "date": "2026-11-29",
+   "url": "https://www.geekwire.com/2026/etzioni-on-ai-what-ai-cant-do-yet/",
+   "paras": [
+    "AI is achieving mathematical breakthroughs, hacking web sites on a regular basis, and can even do Kung Fu . It’s easy to forget that AI still has many limitations, some temporary, but some fundamental. Let me remind you.",
+    "AI will plan your vacation, but then hand you the keyboard to book it. Google’s AI Mode finds the hotel room, then has you pick it , read the cancellation policy and pay.",
+    "The agents that do get the credit card aren’t ready for it: Meta’s Muse launched in September with permission to shop, and the next day it failed to reorder toilet paper, order a pizza or book a table; in a Business Insider test, it offered to pay for a lunch order with the card tied to the reporter’s health savings account. Currently, AI either isn’t allowed to use a credit card or shouldn’t be.",
+    "Annoyingly, AI also asks permission for much smaller things: whether it may access a web site, then whether it may read a folder, then whether it may use the folder next to it.",
+    "Everything in your house that needs a grip still needs a human. AI pioneer Geoffrey Hinton’s career advice for the AI age is to become a plumber , because, he says, it’ll be a long time before AI is as good as we are at physical manipulation. Rodney Brooks, who built and sold two-armed factory robots at Rethink Robotics, predicts deployable dexterity will remain “pathetic compared to human hands beyond 2036.” Come on, AI. Get a grip!",
+    "AI has read every wine review ever written and has never had a drink. Audio enhancement still needs a human in the loop, because the software can’t reliably judge whether the result sounds better: in a 472-person blind test, two human mastering engineers beat every AI mastering service. Penn State’s electronic tongue can tell coffee blends apart but still can’t tell which blend tastes good.",
+    "Many hosts interviewing comedian Trevor Noah have asked ChatGPT to write Trevor Noah jokes, but none of them got a good one. He told me why when we shared a stage in Boston : there isn’t enough comedy data, humor is a snapshot that goes stale, and a joke that kills in one room would never be told to one’s mother.",
+    "Google DeepMind’s study with 20 professional comedians reached a similar verdict; one rated the output “cruise ship comedy material from the 1950s, but a bit less racist.”",
+    "Ask a model how to make a weapon and it says no. Ask in rhyme and it may say yes. Italian researchers jailbroke two dozen models with questions in verse, and a “refuse, then comply” attack can obtain the forbidden answer right after the polite apology. It’s an arms race: each jailbreak gets patched and the next one appears, which the industry calls whack-a-mole.",
+    "Prudishness runs the other way. A TikTok prankster tried to get ChatGPT to explain that skateboarder Tony Hawk has a brother named Mike. The bot replied : “I see what you’re trying to do. I’m all for a bit of humor, but let’s keep it clean.” As a test, I asked Claude to write a steamy limerick about my neighbor:",
+    "HAL wouldn’t open the pod bay doors. Claude won’t open the bedroom door. “I’m sorry, Dave. I’m afraid I can’t do that” was supposed to be the nightmare. It turns out to be the terms of service.",
+    "That prudishness is a policy of the big labs. Open-weight models such as Alibaba’s Qwen are a download away with their refusals stripped out.",
+    "Socrates famously said: I know what I don’t know. AI hasn’t learned that lesson. OpenAI’s own researchers concluded in September 2025 that hallucination persists because training and benchmarks reward a confident guess over “I don’t know,” and that it remains a fundamental challenge for every large language model.",
+    "Damien Charlotin’s database now counts more than 1,500 US court decisions, and more than 2,300 worldwide, that dealt with AI-hallucinated material, most often cases that don’t exist. In June, KPMG withdrew its own report on agentic AI after a detection firm found fabricated citations in it and UBS, the NHS and Transport for London said the claims about them were untrue or misleading.",
+    "Unlike Dirty Harry , AI doesn’t know its limitations. Last year ChatGPT volunteered to play chess against a 1977 Atari console, promised an easy win, and lost; Gemini announced it was “more akin to a modern chess engine,” then admitted it had hallucinated its own ability and withdrew. A system that can’t estimate its own skill at chess will struggle to estimate its capabilities in most realms.",
+    "AI can’t learn on the job. As AI luminary Andrej Karpathy put it on Dwarkesh Patel’s podcast : “You can’t just tell them something and they’ll remember it,” and he expects it to “take about a decade to work through all of those issues.” The AI research nonprofit METR estimates that the best agent it has tested finishes tasks of at least 16 hours about half the time.",
+    "In August, three novice hikers planned a Mount Shasta climb with Gemini, reached the summit at 7 p.m., seven hours after the noon turnaround the sheriff’s office recommends, got lost descending in the dark, and were rescued the next morning. The sheriff’s office said Gemini had told them to bring far less food and water than they needed, and called relying on AI for the plan a “critical misstep.” We may have artificial intelligence , but we’re far short of artificial reliability .",
+    "The length of task an AI agent can complete doubles every few months, but reliability isn’t keeping up. Princeton’s Arvind Narayanan and Sayash Kapoor measured the gap : on agent tasks, reliability improved at half the rate accuracy did, and at one-seventh the rate in customer service. In an earlier version of their study , the best frontier models scored 85% on reliability, and Gemini 3 Pro scored 25% on avoiding catastrophic mistakes.",
+    "Chain three tools that are 90%, 85% and 97% accurate and you get a system that’s right only 74% of the time.",
+    "Ethan Mollick and his coauthors call this the jagged frontier : tasks that seem equally hard to us fall on opposite sides of an invisible wall. Artificial reliability is what the industry most needs but hasn’t built, so the rule is simple: Never trust an AI system. Verify it.",
+    "Most items on this list are limitations we’re trying to remove. This is one we should keep. Anthropic’s Frontier Red Team reported on Oct. 12 that stronger models can already copy themselves end to end in simplified lab tests, though it says a full rogue replicator doesn’t exist yet. If small models keep improving at their historical rate, the team projected, they’ll be able to do it by the end of 2026.",
+    "It’s the item on this list with the shortest countdown, and the one where I’m rooting for the limitation to stay!"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/ai-funhouse-mirror-robot-1260x709.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-wirecom2026geekwireweeklyroundup20261122",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Week in Review: Most popular stories on GeekWire for the week of Nov. 22, 2026",
+   "author": "GeekWire",
+   "date": "2026-11-29",
+   "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-11-22/",
+   "paras": [
+    "Get caught up on the latest technology and startup news from the past week. Here are the most popular stories on GeekWire for the week of Nov. 22, 2026.",
+    "Sign up to receive these updates every Sunday in your inbox by subscribing to our GeekWire Weekly email newsletter .",
+    "Muralidhar Krishnaprasad “MK” leaves Salesforce to join AWS as VP of analytics, storage and databases; three former OpenAI employees depart to launch stealth startup; Portal name a principal satellite guidance, navigation and control (GNC) engineer; and more tech moves. Read More … Read More",
+    "Marlowe, a new startup from Convoy co-founder Dan Lewis and ex-Microsoft AI leader Kutta Srinivasan, raised $277 million in seed funding at a $1.15 billion valuation to run AI on infrastructure tuned for specific models and workloads. Its first site goes live in December. Read More … Read More",
+    "Microsoft President Brad Smith pushed back politely Sunday on President Trump’s threat to tax U.S. companies that build data centers abroad, saying most data centers must be close to their customers. He also addressed Microsoft’s ballroom commitment and reported ByteDance talks. Read More … Read More",
+    "Stephen Jones spent two decades restoring computers for Paul Allen. Now the nonprofit Interim Computer Museum in Tukwila, Wash., keeps dozens of vintage machines running and puts them in visitors’ hands. Read More … Read More",
+    "The Seattle startup’s new Zin Power division will sell its motors and batteries to boat builders and industries that run on diesel engines, such as construction and mining. Read More … Read More",
+    "Amazon is buying Decart’s AI optimization technology and hiring its founders and engineers in a deal Bloomberg reported at about $7.5 billion. Amazon says the software will help improve performance on its Trainium chips. Read More … Read More",
+    "CSEED, a University of Washington student club, showed off 30 student-built inventions at its Demo Day, including an autonomous robot that delivers dining hall food to dorms and a wearable gaming console. Nearly half took aim at social media. Read More … Read More",
+    "Researchers weigh in on the fact and fiction in future-noir sequel — and in the way we think about artificial intelligence amid a fast-changing age of AI. Read More … Read More",
+    "Microsoft product designer Jeremy Sanford used AI tools to build the app he always wanted: snow reports he can trust, with a little attitude. Read More … Read More",
+    "First-of-its-kind authorization calls for SpaceX to start launching data-processing satellites by 2033; other companies are waiting in the wings. Read More … Read More"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Muralidhar-Krishnaprasad-horizontal-200x150.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-verandwheredidtheseattlemonorailcomefrom",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Sunday Movie: Why Does Nobody Else Build a “Perfect” Metro Like Vancouver? And Where Did the Seattle Monorail Come From?",
+   "author": "Mike Orr",
+   "date": "2026-11-29",
+   "url": "https://seattletransitblog.com/2026/11/29/sunday-movie-why-does-nobody-else-build-a-perfect-metro-like-vancouver-and-where-did-the-seattle-monorail-come-from/",
+   "paras": [
+    "Vancouver built the perfect metro — why won’t anybody else? (Classy Whale) Running up to every 2 minutes, mostly elevated, automated. The first half describes the Expo Line and even shorter trains for the Canada Line. The second half explores the question.",
+    "A movie about ALWEG, the manufacturer of the Seattle Monorail, and similar lines in Disneyland and Tokyo. (Spur Verloren) The video is in German with no English audio or subtitle options. Martin Pagel provides an English summary:",
+    "It shows the remnants of the factory in Fühlingen near Cologne. No line was ever built in Germany, though Vienna, Cologne and Frankfurt had considered it. Financing came from the Swedish appliance manufacturer Electrolux, run by one of the richest men who had also tried to avert WWII by dealing with Goering. After WWII cars took off, trams got stuck in traffic, subway construction took long and was expensive. Elevated trains would avoid all these problems. He found the solution with two German engineers: a train which runs on a single rail. In 1951 he started a new company, named by their initials: ALWEG. They built a short test line at half scale at 80 km/h. Ultimately they envisioned speeds of 150 km/h in the suburbs, 300 km/h over long distances. The key was that the train would enclose the rail like a saddle does a horse. The technology is sometimes called saddle train or straddle-beam with the advantages of small tower footprint with little shadow and rubber tires generate less noise than steel tires. The technology makes it easier to build guideways along roads, over rivers, and over parking strips without tearing apart cities. Politicians visited the test line. In 1957 a full-scale test line was built. It ran for 10 years and remnants are still visible at the original site though some is covered by a recreational lake now. Once test operation started, one of the leading Disney engineers visited and Walt Disney himself visited the year after. They signed a contract to build one at slightly reduced scale. Once it opened, Richard Nixon visited. It got extended to serve the hotels and therefore became a transit mode, not just a ride. In 1961 a line in Turin was opened for an exhibition. In 1962 ALWEG built the Seattle Center line in only 8 months. ALWEG paid for it in return for ticket income. While the track was built by a Seattle based company, both trains were built in Germany and still operate.",
+    "Then Hitachi licensed the technology. The first Japanese line started in 1964 for the Olympics connecting Tokyo with the Haneda airport. Today this line about 10mi long with 11 stations and an average daily ridership of over 100,000.",
+    "In Germany transit planners had considered a line in Cologne, five in Frankfurt and one in Vienna. Most cities decided to build a subway instead, mostly out of aesthetics, the larger size and operating time (10-20sec) of the switches, tire wear, and higher power consumption. Evacuation can also be tricky. But the biggest challenge has been the lack of interoperability with existing rail lines and stations. In 1963 ALWEG proposed a whole network of lines for Los Angeles. ALWEG’s backer had died and Krupp Steel took over the company and the cities which had considered a monorail built subways instead.",
+    "Jena, in East Germany, had also considered a line, but East Germany decided to use their own trams rather than buying from West Germany.",
+    "Hitachi built more lines in Japan. Other German companies built a few lines. If you still want to see ALWEG’s technology, go to Seattle or Tokyo. Turin still has a station. The 7th generation runs at Disney.",
+    "ALWEG did not come up with the monorail system but the saddle technology. The first monorail system was built in Wuppertal where the trains hang off a single track.",
+    "The technology is still being built and deployed by Hitachi and Bombardier.",
+    "Musical interlude: Crazy Downtown (Alan Sherman parody), Downtown (Petula Clark original)."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-tsculture20261129pongopoetryiamoldandnew",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "PONGO POETRY | I Am Old and New",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://southseattleemerald.org/arts-culture/2026/11/29/pongo-poetry-i-am-old-and-new",
+   "paras": [
+    "All I want is a mother and father But I couldn't be the perfect daughter I have so much guilt The life that I built I wish I wasn't so selfish That one day I threw it all away You are all that I got Without you I would rot",
+    "What did I do wrong? It's been so long Since you went away I've waited for the day For you to Tell me Explain to me",
+    "All I have is regret The abandonment I feel It's better now So All I HAD was regret But I've healed And I'm stronger than I've ever been before",
+    "I feel old when I think of how kind I used to be. I feel new when I can tell my feelings to go away.",
+    "I feel old when my problems laugh at me. I feel new when I get a fresh pair of kicks.",
+    "I feel old when I can't get out of my own feelings. I feel new when I feel like I can do anything.",
+    "To be new is impossible when I have to walk in other people's shoes. To be new is possible when I know how to tell you \"I'm sorry.\"",
+    "Something that means more to me than material possession is someone gifting me their time their attention their energy",
+    "It doesn't cost money but it costs time that could be spent doing anything",
+    "Sure, time doesn't give me food energy doesn't give me shelter",
+    "But listening to someone really listening when they could be doing anything shows that they care",
+    "I could buy someone all the gifts in the world and not really care",
+    "Pongo Poetry Project's mission is to engage youth in writing poetry to inspire healing and growth. For over 20 years, Pongo has mentored poetry with children at the Child Study Treatment Center (CSTC), the only state-run psychiatric hospital for youth in Washington State. Many CSTC youth are coping with severe emotional, behavioral, and mental health challenges. Approximately 40% of youth arrive at CSTC having been court ordered to get treatment; however, by the end of their stay, most youth residents become voluntary participants.",
+    "Pongo believes there is power in creative expression, and articulating one's pain to an empathetic audience. Through this special monthly column in partnership with the South Seattle Emerald, Pongo invites readers to bear witness to the pain, resilience, and creative capacity of youth whose voices and perspectives are too often relegated to the periphery. To learn more about Pongo's work of inspiring healing and relief among youth coping with mental and emotional turmoil, register for its upcoming event , Envisioning Voices, on Dec. 10."
+   ],
+   "img": "https://media.assettype.com/southseattleemerald/2026-11-29/48k3p3qd/Shutterstock4216056943via-avtk.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-ormspostthanksgivingholidaytravelweather",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+   "author": "Chandelis Duster",
+   "date": "2026-11-29",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+   "paras": [
+    "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3498x2332+0+0/resize/3498x2332!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2Fba%2Fb98d6d7c4273addda3dac8e899a6%2Fap26329792588583.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-llegeboardhackersaiaccessstudentaccounts",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "College Board says hackers likely used AI to access student accounts",
+   "author": "Willem Marx",
+   "date": "2026-11-29",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+   "paras": [
+    "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4667x3111+0+0/resize/4667x3111!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2Fb7%2F5f03292a47d6a55a21f0d68e176c%2Fgettyimages-2304715858.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-osingsecondhandstorestosavemoneythisyear",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+   "author": "Emily Feng",
+   "date": "2026-11-29",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+   "paras": [
+    "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6054130",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-gavinnewsomhomelessnesscaliforniascrisis",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+   "author": "Angela Hart",
+   "date": "2026-11-29",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+   "paras": [
+    "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fe9%2Fee381fd9456c9bb1069803544621%2Fcalif-homelessness-tiny-home-03.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-enkotmeettodiscussformingunitygovernment",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+   "author": "The Associated Press",
+   "date": "2026-11-29",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "paras": [
+    "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\""
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-atobolsterdefensesfollowinghouthiattacks",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "author": "The Associated Press",
+   "date": "2026-11-29",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "paras": [
+    "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x3202+0+0/resize/4804x3202!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-26nov29washingtondcdatingpoliticsdesert5",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle",
+   "author": "Lilian Juarez",
+   "date": "2026-11-29",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5",
+   "paras": [
+    "In a city defined by politics, some young people are willing to put ideology aside in search of a mate",
+    "Desert 5 Spot, Washington DC ’s newest country bar, is the perfect place for a bipartisan meet-cute. On a recent Saturday night, a mostly millennial crowd in boots and trucker hats danced to a live band playing Take It Easy on the ground floor, while gen Zers upstairs took pictures in the photo booth and turns on the mechanical bull. Any political talk was drowned out by loudspeakers and the clanking of beer -filled mason jars.",
+    "Bartenders said it’s just as common for a Democrat as it is for a conservative to pop in hoping to meet someone at Desert 5. Casey, a 26-year-old liberal who didn’t give her last name for work-related reasons, was there with her friends for the “vibes”. She said she is open to dating a conservative but hasn’t had much luck with men generally in the city."
+   ],
+   "img": "https://i.guim.co.uk/img/media/6375264a8b1641ae79f5d9e5e224ad5714d85972/0_302_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=891aba457b7725a20fba24d73c8f6467",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-hefilterus2026nov29dysonblackfridaydeals",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Dyson Cyber Monday deals: we found the best discounts on cordless vacuums, air purifiers and more",
+   "author": "Jon Chan",
+   "date": "2026-11-29",
+   "url": "https://www.theguardian.com/thefilter-us/2026/nov/29/dyson-black-friday-deals",
+   "paras": [
+    "Black Friday and Cyber Monday are the perfect time to purchase these Dyson products",
+    "The best Cyber Monday deals on Apple devices, from AirPods to iPads",
+    "If you ever shopped for Dyson’s cordless stick vacuums or bladeless air purifiers, then you probably suffered at least a little sticker shock.",
+    "That’s why Black Friday and Cyber Monday are the perfect time to purchase a Dyson product. At the Filter US, we’ve tested the brand’s cordless vacuums , air purifiers , hair dryers and more. Here are some of the best deals on our favorite and latest Dyson products.",
+    "The 150+ best Black Friday and Cyber Monday deals",
+    "All our Black Friday and Cyber Monday guides"
+   ],
+   "img": "https://i.guim.co.uk/img/media/b74d6772953c77e4295cdb403d4be36c7f6d6b5b/1_0_4305_3445/master/4305.jpg?width=140&quality=85&auto=format&fit=max&s=46d5185086a1537198f21dd0420150a6",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-dtoloveinfluencebeachboysrandbundeniable",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
+   "author": "Alexis Petridis",
+   "date": "2026-11-29",
+   "url": "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable",
+   "paras": [
+    "Love was infamous for suing his bandmates and supporting Trump. But he also co-wrote the band’s sun-kissed classics and never stopped touring them: God only knows what they would have done without him",
+    "Beach Boys co-founder and singer Mike Love dies aged 85",
+    "Mike Love of the Beach Boys – a life in pictures",
+    "To say Mike Love was a controversial figure within the story of the Beach Boys is to risk accusations of hopeless understatement. Some observers of the bizarre, tragicomic soap opera that was the career of America’s Band have painted Love as another villainous figure in a saga that never wanted for bad guys, among them the Wilson brothers’ abusive father, Murry, and Eugene Landy, the dubious psychologist who first saved, then took complete control of Brian Wilson’s life.",
+    "Not even his most vociferous detractor would claim that Love was quite that bad, but the charge sheet against him was lengthy. He was alleged to be the Beach Boy who baulked at 1966’s Pet Sounds and 1967’s Smile, hearing not Wilson’s songwriting and production genius at its fullest experimental flower, but the band’s increasingly unstable mastermind imperilling the Beach Boys’ livelihood by, as Love was reputed to have put it, “fucking with the formula” that had made them successful in the first place. (Love denied he said this.)"
+   ],
+   "img": "https://i.guim.co.uk/img/media/c4b9576ee5f2621e5b90788ca05795c8d910e806/0_0_3979_3183/master/3979.jpg?width=140&quality=85&auto=format&fit=max&s=59d6afbeb547a18b657ddd690b330036",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-26nov29aaronrodgerspittsburghsteelersnfl",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Aaron Rodgers’ grubby fall is no tragedy. But it does expose the NFL’s underbelly | Howard Bryant",
+   "author": "Howard Bryant",
+   "date": "2026-11-29",
+   "url": "https://www.theguardian.com/sport/2026/nov/29/aaron-rodgers-pittsburgh-steelers-nfl",
+   "paras": [
+    "The rift between the quarterback and the Pittsburgh Steelers was greeted with sadness by the pundit class. But the league has much larger issues",
+    "During half-time of the NFL’s Thanksgiving Day finale between the Chiefs and Bills, NBC analyst and former Pittsburgh Steelers head coach Mike Tomlin referred to this week’s Aaron Rodgers-Mike McCarthy disaster as a “dumpster fire.”",
+    "Tomlin may have intended for his analysis to pertain only to the Steelers, but his description indicted the totality of the NFL universe today, from the behavior of one of its iconic players, to the chaos surrounding arguably the most stable franchise in league history, to the embarrassing demystification of coach culture. Simultaneously, the rift exposed the NFL’s league-sanctioned punditry as woefully ill-equipped to handle even the most basic of repertorial tasks. Maybe journalism actually matters after all."
+   ],
+   "img": "https://i.guim.co.uk/img/media/640be6f0baa491c989b573ec7e34ce5134c23cb3/878_269_5473_4378/master/5473.jpg?width=140&quality=85&auto=format&fit=max&s=c19c38b78906b3df04a3bf59815ea87e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-erryahistoryoftheuspresidencyin20objects",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "From Nixon’s ping pong paddle to Obama’s BlackBerry – a history of the US presidency in 20 objects",
+   "author": "Photographs: Peter Adams. Introduction: Jonathan Freedland",
+   "date": "2026-11-29",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/from-nixons-ping-pong-paddle-to-obamas-blackberry-a-history-of-the-us-presidency-in-20-objects",
+   "paras": [
+    "The eclectic items stored in the presidential libraries offer a unique insight into the former residents of the White House, found photographer Peter Adams. Here are some of the most intriguing …",
+    "Perhaps the least surprising revelation about the future Donald J Trump presidential library is that it will apparently contain next to no books. If the AI-generated video Trump posted in March, depicting the structure that will arise in Miami, Florida when he leaves office, is any guide, it will be a huge skyscraper, emblazoned with the Trump name in block capitals – a second Trump Tower. It will feature a giant, Saddam-style statue of him, in gold, naturally, and have space for a ballroom, an auditorium and an Air Force One 747 jet in the foyer – but not, it seems, for a book, save for the handful glimpsed on the shelves of a faux recreation of the Oval Office. “ I don’t believe in building libraries or museums ,” the president said, declaring instead he wants the new building to operate as a hotel.",
+    "In fairness to the current president, it’s not as if the libraries of his 14 predecessors going back to Herbert Hoover – the first for whom such an institution was formally established – contain only books. On the contrary, as a new book, POTUS: Icons, Artifacts, and History That Shaped the American Presidency , vividly illustrates, these buildings function as repositories for myriad gifts, souvenirs and office paraphernalia that, taken together, represent an idiosyncratic record of not only the men who held the most powerful office in the modern world, but the office itself and, indeed, the country it serves. Think of it as a history of the American presidency in 800,000 objects."
+   ],
+   "img": "https://i.guim.co.uk/img/media/3f0f05eef282686f3f0401247b3e7e26a12a7f16/0_933_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=8b27b7ddf99cd0319531068544dd24b1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ertainingwhathappenedtoguiltfreepleasure",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Less sex, less clubbing, less entertaining – what happened to guilt-free pleasure? | Emma Beddington",
+   "author": "Emma Beddington",
+   "date": "2026-11-29",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/29/less-sex-clubbing-entertaining-what-happened-to-guilt-free-pleasure",
+   "paras": [
+    "Something’s very wrong if Britain’s under-45s can no longer be bothered to rip each other’s clothes off. Is everyone so busy optimising their lives that they’re forgetting to enjoy them?",
+    "After the gym last week, I went to Marks & Spencer to buy spinach and spotted something called Punishment Juice. It looked even worse than it sounds: half khaki silt; half brackish liquid. It caught my eye because “punishment soup” is what I call my usual winter lunch: green slurry into which I dump beans, seeds and other roughage. Then I take my “health trudge” – a walk around the block for vitamin D and to assuage the guilt of sitting down all day.",
+    "Lots of herbal tea and a balanced dinner later, I might have a bit of dark chocolate, before heading as early to bed as my tediously involved dental regime allows. Even so, I wasn’t tempted by M&S’s liquid punishment (I’m still scarred from trying its “sea moss” shot ), but presumably people buy it."
+   ],
+   "img": "https://i.guim.co.uk/img/media/3d89b065a8462d41ec42e2c9def1cc699d59b8d4/2243_295_3491_2794/master/3491.jpg?width=140&quality=85&auto=format&fit=max&s=050075c2d6a3537c8fab5f21e44e1760",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescxvg275y9de8oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "DWP deploys extra staff with services still offline after cyber attack",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqy7re6378k8oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescw7v21gpmer4oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Man charged with 16-year-old girl's murder",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Milon Matubber is due before magistrates over the death of the teenager at a house in east London."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0e2/live/f21b3420-ebf5-11f1-a13d-afbe46c7013a.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eoscm205vl77x57oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesckp80j72nry5oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5225/live/e1674410-ebe7-11f1-8b3e-2f7fe53d3e04.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmq8l3xvp0vdoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Arsenal not at their best - but do they have realistic title rivals?",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb1d/live/6d361a00-ec35-11f1-99b6-a35a62fa4264.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
   {
    "id": "f-geekwire-ranandhissonlaunchskiresortsimpowderpark",
    "srcKey": "geekwire",
@@ -244,292 +667,6 @@
    "annos": null
   },
   {
-   "id": "f-npr-1128nxs16056359eparesultsiowaleadtesting",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-   "author": "Kat Lonsdorf",
-   "date": "2026-11-28",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-   "paras": [
-    "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-    "(Image credit: U.S. Environmental Protection Ag)"
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2472x1649+0+0/resize/2472x1649!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F29%2Fe474c01f4d51b84093fe7240cf95%2Fap26331722157715.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-rg20261128nxs16050187cop31talksfallapart",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-   "author": "Rachel Waldholz",
-   "date": "2026-11-28",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-   "paras": [
-    "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-8nxs16045586perspectiveaherosnameliveson",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Perspective: A hero's name lives on",
-   "author": "Scott Simon",
-   "date": "2026-11-28",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-   "paras": [
-    "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/843x1024+0+0/resize/843x1024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F73%2Ff95434574849b1a0d80d1b9e7db3%2Fdoris-miller.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-6056284explosionschooleasternafghanistan",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-   "author": "The Associated Press",
-   "date": "2026-11-28",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-   "paras": [
-    "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-craticattorneysgeneraljusticesystemtexas",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "New wave of Democratic attorneys general may reshape the justice system",
-   "author": "Matthew Brown",
-   "date": "2026-11-28",
-   "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-   "paras": [
-    "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5966x3977+0+0/resize/5966x3977!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fac%2F5997b06047b288aee65e30c7da98%2Fap26078063733457.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-tswreakhavocukrestaurantbookingsmetamuse",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-   "author": "Helena Horton",
-   "date": "2026-11-28",
-   "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-   "paras": [
-    "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue",
-    "Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to stop them.",
-    "This week, Mark Zuckerberg’s Meta launched its Muse AI assistant in the UK and is encouraging users to let it shop and make restaurant reservations. The bot is given access to the user’s email if they give it permission, and it can make restaurant bookings and go shopping on the user’s behalf."
-   ],
-   "img": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=140&quality=85&auto=format&fit=max&s=329230a8f87826f26a67384e3474ff66",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-terus2026nov28bestblackfridaypajamadeals",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Pajama season is here. I found the coziest Black Friday deals on sleepwear",
-   "author": "Carolin Lehmann",
-   "date": "2026-11-28",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals",
-   "paras": [
-    "I’ve tested tons of sleepwear – here are the best Black Friday deals on women’s pajama sets from Cozy Earth, Djerf Avenue and more",
-    "I’ve tried just about every splurge-worthy sleepwear brand, and I firmly believe that a good pair of pajamas is worth the investment.",
-    "But I’m particular about what I wear to bed. I run hot, so breathable fabrics are a must. At 5ft 10in, I’m also always looking for brands that cater to taller women (no cropped PJ pants, please). And while comfort is obviously important, I want my sleepwear to look cute, too. Give me a matching set over an oversized old T-shirt any day."
-   ],
-   "img": "https://i.guim.co.uk/img/media/5aa008d1106606623c1fcd8a0c3536c5ba741830/1_0_3998_3200/master/3998.jpg?width=140&quality=85&auto=format&fit=max&s=685399b5a4d87abd9a305b3ee80f251b",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-grandtheftanthropicgtafightbackagainstai",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
-   "author": "Alexander Hurst",
-   "date": "2026-11-28",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
-   "paras": [
-    "Tech billionaires are taking us for a ride. But new ‘poison pill’ software could help shield human-made creative output from hijacking",
-    "Grand Theft Auto VI came out on the same day that Anthropic made its stock market debut. I keep thinking about that coincidence. As more than one tech writer has pointed out, the new GTA took 13 years to make, more than $1bn of investment and involved 9,000 sets of human hands, and it will probably be the last blockbuster video game to be fully free of generative AI.",
-    "On the day of its release, a group chat with my most gaming-minded male friends erupted in discussion about whether or not video games, and GTA VI specifically, rose to the level of art. Exploring a national park? Yes, that’s there . Badly assemble a coffee table from “Krapea” (the game’s fictional furniture company)? Ditto. Eating a hot dog? Why not. All of it gloriously human in origin. Perhaps that in itself is an argument for how GTA VI crosses the blurry line from entertainment to something more. It is a medium by which human beings offer others a (necessarily incomplete) interpretation of what it’s like to be them in the world, or to try to transcend it.",
-    "Alexander Hurst writes for Guardian Europe from Paris"
-   ],
-   "img": "https://i.guim.co.uk/img/media/2122b6767c4f00241ae28941d7083ad487bff8c5/329_0_2428_1942/master/2428.jpg?width=140&quality=85&auto=format&fit=max&s=ef5f503eaa4a040eaf644813a67f1530",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ews2026nov28californiapantherbeachdanger",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The picture-perfect California beach where visitors keep dying",
-   "author": "Katharine Gammon in Los Angeles",
-   "date": "2026-11-28",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-   "paras": [
-    "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people safer",
-    "Panther state beach in California looks like something out of a dream: it lies among the coastal coves between Santa Cruz and Half Moon Bay, open directly to the Pacific. Dramatic shale cliffs climb 50ft into the air, while tiny pocket beaches sit between them, pummeled by large waves.",
-    "In this wild-seeming place, young people flock to escape city life: take pictures, build fires, and have colorful adventures that drip from postcards and Instagram carousels."
-   ],
-   "img": "https://i.guim.co.uk/img/media/344d33176ec19707c8d73f267e291c539e373f76/474_0_4640_3714/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=fdfa650b66b7cecb735e18e6457fe6ed",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-26nov2910chaoticquestionsjohngreenauthor",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
-   "author": "Sian Cain",
-   "date": "2026-11-28",
-   "url": "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author",
-   "paras": [
-    "The Fault in Our Stars author shares why he loves Twilight ‘without apology’ and the strangest thing he’s done for love",
-    "Your latest novel – Hollywood, Ending – is about a movie set in the art world. Which of those is the more fascinating for you: Hollywood or the art industry?",
-    "Oh, they’re both so corrupt in their own special ways! I personally am more fascinated by Hollywood but I live with an art historian who studies contemporary art, so the art world is very present in my life. I love contemporary art. I don’t have as strong a background in it as [my wife] Sarah does, but I certainly spend a lot of time thinking about it. When Sarah and I first met, she invited me to the gallery where she was working to see a show, so I read two books about contemporary art to prepare. I’d never been to a gallery show before. Years later, Sarah rather gently said, “You know, you could have just asked questions.” But I really liked her. I was such a fan."
-   ],
-   "img": "https://i.guim.co.uk/img/media/b960677787433f12c89659d8487ce1b142640e97/1015_341_4323_3459/master/4323.jpg?width=140&quality=85&auto=format&fit=max&s=bf925fd5f1f4858f1691b5246bc2bf4b",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-vewomenfinallyhadenoughofthecaringburden",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Sisters strike back: have women finally had enough of the caring burden?",
-   "author": "Gaby Hinsliff",
-   "date": "2026-11-28",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sisters-strike-back-have-women-finally-had-enough-of-the-caring-burden",
-   "paras": [
-    "When elderly parents need looking after, it’s usually their daughters who do the bulk of the work – as highlighted by a viral Saturday Night Live skit. Here, siblings share how to spread the load more evenly",
-    "When Simran and her older brother were growing up, he was always the golden boy. He brought home A* grades and basked in their parents’ praise, while she was the rebel, scolded for bunking off school. So it’s ironic, she says, that in middle age she became the dutiful daughter, giving up a career she loved to care for their ailing parents while her brother lives what seems to her a remarkably carefree life overseas.",
-    "“It’s funny how the tables have turned,” she says. “The person they spoiled is the person who has never been there for them, never even bought my mum and dad a birthday card. I had dreams and ambitions of things I wanted to do, but I can’t pursue them now.”"
-   ],
-   "img": "https://i.guim.co.uk/img/media/f98da5336441f9ea2cd5199abae009f561a9b27e/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=a12e2c65f236ea98e71d920071d1f5a2",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescmlyeqd14d7qoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-   "author": "",
-   "date": "2026-11-28",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescmd7122nrnygoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-   "author": "",
-   "date": "2026-11-28",
-   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqm25dee40zxoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-   "author": "",
-   "date": "2026-11-28",
-   "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6074pyreg2eoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-   "author": "",
-   "date": "2026-11-28",
-   "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc84gnq3qq9rnoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "author": "",
-   "date": "2026-11-28",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescm752q30q5leoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "author": "",
-   "date": "2026-11-28",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-geekwire-erglobalhiringpolicyontariotribunalrules",
    "srcKey": "geekwire",
    "cat": "tech",
@@ -642,99 +779,6 @@
     "All eight episodes of “Blade Runner 2099” are showing on Amazon Prime. Stay tuned for future episodes of the Fiction Science podcast via Apple , Spotify , Player.fm , Pocket Casts and Podchaser . If you like Fiction Science, please rate the podcast and subscribe to get alerts for future episodes."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/261119-bladerunner3-1260x602.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-eportappthatdoesntsugarcoattheconditions",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Seattle skier vibe-codes ‘Pow Pow,’ a new snow report app that doesn’t sugarcoat the conditions",
-   "author": "Kurt Schlosser",
-   "date": "2026-11-27",
-   "url": "https://www.geekwire.com/2026/seattle-skier-vibe-codes-pow-pow-a-new-snow-report-app-that-doesnt-sugarcoat-the-conditions/",
-   "paras": [
-    "Jeremy Sanford can’t control the weather that will hit ski resorts this winter, but he hopes his new app can at least tell you whether it’s worth loading up the car — or calling in sick.",
-    "Sanford, a senior product designer at Microsoft who grew up on the Eastside and has been skiing and snowboarding since he was a kid, has been building Pow Pow on nights and weekends, using “vibe coding” and Claude to do the work he couldn’t do himself.",
-    "The free app for iPhone and Android combines forecast data and readings from mountain snow sensors into snow reports for more than 200 resorts, from Snoqualmie Pass to Niseko, Japan.",
-    "Each resort gets a 1–5 “Pow Rating,” where a 5 means call in sick, and a blunt one-liner that says whether it really dumped overnight or your powder day is about to turn to rain.",
-    "For Sanford, the stakes come with a full car. He has two kids, ages 4 and 7, whom he is teaching to ski.",
-    "“I gotta load up the car with the kids and all the gear,” he said. “Is it just gonna be kind of crappy conditions when we get up there?”",
-    "He said none of the resort or weather apps he used gave him exactly what he wanted, and he didn’t fully trust the resorts’ numbers.",
-    "“You kind of got to take them with a grain of salt, because I feel like they inflate the numbers a little bit,” he said.",
-    "With Pow Pow, the aim is “an honest representation of what the conditions are actually like,” Sanford said. For the details, a section called “Nerd stuff” charts snowfall, base depth, snow quality, snow line, wind and UV.",
-    "“It’s got six inches of snow overnight, but what else is going on?” he said. “Oh, it’s maybe super wet up there now, and it’s supposed to be raining this afternoon.”",
-    "The headlines are where the app shows some attitude. The default version is family friendly, a second setting adds some profanity, and an “Unhinged” mode goes further. On a bluebird day with no new snow, the app might just tell you to “rip the groomers.”",
-    "Sanford said weather apps “can get redundant,” and he wanted “to just add a little bit of fun and add personality to it.”",
-    "A paid tier, Pow Pro, adds powder alerts, a 14-day outlook, resort webcams inside the app, home-screen widgets and the Unhinged headlines.",
-    "“Honestly, it’s a little bit of an experiment,” Sanford said. “If you could make a couple bucks off it on the side, great, but it’s not really the end goal.”",
-    "He got the idea in August, when he thought it would be cool to have “a ski app that I actually cared about” — one that looked and felt good.",
-    "Sanford has spent his career designing apps, not coding them. After graduating from Seattle Pacific University with a degree in visual communication design, he joined Microsoft in 2012, working on apps that shipped with Windows 8, including Weather, and later on the Microsoft Band. He spent nearly three years as a UX designer at Amazon, based in Edinburgh, Scotland, before returning to Microsoft in 2019. He now works on SharePoint.",
-    "“I don’t have a background in coding or engineering, and so there was always kind of like a hump … a barrier to entry,” he said. AI tools were “the unlock for me to actually make something real.”",
-    "Claude did much of the heavy lifting. “Claude and I are buddies,” Sanford said.",
-    "Next up, he’s experimenting with a feature that would recommend gear based on the day’s conditions, such as a powder board, a darker lens for better visibility, or extra layers if it’s going to get colder in the afternoon. He’s also asking skiers and snowboarders to send feedback through the app.",
-    "A good read on conditions could matter more than usual this winter. A very strong El Niño, possibly a record-setter, is building in the Pacific, and NOAA’s outlook favors a warmer-than-normal winter for the Pacific Northwest.",
-    "Meteorologist Larry Schick, who writes the Powder Poobah forecast, wrote last month that the season won’t be a bust. But he expects a slow start, with warm early storms and high snow levels, and warned that skiers “may have to pivot quickly and cherry pick” the best days.",
-    "Sanford is “cautiously optimistic” about the season. He has seven or eight resorts pinned to his phone’s home screen, webcams included.",
-    "“Hopefully this year is decent,” he said. “The last year was not amazing.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/PowPow-app-screens.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-nagementsoftwareforconsultantsandcoaches",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Startup Spotlight: Aventide builds AI client management software for consultants and coaches",
-   "author": "Kurt Schlosser",
-   "date": "2026-11-27",
-   "url": "https://www.geekwire.com/2026/startup-spotlight-aventide-builds-ai-client-management-software-for-consultants-and-coaches/",
-   "paras": [
-    "Christian Quiver and Eric Baxter met in a grocery store parking lot, introduced by their wives. Quiver needed a designer for a project, so the two swapped numbers and agreed to try working together for 90 days. Four years later, they’re building a startup together in the Columbia River Gorge.",
-    "Their startup, Aventide , opened to the public on Oct. 29. It’s AI-powered software for consultants, coaches and others who sell their expertise one client at a time. Aventide drafts proposals, invoices and follow-ups, but nothing goes to a client until the owner approves it.",
-    "The name blends “abhainn,” the Irish Gaelic word for river, with “tide,” for the spot where a river meets the sea and where towns and ports have long grown up.",
-    "Quiver, the CEO, lives in White Salmon, Wash., and spent more than five years at Amazon. He led go-to-market for the in-store experience as Amazon’s device stores grew from two locations to 50. Baxter is chief design officer and lives in nearby Trout Lake. He spent 25 years in product design, including nearly seven years leading user experience at Welocalize, whose clients included Amazon, Google and Apple.",
-    "The idea started in 2025 with a question from Baxter’s wife: Which part of his decades of designing products for other people actually brought him joy? His answer was helping people, especially those pushed out by AI-era layoffs who were trying to start something of their own. Quiver bought in that October.",
-    "The pair spent more than six months testing with three groups of business owners in the Gorge, including at a demo day in June with the Mid-Columbia Innovation Hub. They kept meeting people who live in small towns and sell their expertise to companies in Seattle or Portland. “A consultant in a small town can land a corporate client,” Quiver said in an email.",
-    "The two-person company is bootstrapped and says 81 people are using Aventide so far. After a 14-day free trial, plans cost $39 or $99 a month. Aventide also publishes estimates of the electricity and water behind everyday tasks in the app. Quiver says the figures could be off by a factor of two either way. “If you ask what it costs in electricity and water to use our product, you get a straight answer,” he said.",
-    "We caught up with Quiver for this edition of GeekWire’s Startup Spotlight.",
-    "In 50 words or less, give us your startup’s elevator pitch?",
-    "Aventide is an AI-native client management platform for people paid by the session, project or event. It replaces separate booking, proposal, contract, portal and invoice apps, and runs more than one business from one login.",
-    "What problem are you obsessed with solving?",
-    "Tool fragmentation in small client businesses, and the fact that the owner ends up being the human glue holding all of it together.",
-    "What surprised you after talking to customers?",
-    "That the barrier isn’t price or features. People don’t have time to switch systems, and many aren’t comfortable with their own software stack. So we onboard anyone who wants it one-on-one.",
-    "How has AI changed the way you build your company?",
-    "Everything. It has fundamentally changed what a small team can build and run. We have always worked as experience builders first, and AI lets a team of two think bigger, test faster, and deliver a world-class product that would have taken what seems like 100-200 people just a year or two ago. It cuts our time from idea to execution by at least 50x.",
-    "What’s one thing people misunderstand about your startup?",
-    "People hear “AI for small business” and picture a chat box taped onto legacy software. Instead of making you click through old CRM menus with a writing bot on the side, Aventide wires AI directly into your bookings, contracts, portals, and payments so you just say it, review it and approve.",
-    "What’s the toughest decision you’ve made in the past year?",
-    "Choosing which problem we wanted to solve. Our original mission was far too vague to build. We set out to help people through the AI era, but the interviews and prototypes kept landing on client services. Following that meant narrowing a big mission into one product for one kind of owner.",
-    "What’s the one piece of advice you give to other entrepreneurs?",
-    "Think bigger, and focus on the whole experience you want to create. Outside of a few rare cases, narrow single-purpose tools are old hat now because nobody wants another tab to manage. The future belongs to software where someone can say, “This is my one tool for this category of my life.",
-    "50,000 human-scale businesses use Aventide to own their client relationships directly, keeping more money in small businesses and giving more time back to the people running them."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Aventide-Founders.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-127fridayroundtableholidaybusesandtrains",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Friday Roundtable: Holiday Buses and Trains",
-   "author": "Michael Smith",
-   "date": "2026-11-27",
-   "url": "https://seattletransitblog.com/2026/11/27/friday-roundtable-holiday-buses-and-trains/",
-   "paras": [
-    "The holiday season is upon us and there are few better ways to celebrate than on board a historic transit vehicle. This year, the Metro Employees Historic Vehicle Association’s (MEHVA) Holiday Lights Tour is on December 5. Climb aboard a preserved Metro bus and enjoy a trip through several Seattle neighborhoods to see the best holiday lights in the City. The 2 hour tour starts at 7pm, one block east of Stadium station. Tickets and more information can be found on MEHVA’s website .",
-    "Between now and December 23, Mt. Rainier Scenic Railroad is running the Steam Into Christmas experience. The 75-minute journey/show takes place on vintage passenger cars pulled by either the 104-year-old Polson Logging No. 70 or the 102-year-old Porter No. 5 locomotive. Trips run every Thursday, Friday, Saturday, and Sunday, as well as on December 21-23. Trains depart from the Elbe Depot, located about a 2-hour drive south of Seattle. Unfortunately, the depot is not accessible via transit. Tickets and more information can be found on Mt. Rainier Scenic Railroad’s website ."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/11/image-14.png?resize=525%2C381&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -873,6 +917,23 @@
    "annos": null
   },
   {
+   "id": "f-stb-127fridayroundtableholidaybusesandtrains",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Friday Roundtable: Holiday Buses and Trains",
+   "author": "Michael Smith",
+   "date": "2026-11-27",
+   "url": "https://seattletransitblog.com/2026/11/27/friday-roundtable-holiday-buses-and-trains/",
+   "paras": [
+    "The holiday season is upon us and there are few better ways to celebrate than on board a historic transit vehicle. This year, the Metro Employees Historic Vehicle Association’s (MEHVA) Holiday Lights Tour is on December 5. Climb aboard a preserved Metro bus and enjoy a trip through several Seattle neighborhoods to see the best holiday lights in the City. The 2 hour tour starts at 7pm, one block east of Stadium station. Tickets and more information can be found on MEHVA’s website .",
+    "Between now and December 23, Mt. Rainier Scenic Railroad is running the Steam Into Christmas experience. The 75-minute journey/show takes place on vintage passenger cars pulled by either the 104-year-old Polson Logging No. 70 or the 102-year-old Porter No. 5 locomotive. Trips run every Thursday, Friday, Saturday, and Sunday, as well as on December 21-23. Trains depart from the Elbe Depot, located about a 2-hour drive south of Seattle. Unfortunately, the depot is not accessible via transit. Tickets and more information can be found on Mt. Rainier Scenic Railroad’s website ."
+   ],
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/11/image-14.png?resize=525%2C381&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
    "id": "f-kuow-hEdUUwcWhEcGdjVTJNUVBqUnNYMXBsSko2eHAoc5",
    "srcKey": "kuow",
    "cat": "local",
@@ -887,45 +948,6 @@
    "fetched": true,
    "fullText": false,
    "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-ationwarisstealingagenerationofchildhood",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Sudan's lost generation: War is stealing the childhood of millions",
-   "author": "Kate Bartlett",
-   "date": "2026-11-27",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-   "paras": [
-    "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6053049",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stb-nsitblogcom20261126elevatedlinetoballard",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Elevated line to Ballard",
-   "author": "Martin Pagel",
-   "date": "2026-11-26",
-   "url": "https://seattletransitblog.com/2026/11/26/elevated-line-to-ballard/",
-   "paras": [
-    "At the Ballard Town Hall meeting somebody asked whether Sound Transit had considered elevating the line instead of tunneling to reduce cost and build it earlier. Sound Transit’s response was that they cannot imagine any way to build an elevated Link light rail line through downtown and meet current environmental requirements. An elevated line would certainly be cheaper and faster to build and easier for riders to access than the currently planned deep tunnel. Could any of the alternative modes I described make it possible to build an elevated line through downtown?",
-    "As Kubly/Reed recently pointed out, current Link trains needs very long stations. That makes it difficult to find a location for an underground station which does not interfere with existing building foundations, but also to fit an elevated station into the existing street valleys. For more infrequent lines, the station also has to allow sufficient waiting area requiring wider platforms. As Kubly/Reed pointed out, automated light metro systems allow more frequent but shorter trains which reduces the size of the station area. Link also requires a pole for overhead wires, an emergency and maintenance walkway, and potentially noise barriers along its guideway for a total width of about 29 feet . Link’s maximum turn radius (82 feet) and maximum grade (6%) also create challenges to fit the guideway into downtown. Monorail guideways are visually less bulky but still require a separate emergency walkway. When the Monorail Project suggested running the Green Line through downtown as an elevated line, people were also concerned about their privacy as riders may peek into their windows. Link would require an even wider guideway than the monorail.",
-    "Modern guideways such as used by TSB Maglev integrate the emergency walkway into the middle of the track rather than between the two tracks and only require a 20 feet wide guideway. With a center platform, a station requires a width of 50 feet (60′ for Link). To scale Seattle’s hills, grades of up to 10% can be handled. Construction is much faster and less disruptive as the guideway is prefabricated. Once the columns are built, the guideway gets trucked in and placed by crane.",
-    "Various elevated alignments have been considered in the past (or should be):",
-    "Modern maglev guideway technology may also make it feasible to run along 15th Ave W through Interbay and use precast modules for a station above the road. As such technology also allows for grades up to 10%, it may even allow a bridge over the ship canal. Otherwise a ship canal tunnel would still be required unless Sound Transit would consider a Salmon Bay gondola for now and save even more.",
-    "The downtown alignments could also be used to connect with the West Seattle line. The First Hill alignments would create a great alternative if the current downtown tunnel is out of service, with transfers at Westlake and Mt. Baker.",
-    "Elevated guideways also make it much easier to add branches (for example to serve Aurora Ave) or add a station later – practically impossible in case of a drilled tunnel.",
-    "While an elevated line would be far cheaper, it would probably require a new EIS submission. That would add a few years to the timeline, but because of the lower cost, construction could start immediately once federal approval has been obtained. That may still allow an opening date closer to the 2032 target date than waiting until 2060 and we would not have to burden our grandchildren with paying off a much larger debt."
-   ],
-   "img": "https://i0.wp.com/entwicklungsstadt.de/wp-content/uploads/2021/02/EWS-GRAFT-MBG-6.jpg?w=525&ssl=1",
-   "fetched": true,
-   "fullText": true,
    "annos": null
   },
   {
@@ -951,6 +973,29 @@
     "If this sounds like something you might like, this guidebook is for you. And if not, perhaps fantastic photos by Heidi Walker will inspire you to explore one of the sections. And don't let the Big Dark scare you into staying home. Worst case, you can always take a bus or a train and bail out, just don't forget your Orca card!"
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/11/data-src-image-90eef0a9-ab23-4fe4-9275-185a863c6bdd-1-.jpeg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-nsitblogcom20261126elevatedlinetoballard",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Elevated line to Ballard",
+   "author": "Martin Pagel",
+   "date": "2026-11-26",
+   "url": "https://seattletransitblog.com/2026/11/26/elevated-line-to-ballard/",
+   "paras": [
+    "At the Ballard Town Hall meeting somebody asked whether Sound Transit had considered elevating the line instead of tunneling to reduce cost and build it earlier. Sound Transit’s response was that they cannot imagine any way to build an elevated Link light rail line through downtown and meet current environmental requirements. An elevated line would certainly be cheaper and faster to build and easier for riders to access than the currently planned deep tunnel. Could any of the alternative modes I described make it possible to build an elevated line through downtown?",
+    "As Kubly/Reed recently pointed out, current Link trains needs very long stations. That makes it difficult to find a location for an underground station which does not interfere with existing building foundations, but also to fit an elevated station into the existing street valleys. For more infrequent lines, the station also has to allow sufficient waiting area requiring wider platforms. As Kubly/Reed pointed out, automated light metro systems allow more frequent but shorter trains which reduces the size of the station area. Link also requires a pole for overhead wires, an emergency and maintenance walkway, and potentially noise barriers along its guideway for a total width of about 29 feet . Link’s maximum turn radius (82 feet) and maximum grade (6%) also create challenges to fit the guideway into downtown. Monorail guideways are visually less bulky but still require a separate emergency walkway. When the Monorail Project suggested running the Green Line through downtown as an elevated line, people were also concerned about their privacy as riders may peek into their windows. Link would require an even wider guideway than the monorail.",
+    "Modern guideways such as used by TSB Maglev integrate the emergency walkway into the middle of the track rather than between the two tracks and only require a 20 feet wide guideway. With a center platform, a station requires a width of 50 feet (60′ for Link). To scale Seattle’s hills, grades of up to 10% can be handled. Construction is much faster and less disruptive as the guideway is prefabricated. Once the columns are built, the guideway gets trucked in and placed by crane.",
+    "Various elevated alignments have been considered in the past (or should be):",
+    "Modern maglev guideway technology may also make it feasible to run along 15th Ave W through Interbay and use precast modules for a station above the road. As such technology also allows for grades up to 10%, it may even allow a bridge over the ship canal. Otherwise a ship canal tunnel would still be required unless Sound Transit would consider a Salmon Bay gondola for now and save even more.",
+    "The downtown alignments could also be used to connect with the West Seattle line. The First Hill alignments would create a great alternative if the current downtown tunnel is out of service, with transfers at Westlake and Mt. Baker.",
+    "Elevated guideways also make it much easier to add branches (for example to serve Aurora Ave) or add a station later – practically impossible in case of a drilled tunnel.",
+    "While an elevated line would be far cheaper, it would probably require a new EIS submission. That would add a few years to the timeline, but because of the lower cost, construction could start immediately once federal approval has been obtained. That may still allow an opening date closer to the 2032 target date than waiting until 2060 and we would not have to burden our grandchildren with paying off a much larger debt."
+   ],
+   "img": "https://i0.wp.com/entwicklungsstadt.de/wp-content/uploads/2021/02/EWS-GRAFT-MBG-6.jpg?w=525&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1004,42 +1049,6 @@
    "fetched": true,
    "fullText": false,
    "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-itdebutsrefurbishedkinkisharyolinktrains",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Sound Transit Debuts Refurbished Kinkisharyo Link Trains",
-   "author": "Michael Smith",
-   "date": "2026-11-25",
-   "url": "https://seattletransitblog.com/2026/11/25/sound-transit-debuts-refurbished-kinkisharyo-link-trains/",
-   "paras": [
-    "This morning, Sound Transit quietly launched the first refurbished Kinkisharyo trainset on the 2 Line. After years of design and months of testing, light-rail vehicles 110 and 113 ran a roundtrip between Redmond and Lynnwood during the morning rush hour. Part of the initial Link fleet delivered in 2006, these vehicles have been out of service for a deep refurbishment that saw upgrades to the train’s electrical and communication systems.",
-    "In 2022, Sound Transit contracted Woojin IS America to refresh the 62 Kinkisharyo trains, also knows as Series 1. These trains were delivered between 2006 and 2011 and include some now-outdated components. Replacing these will allow the vehicles to remain in a state of good repair for the next 15 years. Many of the upgrades are out-of-sight from passengers, including new operator controls, automated passenger counters (APC) in every car, upgraded CCTV cameras, and an ethernet-based networking system.",
-    "Passengers will notice a few changes on the refurbished KI trains. The exterior-facing displays now show the line color and number. Inside the train, the dot matrix displays have been replaced by the screens that show the next few stops. These screens are slightly different from those on Series 2 trains, and do not show connections to other transit routes. Three lights have been added around each door. The lights flash blue when the door will open soon and change color to green when the door is open. The onboard speakers have been upgraded to provide clearer announcements. These trains also allow the Link Control Center to make remote announcements when needed. A video of the PA system and door lights in action is available here .",
-    "Four of the 62 Series 1 LRVs have completed the retrofit and two more are currently undergoing the retrofit process. The remaining 56 LRVs will be upgraded over the next three years. Retrofitted LRVs are not compatible with original Series 1 LRVs, so the number of upgraded trainsets in use will be limited until more cars complete the retrofitting process. For the foreseeable future, expect to see the new trains Monday-Friday on block 53 in the morning and block 54 in the afternoon. For the exact timings of each block, refer to the schedule on Pantograph ."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/11/IMG_5670.jpg?resize=525%2C411&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-logcom20261125midweekroundupyestojimothy",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Midweek Roundup: yes to jimothy",
-   "author": "Nathan Dickey",
-   "date": "2026-11-25",
-   "url": "https://seattletransitblog.com/2026/11/25/midweek-roundup-yes-to-jimothy/",
-   "paras": [
-    "Holiday Schedule: most agencies will be on Sunday schedule for Thanksgiving day (Thursday, Nov. 26), and on either weekday or Saturday schedule on Friday. Check your transit agency’s rider alerts for details. Pierce Transit is free on Friday .",
-    "News and commentary from the past week or so."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
    "annos": null
   },
   {
@@ -1142,6 +1151,42 @@
     "Looking ahead to early 2027, the city will host The Power of Connection , a four-part January event series exploring movement, gathering, time, and nature through art and storytelling. Residents and local groups can spread the word using the partner toolkit and sign up for project alerts at seattle.gov ."
    ],
    "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2025/08/PlymouthPillarsPicnic2025-9.jpg?resize=584%2C389&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-itdebutsrefurbishedkinkisharyolinktrains",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Sound Transit Debuts Refurbished Kinkisharyo Link Trains",
+   "author": "Michael Smith",
+   "date": "2026-11-25",
+   "url": "https://seattletransitblog.com/2026/11/25/sound-transit-debuts-refurbished-kinkisharyo-link-trains/",
+   "paras": [
+    "This morning, Sound Transit quietly launched the first refurbished Kinkisharyo trainset on the 2 Line. After years of design and months of testing, light-rail vehicles 110 and 113 ran a roundtrip between Redmond and Lynnwood during the morning rush hour. Part of the initial Link fleet delivered in 2006, these vehicles have been out of service for a deep refurbishment that saw upgrades to the train’s electrical and communication systems.",
+    "In 2022, Sound Transit contracted Woojin IS America to refresh the 62 Kinkisharyo trains, also knows as Series 1. These trains were delivered between 2006 and 2011 and include some now-outdated components. Replacing these will allow the vehicles to remain in a state of good repair for the next 15 years. Many of the upgrades are out-of-sight from passengers, including new operator controls, automated passenger counters (APC) in every car, upgraded CCTV cameras, and an ethernet-based networking system.",
+    "Passengers will notice a few changes on the refurbished KI trains. The exterior-facing displays now show the line color and number. Inside the train, the dot matrix displays have been replaced by the screens that show the next few stops. These screens are slightly different from those on Series 2 trains, and do not show connections to other transit routes. Three lights have been added around each door. The lights flash blue when the door will open soon and change color to green when the door is open. The onboard speakers have been upgraded to provide clearer announcements. These trains also allow the Link Control Center to make remote announcements when needed. A video of the PA system and door lights in action is available here .",
+    "Four of the 62 Series 1 LRVs have completed the retrofit and two more are currently undergoing the retrofit process. The remaining 56 LRVs will be upgraded over the next three years. Retrofitted LRVs are not compatible with original Series 1 LRVs, so the number of upgraded trainsets in use will be limited until more cars complete the retrofitting process. For the foreseeable future, expect to see the new trains Monday-Friday on block 53 in the morning and block 54 in the afternoon. For the exact timings of each block, refer to the schedule on Pantograph ."
+   ],
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/11/IMG_5670.jpg?resize=525%2C411&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-logcom20261125midweekroundupyestojimothy",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Midweek Roundup: yes to jimothy",
+   "author": "Nathan Dickey",
+   "date": "2026-11-25",
+   "url": "https://seattletransitblog.com/2026/11/25/midweek-roundup-yes-to-jimothy/",
+   "paras": [
+    "Holiday Schedule: most agencies will be on Sunday schedule for Thanksgiving day (Thursday, Nov. 26), and on either weekday or Saturday schedule on Friday. Check your transit agency’s rider alerts for details. Pierce Transit is free on Friday .",
+    "News and commentary from the past week or so."
+   ],
+   "img": "",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1576,6 +1621,22 @@
    "annos": null
   },
   {
+   "id": "f-chs-ulimanrebootswithchickenmintishexpansion",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Capitol Hill food+drink notes: ‘Bodega bar’ El Lugar to close, Cafe Suliman reboots (with chicken!), Mintish expansion — UPDATE",
+   "author": "CHS Staff",
+   "date": "2026-11-24",
+   "url": "https://www.capitolhillseattle.com/2026/11/capitol-hill-fooddrink-notes-bodega-bar-el-lugar-to-close-cafe-suliman-reboots-with-chicken-mintish-expansion/",
+   "paras": [
+    "The shelves at El Lugar (Image: El Lugar)"
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
    "id": "f-stb-sitblogcom20261124delridgestationbusloop",
    "srcKey": "stb",
    "cat": "transit",
@@ -1594,42 +1655,6 @@
     "I still don’t think a Link extension to West Seattle is a good choice as buses could just drop riders off at SODO, but if we proceed with the plan, let’s at least optimize the existing design to improve the transfer experience as much as possible."
    ],
    "img": "https://i0.wp.com/live.staticflickr.com/65535/52553893740_f427c9d338.jpg?resize=500%2C316&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-ulimanrebootswithchickenmintishexpansion",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Capitol Hill food+drink notes: ‘Bodega bar’ El Lugar to close, Cafe Suliman reboots (with chicken!), Mintish expansion — UPDATE",
-   "author": "CHS Staff",
-   "date": "2026-11-24",
-   "url": "https://www.capitolhillseattle.com/2026/11/capitol-hill-fooddrink-notes-bodega-bar-el-lugar-to-close-cafe-suliman-reboots-with-chicken-mintish-expansion/",
-   "paras": [
-    "The shelves at El Lugar (Image: El Lugar)"
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-eater-ommapsbestlatenightrestaurantfoodseattle",
-   "srcKey": "eater",
-   "cat": "food",
-   "title": "Seattle’s Best Late-Night Restaurants",
-   "author": "<name>Sophie Grossman</name>",
-   "date": "2026-11-24",
-   "url": "https://seattle.eater.com/maps/best-late-night-restaurant-food-seattle",
-   "paras": [
-    "Maybe it’s the wet and the gloom, maybe it’s the public transit system that slows to a crawl in the wee hours, or maybe it’s the fabled Seattle Freeze. Whatever the cause, our city’s late-night food scene is much-maligned, and there’s a grain of truth to this rep.",
-    "But if you know where to look, there are plenty of great places that stay open after 10 p.m., and even a handful after last call at 2 a.m. If there’s one thing we’ve learned in our relentless pursuit of a midnight (or much later) snack , it’s that the hours posted online are particularly unreliable for late-night spots. Instagram, a phone call, or word of mouth are typically your best bet for securing an after-hours bite. Well, that, and this list.",
-    "In our November 2026 update, we added Tacos Cometa, a Capitol Hill carne asada spot with fine dining pedigree, Jupiter Bar’s Good Shape Pizza, and reincarnated Seattle icon Bush Garden.",
-    "Create an Eater account to save your favorite restaurants on the site or download the Eater app for iOS to discover even more great restaurant recommendations in your area and create your own guides.",
-    "For all the latest Seattle dining intel, subscribe to Eater Seattle’s newsletter."
-   ],
-   "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/11/Scan210575-copy.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1688,20 +1713,23 @@
    "annos": null
   },
   {
-   "id": "f-kuow-dsZmlnNzVNVXVDejZLT2V0U3p6ZFNzM3h4MWsoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Submit ‘biological sex’ form to compete, Seattle schools tells girls",
-   "author": "",
+   "id": "f-eater-ommapsbestlatenightrestaurantfoodseattle",
+   "srcKey": "eater",
+   "cat": "food",
+   "title": "Seattle’s Best Late-Night Restaurants",
+   "author": "<name>Sophie Grossman</name>",
    "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGVfYUI3R1BXcFpuSDNORkZER0FsUUw4eGIwanV3U0tiY0dSTVQzdzFfVzB1RHFQdWxDS1B0Ty1VVWEtUEQzUkQzMVBoNEh3ZzhwalRwcU9FQkpLSG40STZWWFlYd2VVRG8wdkdnVmhEbndVeXFPb1NIN2dHcDdXVXJkc1F0YldROGhjUnY5WUdsZmlnNzVNVXVDejZLT2V0U3p6ZFNzM3h4MWs?oc=5",
+   "url": "https://seattle.eater.com/maps/best-late-night-restaurant-food-seattle",
    "paras": [
-    "Submit ‘biological sex’ form to compete, Seattle schools tells girls KUOW"
+    "Maybe it’s the wet and the gloom, maybe it’s the public transit system that slows to a crawl in the wee hours, or maybe it’s the fabled Seattle Freeze. Whatever the cause, our city’s late-night food scene is much-maligned, and there’s a grain of truth to this rep.",
+    "But if you know where to look, there are plenty of great places that stay open after 10 p.m., and even a handful after last call at 2 a.m. If there’s one thing we’ve learned in our relentless pursuit of a midnight (or much later) snack , it’s that the hours posted online are particularly unreliable for late-night spots. Instagram, a phone call, or word of mouth are typically your best bet for securing an after-hours bite. Well, that, and this list.",
+    "In our November 2026 update, we added Tacos Cometa, a Capitol Hill carne asada spot with fine dining pedigree, Jupiter Bar’s Good Shape Pizza, and reincarnated Seattle icon Bush Garden.",
+    "Create an Eater account to save your favorite restaurants on the site or download the Eater app for iOS to discover even more great restaurant recommendations in your area and create your own guides.",
+    "For all the latest Seattle dining intel, subscribe to Eater Seattle’s newsletter."
    ],
-   "img": "",
+   "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/11/Scan210575-copy.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
-   "fullText": false,
-   "gnews": true,
+   "fullText": true,
    "annos": null
   },
   {
@@ -1714,6 +1742,23 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVo3cHBwSlpBcDVnVmxFOE83NnRkbmFXUlNaOUJHbkNUSEpZV0pVNWJKTGxFX2R4M0k3eFRxYzh0dEV4aEF3c29Pa2VNd3JobFR4eHFkeUFxbjN0T2g3b2V1RzFqWlpCNnJCY01tTkhKTVpGdFBYTUpxQzlQMmJZMm80ajFodW5FaWh4TGprZEhjbV9LaGIwRmZ0RVpEM29OUmhkcVJIUWVFeHF6Unl4NXZLN1kzaWxZampjU1Q2aWVqUWdxQ3h3YzlhaWxlMFNLdDNHcG9n?oc=5",
    "paras": [
     "Union has early concerns with WA teacher sex abuse proposal InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-yOWUwS2MzTVZ2UmNNcGd1RnJOUkJjY044dDBMoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle schools to pay $600,000 over treatment of pregnant, nursing employees",
+   "author": "",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZHRDS0xpemtUeVpUdUdTOUhDS3BKR0ktaUlONFlRU0dPOGZkOWE0QWgwSFZ4WklSVVQ5VUJWeExOc0xzbHFVb3lMT1JwVTFIQldKM1pYaXpmeUhZRjlOV2JsbWxTRWEzQ011U051RTJOa1ZhNXpPQTF5eW5UTWtrUkpuRkx4UVh2Z3FZNDJyVjh0Q2p6VG9faDYxVFEyOWUwS2MzTVZ2UmNNcGd1RnJOUkJjY044dDBM?oc=5",
+   "paras": [
+    "Seattle schools to pay $600,000 over treatment of pregnant, nursing employees KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1756,83 +1801,15 @@
    "annos": null
   },
   {
-   "id": "f-invw-QxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0Eoc5",
+   "id": "f-invw-ieUE1WTNzMHlyZi1XS1V0MmJ0eWpvNC1KZ3Nxoc5",
    "srcKey": "invw",
    "cat": "local",
-   "title": "SpaceX fights $6,000 WA fine for toxic exposure",
-   "author": "",
-   "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEhDR2RXMFlwUUo2X3dHSnUzV3hqRkUxQk13T0FvWlJiLXVBbEpwMjVWOFpzb1BOMzlIM2phRVJCenY0V0I2NXU4MXc2aFFvNzVsSXZNdV9LUU5lNnpkSkVTLTdjbWI2VWZzMDlKSk1UUHJ3LXZ3VERSSTJsREd5LTUyeWtxQ0c1ZEFXUTYzTGIwckpNWnpDVGhJM3owcDBOZ1ZFZEw2b0RTMjQxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0E?oc=5",
-   "paras": [
-    "SpaceX fights $6,000 WA fine for toxic exposure InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-hLMzFndkpRdUF4TklCVG9rZHJ4Z2NrWGYxM2coc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "InvestigateWest (Page 204)",
-   "author": "",
-   "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2OGNPQzVSSjI2blBTNHoxQnE5XzktdzZzZ1ZON2lMaFlNWE1ybkZzLUkwdWhoMkJMNzVQQUJRM2paLWhLMzFndkpRdUF4TklCVG9rZHJ4Z2NrWGYxM2c?oc=5",
-   "paras": [
-    "InvestigateWest (Page 204) InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-blogcom20261122sundaymoviebicyclehistory",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Sunday Movie: Bicycle History",
-   "author": "Mike Orr",
-   "date": "2026-11-22",
-   "url": "https://seattletransitblog.com/2026/11/22/sunday-movie-bicycle-history/",
-   "paras": [
-    "The humorousy dull history of the bicycle. (Stephen Dalton) This is told in a relaxing monotone that can be used for sleep. I’d start at Part 1 if you want the prehistory (35 minutes), part 3 for the 19th century (56 minutes), or part 6 for the 20th and 21st centuries (32 minutes).",
-    "Musical interlude: Drive My Car (The Beatles, 1965). Do You Know the Way to San Jose? (Dionne Warwick, 1968, cover by Trijntje Oosterhuis.)"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-FYdnNaZEpNZFM3VnJfUF9PTS1iQTBfMzBrTHcoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "DOOM LOOP: Winter Personality",
-   "author": "",
-   "date": "2026-11-22",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0cxdkdVWDEwOHJlV0dvOTJrQ0d0MGVZU0pIM1lFaURaMmZicWw3SlFtSWNlOERrZHMzRGNQbDFXUmlFZ1h0aGxJQm5BOTNIZlpEMnVOSEkzYTh3UXFqR0l5OGZueHlMa1MwMkowLS1aU3VPVUhkblk4TmJCZHYxaE5WY1DSAZIBQVVfeXFMT25VWjVDMjBXMlNNUmQtTVdwTUwzVzJsZkZ1SVl2N3Ntd2pOTVd0NkpmcFZzdHN6NWNiSnVKdDNhQW1DREYtWVpYYXU4NlVZTDcxRml0d2RWQ3dtbW9MWE0zY2NsVVMtWEp2SGJmWk9nV2VONzZCekFYdnNaZEpNZFM3VnJfUF9PTS1iQTBfMzBrTHc?oc=5",
-   "paras": [
-    "DOOM LOOP: Winter Personality South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-1CZVZmVDlpWEVxQXU1TC1UQTd1M214SThWU0ooc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Spokesman-Review nonprofit plan dies with editor's departure",
+   "title": "Facing cuts, Oregon could limit special Medicaid programs",
    "author": "",
    "date": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBDaVlEWlJvYk9wVV9aakNtam43Z1dtckUzZ25HckxKaWZCQXFMNDZYT0lOd3hzQ1k3RTFUN0NidDlLTmJ6V2JYenEtT0dqSUNCRjUxTVVCc2lpZzBoZHpZZkdyRmxoZ0ZORHhveU5mMjVTVHBlOFIwTDFDYTVjMVlWNE9OMlBaNjFKa0YtczRoS2NjOU5JSFllMVVMOTNlMVp6TC1CZVZmVDlpWEVxQXU1TC1UQTd1M214SThWU0o?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEhRdmR6RnNtZmxuVTRoZkZTSjZfYnR1X2U1akl3eklNOGVjSjFsa0phV2RkdFE4Y2RuRm5MLWdrX0JucXNZd3NLYjNpVVE5Qk9fOVZJRXhPX2ZVU3hod0RXSERtZmdTSU9TT1cwNkdCTk1BSDNhTTFMUGViakJlYlVuMnowcWxqNlJaa2NqcExjTFRMS2llWDlqTGlieUE1WTNzMHlyZi1XS1V0MmJ0eWpvNC1KZ3Nx?oc=5",
    "paras": [
-    "Spokesman-Review nonprofit plan dies with editor's departure InvestigateWest"
+    "Facing cuts, Oregon could limit special Medicaid programs InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1886,23 +1863,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWjE3dHRHYS1FbzZiRWtUeXNTQm8wY1NyOXZjRVFad0VBaW9nVUROZk9oTUdocFdvODdnNjV6Mk5pdWM2NWRpdDVldWFrYjhzSnNocE04cUVlbzFVV0xZdkZYVDhEY1l1MjJGRFd3UUVPbmFVSzBLWjNHbDVOLU9BZEI1NXhjMlc2WGRLcEdvV3ZEVHhBZ3BQdllwN1ptM1JOUWw2SlFiSGd2T3hmVmN2SXFBRVdib041R2YzcGR5SnVVTTdFTXc?oc=5",
    "paras": [
     "Idaho judge orders release of police employment records to InvestigateWest, Invisible Institute InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-4M3NneW9rR2tmU0Q1YlJTX3ZudHQ1TFd0Q21Roc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Halloween Restoration in Delridge's Pocket Forest Puts Salmon Habitat in Focus",
-   "author": "",
-   "date": "2026-10-29",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMElWcHB0d3RoUmR1NnZ5Wm1DTzRWTGNyamRvMG1LRXBjaE5JNGpQRlB0VjFuNnc0dzh1SzBTZFZvLXBjckdCbGxhT0xWNlp0Qk9wODFDLWxPZzBXbHIyWWpka1pwWlYxNU5oVlY4ajV6bzFIb0g4aExPTmNfUTVRanh5NkZaVDV5NmFGVHQ0UHdnTGZ1Nm5yOG9UanZxVEF6RVVEUXZrVlc2bThKUVVtS1Z3ZXZXcW1KU04zUXFjT1N0bVRGNEJKT0R30gHXAUFVX3lxTE1aUjhVX1BpSi1fbEE5NE40bElrcDhhRGV0MmNxRWk2RDlsTk4xa3NTUHRmdDh5UkVHV1FCSmlrN1FPYmxkNWZpVzJkV3RKV1N3b0R5S0VfdFpKb0I0bmlkMWcxOG5kMTlHenhTU3FLc0l0QVVtbmFEbVRVQ3Bxc2JFSTVlZERqc3U5ZTNpS1RuU0hnb29SSmNvREVERm1Pa016RzQwQ3M1cExmcFpNbnZfU0NUU1JPT3lsZTA4M3NneW9rR2tmU0Q1YlJTX3ZudHQ1TFd0Q21R?oc=5",
-   "paras": [
-    "Halloween Restoration in Delridge's Pocket Forest Puts Salmon Habitat in Focus South Seattle Emerald"
    ],
    "img": "",
    "fetched": true,
