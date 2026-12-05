@@ -1,6 +1,6 @@
 {
- "builtAt": "2026-12-04T22:53:54.709Z",
- "builtFor": "2026-12-04",
+ "builtAt": "2026-12-05T22:31:55.528Z",
+ "builtFor": "2026-12-05",
  "builtHour": "14",
  "count": 90,
  "sources": [
@@ -31,8 +31,8 @@
   },
   {
    "source": "emerald",
-   "count": 1,
-   "via": "feed"
+   "count": 2,
+   "via": "google-news"
   },
   {
    "source": "geekwire",
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 6,
+   "count": 5,
    "via": "google-news"
   },
   {
@@ -86,6 +86,650 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-izardsofthecoastofficiallyvotetounionize",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "‘Dungeons & Dragons’ and ‘Magic’ teams at Wizards of the Coast officially vote to unionize",
+   "author": "Thomas Wilde",
+   "date": "2026-12-05",
+   "url": "https://www.geekwire.com/2026/dungeons-dragons-and-magic-teams-at-wizards-of-the-coast-officially-vote-to-unionize/",
+   "paras": [
+    "Workers on the Dungeons & Dragons and Magic: The Gathering teams at Wizards of the Coast have voted to unionize under the Communications Workers of America (CWA), the union announced Friday. They join an ongoing effort by workers at Renton, Wash.-based Wizards to improve labor conditions at the company.",
+    "In late April , the team at Wizards that works on its digital card game Magic: The Gathering – Arena announced that it had organized under the CWA and taken the name United Wizards of the Coast . It successfully unionized in June .",
+    "UWOTC-CWA announced late on Friday that the Dungeons & Dragons and “Studio X” teams had voted to form their unions with CWA, after initially informing Wizards of their intent to do so in October . Studio X is an umbrella term for the Wizards employees who work on Magic: The Gathering and Duel Masters .",
+    "The new unions’ next step is to negotiate a contract with Wizards. GeekWire has contacted Wizards of the Coast for comment and will update this story if we hear back.",
+    "“We believe that unionizing will increase staff well-being and retention, promote transparency, ensure equity, and create the healthy environment needed to continue making exceptional products,” the D&D team wrote in an open letter in October . “We are building the game industry we want to see in the world.”",
+    "Wizards of the Coast is a subsidiary of the Rhode Island-based toy giant Hasbro, and has consistently been Hasbro’s most profitable division for the last few years. At the same time, Wizards has suffered multiple controversies, such as the undisclosed usage of generative AI and a dramatic acceleration in the release schedule for Magic .",
+    "The straw that broke the camel’s back, as per Kotaku , was a sudden wave of layoffs in December 2023 . That was the year of the D&D -based megahit PC game Baldur’s Gate III and Dungeons & Dragons: Honor Among Thieves , which saw strong and rising revenue for both D&D and Magic ’s respective profit lines. Hasbro laid off Wizards employees just before Christmas that year anyway. As a direct result, the remaining Wizards employees began the talks that eventually led to the foundation of UWOTC-CWA.",
+    "“As a studio, we are responsible for back-to-back billion-dollar years and a vast majority of Hasbro’s profit,” Studio X wrote in its own open letter . “It has become clear that it is in the workers’ best interests to pursue collective bargaining power in order to bring equity to the workplace.”",
+    "The unions’ stated goals include job security “against mounting instability,” appropriate compensation that reflects employees’ work, reliable healthcare, protection against the encroachment of AI, full ownership of work that employees create outside the office, and sustainable work practices, including remote and hybrid policies."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2019/10/wizards2-1260x945.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-satellitebetonseattleandmaveronslastfund",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Amazon’s new ‘customer’ isn’t human, a $2B satellite bet on Seattle, and Maveron’s last fund",
+   "author": "Todd Bishop",
+   "date": "2026-12-05",
+   "url": "https://www.geekwire.com/2026/amazons-new-customer-isnt-human-a-2b-satellite-bet-on-seattle-and-maverons-last-fund/",
+   "paras": [
+    "This week on the GeekWire Podcast: At AWS re:Invent in Las Vegas, Amazon made the case that AI agents are now its customers. It’s a new kind of user for a company built on customer obsession, and the theme ran across its biggest announcements.",
+    "We talk about what that shift means for Amazon’s cloud business. Plus, the company’s new strategy on AI models and chips, and its push into documents, spreadsheets and slides as a challenge to Microsoft 365.",
+    "Closer to home, Amazon is planning a nearly $2 billion expansion of its Leo satellite business. It includes a new headquarters on a former Boeing campus in Bellevue and a satellite factory at the Port of Seattle.",
+    "And finally, the GeekWire Trivia Challenge focuses on one of the biggest bets made by Seattle venture firm Maveron, which said this week it won’t raise another fund after 28 years.",
+    "Maveron: Why consumer VC pioneer Maveron is done raising money after 28 years",
+    "The Sphere sunrise from Todd’s hotel room in Las Vegas."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Matt-Garman_AWSreInvent2026-1-1260x840.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-stigatereportedstabbingatbroadwayandpine",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Large police response to reported stabbing at Broadway and Pine — UPDATE: No stabbing, self-defense in alleged hate assault",
+   "author": "Justin Carder",
+   "date": "2026-12-05",
+   "url": "https://www.capitolhillseattle.com/2026/12/police-investigate-reported-stabbing-at-broadway-and-pine/",
+   "paras": [
+    "Thanks to a CHS reader for this picture of the scene",
+    "Police and emergency vehicles filled Broadway at Pine after a reported stabbing Friday night but a victim could not be located.",
+    "Seattle Police responded to the intersection just after 10 PM after a caller reported a man had been stabbed. Seattle Fire was called to respond but the victim could not be located.",
+    "According to East Precinct radio updates, police were in contact with at least two people involved with the incident near where it was reported the stabbing occurred on the northwest side of the intersection near Seattle Central.",
+    "One person was later reported in custody apparently related to the incident but we have not yet confirmed details of the arrest.",
+    "UPDATE : Police say there was no stabbing but the incident stemmed from an alleged hate assault:"
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-ivejudgeonthewashingtonstatesupremecourt",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Op-Ed: How Oligarchs Planted a Conservative Judge on the Washington State Supreme Court",
+   "author": "Austin Field",
+   "date": "2026-12-05",
+   "url": "https://www.theurbanist.org/op-ed-how-oligarchs-planted-a-conservative-judge-on-the-washington-state-supreme-court/",
+   "paras": [
+    "In 2026, midterm voters across the nation decisively endorsed economic populism. Texas was, perhaps, the best example. Senator-elect James Talarico demolished his Republican opponent by 12% after arguing the election was “top versus bottom, instead of left versus right.” His fellow Texan, Governor-elect Gina Hinojosa, romped to victory after linking herself to the farmer-labor populist movement of the late 1800s.",
+    "Washington’s constitution, ratified in 1889, embodies those same populist values—democracy, transparency, redistribution of wealth—and Washingtonians joined their Texan peers in rejecting oligarchy. 58% of Washington voters endorsed the “millionaires’ tax,” a 9.9% tax on income over $1 million. Populists also targeted and defeated two Democratic legislators who opposed the millionaires’ tax, and voters statewide rewarded Democrats’ populist turn with a supermajority in the state House.",
+    "Voters’ populism even carried into judicial races, with voters overwhelmingly elevating Judge Jamie Hawk — a former public defender raised by a single mother — to the Washington State Supreme Court. Populists also did well in King County judicial races, with two former public defenders easily winning Seattle Municipal Court judgeships.",
+    "The opposite of populism is elitism, the idea that wealth, and, ultimately, political power, should be controlled by the privileged few. Washington’s economic elitists emerged from their election-night battering with one ray of hope: they successfully placed their chosen candidate, Sean O’Donnell, on Washington’s Supreme Court. He won by about 37,000 votes, out of approximately 2,900,000 votes cast.",
+    "Why did Washington’s anti-oligarchy voters narrowly choose Judge O’Donnell – who opposed reducing public defenders’ crushing workloads, supported speeding up record-high evictions, and accepted support from wealthy anti-tax activists – over Ian Birk, an experienced judge supported by unions, teachers, Planned Parenthood, and Indigenous tribes?",
+    "The simple answer is that Judge O’Donnell’s backers ran a better campaign. The more complex truth is that Judge O’Donnell’s victory marks the newest chapter in an old playbook. Whenever America’s economic elitists lose at the ballot box, they retreat to America’s most elitist branch of government: the courts. There, they quietly work to write elitist policies into our state’s fundamental laws, presenting the results as unbiased legal opinions instead of old-fashioned power politics.",
+    "Here in Washington state, economic elitists–both Republicans and moderate Democrats like U.S. Representatives Adam Smith and Marilyn Strickland–coalesced around O’Donnell’s campaign, propelling him to a narrow victory. Meanwhile, The Urbanist Elections Committee, on which I serve, endorsed Birk .",
+    "In 1933, this approach defeated Washington’s overwhelmingly popular income tax. O’Donnell’s elitist supporters — both Republicans and Democrats — hope for a similar victory in 2027.",
+    "Understanding Judge O’Donnell’s narrow victory requires understanding elitists’ favorite weapon: the court system.",
+    "Economic elitists’ preference for courts is logical. Courts have a few characteristics that inherently favor the wealthy. Resolving disputes in court requires experts with expensive credentials to spend significant time and energy convincing an authority figure that tradition favors a specific outcome. This is not a system responsive to the needs of impoverished, desperate people.",
+    "We are currently living through a 50-year backlash to the populist, egalitarian, and redistributive movements of the New Deal and the Great Society. As in earlier eras of American history—the Federalist period , the Lochner era — today’s economic elitists have used courts to reverse populist political victories. They hope for a repeat of Washington’s 1933 Culliton decision, when five state supreme court justices used dubious legal arguments to overturn a state income tax approved with 70% of the vote.",
+    "For a long time, the Culliton decision was an anti-democratic anomaly. After the New Deal, populism was ascendant. Economic elitists faced bipartisan Congressional majorities favoring high taxes; federal income tax rates in the 1950s topped out at 52% for corporations and 91% for individuals, compared to 21% and 37% today.",
+    "A wave of successful civil rights and labor activism even caused the rich to lose on their home turf, the courts. The U.S. Supreme Court’s unanimous 1954 Brown v. Board of Education decision, financed by heroic Black civil rights organizations and the United Auto Workers , represented an existential threat to America’s economic elitists. Labor unions and civil rights activists were united by a mutual distrust of entrenched wealth. If unions and civil rights organizations could team up and consistently win in court, the rich might be forced to continue paying their taxes.",
+    "America’s economic elitists fought back using a strategy exemplified by corporate lawyer and future Supreme Court Justice Lewis Powell. Powell, described by one legal scholar as a man whose “lack of sympathy for [Black Americans] coincided with his lack of sympathy for the poor,” was a passionate opponent of both organized labor and the civil rights movement. As chair of Richmond, Virginia’s school board, he presented himself as a political moderate who was open, in theory, to integration. In practice, he created complicated ‘pupil assignment’ policies that superficially complied with the Brown decision while firmly maintaining school segregation.",
+    "Powell’s legal stalling tactics, and those of other ‘moderates,’ convinced Dr. Martin Luther King Jr. that legal processes alone could never provide equal rights for all—pushing him towards civil disobedience. When Dr. King wrote, in Letter from a Birmingham Jail , that the “great stumbling block” to civil rights was “the white moderate, who is more devoted to ‘order’ than to justice,” he meant men like Lewis Powell.",
+    "Powell responded furiously, condemning Dr. King’s letter as an intellectually dishonest “doctrine of anarchy.” He was not sure, though, that Dr. King could be defeated directly. Powell feared that an enduring alliance between emboldened civil rights activists and labor groups would cause the U.S. government to continue redistributing wealth through taxation.",
+    "In a 1971 memo for the U.S. Chamber of Commerce, Powell advised economic elitists to counterattack in court. He suggested creating a network of ‘nonprofit’ law firms funded by wealthy donors, that could transform donors’ wealth into court decisions and elite policy preferences into the law of the land. Corporate America expanded Powell’s initial idea beyond the legal system, creating a network of foundations and think tanks designed to combat unions and civil rights activists.",
+    "A new network of Powell-inspired organizations — the Federalist Society , the Pacific Legal Foundation, the Business Roundtable , the State Policy Network —flourished. They ensured that Powell’s ideology — superficial social liberalism, law-and-order opposition to civil disobedience, and staunchly elitist fiscal conservatism — dominated American courts and, thus, American politics. These groups actively worked at the state level, too, with the Federalist Society and the State Policy Network’s local affiliates, including the Washington Policy Center, elevating pro-oligarchy state judges and advancing economic elitism through both state-level litigation and legislation .",
+    "Some Democrats, terrified of losing access to wealthy donors, enthusiastically embraced Powell’s elitist ideology. Calling themselves New Democrats, their organization, the Democratic Leadership Council, partnered with Powell-inspired groups, like the Business Roundtable, to advance the wealthy’s policy priorities.",
+    "Washington’s New Democrats exemplify their elitist approach. 10th Congressional District Representative Marilyn Strickland previously led the Seattle Metro Chamber of Commerce, where she successfully prevented Seattle from imposing taxes on Amazon (at least temporarily).",
+    "Her peer, 9th District Congressman Adam Smith, shares her pro-corporate ideology. A 2001 article in The American Prospect reported that Smith, a longtime New Democrat leader whose top campaign contributors include Anthropic, Palantir, and Amazon, feared “Democrats will revert to their old ways, thumping the anti-Big Business, pro-government themes that the DLC has fought so hard to suppress,” and worried Democrats would be “reflexively hostile” to privatizing Medicare. Smith and his fellow New Democrats seem to have realized that Medicare privatization was too politically toxic, but they continued to court wealthy voters – with disastrous political results.",
+    "Fellow New Democrat Chuck Schumer summed up their electoral strategy in 2016, explaining that for “every blue-collar Democrat we lose in western Pennsylvania, we will pick up two moderate Republicans in the suburbs in Philadelphia, and you can repeat that in Ohio and Illinois and Wisconsin.” Democrats’ political victories this electoral cycle are a direct repudiation of this strategy.",
+    "Right now, however, we are still left with the legal system that Powell’s acolytes and the New Democrats built for us. At the Supreme Court, Chief Justice John Roberts has continued Powell’s assaults on civil rights organizations and labor unions, destroying the landmark Voting Rights Act, ending Brown v. Board of Education in 2007, and handing big business a 70% win rate over the past 20 years .",
+    "Approximately 68% of federal appeals court judges are former corporate lawyers , and a further 28% are former prosecutors — who, according to a comprehensive analysis by Emory Law Professor Joanna Shepherd, are 50% more likely to rule in favor of employers over employees. Only 6% of these judges have experience representing working people. This is unsurprising: 80% of Americans cannot afford a lawyer at all, including approximately 90% of criminal defendants nationwide . Prosecutions for white-collar crime have reached historic lows .",
+    "Washington’s legal system is no fairer. Like their federal peers, most state court judges are former prosecutors or corporate lawyers and exhibit the same elitist biases . The system reflects these biases. Approximately 90% of Washington’s criminal defendants cannot afford an attorney. They must rely on our state’s underfunded , collapsing public defense system. Washingtonians with civil legal problems, like eviction or divorce, also receive inadequate help — if they receive help at all. A 2015 government report found that 76% of low-income Washingtonians facing civil legal problems received no legal assistance.",
+    "This report was never updated, and there is no reason to believe that rate has decreased. A 2021 statewide program intended to provide attorneys to tenants facing eviction is collapsing as evictions rise to new record highs .",
+    "In Washington, as at the federal level, the legal system’s own elitist biases allow judges who favor the wealthy to hide in plain sight, plausibly camouflaging their ideological biases as the normal workings of the system.",
+    "Against this backdrop, Judge O’Donnell’s narrow win is less surprising, even in a blue year. His victorious campaign benefited from three major factors: first, sustained backing from Powell-style pro-oligarchy organizations; second, the support of prominent, elitist New Democrats; and, third, a more effective campaign.",
+    "First, the same elitist organizations envisioned by Lewis Powell strongly backed Judge O’Donnell. Judge O’Donnell was initially identified as a potential candidate by Full Court Press, a dark-money organization aligned , under hedge fund centimillionaire Brian Heywood’s Project 42 umbrella , with the Washington Policy Center — the Washington affiliate of the Powell-inspired State Policy Network .",
+    "Judge O’Donnell denied any link with Full Court Press, claiming they displayed his photo for approximately one year without his knowledge. This is implausible; sitting judges tend to be very protective of their images. King County Judge David Keenan was investigated for three years — and almost reprimanded — just for appearing in a bus ad for his alma mater, North Seattle Community College.",
+    "Regardless of his formal affiliation with Full Court Press, Judge O’Donnell–a former staffer for anti-income-tax Senator Slade Gorton who supported processing record-high eviction cases faster and publicly opposed reducing public defender workloads–enjoyed the full financial backing of Washington’s economic elitists. As I previously wrote in The Urbanist , businesses and wealthy individuals opposed to the new millionaires’ tax spent about $500,000 backing Judge O’Donnell.",
+    "Judge O’Donnell’s ties to rich conservatives might have sunk him, but endorsements from anti-tax New Democrats helped him appear bipartisan. He was endorsed by New Democrats Adam Smith, Marilyn Strickland , Gary Locke , and Chris Gregoire, none of whom endorsed the millionaires’ tax — unlike their peers Pramila Jayapal and Bob Ferguson.",
+    "Judge O’Donnell also benefitted from a well-run campaign managed by Bottled Lightning Collective, a New-Democrat-aligned consultancy whose founder has campaigned for Strickland and Pennsylvania Senator John Fetterman. The Birk campaign’s decision to directly attack Judge O’Donnell for his ties to dark-money conservatives allowed O’Donnell’s consultants to deftly counter with appeals to bipartisanship and a letter defending O’Donnell signed by 62 judges. The letter had red flags — only eight of Judge O’Donnell’s 56 King County Superior Court colleagues signed it, two of the signatories are also affiliated with Full Court Press, and the signers only represented about 14% of all judges in Washington — but the headline was effective.",
+    "Judge O’Donnell’s campaign strategy seems to have aligned with Full Court Press’s polling , which found that voters cared more about a judge’s perceived character than their partisan affiliation. New Democrats’ endorsements proved critical for Judge O’Donnell, who was able to recast his long involvement in anti-tax politics as a sign of character-driven bipartisanship. O’Donnell also campaigned on populist-coded, uncontroversial policies like providing more court interpreters and prohibiting AI programs from making judicial decisions. And he received significant help from surprisingly misleading Seattle Times editorials, which lambasted Judge O’Donnell’s opponent without ever acknowledging the economic elitists funding the O’Donnell campaign.",
+    "What this tells us is that Judge O’Donnell’s narrow win was not an endorsement of the economic elitists who backed his campaign. He won only by denying and minimizing his associations with them, and many of the same voters who backed O’Donnell also overwhelmingly endorsed both the income tax and principled jurists like Justice-elect Jamie Hawk.",
+    "Ultimately, the critical issue in this contentious campaign was not Judge O’Donnell’s extensive, longstanding ties to Republicans, but rather his close connections to the bipartisan coalition of economic elitists who have governed this country for decades. We are living in the world Judge O’Donnell’s backers built. They have weathered the populist storm, and they will expect a return on their $500,000 investment in Judge O’Donnell. He has six years to pay them back."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/JUL26-Judge-Sean-ODonnell-via-NPI-Andrew-Villeneuve.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-istorgtheurbanistishiringaneditorinchief",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "The Urbanist is Hiring an Editor-in-Chief!",
+   "author": "Board of Directors",
+   "date": "2026-12-05",
+   "url": "https://www.theurbanist.org/the-urbanist-is-hiring-an-editor-in-chief/",
+   "paras": [
+    "The Urbanist is growing! After a dozen years of relying on our very capable staff to do everything from identifying, investigating, and writing important stories, editing each other’s work, wrangling volunteers, and managing the publication schedule, we’re ready to bring in a seasoned member of the press to take on the job of Editor-in-Chief.",
+    "This full-time employee will lead and grow our newsroom, while also helping to ensure the overall health of the organization. Central responsibilities include editing stories written by our two full-time reporters, managing and expanding our freelance program, identifying key stories to cover and issues to raise, and helping scale organization capacity in concert with the Board.",
+    "This position is compensated at $90,000 per year, with generous benefits including medical, dental, paid time off, 401(k) retirement plan, and a transit pass. We are committed to increasing pay and benefits over time. The Urbanist’s workplace is online, but applicants must reside in the greater Seattle area.",
+    "Read the full job description and application instructions at www.theurbanist.org/jobs .",
+    "The Urbanist is committed to hiring and advancing personnel from traditionally underrepresented communities with an explicit regard to Black people, Indigenous people, people of color, immigrants, LGBTQIA people, and disabled people."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/1000044188.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-pswwwthestrangercomianonymousianonymous5",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "I, Anonymous",
+   "author": "Anonymous",
+   "date": "2026-12-05",
+   "url": "https://www.thestranger.com/i-anonymous/i-anonymous-5/",
+   "paras": [
+    "Dear Woman-in-Her-Car-Who-Almost-Killed-Me, There is a reason you can’t turn left onto Union from Boren, asshole! I have never in my life screamed as loudly as I did, and tbh I should have thrown my drink on your fuck ass car. Traffic rules aren’t just for shits and gigs. If you are going to continue driving […]",
+    "The post I, Anonymous appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/anon112426_print-MAD.jpg?fit=1024%2C1024&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ricanrevolutionextraspainescriticskj9xxd",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Paine’s Critics",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-05",
+   "url": "https://www.cascadepbs.org/show/the-american-revolution/extras/paines-critics-kj9xxd/",
+   "paras": [
+    "Many Loyalists and some other Americans believe Thomas Paine’s ideas go too far."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/78c65056-3e58-478d-91bd-2642ac6c4419.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ionextrasthomaspaineandcommonsenseyfvqwt",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Thomas Paine and Common Sense",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-05",
+   "url": "https://www.cascadepbs.org/show/the-american-revolution/extras/thomas-paine-and-common-sense-yfvqwt/",
+   "paras": [
+    "Thomas Paine publishes Common Sense, an explosive pamphlet that attacks monarchy."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/3031125d-4a7c-42aa-862c-73e679513045.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-gofthedeclarationtodifferentgroupsxtcgdz",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "The Meaning of the Declaration to Different Groups",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-05",
+   "url": "https://www.cascadepbs.org/show/the-american-revolution/extras/the-meaning-of-the-declaration-to-different-groups-xtcgdz/",
+   "paras": [
+    "Different groups begin to wonder what “all men are created equal” means for them."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/ce4284b0-3ebc-41fb-8032-a5a93fa273ad.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ricanrevolutionextrasnaturalrightsbmyg1r",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Natural Rights",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-05",
+   "url": "https://www.cascadepbs.org/show/the-american-revolution/extras/natural-rights-bmyg1r/",
+   "paras": [
+    "The Preamble addresses the concept of natural rights."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/23a85648-ee7f-4af6-963e-f72f62d50742.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-icanrevolutionextrasforeignsupport3vm4as",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Foreign Support",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-05",
+   "url": "https://www.cascadepbs.org/show/the-american-revolution/extras/foreign-support-3vm4as/",
+   "paras": [
+    "Colonial leaders know that France’s support is essential, but they must sever ties with Britain."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/f58c65eb-2fc9-479f-841d-db7f684d90ab.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-lutionextrasdraftingthedeclarationeidzrc",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Drafting the Declaration",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-05",
+   "url": "https://www.cascadepbs.org/show/the-american-revolution/extras/drafting-the-declaration-eidzrc/",
+   "paras": [
+    "Richard Henry Lee proposes a formal resolution declaring independence from Britain."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/af82e530-ac2c-4875-8f60-ea12ec9e9b0a.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-6066553whitehousepresssecretarymikewaltz",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "What you need to know about new White House press secretary Mike Waltz",
+   "author": "Brian Mann",
+   "date": "2026-12-05",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+   "paras": [
+    "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-205nxs16066529luigimangioneapologyletter",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+   "author": "Brian Mann",
+   "date": "2026-12-05",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+   "paras": [
+    "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-1205nxs16066474trumppardonsbillieholiday",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+   "author": "Ava Berger",
+   "date": "2026-12-05",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+   "paras": [
+    "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-coveringfromthestormthathitfloridascoast",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+   "author": "Emily Jones",
+   "date": "2026-12-05",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+   "paras": [
+    "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5078415",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-seonhowpropertytaxcutsimpactlocalbudgets",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+   "author": "Eyder Peralta",
+   "date": "2026-12-05",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+   "paras": [
+    "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6063625",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-literaryawardsaiallegationscaineatlantic",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "author": "Kate Bartlett",
+   "date": "2026-12-05",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+   "paras": [
+    "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescv8e0507432joatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc63rgz4d957qoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\"."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3a/live/37446e00-f0be-11f1-99b6-a35a62fa4264.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesckreg03197ygoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesckjwj1ew53x0oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "After the Burnham bounce, is this week the government's first wobble?",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg"
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc6x2eg3k37dvoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Two men die in Channel crossing after girl's death",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescrgj3zn13qy1oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-iancomculture2026dec05thebestbooksof2026",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The best books of 2026",
+   "author": "Guardian Staff",
+   "date": "2026-12-05",
+   "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+   "paras": [
+    "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026",
+    "Tell us your favourite book of the year here",
+    "The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of Everything. By Justine Jordan"
+   ],
+   "img": "https://i.guim.co.uk/img/media/304ad5a2fceccc5522c08c5d745b5bdd15621997/0_1485_3525_2820/master/3525.jpg?width=140&quality=85&auto=format&fit=max&s=7981470020a0afe48514444b7cc2322d",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-traliabutwhydoesaparentkilltheirownchild",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Filicide rates are increasing in Australia. But why does a parent kill their own child?",
+   "author": "Achol Arok",
+   "date": "2026-12-05",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child",
+   "paras": [
+    "Covid-related social isolation and cost of living pressures are thought to have contributed to the uptick in the past three to four years",
+    "Get our breaking news email , free app or daily news podcast",
+    "On the afternoon of 30 November, below the popular coastal landmark of Wedding Cake Rock in Sydney’s south-east, the discovery of a mother’s body floating in nearby waters triggered an emergency response.",
+    "The bodies of her two children – an eight-year-old girl and a four-year-old boy – were later found in the family’s Riverwood apartment. The suspected murder-suicide came a day after the death of the 45-year-old father, who drowned during a fishing misadventure at Port Hacking."
+   ],
+   "img": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/485_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=9d0bf34c71d9d5d30aa788cf51d4841f",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-s2026dec05bestservingbowlsplattersdishes",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The best serveware in the US: 17 perfect platters, cake stands and more for your holiday table",
+   "author": "Filter editors",
+   "date": "2026-12-05",
+   "url": "https://www.theguardian.com/thefilter-us/2026/dec/05/best-serving-bowls-platters-dishes",
+   "paras": [
+    "From handmade ceramics to charming cake stands, we’ve rounded up our favorite beautiful (and practical) serveware",
+    "‘A 100% success rate’: 12 thoughtful gift ideas for the dinner party host",
+    "Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things",
+    "Welcome to Filter finds , a series where Filter contributors share the things they love most – and think you might, too.",
+    "The holidays are an excellent excuse to bring out the good dishes – or finally buy some. We’ve rounded up our favorite beautiful (and practical) serveware, whether you’re hosting a crow d or just want your dinner table to look nice. These handmade ceramics and charming cake stands can make even store-bought snacks look special."
+   ],
+   "img": "https://i.guim.co.uk/img/media/f9af07c3dd1ccc817ba23abf9f198507a317eded/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=0777763f75437c9d0f4306ed13ccb62d",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-2026dec05jensenhuangtrumpmenconsequences",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+   "author": "David Smith in Washington",
+   "date": "2026-12-05",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+   "paras": [
+    "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions",
+    "He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an air of invincibility.",
+    "Huang’s adoring audience, just a block from the White House, offered welcome respite from his gruelling appearances on Capitol Hill , where he was questioned in excruciating detail about extramarital affairs – one with a suspected Chinese spy, another with a subordinate Nvidia employee – that only briefly cost him his job."
+   ],
+   "img": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-uralawakeningmysteriouslostchildrensbook",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "A mysterious children’s book convinced me to become a novelist – but I have never been able to track it down",
+   "author": "Helen Harris",
+   "date": "2026-12-05",
+   "url": "https://www.theguardian.com/culture/2026/dec/05/my-cultural-awakening-mysterious-lost-childrens-book",
+   "paras": [
+    "It was titled Three Farthings for a Candlestick and it was the most wonderful book I ever read, but the internet claims it doesn’t exist. Can anyone shed any light?",
+    "Is it really possible that so much of my life was determined by a book I read when I was barely seven? It seems extremely unlikely but, looking back now, at the age of 70, it does seem that is what happened.",
+    "I found the book in my school library. To call it a library is grandiose; it was a cupboard in my classroom – and not even a particularly big cupboard at that. It was kept locked all week and, once a week, it was opened for each child to choose one book to borrow. Having the books locked away – and only being given limited weekly access to them – undoubtedly made them more attractive, and I remember being excited, waiting for the day when the cupboard would be unlocked."
+   ],
+   "img": "https://i.guim.co.uk/img/media/a29e275a7b4f597cd194bf7ce86e2705bbed6c00/111_72_2310_1847/master/2310.jpg?width=140&quality=85&auto=format&fit=max&s=cb93c949bc345b0bb6d806e4a27736df",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-vironment2026dec05californiaelninowinter",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "California has already been rocked by El Niño this winter. But the danger is far from over",
+   "author": "Gabrielle Canon in San Francisco",
+   "date": "2026-12-05",
+   "url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
+   "paras": [
+    "Experts warn that recent heavy flooding and severe storms could be just a prelude of what’s to come over the next few months",
+    "‘The California coastline won’t be the same after this winter’ – Stateside with Kai and Carter",
+    "The effects of a historic El Niño are already in full swing in California .",
+    "Monstrous waves have slammed into beachside homes and record high tides chewed at coastal cliffs, the outcome from exceptionally warm ocean temperatures that have wreaked havoc in recent weeks. Then a powerful storm dumped 10in of rain in parts of southern California this week, causing major flooding and several debris flows."
+   ],
+   "img": "https://i.guim.co.uk/img/media/d6eb81d3ac3d01f2e320639f6ccbfeefc4829f63/694_0_5730_4587/master/5730.jpg?width=140&quality=85&auto=format&fit=max&s=fcafbf1e738812b75c83f4f6f76d1a99",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-conversation-ngbutthatdoesntmeanitisntimportant298121",
+   "srcKey": "conversation",
+   "cat": "national",
+   "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+   "author": "<name>Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago</name>\n      <foaf:homepage rdf:resource=\"https://theconversation.com/profiles/mireille-rebeiz-1503505\"/>",
+   "date": "2026-12-05",
+   "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+   "paras": [
+    "There are reasonable grounds to believe Israel committed war crimes – and potentially crimes against humanity – in southern Lebanon.",
+    "That is the verdict of the United Nations High Commissioner for Human Rights in its Lebanon Assessment Report, released on Dec. 1, 2026. The report also noted potential war crimes committed by Hezbollah – the Iranian-backed militia that operates from Lebanon – in northern Israel.",
+    "The U.N.’s assessment, which was based on evidence from experts in forensic pathology, weaponry, law, gender, child rights and digital forensics, focused on alleged violations of international law committed in Lebanon between March 2 and June 15, 2026.",
+    "It comes at a delicate time in the conflict between Israel and Hezbollah, the latest phase which began in October 2023 with tit-for-tat attacks and then escalated into a full-blown war in 2024. A shaky ceasefire brokered by the United States on April 16, 2026, looks increasingly under strain: Israel continues to bomb Lebanon and occupy over 10% of its land ; Hezbollah refuses to disarm per the ceasefire agreement – indeed the country is experiencing ongoing protests over a government crackdown on weapons transfers by the group.",
+    "As a scholar of Middle East Studies , I know that amid the febrile atmosphere in Lebanon, the U.N.’s report might seem like another weightless document in a conflict where acting with impunity is rampant . However, I believe the findings of probable war crimes is an important step to ensuring international justice for the victims of this conflict.",
+    "Over 4,390 people have been killed by Israeli strikes in Lebanon since the beginning of the conflict in 2023, including 660 children and women. And more than 1.2 million Lebanese have been displaced – a fifth of the country’s population.",
+    "Meanwhile, 41 Israeli soldiers and three civilians have been killed by Hezbollah.",
+    "The U.N. report emphasized that, in regard to the time period it covered, there are reasonable grounds to believe Israel conducted unlawful airstrikes with the intention to kill, collectively punish and forcibly transfer civilians out of their lands. This strategy particularly targeted members of the Shiite population of Lebanon, from which Hezbollah draws its support.",
+    "For instance, on April 8, 2026, Israel bombed more than 100 locations in less than 10 minutes, killing over 370 people, injuring 1,250 and leveling infrastructure. Half of those injured and killed were women and children.",
+    "Israel was also found to have used drone strikes against civilians, healthcare workers, first responders and journalists , and targeted sites of cultural importance .",
+    "All of these acts constitute war crimes , and they are prohibited by international law.",
+    "The report also accuses Hezbollah of likely war crimes involving targeting and spreading terror among civilians in northern Israel.",
+    "The crimes Israel and Hezbollah are accused of amount to violations of the Geneva Conventions and their Protocols . They differ from and fall short of genocide, which – according to the 1948 U.N. Genocide Convention – is an act committed with the intent to destroy, in whole or in part, a national, ethnic, racial or religious group.",
+    "While the U.N. report addresses the conduct of both parties, Israel has received much of the focus because of the volume of its attacks on Lebanon from March to June 2026, which raised the legal question of proportionality.",
+    "Lebanon Deputy Prime Minister Tarek Mitri welcomed the report and called for the international community to take it seriously. But Israel’s mission to Geneva called for the commission’s dissolution and considered the report a “misinformation campaign to demonize the state of Israel and portray its very existence as criminal.”",
+    "Israel’s ambassador to Geneva, Jonathan Peled, called the report “nothing more than an ode to Hezbollah and should disturb all democratic countries.”",
+    "The history of Lebanon-Israeli relations is full of violence . However, this is one of the rare times that a U.N. document goes beyond condemnation and calls for a ceasefire to specifically label the unlawful acts committed in this conflict as probable war crimes and crimes against humanity.",
+    "The report was particularly “significant because it is documentation and legal assessment of the impact of the hostilities,” Leila Sadat , one of the world’s leading scholars of international law and international criminal justice, told me.",
+    "“However, neither Israel nor Lebanon is a party to the International Criminal Court, so neither the commission of alleged crimes by Hezbollah nor by Israel can at this juncture come before the court, unless the Security Council makes a referral, which it can do,” Sadat added.",
+    "In other words, the report is nonbinding as it does not automatically generate legal sanctions or penalties.",
+    "But this does not mean it has no weight. In fact, this report comes at a time when international pressure is mounting against Israel for its violations of human rights and international humanitarian law in Gaza and the Occupied West Bank.",
+    "In its latest report of October 2026 , the U.N’s Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem, and Israel concluded that Israel had committed genocide, crimes against humanity and war crimes in the Gaza Strip and war crimes in the West Bank. These findings were also emphasized in the commission’s reports of June 2026 and September 2025 .",
+    "While nonbinding, the Lebanon Assessment Report still holds great power in the international court of opinion. On that front, Israel is facing growing international opposition to its policies in the region. Calls for accountability have been reverberating in countries like the United States, traditionally considered one of Israel’s best allies .",
+    "Furthermore, in addition to its value as recorded history, the report offers a road map toward accountability and justice.",
+    "Current and former Israeli officials have already indicated they have little interest in withdrawing from Lebanon. However, the report urges Israel to withdraw from all Lebanese lands and allow the safe return of civilians to their homes in south Lebanon.",
+    "The report is also likely to add to pressure on Lebanon to implement legislation in support of international criminal justice. For instance, several human rights groups have called on Lebanon to join the International Criminal Court and give the court power to examine the current conflict since it began in 2023.",
+    "The findings are likely, moreover, to spur other countries to consider investigating and adopting sanctions against individuals found to have enabled or committed human rights and international humanitarian law violations in Lebanon.",
+    "Perhaps most importantly, however, the report demonstrates the gravity of the situation in Lebanon and its desperate need for humanitarian aid. Millions of Lebanese civilians remain displaced with very limited access to healthcare services and education. Food insecurity , meanwhile, is on the rise with a projected 1.15 million Lebanese expected to have insufficient food provisions by mid-2027 because of the war’s impact on agriculture and the economy.",
+    "The U.N.’s Lebanon Assessment Report won’t end the suffering on its own, but it may well serve as a first step toward the end of impunity in what feels like an endless conflict.",
+    "Mireille Rebeiz is affiliated with the American Red Cross."
+   ],
+   "img": "https://images.theconversation.com/files/776367/original/file-20261204-62-tc5h9.jpg?ixlib=rb-4.1.1&rect=373%2C577%2C6078%2C4052&q=45&auto=format&w=1050&h=700&fit=crop",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-h0OVRuSUhyREk5WDFMVk54VlJON01jUk5pWFEoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "'Christmas Pop-Up' is a truly Seattle holiday movie",
+   "author": "",
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3AtRzZiejUyMGJESUNYbEpGUHVtUERVZGZsYWVNUUhsdGwtOXlCbVUyaVR5SkR0SExzU1o3NTdpY1o3M1VVaTBHTHFobnFVYjBDdldWNm5NQ1ZuN015SEljcVdvUEpRSmEySjhsS0V2Z3Nfd2ROWmxtdmh0OVRuSUhyREk5WDFMVk54VlJON01jUk5pWFE?oc=5",
+   "paras": [
+    "'Christmas Pop-Up' is a truly Seattle holiday movie KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-efounderssonalreadybackstwobezosstartups",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Eric Trump’s new VC fund is led by a prominent Seattle founder’s son, already backs two Bezos startups",
+   "author": "John Cook",
+   "date": "2026-12-04",
+   "url": "https://www.geekwire.com/2026/eric-trumps-new-vc-fund-is-led-by-a-prominent-seattle-founders-son-already-backs-two-bezos-startups/",
+   "paras": [
+    "A new venture capital firm co-founded by Eric Trump — the second son of President Donald Trump — has major ties to the Pacific Northwest, both in its leadership and its early portfolio.",
+    "Perigon Capital Partners is led by managing partner Neil Jain , the son of longtime Seattle-area tech entrepreneur Naveen Jain. The firm has already lined up investments in two ventures led by Amazon founder Jeff Bezos: Kent, Wash.-based space company Blue Origin and San Francisco artificial intelligence startup Prometheus, according to pitch documents obtained by The New York Times in an exclusive report published Friday.",
+    "While Eric Trump owns at least 25% of the Miami-based venture capital firm and is listed as a “control person,” SEC filings identify Neil Jain — a 2019 Stanford University graduate — as manager of the general partner. Crypto mining firm Hut 8 CEO Asher Genoot and American Bitcoin CEO Mike Ho also are listed as part of the leadership team.",
+    "In a statement to Bloomberg News , Eric Trump said he is “proud to be a founding investor” in Perigon and noted that he will not be involved in its day-to-day management.",
+    "For Seattle-area tech watchers, Neil Jain’s role stands out. His father, Naveen Jain, became a prominent figure during the dot-com era as founder and CEO of InfoSpace, later co-founded Intelius and lunar lander startup Moon Express.",
+    "Naveen Jain currently serves as founder and CEO of Bellevue-based gut-health and diagnostics company Viome Life Sciences. GeekWire most recently covered Viome in August, when it acquired clinical plasma-exchange startup Circulate Health.",
+    "Neil Jain did not respond to the Times’ requests for comment. GeekWire has contacted Naveen Jain for comment and will update this story if we hear back.",
+    "Perigon is seeking to raise nearly $200 million for its first fund, Perigon Future Fund I, and has collected $144 million so far from investors in places including the Middle East and Asia, according to the Times.",
+    "Bezos is reportedly seeking outside investment for Blue Origin for the first time, which is nearing completion of a $10 billion oversubscribed financing round. Meanwhile, Prometheus reportedly secured a $38 billion valuation on its most recent funding round, drawing considerable attention because Bezos has taken on the co-CEO title at the upstart.",
+    "According to the pitch documents, Perigon has already made $30 million in investments in companies including Blue Origin and AI and cloud powerhouse Databricks, and its confirmed allocations or investments also include Prometheus and former Uber CEO Travis Kalanick’s new robotics venture Atoms. Future targets listed in the pitch deck include OpenAI, Anthropic and autonomous defense shipbuilder Saronic.",
+    "The New York Times reports on marketing materials that tout “the Perigon Edge” — a network of “government stakeholders” in space and defense — and promise prospective investors access to “oversubscribed rounds.”",
+    "That has raised conflict-of-interest concerns among ethics experts who told the Times that the pitch blurs the line between private dealmaking and White House influence, possibly pressuring startups seeking federal contracts or regulatory favor to let the firm into competitive venture capital rounds.",
+    "The launch puts Eric Trump alongside older brother Donald Trump Jr., a partner at venture firm 1789 Capital, and brother-in-law Jared Kushner, who heads private equity firm Affinity Partners, in raising global capital while their father is in the White House."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/eric-trump-1260x840.jpeg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
   {
    "id": "f-geekwire-eermaveronisdoneraisingmoneyafter28years",
    "srcKey": "geekwire",
@@ -195,96 +839,6 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-leexecanddiscordchairstephengillettasceo",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Amazon’s Twitch taps ex-Starbucks CIO and Google exec Stephen Gillett as CEO",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/amazons-twitch-taps-ex-google-exec-and-discord-chair-stephen-gillett-as-ceo/",
-   "paras": [
-    "Twitch announced Thursday that Stephen Gillett , CEO of Verily and a longtime Google executive, will succeed Daniel Clancy as CEO, effective in January.",
-    "“I’ve spent a big part of my life in games, guilds and chat, so this one feels personal,” Gillett said in a post on Twitch .",
-    "Twitch is a live-streaming platform where creators broadcast video games, political talk, sports and entertainment while viewers watch and chat in real time. Amazon bought the company in 2014. The Seattle-based tech giant paid $970 million for Twitch, which is based in San Francisco.",
-    "Gillett’s lengthy tech career includes an earlier stretch in Amazon’s hometown. He came to Seattle in 2006 to serve as chief information officer at Corbis, a now-defunct image and licensing company owned by Bill Gates. Two year later, he joined Starbucks as CIO and launched Digital Ventures, the coffee company’s in-house innovation incubator for building digital products and mobile technology. He left in 2012.",
-    "Gillett joined Google Ventures in 2015 and moved to Google X. There he co-founded and led Chronicle, Alphabet’s cybersecurity company. Around 2020, he joined Verily, Alphabet’s life sciences unit, as president and chief operating officer, and later became CEO. Verily became an independent corporation in March with Alphabet as a minority investor.",
-    "Gillett has also been chairman of the board of the video chat platform Discord for six years and will step down from that role in the new year.",
-    "In his Twitch post, Gillett touted his gaming bona fides, which extend back to the 1980s, when he played King’s Quest on his parents’ IBM PCjr.",
-    "“Since then I’ve played through pretty much every console, PC and mobile era, and eventually became a World of Warcraft guild master, which WIRED wrote about 20 years ago,” he said.",
-    "Gillett said his eight kids “are all avid gamers in their own right” and that on non-school nights, they play Minecraft and StarCraft II. The family has attended the gaming convention BlizzCon in Anaheim, Calif., every year since 2009, which “has effectively become a rite of passage in the Gillett household.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Stephen-Gillett.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-oodparrotpalledtoahomefullofrescuedbirds",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Out of Office: For this Microsoft director, a childhood parrot pal led to a home full of rescued birds",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/out-of-office-for-this-microsoft-director-a-childhood-parrot-pal-led-to-a-home-full-of-rescued-birds/",
-   "paras": [
-    "Out of Office is a GeekWire series spotlighting the passions and hobbies that members of the Seattle-area tech community pursue outside of work.",
-    "John Coyne grew up with two dogs and two cats, which he joked was “about as Norman Rockwell as my family got.”",
-    "But the animal that really captured his heart as a kid lived at his daycare: an African grey parrot named Zeke.",
-    "“I fell in love with Zeke. I loved that bird,” Coyne said. “He would talk to me, and we’d chitter chatter and laugh and play.”",
-    "Life moved on. Coyne married and had kids, along with more pets. Years of constant work travel kept parrots off the table. Once the kids moved out, Coyne brought home a bonded pair of African greys. Two became four, and four became six.",
-    "“Next thing you know, we have a bajillion parrots running around here, and we’re knee deep in the parrot rescue community,” he said.",
-    "Coyne and his wife, Kristi Coyne, had been rescuing animals for years before officially forming Nine Lives Rescue & Rehabilitation Support in 2017. Kristi is CEO of the Tacoma nonprofit, which earned 501(c)(3) status in 2024 and operates out of the couple’s home. It’s taken in about 40 parrots over the years, as well as flat-faced dog breeds such as pugs and French bulldogs.",
-    "Coyne figured there was a rescue community for parrots, just as there is for almost every other kind of animal. What surprised him was how much help was needed.",
-    "“I didn’t realize that the problem was as big as it is,” he said.",
-    "Some parrots can live 90 to 100 years. Most of the birds that come to Nine Lives are surrendered by owners who are too old to care for them, or by families who don’t want them after the owner dies.",
-    "Beyond housing animals, Nine Lives coordinates transport, vet care and placement with a dozen partner groups, including Seattle Parrot Rescue and the Flight Club Foundation. Some local humane societies, which aren’t set up to care for birds, call Coyne when someone surrenders a parrot. And when Nine Lives is full, he works with partners to find the animal a safe place to land.",
-    "Adopting a bird from Nine Lives means filling out an application, getting a home visit and answering a question many owners never consider: What happens to the bird when you die?",
-    "Coyne, whose title on the Nine Lives website is CTO and “Just do it” guy, uses his tech skills around the house, too. The bird rooms run on a schedule. At 9 a.m., an Amazon smart speaker says “good morning, birdies,” the blinds go up, the lights come on and music starts playing. At 8 p.m., everything runs in reverse. Full-spectrum lighting simulates daylight during the gray Northwest months.",
-    "Nine Lives is at capacity, and the Coynes are trying to raise $2 million to $3 million to buy land and build a dedicated sanctuary with room for quarantine, on-site vet care and education programs.",
-    "Most rewarding aspect of this pursuit: Coyne loves watching an animal that has been neglected or abused come out of its shell.",
-    "“That just makes my heart melt,” he said.",
-    "One of those animals was Lucy, a cockatoo someone had found wandering the trails in Tacoma’s Point Defiance Park. She was timid at first, so Coyne spent months working with her one-on-one, often with her perched on his shoulder while he worked. Eventually she would step up for anyone.",
-    "“I could put 100 people in a room, and she would step up for anybody in the room,” he said. “But she was always looking for a way to get back to me.”",
-    "Lucy died in Coyne’s arms last year. She’s one of two rescues tattooed on his arm, next to the Hawaiian word “kahu,” which he said loosely translates to “sacred protector.”",
-    "“We are their kahu,” Coyne said. “They can’t fend for themselves. They need us.”",
-    "The lessons he brings back to work: Patience. Coyne is a Microsoft “boomerang.” He spent about a decade at the company, much of it in embedded systems, then nearly seven years as a solutions architect on Amazon’s Alexa Smart Properties team before returning to Microsoft in 2025.",
-    "He said he was arrogant and impatient earlier in his career. Living with a houseful of loud parrots has taught him to stay calm in the middle of chaos, and he relies on that in his Microsoft work with the Social Security Administration, which has a lot it wants to do and limited people and time to do it.",
-    "“I’ve learned to kind of center myself in the chaos, and I apply that a lot at work,” he said.",
-    "The rescue also shows him how expensive software for tracking animals, medical records, adoptions and fundraising can be for small nonprofits. Coyne takes that feedback to Microsoft’s product teams. He’s also building AI agents to help with rescue management.",
-    "“Every dollar that a rescue organization spends on operations overhead is $1 that they can’t spend on the animals,” he said.",
-    "Do you have an out-of-office hobby or interesting side hustle that you’re passionate about that would make for a fun profile on GeekWire? Drop us a line: tips@geekwire.com ."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/coyne1.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-gtoncbasedmethodicalgamesunderactivision",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Microsoft’s ‘Halo’ changes hands again, moving to N.C-based Methodical Games under Activision",
-   "author": "Thomas Wilde",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/microsofts-halo-changes-hands-again-moving-to-n-c-based-methodical-games-under-activision/",
-   "paras": [
-    "The Master Chief has moved to Raleigh. Microsoft subsidiary Activision announced on Thursday that it has acquired North Carolina-based Methodical Games and charged it with the development of the next game in the Halo franchise.",
-    "This is the second major move for Halo this year, after the announcement in September that development on the series was being moved to Activision from Redmond, Wash.-based Halo Studios.",
-    "Methodical Games is a smaller studio headed and co-founded by Francesco Gigliotti , an industry veteran with experience working on Call of Duty, Titanfall, Paragon, and Fortnite . According to its LinkedIn page, Methodical was founded in 2022. It had previously raised $15 million in a 2022 investment round to build an unnamed “multiplayer action-adventure game.”",
-    "“ Halo had a significant impact on many of us here at Methodical, both as gamers and as game developers,” Gigliotti wrote in a press release . “We’re committed to building on what players love while staying true to what makes Halo unique. We want to make a game worthy of the Halo legacy.”",
-    "Notably, Halo Studios has not been shut down, but its headcount was substantially trimmed in Xbox’s last round of layoffs in September. Its last release, and its only one since it was rebranded from 343 Industries in Oct. 2024, was the anniversary remake Halo: Campaign Evolved in July. Campaign Evolved is a full ground-up rebuild of 2001’s Halo: Combat Evolved in the Unreal Engine, as well as the first Halo game to be published on Sony’s PlayStation console.",
-    "As per its last update on Nov. 11, Halo Studios’ current project is bringing the four-player cooperative Firefight mode to Campaign Evolved, with a promise of more news to come at this year’s Halo Fest in Seattle.",
-    "It’s difficult to see what Xbox, as it continues a long process of “restructuring” under new CEO Asha Sharma, is actually planning here. While Methodical Games is said to have an experienced team of industry veterans with experience working on some of the best first-person shooters of the modern era, it’s a small studio with no games to its public credit.",
-    "In order to deliver the “AAA” shooter experience that’s typically associated with the Halo brand, Methodical is either going to have to hire a few hundred more people or it’s planning to draw on Activision’s studio network for support.",
-    "Either way, it’s not likely that Methodical’s take on Halo will be ready for any kind of public debut until at least 2030, which is well after the currently rumored launch date for Xbox’s next console .",
-    "In other Activision news, Thursday also marked the announcement that its QA workers’ union had successfully ratified a contract with the studio."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/09/Halo_1080x1080.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-ridayroundtablemetroendsoffboardpayments",
    "srcKey": "stb",
    "cat": "transit",
@@ -298,6 +852,102 @@
     "Starting on December 11, crews will remove remove 157 off-board ORCA readers from bus stops across King County. Metro expects to complete this work by the end of January."
    ],
    "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/5197244941_2468d97ba7_o.jpg?resize=525%2C350&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-llburgerjointsmovefrombroadwayto19thavee",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Public safety and crisis center concerns loom but rent is prime driver in this Capitol Hill burger joint’s move from Broadway to 19th Ave E",
+   "author": "Justin Carder",
+   "date": "2026-12-04",
+   "url": "https://www.capitolhillseattle.com/2026/12/public-safety-and-crisis-center-concerns-loom-but-rent-is-prime-driver-in-this-capitol-hill-burger-joints-move-from-broadway-to-19th-ave-e/",
+   "paras": [
+    "Rent challenges and public safety issues are behind a new start for 206 Burger on Capitol Hill.",
+    "The First Hill-born burger joint that took over a burger bar at Broadway and Union is leaving the space for a new run on 19th Ave E neighboring sports bar Pitch the Baby .",
+    "206 owner Suren Shrestha tells CHS the expansion to 19th Ave E is a full-on move due to rent in the Harvard Market shopping center space at Broadway an Union where 206 has been operating a location since 2024. Unable to come to an agreement on a lease with the shopping center’s new ownership in San Diego-based developer Tourmaline Capital , tired of public safety issues and challenges with homelessness on Broadway, and concerned about changes coming around the planned late 2027 opening of a new King County mental health crisis center across the street, 206 is now focusing on the 19th Ave E location.",
+    "The exit of 206 is the second food and drink closure in recent weeks for the Broadway street-level tenants of the Harvard Market. CHS reported here on the closure of Garlic Crush where the Mediterranean Express offshoot ended a run of felafel and shawarma affordable dining that stretched back into the 1990s.",
+    "The exit adds to empty street level spaces for the Tourmaline investment including the long-shuttered AT&T store on E Pike, and the empty Chase outlet where the city balked at the pricetag on the space for an East Precinct hub for its CARE Department crisis responders.",
+    "Up on 19th Ave E, CHS reported here on the plans for 206 Burger to take over the restaurant half of the long ago Kingfish Cafe space where Pitch the Bar has been trying to grow a “sports bar for everybody” since the summer of 2025.",
+    "PTB has gotten off to a slower than hoped for start, scaling back early ambitions, and streamlining its business. Remaining owner Monica Dimas took to social media in October with a plea for more support for the bar.",
+    "Shrestha and 206 hope to help turn the game around. Currently also operating in Lower Queen Anne, the burger joint will now make 19th Ave E its Capitol Hill focus following a Thanksgiving Day closure on Broadway.",
+    "The new home for 206 Burger is planned for an early opening over the weekend with a big grand opening in January at 602 19th Ave E. Follow @206burgercompany for updates."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-terarchitectcurrentlyleadingeastprecinct",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "‘Captain of Technology’ — Wilson’s top picks for Seattle Police chief include Real Time Crime Center architect currently leading East Precinct",
+   "author": "Justin Carder",
+   "date": "2026-12-04",
+   "url": "https://www.capitolhillseattle.com/2026/12/captain-of-technology-wilsons-top-picks-for-seattle-police-chief-include-real-time-crime-center-architect-currently-leading-east-precinct/",
+   "paras": [
+    "Seattle Mayor Katie Wilson announced that the city’s nationwide search for the next chief of the Seattle Police Department has been narrowed to three finalists — former SPD Assistant Chief Eric Greening , Spokane Police Chief Kevin Hall , and current SPD East Precinct Captain James Britt .",
+    "Britt has led the precinct since his selection a year ago amid protest from LGBTQ groups over a bungled process led by then- SPD Chief Shon Barnes that would have put the precinct under the control of a cop with a history of department violations.",
+    "According to the mayor’s announcement, the finalists emerged from a pool of more than 40 qualified applicants vetted by an 18-member Advisory Committee co-chaired by retired Washington State Supreme Court Justice Mary Yu and Vulcan Real Estate Public Policy Director Ian Warner . Through the search, Wilson’s office says it collected more than 1,300 community survey responses, held multilingual listening sessions, and met with officers, who the mayor says emphasized transparency, accountability, and a positive department culture.",
+    "“Choosing a police chief is one of the weightiest responsibilities of a mayor,” Wilson said in the announcement. “I am grateful to these leaders who volunteered their time and expertise to guide my decision. Their recommendations reflect their consideration of community and department input in addition to their individual insights gained through decades of combined experience with the Seattle Police Department.”",
+    "Among the trio, Captain Britt stands out as the sole internal candidate currently serving in the department.",
+    "A Seattle-area native and O’Dea High School graduate, Britt is a 24-year SPD veteran who holds a master’s degree in law enforcement and public safety leadership from the University of San Diego .",
+    "Britt’s appointment to lead the East Precinct in November 2025 came under high-profile circumstances. Former Chief Barnes named Britt to the post following intense community backlash over the department’s initial selection of Captain Michael Tietjen . LGBTQ+ advocacy groups including the GSBA chamber of commerce and the Lavender Rights Project condemned Tietjen’s appointment over a lack of transparency and his past disciplinary record which included driving an SUV onto a Capitol Hill sidewalk toward protesters in 2020 and an incident involving the harassment of a transgender woman.",
+    "Barnes apologized for the oversight, transferred Tietjen, and installed Britt to restore trust in the historically high-turnover precinct.",
+    "Before taking over the East Precinct where he oversaw efforts to address soaring public safety issues in the Pike/Pine and Broadway core near Cal Anderson Park , Britt served for four years as SPD’s Captain of Technology and Innovation, spearheading the department’s Real Time Crime Center . Public oversight records indicate that while Britt has been the subject of five Office of Police Accountability investigations during his career, none resulted in sustained findings.",
+    "Wilson expects to announce her final nominee within the next month, pending confirmation by the Seattle City Council."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-smetrobuscatchesfireinthecentraldistrict",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Police: Driver dies after speeding car hits Metro bus, catches fire in the Central District",
+   "author": "CHS Staff",
+   "date": "2026-12-04",
+   "url": "https://www.capitolhillseattle.com/2026/12/police-driver-dies-after-speeding-car-hits-metro-bus-catches-fire-in-the-central-district/",
+   "paras": [
+    "A man died Thursday following a three-vehicle crash involving a King County Metro bus in the Central District, according to the Seattle Police Department .",
+    "SPD said that around 3 PM, witnesses reported a silver Mercedes speeding east on E Yesler ran a red light near MLK Way. The sedan clipped another vehicle, causing it to spin out and strike a King County Metro bus before catching fire, police said.",
+    "According to the Seattle Fire Department , bystanders pulled the driver — reported as a man in his 50s — from the burning Mercedes before crews arrived to extinguish the flames. Paramedics transported the driver to the hospital in critical condition, where he later died from his injuries, Seattle police confirmed.",
+    "SFD said that two occupants from the clipped car, a woman in her 50s and an unidentified adult, were transported in stable condition. King County Metro said that eight passengers were aboard the bus; one sustained minor injuries, while the bus operator was unharmed.",
+    "Seattle Police’s Traffic Collision Investigation Squad closed Yesler between the 2700 and 2900 blocks to investigate the fatal crash."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-onsi638transgendersportsinitiativeonhold",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Court puts Washington’s I-638 transgender sports initiative on hold",
+   "author": "Justin Carder",
+   "date": "2026-12-04",
+   "url": "https://www.capitolhillseattle.com/2026/12/court-puts-washingtons-i-638-transgender-sports-initiative-on-hold/",
+   "paras": [
+    "“I want to applaud the young people today who walked out from their schools to express solidarity with trans youth and parents and all of the people in our state who will be subjected to indignity and injustice if Initiative 638 is allowed to go forward,” Seattle Mayor Katie Wilson posted about Thursday’s protest (Image: @mayor.seattle.gov )",
+    "A King County Superior Court judge has blocked a voter-approved Washington ballot measure barring transgender girls from competing on women’s school sports teams and requiring female athletes to undergo medical verification of their biological sex.",
+    "Meanwhile, hundreds including students from across the city rallied at Seattle City Hall Thursday to protest the initiative.",
+    "Judge Maureen McKee granted a preliminary injunction Thursday halting I-638 on the day it was scheduled to take effect. Approved by voters in November, the initiative requires K–12 students seeking to play on girls’ teams to submit verification from a personal health care provider based solely on “reproductive anatomy,” “genetic makeup,” or “endogenously produced testosterone levels.”",
+    "McKee concluded that plaintiffs including parents of transgender students, TransFamilies , and the Washington Education Association , are likely to succeed in proving the law violates three provisions of the Washington Constitution — the Equal Rights Amendment, the right to privacy, and rules governing how initiatives amend existing statutes.",
+    "Because the measure placed no similar requirements on boys’ sports, McKee found it discriminated on the basis of sex. She also cited testimony from medical experts warning that the mandate could subject girls as young as kindergarteners to “potentially harmful and unnecessary pelvic examinations” or costly blood tests.",
+    "“A later judgment cannot undo an examination or test that has already occurred, restore privacy in information that has been disclosed, or restore a lost athletic season,” McKee wrote.",
+    "Attorneys for the state argued the measure served a legitimate interest in “[p]reserving girls’ sports for biological girls,” while intervenor-defendant Female Athletes United contended the verification rule applied equally to anyone trying out for girls’ teams. McKee rejected that framing as “disingenuous,” noting the rule disproportionately burdens cisgender girls from low-income families who rely on free school “sports fairs” rather than private physicians.",
+    "The ruling preserves Washington’s existing athletic eligibility policies while the lawsuit proceeds.",
+    "While the preliminary injunction remains in effect pending further court orders, the state, school districts, and the Washington Interscholastic Activities Association are barred from implementing or enforcing the initiative.",
+    "“With the stay in place, student-athletes may continue participating under current Washington Interscholastic Activities Association (WIAA) and Seattle Public Schools procedures,” a message to families from Seattle Public Schools read. “No additional verification is required at this time.”",
+    "The lawsuit will now move forward toward a final judgment on whether the initiative violates the Washington Constitution, unless the defendants successfully appeal the injunction to a higher court in the meantime."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -434,154 +1084,20 @@
    "annos": null
   },
   {
-   "id": "f-chs-llburgerjointsmovefrombroadwayto19thavee",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Public safety and crisis center concerns loom but rent is prime driver in this Capitol Hill burger joint’s move from Broadway to 19th Ave E",
-   "author": "Justin Carder",
+   "id": "f-stranger-ercomthecomplaintsissueseattleisbadatqas",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Seattle Is Bad at Q&As",
+   "author": "Audrey Vann",
    "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/public-safety-and-crisis-center-concerns-loom-but-rent-is-prime-driver-in-this-capitol-hill-burger-joints-move-from-broadway-to-19th-ave-e/",
+   "url": "https://www.thestranger.com/the-complaints-issue/seattle-is-bad-at-qas/",
    "paras": [
-    "Rent challenges and public safety issues are behind a new start for 206 Burger on Capitol Hill.",
-    "The First Hill-born burger joint that took over a burger bar at Broadway and Union is leaving the space for a new run on 19th Ave E neighboring sports bar Pitch the Baby .",
-    "206 owner Suren Shrestha tells CHS the expansion to 19th Ave E is a full-on move due to rent in the Harvard Market shopping center space at Broadway an Union where 206 has been operating a location since 2024. Unable to come to an agreement on a lease with the shopping center’s new ownership in San Diego-based developer Tourmaline Capital , tired of public safety issues and challenges with homelessness on Broadway, and concerned about changes coming around the planned late 2027 opening of a new King County mental health crisis center across the street, 206 is now focusing on the 19th Ave E location.",
-    "The exit of 206 is the second food and drink closure in recent weeks for the Broadway street-level tenants of the Harvard Market. CHS reported here on the closure of Garlic Crush where the Mediterranean Express offshoot ended a run of felafel and shawarma affordable dining that stretched back into the 1990s.",
-    "The exit adds to empty street level spaces for the Tourmaline investment including the long-shuttered AT&T store on E Pike, and the empty Chase outlet where the city balked at the pricetag on the space for an East Precinct hub for its CARE Department crisis responders.",
-    "Up on 19th Ave E, CHS reported here on the plans for 206 Burger to take over the restaurant half of the long ago Kingfish Cafe space where Pitch the Bar has been trying to grow a “sports bar for everybody” since the summer of 2025.",
-    "PTB has gotten off to a slower than hoped for start, scaling back early ambitions, and streamlining its business. Remaining owner Monica Dimas took to social media in October with a plea for more support for the bar.",
-    "Shrestha and 206 hope to help turn the game around. Currently also operating in Lower Queen Anne, the burger joint will now make 19th Ave E its Capitol Hill focus following a Thanksgiving Day closure on Broadway.",
-    "The new home for 206 Burger is planned for an early opening over the weekend with a big grand opening in January at 602 19th Ave E. Follow @206burgercompany for updates."
+    "It was a chilly winter night in the basement at Elliott Bay Book Company. Tens of people gathered to hear punk icon Richard Hell read from his excellent 2005 novel Godlike. As he finished up the reading portion of the night, he opened the floor to audience questions. At first, there was silence—the audience, scattered […]",
+    "The post Seattle Is Bad at Q&As appeared first on The Stranger ."
    ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/QA-final-copy-1.jpg?fit=1024%2C704&ssl=1",
    "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-terarchitectcurrentlyleadingeastprecinct",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "‘Captain of Technology’ — Wilson’s top picks for Seattle Police chief include Real Time Crime Center architect currently leading East Precinct",
-   "author": "Justin Carder",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/captain-of-technology-wilsons-top-picks-for-seattle-police-chief-include-real-time-crime-center-architect-currently-leading-east-precinct/",
-   "paras": [
-    "Seattle Mayor Katie Wilson announced that the city’s nationwide search for the next chief of the Seattle Police Department has been narrowed to three finalists — former SPD Assistant Chief Eric Greening , Spokane Police Chief Kevin Hall , and current SPD East Precinct Captain James Britt .",
-    "Britt has led the precinct since his selection a year ago amid protest from LGBTQ groups over a bungled process led by then- SPD Chief Shon Barnes that would have put the precinct under the control of a cop with a history of department violations.",
-    "According to the mayor’s announcement, the finalists emerged from a pool of more than 40 qualified applicants vetted by an 18-member Advisory Committee co-chaired by retired Washington State Supreme Court Justice Mary Yu and Vulcan Real Estate Public Policy Director Ian Warner . Through the search, Wilson’s office says it collected more than 1,300 community survey responses, held multilingual listening sessions, and met with officers, who the mayor says emphasized transparency, accountability, and a positive department culture.",
-    "“Choosing a police chief is one of the weightiest responsibilities of a mayor,” Wilson said in the announcement. “I am grateful to these leaders who volunteered their time and expertise to guide my decision. Their recommendations reflect their consideration of community and department input in addition to their individual insights gained through decades of combined experience with the Seattle Police Department.”",
-    "Among the trio, Captain Britt stands out as the sole internal candidate currently serving in the department.",
-    "A Seattle-area native and O’Dea High School graduate, Britt is a 24-year SPD veteran who holds a master’s degree in law enforcement and public safety leadership from the University of San Diego .",
-    "Britt’s appointment to lead the East Precinct in November 2025 came under high-profile circumstances. Former Chief Barnes named Britt to the post following intense community backlash over the department’s initial selection of Captain Michael Tietjen . LGBTQ+ advocacy groups including the GSBA chamber of commerce and the Lavender Rights Project condemned Tietjen’s appointment over a lack of transparency and his past disciplinary record which included driving an SUV onto a Capitol Hill sidewalk toward protesters in 2020 and an incident involving the harassment of a transgender woman.",
-    "Barnes apologized for the oversight, transferred Tietjen, and installed Britt to restore trust in the historically high-turnover precinct.",
-    "Before taking over the East Precinct where he oversaw efforts to address soaring public safety issues in the Pike/Pine and Broadway core near Cal Anderson Park , Britt served for four years as SPD’s Captain of Technology and Innovation, spearheading the department’s Real Time Crime Center . Public oversight records indicate that while Britt has been the subject of five Office of Police Accountability investigations during his career, none resulted in sustained findings.",
-    "Wilson expects to announce her final nominee within the next month, pending confirmation by the Seattle City Council."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-smetrobuscatchesfireinthecentraldistrict",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Police: Driver dies after speeding car hits Metro bus, catches fire in the Central District",
-   "author": "CHS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/police-driver-dies-after-speeding-car-hits-metro-bus-catches-fire-in-the-central-district/",
-   "paras": [
-    "A man died Thursday following a three-vehicle crash involving a King County Metro bus in the Central District, according to the Seattle Police Department .",
-    "SPD said that around 3 PM, witnesses reported a silver Mercedes speeding east on E Yesler ran a red light near MLK Way. The sedan clipped another vehicle, causing it to spin out and strike a King County Metro bus before catching fire, police said.",
-    "According to the Seattle Fire Department , bystanders pulled the driver — reported as a man in his 50s — from the burning Mercedes before crews arrived to extinguish the flames. Paramedics transported the driver to the hospital in critical condition, where he later died from his injuries, Seattle police confirmed.",
-    "SFD said that two occupants from the clipped car, a woman in her 50s and an unidentified adult, were transported in stable condition. King County Metro said that eight passengers were aboard the bus; one sustained minor injuries, while the bus operator was unharmed.",
-    "Seattle Police’s Traffic Collision Investigation Squad closed Yesler between the 2700 and 2900 blocks to investigate the fatal crash."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-onsi638transgendersportsinitiativeonhold",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Court puts Washington’s I-638 transgender sports initiative on hold",
-   "author": "Justin Carder",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/court-puts-washingtons-i-638-transgender-sports-initiative-on-hold/",
-   "paras": [
-    "“I want to applaud the young people today who walked out from their schools to express solidarity with trans youth and parents and all of the people in our state who will be subjected to indignity and injustice if Initiative 638 is allowed to go forward,” Seattle Mayor Katie Wilson posted about Thursday’s protest (Image: @mayor.seattle.gov )",
-    "A King County Superior Court judge has blocked a voter-approved Washington ballot measure barring transgender girls from competing on women’s school sports teams and requiring female athletes to undergo medical verification of their biological sex.",
-    "Meanwhile, hundreds including students from across the city rallied at Seattle City Hall Thursday to protest the initiative.",
-    "Judge Maureen McKee granted a preliminary injunction Thursday halting I-638 on the day it was scheduled to take effect. Approved by voters in November, the initiative requires K–12 students seeking to play on girls’ teams to submit verification from a personal health care provider based solely on “reproductive anatomy,” “genetic makeup,” or “endogenously produced testosterone levels.”",
-    "McKee concluded that plaintiffs including parents of transgender students, TransFamilies , and the Washington Education Association , are likely to succeed in proving the law violates three provisions of the Washington Constitution — the Equal Rights Amendment, the right to privacy, and rules governing how initiatives amend existing statutes.",
-    "Because the measure placed no similar requirements on boys’ sports, McKee found it discriminated on the basis of sex. She also cited testimony from medical experts warning that the mandate could subject girls as young as kindergarteners to “potentially harmful and unnecessary pelvic examinations” or costly blood tests.",
-    "“A later judgment cannot undo an examination or test that has already occurred, restore privacy in information that has been disclosed, or restore a lost athletic season,” McKee wrote.",
-    "Attorneys for the state argued the measure served a legitimate interest in “[p]reserving girls’ sports for biological girls,” while intervenor-defendant Female Athletes United contended the verification rule applied equally to anyone trying out for girls’ teams. McKee rejected that framing as “disingenuous,” noting the rule disproportionately burdens cisgender girls from low-income families who rely on free school “sports fairs” rather than private physicians.",
-    "The ruling preserves Washington’s existing athletic eligibility policies while the lawsuit proceeds.",
-    "While the preliminary injunction remains in effect pending further court orders, the state, school districts, and the Washington Interscholastic Activities Association are barred from implementing or enforcing the initiative.",
-    "“With the stay in place, student-athletes may continue participating under current Washington Interscholastic Activities Association (WIAA) and Seattle Public Schools procedures,” a message to families from Seattle Public Schools read. “No additional verification is required at this time.”",
-    "The lawsuit will now move forward toward a final judgment on whether the initiative violates the Washington Constitution, unless the defendants successfully appeal the injunction to a higher court in the meantime."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-om202612chspicsholidayinthevolunteerpark",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "CHS Pics | Holiday in the (Volunteer) Park",
-   "author": "CHS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/chs-pics-holiday-in-the-volunteer-park/",
-   "paras": [
-    "Glowing lanterns, holiday lights, carols, free cookies, and Santa brightened a drizzly Volunteer Park Thursday night for the annual Holiday in the Park celebration.",
-    "The free event from the Volunteer Park Trust brought carolers and hot cocoa to the plaza outside the Seattle Asian Art Museum and a steady line for Santa and Mrs. Claus pictures inside the park’s historic conservatory.",
-    "Santa and his helpers are busy folks this holiday season with appearances scheduled pretty much daily across Capitol Hill’s events, bars, and restaurants through the holiday.",
-    "Looking to find some of the season’s spirit? Check out the CHS Calendar’s holiday listings for upcoming events — or add your own."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2026/12/VolParkHolidays-11.jpg?resize=584%2C389&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-riorcourttemporarilyblocksimplementation",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Seattle Students Protest Trans Sports Ban; State Superior Court Temporarily Blocks Implementation",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://southseattleemerald.org/news/2026/12/04/seattle-students-protest-trans-sports-ban-state-superior-court-temporarily-blocks-implementation",
-   "paras": [
-    "Hundreds of Seattle-area students walked out of class on Dec. 3 and converged on City Hall Park to protest the implementation of I-638, an initiative approved by state voters last month that prohibits trans girls from playing girls sports. The students chanted their support for their fellow trans classmates while voicing their opposition to the ban.",
-    "\"Trans rights are human rights\" and \"Not your body, not your choice\" could be heard around the courthouse and near City Hall.",
-    "While the students gathered in the park, nearby in King County Superior Court, lawyers argued the merits of a temporary block on the implementation of the sports ban while the full court case plays out.",
-    "Around 4 p.m. on Dec. 3, King County Superior Court Judge Maureen McKee issued an order temporarily blocking the implementation of I-638. In her order, Judge McKee said, \"Should the Initiative go into effect, the Plaintiffs have established that they will suffer substantial injury.\"",
-    "At the student protest, several trans students expressed their grief over the sports ban and their gratitude for the crowd's support.",
-    "Damond, a freshman at Cleveland High, broke down while telling the crowd about his struggles of not being supported as a Black, trans youth. Damond told the Emerald that he decided to go to the protest because of the discrimination he has experienced.",
-    "\"People [are] like, 'Pick a struggle, be Black or transgender. You can't be both,'\" said Damond. \"Well, I decided to prove them wrong and come with my best friends to protest against [I-638] because it has to go.\"",
-    "Many of the speakers at the protest talked about how the ban not only marginalizes trans girls, but harms all girls in sports.",
-    "Selena, a student at Cleveland and daughter of King County Councilmember Rebecca Saldaña, said that I-638 will \"stop girls from participating in sports.\" Selena, who plays soccer and softball, helped organize the rally. She said there are \"transgender as well as cisgender girls who are scared of getting a physical reproductive exam.\"",
-    "Other students critiqued I-638 backers who say the initiative is meant to \"protect girls\" and make girls sports \"fair.\" Abby, a senior at Northwest High School who plays ultimate frisbee and soccer, said, \"Sports aren't fair. And if they were, everyone would be the same height and have the same access.\"",
-    "Along with student protesters, some adults attended to support the youth. Saldaña and Seattle City Councilmember Eddie Lin stood in the crowd at the main protest, while Mayor Katie Wilson briefly shook hands with students outside City Hall.",
-    "Dr. Jennifer Klein, a physician, spoke at the rally about how the exams were \"medically invasive and unnecessary.\"",
-    "\"There is no evidence whatsoever that there is any medical necessity to perform a genital exam or any other type of exam to determine sex assigned at birth,\" said Klein. \"None of those things have any bearing on your ability to play sports.\"",
-    "Simultaneous to the student protest, a small group of supporters of the ban rallied on the sidewalk outside Seattle City Hall, which was fenced off for future construction. Right-wing podcaster Brandi Kruse insinuated that the City of Seattle installed the fences in response to the rally led by Let's Go Washington, the sponsor of I-638.",
-    "(The Emerald reviewed city documents showing that construction had been announced in early October, with an ideal start date in mid-November.)",
-    "I-638, a statewide voter initiative passed in November with nearly 56% of the vote, bans trans girls from playing in K-12 girls sports. The initiative also requires all K-12 athletes playing girls sports to undergo medical testing from a healthcare provider to verify their biological sex. Medical testing can include a blood test, an oral swab, or a genital exam.",
-    "Forms requiring a healthcare provider's signature were due by Dec. 3. In response to the pending lawsuit, Seattle Public Schools postponed all athletic contests scheduled for that day.",
-    "Students, parents, the Washington Education Association, and the nonprofit TransFamilies sued to block implementation of I-638, while the Washington State Attorney General's Office and Female Athletes United defended the implementation.",
-    "While the temporary block is in effect, the case will proceed to discovery and summary judgment arguments. Judge McKee reminded the court that she is not deciding whether I-638 is \"good policy,\" but whether it is constitutional.",
-    "Once Judge McKee rules on the constitutionality of I-638, the case will continue to work through the court system, likely until the State Supreme Court hands down a judgment. None of the justices have indicated how they plan to vote in this case, but past Let's Go Washington initiatives approved by voters have been struck down by the State Supreme Court.",
-    "Before the court ruling, as the rally came to a close, some students expressed a sense of empowerment. Avamide, a freshman at Cleveland, told the Emerald, \"Kids and students are organizing because we care.\" She continued, \"We're all here, trying to advocate for something that we care about because our generation will not be silent.\""
-   ],
-   "img": "https://media.assettype.com/southseattleemerald/2026-12-04/ehaqgzxz/2026-12.03-I638-Student-Walkoutby-Patty-Tang-08.jpg",
-   "fetched": true,
-   "fullText": true,
+   "fullText": false,
    "annos": null
   },
   {
@@ -653,40 +1169,6 @@
    "annos": null
   },
   {
-   "id": "f-stranger-ardgasanywaysjimwalshsnakedarmymarcheson",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Slog AM: Trump Pledges to Restart Keystone XL Tar Sands Pipeline, You Should Still Hoard Gas Anyways, Jim Walsh’s Naked Army Marches On",
-   "author": "Hunter Pauli",
-   "date": "2026-12-04",
-   "url": "https://www.thestranger.com/slog-am/slog-am-trump-pledges-to-restart-keystone-xl-tar-sands-pipeline-you-should-still-hoard-gas-anyways-jim-walshs-naked-army-marches-on/",
-   "paras": [
-    "The two big wars we’re backing show no signs of slowing down due to combined incompetence of the Trump administration and Congressional Democrats (none of us are as dumb as all of us), which is great news for weapons manufacturers in the giant munitions plant we call Seattle. Oil companies won big this week too, […]",
-    "The post Slog AM: Trump Pledges to Restart Keystone XL Tar Sands Pipeline, You Should Still Hoard Gas Anyways, Jim Walsh’s Naked Army Marches On appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/IMG_1496-scaled.jpg?fit=1024%2C768&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-wthestrangercomnewstranssportsbanblocked",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Trans Sports Ban Blocked",
-   "author": "Megan Burbank",
-   "date": "2026-12-04",
-   "url": "https://www.thestranger.com/news/trans-sports-ban-blocked/",
-   "paras": [
-    "I-638, which would ban trans girls from competing in school sports, will not go into effect today as planned, after a judge granted a temporary injunction blocking its implementation. “This initiative is really harmful to girls, schools, medical providers, and athletes across the state,” said Julia Marks, managing director at the gender justice advocacy group […]",
-    "The post Trans Sports Ban Blocked appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Students-protest-against-I-638-12-3-7171-copy-scaled.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-eater-rcommapsbestnewrestaurantsseattleheatmap",
    "srcKey": "eater",
    "cat": "food",
@@ -725,438 +1207,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/032825_driftwood5409.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-strumepisodethegirlwhocamehomedeada92bwv",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "The Girl Who Came Home Dead",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.cascadepbs.org/show/monstrum/episode/the-girl-who-came-home-dead-a92bwv/",
-   "paras": [
-    "Beautiful, mysterious, and deadly, the Rusalka haunted the rivers and forests of Eastern European folklore. These supernatural water maidens were believed to be the restless spirits of young women who died before marriage. Their legends reveal a fascinating world of ancient pagan rituals, supernatural fears, and deeply rooted beliefs about women, death, and the natural world."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/8ebdef2b-1fd6-44ec-9fc7-7555c85472a7.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-odewhydoesntcongresshavetermlimitsrmx4uh",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Why Doesn’t Congress Have Term Limits?",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.cascadepbs.org/show/civics-made-easy/episode/why-doesnt-congress-have-term-limits-rmx4uh/",
-   "paras": [
-    "How long should politicians be allowed to serve? Ben Sheehan breaks down term limits and age limits."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/1d88f089-8f5a-4ad9-9f55-35b4f15d4335.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-612sitdownwitheverettmayorcassiefranklin",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Sit-down with Everett Mayor Cassie Franklin",
-   "author": "Paris Jackson",
-   "date": "2026-12-04",
-   "url": "https://www.cascadepbs.org/the-newsfeed-2/2026/12/sit-down-with-everett-mayor-cassie-franklin/",
-   "paras": [
-    "Everett is the largest city in Snohomish County. This week, we are sharing segments from our one-on-one conversation with Everett’s Mayor, Cassie Franklin, recorded in her office in mid-November. She’s in her third term in leadership, unlike some other Washington cities where mayors have changed more regularly. Franklin leads more than 1,200 city workers, while managing a range of critical issues to keep the area thriving.",
-    "Paris Jackson, Cascade PBS: “ You are a trailblazer, and the first woman elected to be Everett's mayor. Now, in your third term, why do you think you won your reelection? And why do you think voters decided that you should be back in this position?”",
-    "Cassie Franklin, Everett Mayor: “Well first, I'm really grateful they decided I should continue on as mayor because I truly love serving the community in this way. My vision from the get-go has been to make Everett, one of the best places to live in the Pacific Northwest. To be a place, where you want to raise a family, and pursue an education, your career, and settle down and live a good life.”",
-    "“You've been in office since 2018. What have you learned over the years? And then as you think moving forward, what is next for Everett?”",
-    "“I've learned a lot over the years. We have led during some really crazy, difficult times. I was in this office through the pandemic. We've experienced tragedies and now we're kind of in this period of really transformational growth and change... We've addressed a lot of the public safety challenges and that will always continue... Now we've been able to kind of shift our focus to what can we do to really better the community.”",
-    "Everett has weathered many budget challenges, and in recent years, the city council made service cuts and staff reductions to close budget gaps.",
-    "Mayor Cassie Franklin explains her 2027 budget proposal in our one-on-one conversation, and how the city can close its roughly $13 million structural deficit next year.",
-    "The Everett City Council will vote on Mayor Franklin’s budget proposal on December 2.",
-    "Paris Jackson, Cascade PBS: “Last month, you unveiled your proposal of nearly an $800 million city budget. As part of that budget, you're proposing the City Council increase the sales tax in Everett by 0.1%. Which, the legislature voted to allow cities and counties to do. Why are you proposing that?”",
-    "Cassie Franklin, Everett Mayor: “I think Everett is facing a structural deficit, like pretty much all cities across the state of Washington. The 1% cap on property tax really inhibits our ability to grow, to provide ongoing and the growing need for public services, whether it's road paving or public safety, police, fire, parks, all of the infrastructure that you need to take care of. Since I've been in office, [we’ve] made millions of cuts in our city services to really focus on the core services that we have to provide. But now, we have continued growth necessary in the public safety arena, partially due to unfunded mandates.”",
-    "“Your proposal lays out no cuts to services or staff layoffs.” “We were able to not make cuts this year because we've been making cuts for years. We’ve cut any extra that we possibly could... And then we've also been working pretty aggressively to grow our economy. I mean, the best way out of this structural deficit is economic growth as that expands our tax base, creates opportunities for our residents, but also then a larger tax base for us to provide those core services.”",
-    "In early November, the American aerospace giant, the Boeing Company, announced it would reduce a portion of its commercial airplane workforce.",
-    "The company said in a memo to staff, “we need to reset the pace of our production rate ramps to provide our factories and supply chain partners additional time to achieve stability\" and how \"we need to align our staffing levels to our revised business plan.\"",
-    "Weeks after that announcement, during our sit-down interview, Everett Mayor Cassie Franklin talked about the impact those cuts will have on the city and beyond.",
-    "Paris Jackson, Cascade PBS: “ Boeing has a big footprint here in Everett. In early November, the company announced they would reduce their commercial airplane workforce by 5%. And there are reports those cuts will happen through attrition or layoffs. How do you see that impacting the community here in Everett?”",
-    "Cassie Franklin, Everett Mayor: “Anything that impacts Boeing definitely impacts Everett. We are the largest Boeing facility in the world. We are largest building in the world by volume. And I think we have 25% of Boeing's national workforce here in the City of Everett. So any impact to that workforce definitely impacts our city and our economy. But these ebbs and flows are pretty common in aerospace. We've weathered certainly worse storms with Boeing, and we work very closely with Boeing on what's coming next. And I'm pretty excited about what is being built here in Everett. You know, we have the new 737 North Lines, the first time we've had in 737 Line. And, it's the most popular plane, and they have a long waiting list of orders. So, although it's disappointing that there's going to be a reduction in their workforce, I do know that the company is growing and doing important work.” “What do you foresee a greater ripple effect that those layoffs could cause?”",
-    "“When people lose their positions at a company like Boeing, it impacts not just Everett. It impacts the entire state. It impacts all the small businesses, everything from a coffee shop that relies on that workforce to coming and going to their shift, to a car dealership that's hoping that employee is going to make a major purchase this year. I am very hopeful, that the company is actually going to be on the rise in the coming months and years because of the volume of orders that they have on the planes that they're being built right here.”",
-    "Washington state is dealing with a housing affordability crisis. It's one of the most expensive places to rent and purchase a home.",
-    "Mayor Franklin says, for years, the City of Everett has worked to tackle affordability through several initiatives to address its root causes.",
-    "Franklin says every city should do everything in its legal authority to add housing density. Under her leadership, she says the city has implemented several measures to make building a home easier.",
-    "“We've been working pretty aggressively to up zone the city while protecting the culture and character of our neighborhoods, you know, with gentle infill density. Getting more tools in place to make this an easier place to build to cut through red tape. So, we've added accessory dwelling unit examples,” said Cassie Franklin, Everett Mayor. “So, cookie cutter examples of what that could look like, that you can get from our website to build an accessory dwelling unit. We've created lot splitting, so that if you have a large lot and you'd like to sell off part of your lot, so that someone else can build an accessory dwelling unit, you can do that. We have increased our multifamily tax exemption.”",
-    "Franklin says the city now uses AI-assisted permitting to help people submit permits and save time. The city is also tackling low-income housing and initiatives to serve the unhoused.",
-    "“There's always challenges. I think there's a lot of people have a lot of fear, concern about certain programs coming close in their neighborhood, and we work through those as they come up. You know, we have a wonderful partner in our Everett Gospel Mission ... that's providing emergency shelter. We also have a partnership with Volunteers of America providing shelter for families. And those organizations do a great job of reaching out into the community and helping them understand the services. Also, being good neighbors to make sure that there's not a negative impact on the community,” she said.",
-    "In recent months, the City of Everett has secured massive transportation wins that will expand ridership within the city, Snohomish County and the region.",
-    "In September, Community Transit and Everett Transit finalized their merger - a long-awaited transportation feat for Everett and Snohomish County.",
-    "“I'm very excited about this merger and the increased transportation service that's going to provide,” Cassie Franklin, Everett Mayor said. “ The merger of Everett Transit into Community Transit is not only big for Everett, it's big for the entire region. We were one of the only cities in the state of Washington that still operated our own transit agency, and that transit agency was built for a much smaller, different effort. The way people get around has changed dramatically.”",
-    "Franklin says the city heard all kinds of troubling transit stories. From residents waiting 30 minutes or more for a bus in the dark to not getting to doctor's appointments or work on time. “ That's a real barrier, especially for people in poverty. So, merging with Community Transit will more than double the transit that we would be able to provide to the community. It will have longer bus service hours like longer into the evening, more frequent service, more direct connections, and not only within Everett, but also to get to Lynnwood light rail or to get to somewhere else in the county, or to get down to Seattle,” said Franklin.",
-    "“Change is always hard. We love our bus service. We love our bus drivers. We love the red busses that get people where they're going. We talked about this the entire time I've been in office. And, actually before I was in the mayor's office, we talked about merger as well. The reason now, was the time was really light rail. That is the 100% main driver of this,” she said.",
-    "Under Sound Transit’s voter-approved ST3 system, there's a projected shortfall of nearly $35 billion dollars over the next 20 years. During the summer, an updated plan caused controversy after some extensions were on the chopping block.",
-    "Now, the Everett Link Extension is moving ahead. Franklin says planning has been happening for a while. Between mid-September and early November, an Environmental Impact Statement was open to the public and has since been finalized.",
-    "“If we don't get that federal funding, the light rail doesn't happen. Part of the competitiveness for that federal funding is ensuring that you can get passengers to those stations, and Community Transit has demonstrated that they are dropping off passengers at Lynnwood Light Rail every 45 seconds during rush hour. That's something that we wouldn't have been able to deliver, so I'm excited to be able to work with them to deliver that forever as well,” Franklin said.",
-    "“We’re committed to ensure that the communities that are here today are here in the future. Our goal is a thriving station area with convenient access to jobs, to childcare, to recreation, and to affordable homes for everyone,” said Dow Constatine, Sound Transit CEO during the launch of the South Everett Futures press conference.",
-    "The South Everett Futures, a community-led investment platform launched in November to address residential, commercial and cultural displacement concerns once light rail comes to the area.",
-    "Riders in the region will have multiple stations to access the Everett Link Extension.",
-    "“One will be in close proximity to Boeing and Payne Field. There'll be one in South Everett and along Casino Road, right next to Evergreen Way, a major hub of activity, an important neighborhood in our community. And then one right at the terminus here, right near the transit center adjacent to our downtown and where our outdoor event center is going to be built,” Franklin said.",
-    "In January, Sound Transit’s Board will vote on the final station locations for the Everett Link Extension. Franklin says once that happens, additional planning will get underway. The project is expected to be complete between 2037 and 2041."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/HD96297_Still_2--1-.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-showamanpourcoepisodedecember32026eothza",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "December 3, 2026",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.cascadepbs.org/show/amanpour-co/episode/december-3-2026-eothza/",
-   "paras": [
-    "Center for Humane Technology co-founder Tristan Harris discusses the growing risks of unchecked AI development. Polish Foreign Minister Radek Sikorski addresses Russia’s escalating attacks on Ukraine and the threat to European security. Political commentator and author Charlie Sykes examines what the Democrats’ midterm victories mean for both parties and America’s future."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/c17cf956-d79d-4c78-9a4c-ca24e77c6e8f.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-fthegopcharliesykesonwhatcomesnext9d6xug",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "The Future of the GOP: Charlie Sykes on What Comes Next",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.cascadepbs.org/show/amanpour-co/extras/the-future-of-the-gop-charlie-sykes-on-what-comes-next-9d6xug/",
-   "paras": [
-    "Charlie Sykes discusses the future of the Republican Party."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/3cbd8c23-2998-4541-8c63-5412da78a068.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-viewwitheverettmayorcassiefranklinadwapj",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Interview with Everett Mayor Cassie Franklin",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.cascadepbs.org/show/the-newsfeed-2/specials/interview-with-everett-mayor-cassie-franklin-adwapj/",
-   "paras": [
-    "Paris Jackson's full interview with Everett Mayor Cassie Franklin, conducted November 18, 2026."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/13dd6620-707d-40af-a57c-0960e8eec69f.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-s16065248kennedycenterclosurerenovations",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Federal court allows Kennedy Center's main building to close for renovations",
-   "author": "Anastasia Tsioulcas",
-   "date": "2026-12-04",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-   "paras": [
-    "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\""
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2Fc5%2Ffa48d26d44379e4c8b68fbb19168%2Fgettyimages-2295439750.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-6063981forthoodexecutionnidalhasanscotus",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-   "author": "Eleanor Fitzgerald",
-   "date": "2026-12-04",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-   "paras": [
-    "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4200x2472+0+0/resize/4200x2472!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F28%2F1f6a8b4644538917845b9c4a475b%2Fgettyimages-2298257785.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-nboltonsentencedprisonclassifiedmaterial",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-   "author": "Matthew Brown",
-   "date": "2026-12-04",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-   "paras": [
-    "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-0261204nxs16065247planesdropleafletscuba",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-   "author": "The Associated Press",
-   "date": "2026-12-04",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-   "paras": [
-    "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065247",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-1157072fbiusaidwebsitetrumpweaponization",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-   "author": "Ryan Lucas",
-   "date": "2026-12-04",
-   "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-   "paras": [
-    "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-etainsrussianjournalistmikhailakinchenko",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-   "author": "Charles Maynes",
-   "date": "2026-12-04",
-   "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-   "paras": [
-    "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ssocietynuclearrisksaimedicineairlinesai",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
-   "author": "Jonathan Freedland",
-   "date": "2026-12-04",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
-   "paras": [
-    "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity",
-    "As marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an already anxious global public freak out just a little more. “Do not ignore this. Do not underestimate it,” the CEO of Cloudflare wrote as his company joined seven others, including Amazon, Apple, Microsoft, OpenAI and Anthropic, in issuing a statement urging an accelerated shift to new, tougher security standards. It was a response to a US National Security Agency warning that AI advances in codebreaking threaten the encryption systems that underpin almost everything we do online. “Yes, we were briefed on something,” wrote Cloudflare’s Matthew Prince on X. “Yes, it’s a big deal. No, we can’t give you all the details yet.”",
-    "It sounded scary and it worked. Cloudflare shares surged , along with other cybersecurity stocks. But that episode, like Andy Burnham’s admission that last week’s attack on the UK pensions and benefits system likely involved AI, acted as one more reminder of the havoc the technology can wreak, the extent to which our lives are in the hands of a tiny group of tech bosses – and our stunning lack of means to restrain them. King Charles may have convened a Buckingham Palace summit on the issue on Friday, but when it comes to AI he, like our democratically elected leaders, looks as powerless as the man who sat on the throne exactly 1,000 years ago: Canute facing the waves.",
-    "Jonathan Freedland is a Guardian columnist"
-   ],
-   "img": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3b1dce4aa8b2e0abb61b1bc1bab02f3e",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-c04womenautoimmuneconditionsmisdiagnoses",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘The doctor basically told me I was lying’: 11 women with autoimmune conditions on being misdiagnosed",
-   "author": "Madeleine Aggeler",
-   "date": "2026-12-04",
-   "url": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
-   "paras": [
-    "Women are 74% more likely than men to be told their symptoms are psychosomatic – all in their heads",
-    "Women with autoimmune conditions are far more likely than men to be misdiagnosed and face longer periods between the onset of symptoms and receiving a diagnosis and treatment, according to a study published earlier this year.",
-    "Autoimmune conditions, in which the immune system attacks the body instead of defending it, affect roughly 15 million people in the US, according to the Mayo Clinic . Women are twice as likely to be diagnosed with one of these diseases as men. According to the research from the University of Cambridge and University of East Anglia, women are also 43% more likely than men to have an autoimmune condition misdiagnosed as a psychiatric issue, and 74% more likely to be told their symptoms are psychosomatic, meaning symptoms are psychological or stress-induced rather than physical. In other words, women are far more likely to be told their pain and illness is all in their head."
-   ],
-   "img": "https://i.guim.co.uk/img/media/bb4e859eb787883d1a330e9c90b6aa6f5e2e7c7c/0_515_6000_4800/master/6000.jpg?width=140&quality=85&auto=format&fit=max&s=a950f8de9a6935b07e01d7dc7bf05825",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-losangelescitycouncilblackrepresentation",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "It’s the powerful body that runs LA – and black representation is at its lowest since 1963",
-   "author": "Lynda Lin Grigsby in Los Angeles",
-   "date": "2026-12-04",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation",
-   "paras": [
-    "Election shake-up has created sense of waning Black political power – will Black Angelenos be given a meaningful say in the city’s future?",
-    "Jose Ugarte’s 66-vote victory in a closely contested Los Angeles council race marks two milestones: Ugarte is the first person born in Oaxaca, Mexico, to be elected to the city’s powerful council. His arrival will also end more than six decades of Black representation in the South Los Angeles district.",
-    "Los Angeles ninth district is one of the last races to be called in November’s midterm election. On 27 November, authorities certified Ugarte’s razor-thin win. But the story is not entirely over. Ugarte’s opponent, Estuardo Mazariegos , is planning legal action alleging that Ugarte’s team filled out ballots without voters’ input – an accusation Ugarte’s campaign has denied."
-   ],
-   "img": "https://i.guim.co.uk/img/media/f52b5a92db36b93f6c387ecca4ae8a3c6ee5dc71/357_0_4899_3921/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=2b366191c280e0cdf414c00bef027a32",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-c04riseofemmacorrinprideandprejudicestar",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘I couldn’t have dreamed up a better Lizzy’: Pride and Prejudice is latest chapter in rise of Emma Corrin",
-   "author": "Helena Horton",
-   "date": "2026-12-04",
-   "url": "https://www.theguardian.com/culture/2026/dec/04/rise-of-emma-corrin-pride-and-prejudice-star",
-   "paras": [
-    "‘Sharp, funny’ actor plays Elizabeth Bennet who, like their portrayal of Diana in The Crown, is another figure cemented in the British psyche",
-    "Emma Corrin burst into the public consciousness with their uncanny, doe-eyed portrayal of Diana, Princess of Wales in the Netflix hit The Crown.",
-    "Scooping up a Golden Globe and a Critics Choice award for the role, in which they seemed to completely embody the late royal, it was clear that superstardom was in reach."
-   ],
-   "img": "https://i.guim.co.uk/img/media/10dcc2987684af398e32bada7c1cccaaf8e12af5/329_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f030a3c4e04b1b74264ef3e0bb2f80ca",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-sfree2026dec04warrenbuffettabortiontaxes",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
-   "author": "Moira Donegan",
-   "date": "2026-12-04",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes",
-   "paras": [
-    "Contradictions marked the ‘good billionaire’ who fought for reproductive rights and fairer taxation. But he understood his tenuous position",
-    "It is one of several absurdities of American life that until Tuesday, large swaths of our public health infrastructure were reliant on the continued health and goodwill of one 96-year-old man in Omaha.",
-    "Warren Buffett, the billionaire investor who died this week , was one of the primary funders of abortion and birth control access in the US – with his foundation paying for research, clinical training, medical facilities and actual procedures to the tune of billions of dollars, over decades."
-   ],
-   "img": "https://i.guim.co.uk/img/media/eb8459375d0e2e7bef040d4c3eb1c25f2659ef01/272_0_3424_2739/master/3424.jpg?width=140&quality=85&auto=format&fit=max&s=debc13773ce5142a043779e3a349acc2",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ancomsport2026dec04nikolajokicnuggetsnba",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Why are so many people celebrating the struggles of the great Nikola Jokić?",
-   "author": "Owen Lewis",
-   "date": "2026-12-04",
-   "url": "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba",
-   "paras": [
-    "The Nuggets star’s haters have been sharpening their knives ever since he rose to prominence. Now they’re ready to feast",
-    "Had somebody watched Wednesday night’s Philadelphia 76ers-Denver Nuggets game with no knowledge of the players involved, they’d be convinced that Jamal Murray is the Nuggets’ best player, and that Denver should consider trading their sweet-passing but defensively immobile center, the tall, doughy white guy with the accented c on his jersey. Had that same person then scrolled NBA Reddit, they’d be convinced that the player in question, Nikola Jokić, had committed egregious crimes against basketball and humanity. Nothing else could explain the awe-inspiring hating on display. Clip after clip of Jokić’s lowlights filled the timeline: Jokić standing like street furniture in the middle of the paint; Jokić swatting in the vague direction of a driving Tyrese Maxey, as he might at a mosquito he didn’t really think he would kill; Jokić putting in “I’m just doing this so the gym teacher gives me participation credit” levels of effort. Jokes about Jokić making the 76ers’ tragic backup bigs look like All-Stars flew. This, the uneducated observer would have thought of Jokić, is a memed player, and not in a good way.",
-    "In reality, Jokić is coming off one of the most terrifying six-year peaks in basketball history. By now, it’s consensus that he’s among the best offensive players of all time. Some think he is the best. Some even think he’s the best player ever, period (I am not in that camp). But Jokić has taken a clear step back this season. For the first time since the 2018-19 season, he’s not an MVP frontrunner. There’s a case that Murray has indeed been superior to him so far this season. It’s all quite startling given Jokić’s sky-high standard, but zoom out, and, well, fair enough. The man is 31 and has played about as many minutes as is humanly possible the last several years. So how did we get here, where this all-time-great’s first signs of decline are not only celebrated but laughed at?"
-   ],
-   "img": "https://i.guim.co.uk/img/media/db04c922e5c4c3a7f2e6d597d403a454a0a53b4b/271_0_6720_5379/master/6720.jpg?width=140&quality=85&auto=format&fit=max&s=e087ec2b1194fc1a6b841b9164a9b8e3",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc98r7mne5pxyoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescmdx1l9lze0zoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d193/live/952da440-efed-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc8zx9325q13eoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a2/live/0d5088d0-efca-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eoscqkgmkv87g0voatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesck987p066nlloatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescwvg2ryy4np3oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "author": "",
-   "date": "2026-12-04",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -1374,59 +1424,15 @@
    "annos": null
   },
   {
-   "id": "f-conversation-ensurethisfundingbenefitsthepublic294452",
-   "srcKey": "conversation",
-   "cat": "national",
-   "title": "Science research uses billions of taxpayer dollars – a program evaluator explains how they ensure this funding benefits the public",
-   "author": "<name>Prachi Solanki, Research Analyst in Evaluation and Educational Effectiveness, Arizona State University</name>\n      <foaf:homepage rdf:resource=\"https://theconversation.com/profiles/prachi-solanki-2673192\"/>",
-   "date": "2026-12-04",
-   "url": "https://theconversation.com/science-research-uses-billions-of-taxpayer-dollars-a-program-evaluator-explains-how-they-ensure-this-funding-benefits-the-public-294452",
-   "paras": [
-    "Every year, billions of dollars are spent on research funding in the United States. With so much money to keep track of, how do agencies determine whether these projects are delivering meaningful results?",
-    "How agencies make these decisions depends not only on what research projects want to accomplish, but also on whether researchers can sufficiently measure and prove they’re making progress on those accomplishments. This is where program evaluators like me step in.",
-    "Program evaluators work largely behind the scenes to translate project results into evidence of research quality, public benefit and responsible use of taxpayer dollars. As federal research funding faces heightened scrutiny and greater pressure to demonstrate clear, measurable impact, our role in assessing science has become increasingly important.",
-    "Since the second Trump administration began cutting science funding in 2025 , U.S. federal research funding has been experiencing significant volatility , tightening budgets and shifting funding priorities .",
-    "Public investment in research supports groundbreaking discoveries , sustains public services and advances the skilled workforce that businesses rely on to improve the lives of millions of Americans.",
-    "Reducing research investment can weaken the innovation pipeline and lower economic power. A 2025 study estimated that a 25% cut in research and development could decrease the country’s total market value by approximately 4.3% annually – comparable to the decline in gross domestic product the U.S. experienced during the Great Recession. The Trump administration’s research and development budget for fiscal year 2026 proposed major budget cuts to leading science agencies – a 60% cut to the National Science Foundation and a 37% cut to the National Institutes of Health . Congress ultimately rejected these proposed cuts, instead increasing funding to these organizations.",
-    "For the 2027 fiscal year, the Trump administration once again proposed reducing the NSF’s funding by nearly 55% and NIH’s funding by close to 14% . The final budget remains subject to congressional approval. Meanwhile, federal grants are facing unprecedented disruptions from funding freezes or terminations.",
-    "NIH grant terminations have disrupted clinical trials, affecting the care of over 74,000 patients . Social, behavioral, economic, health and climate sciences are especially vulnerable as the current administration aims to reset its research spending priorities by increasing spending on defense and homeland security.",
-    "The increased uncertainty that research and public health programs are facing has wide-ranging consequences, including the brain drain of scientists leaving the U.S. and slowdowns in drug development .",
-    "These funding cuts can severely damage the nation’s ability to remain globally competitive in science and technology .",
-    "Program evaluators bring an independent perspective to help determine whether federal funding is producing meaningful, measurable results. They are critical to helping communities and organizations understand how research projects are carried out and whether they are meeting goals.",
-    "In my role as a research analyst and program evaluator , I draw on my training in social psychology and statistics to design studies that analyze the quality and progress of research programs in various fields. My expertise is particularly useful for examining how motivation , bias , institutional climate, collaboration and belonging can affect program outcomes.",
-    "Program evaluators can come from diverse backgrounds, holding degrees in education, social work, sociology and psychology, among others. In the U.S., evaluators are not required to have professional licensing. Many prepare for this career through coursework in research methodology and advanced statistics, as well as internships and mentored projects in evaluation.",
-    "Other areas program evaluators are trained in include ethics, project management and cultural competence.",
-    "Program evaluators provide researchers guidance in study design and statistical analyses as well as actionable feedback throughout the grant lifecycle . Their involvement with a research project can extend from the development of the proposal to the final report and future funding plans.",
-    "Program evaluators are particularly valuable for assessing progress and outcomes in complex studies that require researchers to account for changes over time, similarities among participants within the same group, and potential biases from missing data or participant dropout.",
-    "Evaluators help researchers select appropriate statistical methods as well as cautiously interpret and communicate their findings.",
-    "Program evaluators can have a significant impact on funding decisions that benefit the public.",
-    "In 2017, for example, the Centers for Medicare and Medicaid Services introduced its Accountable Health Communities Model . This program screened Medicare and Medicaid beneficiaries for unmet needs – such as food insecurity and housing instability – and connected them with community services. In 2026, an independent evaluation found that the model reduced hospital stays and emergency department visits, with more than $200 million in net savings .",
-    "Evaluators also identified important uncertainties. Further examination revealed that, rather than referrals alone driving improved results, the navigators making the referrals may have also improved health outcomes. Navigators built trust by helping beneficiaries manage their appointments and access care. They also provided more support to certain groups, including people with chronic conditions. These findings helped clarify how navigation could produce benefits even when needs are only partially met.",
-    "Another example of how program evaluators helped improve key federal programs is Head Start , a federal program that promotes school readiness among infants from low-income families by providing educational, health, nutritional and family support services. A 2016 independent evaluation focused on a system used to determine whether Head Start grantees – such as school districts or community agencies – may receive another five years of funding without competing with other local agencies.",
-    "One of the criteria for renewal was teacher-child interactions . Evaluators scored classrooms on how organized they were, how emotionally supported the children were and whether they received extra help when they needed it. By linking funding eligibility to these scores, the renewal system provided a direct incentive to improve classroom interactions.",
-    "These findings played a crucial role in the Department of Health and Human Services’ decision to revise its funding rules in 2020 . This update included requiring that grantees compete for funding, as well as improving support for programs with low scores to help strengthen early learning environments.",
-    "In addition to program evaluators, there are federal safeguards to help protect taxpayer investments in science and public programs. These measures help put research into practice and provide independent oversight. However, their effectiveness depends on enough funding, reliable data, consistent enforcement and willingness to act on findings.",
-    "The 2018 Foundations for Evidence-Based Policymaking Act requires federal agencies to designate specific officials responsible for developing evaluation plans. This law also prompts them to publish open data, protect confidential information and use the best available statistical methods.",
-    "The Government Accountability Office audits and evaluates federal programs and spending as an independent, nonpartisan agency. It provides evidence-based information for lawmakers to make operational improvements within the government and save taxpayer dollars. However, because the GAO’s recommendations are generally nonbinding, their effect depends on whether federal agencies or Congress act on them.",
-    "Finally, the tiered-evidence grant model allocates funding for social, educational, health or other services based on the strength of evidence supporting an intervention. Early-stage projects receive smaller awards to test their effectiveness, while those backed by stronger evidence qualify for larger investments to expand their reach. Successful programs can move into higher funding tiers as evidence of their impact grows.",
-    "Program evaluators may work behind the scenes, but their impact is public: They help turn research funding into credible evidence, stronger programs and measurable benefits. At a time of heightened scrutiny, I believe rigorous evaluation is essential to preserve trust in science and ensure every research dollar counts.",
-    "Prachi Solanki does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
-   ],
-   "img": "https://images.theconversation.com/files/775766/original/file-20261202-76-x6bzuc.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C2121%2C1414&q=45&auto=format&w=1050&h=700&fit=crop",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-m9xZFl2TklCNFFvZnl4MUpfYzNhbXZEb3hUQQoc5",
-   "srcKey": "kuow",
+   "id": "f-propublica-5QVhWbUpMd0dKVDJMbEJJOTBGYTk2RUgtSDdnoc5",
+   "srcKey": "propublica",
    "cat": "local",
-   "title": "Father and daughter arrested at Sea-Tac Airport sue government for unlawful ICE detention",
+   "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
    "author": "",
    "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2dXQTdUUklNaWdoRzQwVUtJeUsyU2thRVBHT2IzMG9Rb0hueGR0cmo0c1M5bExlSHpQdkFSSkhOcnRNdUZMMHJKOWVJdzVrWnBGUTRoT3ZNVzd6WkJOS1VKcGNBRFJEWG9zQUNqQXprTlhuM2hNZ2xKVGNEMk5ZcHpjeVliN2JXMFBjZFRXRUoyaU1UWWgycDVwVFVEMWFtZnJLWlpKQ1Zvc0IzWmdfMzlnUm9xZFl2TklCNFFvZnl4MUpfYzNhbXZEb3hUQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0QzX2dxS001bXBPN0h6MXRwazVvQmxvSS1VamZMOE1ET2oybXRKbHhjdVJDdzB5dm5mVVJYUWJmWDBXY0E0dEx4d3B3Wjk2ZVZTMVlwaDhyU2Fwa3VMZlhNTkFaczVPNTg5SURJUGhkaHM5QVhWbUpMd0dKVDJMbEJJOTBGYTk2RUgtSDdn?oc=5",
    "paras": [
-    "Father and daughter arrested at Sea-Tac Airport sue government for unlawful ICE detention KUOW"
+    "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1487,34 +1493,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-dincomehousingcomplexhingesonmhafeebreak",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Op-Ed: Ballard Mixed-Income Housing Complex Hinges on MHA Fee Break",
-   "author": "McKenzie Darr",
-   "date": "2026-12-03",
-   "url": "https://www.theurbanist.org/op-ed-ballard-mixed-income-housing-complex-hinges-on-mha-fee-break/",
-   "paras": [
-    "Across from Ballard Commons Park, Ballard's first fully-affordable, family-focused housing project in 25 years opened as part of St. Luke's two-phase site redevelopment in October 2025, and all 84 units immediately leased up .",
-    "Next door, JPI, a multifamily development firm where I work, is partnering with St. Luke’s on plans for a second building on church-owned land. The proposed 206-unit, mixed-income building would include new space for the church, community space and affordable childcare managed by local nonprofit Launch.",
-    "Of the families served by Launch, 48% are low- to moderate-income, and 68% of the children who attend Launch are Black, Indigenous, and people of color. The Phase II building would also include 42 apartments set aside for households earning 60% to 90% of area median income, with nearly 20% of the building’s units offering two bedrooms.",
-    "Unlike the first building, however, the second building depends on private financing, which has proven difficult to secure. To become a reality, this project likely hinges on the City’s approval of the proposed Housing Accelerator , which could provide an 80% reduction on Mandatory Housing Affordability (MHA) fees.",
-    "Our project, which has already vested under the City’s land use code, would need to pass all or part of its first foundation inspection within two years to qualify. If we miss that milestone, we owe the full fee.",
-    "The full MHA fee for this project is $4,362,318. To put that fee in perspective:",
-    "Even with the proposed reduction, the $872,464 payment would cost more than the tower crane or all the appliances in the apartments combined, and nearly as much as the roof.",
-    "At St. Luke's, imposing the full fee would leave the second building stalled. The City gains no new housing, community space or services, and collects no MHA fees from the redevelopment. With the reduced fee, however, the City could gain 206 new homes in Ballard, along with $872,464 to fund subsidized-affordable rental housing in Ballard and elsewhere in Seattle.",
-    "A completed building also generates other economic benefits for the city. Our project will pay millions in sales tax on construction materials, fund infrastructure improvements near the site, and put construction trades workers, local architects, and engineers to work. None of that happens on a site that sits idle.",
-    "The church has spent years planning this project. It began community outreach in 2017 and hosted a year of neighborhood visioning before bringing a private developer on board. Public design review began in 2021, continuing the theme of community engagement that the church has established from the outset. All of that hard work is at risk due to a financing gap the city has the power to close.",
-    "Council has taken important steps to increase zoning capacity throughout the city because there is overwhelming evidence that building more homes throughout our city is critical to drive down housing costs. Yet that work will mean nothing for renters in our city if projects don’t get built, and renters have little to gain from waiting for rents to climb high enough to make the next apartment building financially viable.",
-    "The council should pass the Housing Accelerator in December, allowing us to bring new homes online quickly while helping fund apartments for neighbors who need rents below what the market offers.",
-    "McKenzie Darr is Director of Development at JPI, the multifamily developer planning the second building on St. Luke's Episcopal Church land in Ballard."
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/St_-Lukes_View01_GreenZone_004-via-Olson-Kundig.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-grist-vZW42Tm1PRUZZUjdUYTNLeGhORERtaG9NNkpnoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1524,23 +1502,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWF6TUV0UzI1RE1PeXl5bjNPczlycXdDbFozamU1NVZkUTZoVVo2NmV5ZUFPbUZ5LUpfUUtLNEN2MHlpNVNxakIzNE5HYW9YZzlPRGVuN0c4cFZnb0VYSFU3NmJYcDE4VXdadnFVZ0FvZW42Tm1PRUZZUjdUYTNLeGhORERtaG9NNkpn?oc=5",
    "paras": [
     "Warren Buffett believed in climate change — and profited from its causes Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-tWSm1DSUhVdk1yV3VkbnlESk5VSGU3Nnh1VzAoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "How a Washington gun law turned an armed robbery conviction into a 95-year sentence",
-   "author": "",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1gtTWNiYjdCZS1JTEE4TWZ2WVVQTEczWFB0Q0JybTNGeEJqWlkwOFVWWXJjNkJWdUJEQ0g1Yl9sZ3hJcEhhV19lRGdYR0RkZ1JLWFlnUENaamdfUFJwcFVRc3dlb3d0WGJRWTFHMFlDTXJBZGc1Q0Z3a0VuNGdIXzZfYW1NanFVQzJOaGlMTVVZTmVMWmRITEdUR2tWSm1DSUhVdk1yV3VkbnlESk5VSGU3Nnh1VzA?oc=5",
-   "paras": [
-    "How a Washington gun law turned an armed robbery conviction into a 95-year sentence InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1566,15 +1527,32 @@
    "annos": null
   },
   {
-   "id": "f-kuow-N3ZWJDUExuRUJXdzQzVkZLc0NaTjVoYnZXNTYoc5",
+   "id": "f-kuow-EM4X1d0VHN3MzdndzBqc0ZKeGl2c01sTzlfMAoc5",
    "srcKey": "kuow",
    "cat": "local",
-   "title": "Seattle Public Schools students walk out in protest of law banning trans girls from girls’ sports",
+   "title": "$42 million tax break attracts zero data centers to Puget Sound, audit finds",
    "author": "",
    "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUVKX0tSM2lfbjZxamx2dFdjWnRqWnplQWFMWG0wWWdNZ3dLNzNsTTh0Y0haVTVCd3hEYWFYb0JaOU1WbkdLSlFXYlg5Z3BfN1VDZHVfMGc2eUxEOFdncFdtX0NKRHV5UXp3cG1rOGYwU1NYR0UyanNXWS1PUFdtVkN3ZWJDUExuRUJXdzQzVkZLc0NaTjVoYnZXNTY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUFKWV9JNmk5YWhyT3UtU2habk9paHpoU3FLZHZKTGg2R2d1djdEZTlBM1lmZFVuRFU2bHRJRmVYQmpCWnBYN3pEb0lpNEhadlA3VmF0MzZBM1ZZeVVlcUdKcnJmNUpwYXlwRTFHMnppdGN2QmZlMUtoYlFPZkZ0cDR2SW02MlNfQnh4dGhCQnRFUEpGa3l6WERSMU1NWTdaV0hhbEM4X1d0VHN3MzdndzBqc0ZKeGl2c01sTzlfMA?oc=5",
    "paras": [
-    "Seattle Public Schools students walk out in protest of law banning trans girls from girls’ sports KUOW"
+    "$42 million tax break attracts zero data centers to Puget Sound, audit finds KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-propublica-zZIelNVVW1OQi1rbzN5VTFiVEZ6aEI1YnFqOAoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+   "author": "",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRE5xa0t4c2FpT0VuSVgydWpfN3RzSzFqcjNvWU00WDJuQlc1bHlOSEZLRGgwVXJ5MXp4MlR4Tllzd0JMVENrMnpiSlNrNkQ4S0ZTWkFKNDhnTWJsc2NQYnFLdVF6cG9rdHZPRjRNcEZQZzFYMzZIelNVVW1OQi1rbzN5VTFiVEZ6aEI1YnFqOA?oc=5",
+   "paras": [
+    "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1594,48 +1572,6 @@
     "News and commentary from the past week or so."
    ],
    "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-urbanist-eattlecouncilseatboostingprogressivebloc",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Nilu Jenks Takes Seattle Council Seat, Boosting Progressive Bloc",
-   "author": "Doug Trumm",
-   "date": "2026-12-02",
-   "url": "https://www.theurbanist.org/nilu-jenks-takes-seattle-council-seat-boosting-progressive-bloc/",
-   "paras": [
-    "Nilu Jenks is officially a Seattle City Councilmember, following an inaugural ceremony on Tuesday. Jenks emphasized collaborating across difference, likening democracy to a lovers' quarrel, in a speech that seemed to serve as an olive branch to the centrist coalition that will continue hold a narrow 5-4 edge on the Council.",
-    "\"I also want us to be a city where people feel connected to one another, even when we disagree,\" Jenks said during a celebratory reception following the ceremony. \"Disagreement is not a failure of democracy; it is fundamental to democracy. And the way we stay connected in disagreement is through curiosity and listening to one another. With that in mind, I've built a team that is prepared to listen.\"",
-    "Jenk's new council colleagues reciprocated the gesture of goodwill, with each taking a moment to compliment Jenks on her successful campaign and pledging to work with her on issues of shared interest.",
-    "\"As a fellow first-generation American, it hits you differently,\" Councilmember Bob Kettle said. \"And you have an understanding, as some of our other colleagues know, and it's important, and it helps guide us, and helps Seattle be that kind of leading light in this space, both in democracy and on issues of immigration.\"",
-    "In the November election, Jenks defeated Julie Kang, an educator and former bank chair who had backing from a cadre of local centrist leaders, by a decisive 19 points. In doing so, she flipped the seat and provided another member for council's progressive bloc, more likely to partner with Mayor Katie Wilson on progressive policy initiatives.",
-    "The unusual even-year District 5 special election was brought on by centrist Councilmember Cathy Moore resigning in 2025 , just 18 months into her first term, citing health issues. Moore also appeared frustrated with the job, which called upon different skills and tactics compared to her previous experience as a judge. Jenks will need to run again in 2027 to retain the position if she wants a full four-year term.",
-    "A progressive advocate, Jenks led the nonprofit FairVote Washington, which fought for the ranked-choice voting reform, which is going into effect in Seattle municipal elections next year.",
-    "Jenks also ran for city council in 2023 and finished third in the primary, trailing centrist Cathy Moore and ChrisTiana ObeySumner, whom The Stranger endorsed. The Urbanist Elections Committee (on which I serve) endorsed Jenks in that 2023 race and again in 2026 . After ObeySumner advanced, she suffered a 29-point loss to Moore, the worst loss in a centrist wave year .",
-    "The 2026 special election was a different story. Jenks easily cleared the field, winning 54% of the vote in the primary, and efforts to replicate the centrist wave fizzled.",
-    "Councilmembers Kettle (D7) and Maritza Rivera (D4) endorsed Kang, as did former Councilmembers Sara Nelson and Tim Burgess, who also donated to a political action committee (PAC) backing her.",
-    "Meanwhile, Jenks touted endorsements from at-large Seattle Councilmembers Alexis Mercedes Rinck and Dionne Foster and D2 Councilmember Eddie Lin, as well as King County Executive Girmay Zahilay, who made an appearance at her inaugural ceremony. Plus, she boasted extensive union support, including a sole nod from the MLK Labor Council.",
-    "\"I can't begin to express how excited I am to call you my colleague, Councilmember Jenks,\" Rinck said. \"It has been a long time coming, and I am just so excited, and part of that excitement comes from the fact that you understand what it means to represent and to govern alongside community, and that's clear by the community brought up here today. This room is incredible.\"",
-    "Jenks has replaced interim Councilmember Debora Juarez, who had been one of Mayor Wilson's harshest and most outspoken critics, especially on public safety issues . Wilson attended Tuesday's reception, offering brief remarks that stressed that Jenks was a welcome addition.",
-    "\"It is so clear from from your career how much you care about our democracy and about our communities and about the people that you now represent in District 5 and across the city,\" Wilson said. \"And I also know how much you believe that Seattle should be a place where you can afford to live, no matter your income, no matter your background. It should be a place where everyone feels safe and where people are able to build dignified lives for themselves, and I think that comes through in your words and in your actions. And I feel so privileged to be about to work with you here in City Hall, alongside you for the good of our city.\"",
-    "With all seven district-based council seats up for re-election next year, Jenks' decisive win could inspire more progressives to run, with the hope they too could be on their way to victory. On the flip side, centrists could be on their back heels, with a recent poll commissioned by Northwest Progressive Institute also finding most centrist councilmembers underwater, with higher approval ratings for the progressive wing.",
-    "In her speech at a reception at city hall following her first meeting, Jenks touched on the significance of the moment, as the Trump administration carries out brutal immigration crackdowns across the country and locally – including SeaTac airport raids that made headlines recently.",
-    "\"I was born in 1979, the year of the Iranian Revolution,\" Jenks said. \"It was a tumultuous time, and here we are, nearly half a century later, still living in tumultuous and painful times. I'm tired of wars. I'm tired of seeing families torn apart by conflicts they had no hand in creating, and of seeing people made to feel that they do not belong because of where they or their parents came from.\"",
-    "According to City records, Jenks is the first councilmember of Middle Eastern descent and the first Muslim.",
-    "\"I know what it feels like to be made to feel that you don't belong in the country of your birth,\" Jenks said. \"And I truly never imagined, as a little girl, that I could one day become an elected official in this country. And yet, here I am. Here is the promise of America.\"",
-    "Inclusion appears to be key to the promise of America in Jenks' eyes, if not in those of the federal administration.",
-    "\"I want every child in our city, regardless of where their parents came from, what language they speak at home, how they worship or don't, what language their gender or any aspect of their identity to grow up knowing that they belong without limitations on what they can imagine for themselves,\" Jenks said.",
-    "Jenks called for immigration reform that provided a pathway to citizenship like her parents used. While immigration policy is set at the federal level, Jenks pointed to work the Seattle Council could do expand protections for immigrants at the local level, countering the attacks from Trump's Immigration and Custom Enforcement (ICE) department.",
-    "\"I am committed to protecting our immigrant neighbors who are being abused, maligned, and forcibly separated from their families,\" Jenks said. \"They are part of the fabric of our city, and it is my duty to represent them too. And to those who have come to Seattle seeking safety, acceptance, or the freedom to exercise your fundamental rights, including reproductive rights and access to gender-affirming care. Please know that my commitment extends to you too. We are stronger together.\"",
-    "Offering the keynote speech at Jenks' reception was her friend Rabbi David Basior, who again stressed the theme of transcending differences to find common ground and shared humanity.",
-    "\"You invited me to speak today as a Jewish man and a rabbi, while she is an Iranian woman, at a time when our identities and our histories are so often used to define us as enemies,\" Basior said. \"And as the United States and Israel continue their war against Iran, we have chosen to define our relationship for ourselves. We share a commitment to Palestinian freedom and dignity, to a Seattle where all our neighbors can thrive, and to the conviction that our humanity is not diminished by the humanity of anyone else. I think Nilu also chose me because she values something beyond the symbolism, the wisdom that lives in the different traditions we each carry, and what becomes possible when we approach one another with curiosity, respect, and a willingness to learn.\"",
-    "Basior noted they had daughters who were the same age, which is what first brought them together. Eventually, they found themselves in a Dungeons and Dragons group, in a very Seattle anecdote. That relationship grew as their community organizing and advocacy causes overlapped.",
-    "\"Nilu and I first met because our daughters went to middle school together. We became friends and eventually found ourselves learning to play Dungeons and Dragons together,\" Basior said. \"I've gotten to know her not simply as a candidate or public figure, but as a friend, someone who cares deeply about her community, asks difficult questions, and believes that government has an obligation to show up for everyday working people. Her campaign was about the things that shape everyday life: whether families can afford to live here, whether neighborhoods have access to groceries and pharmacies, whether our streets are safe, and whether city hall actually listens and responds. Those are not small issues. They're the substance of whether a city works for its people, and District 5 deserves a representative who understands that.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Nilu-Jenks-inaugration-speech---Trumm-PXL_20261201.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1669,6 +1605,57 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVV9OWE50Nk1CTk45b1FSYkMwaXpJTnJKOTcwaDVDQmdZcFhYUEpVTjQ2M0w4Vm1iX3JsQ1k5UDFQTFNraFVHZGMxWHg1TmpQQlRDclEzQnBPWi0xUjRDYzJuVzhPN0hpYWx0M2tkME5fSGVkXzVFRUFpTkFfU1JMQ19WazdXZ0ZQODZqZGM1RFpuazZZd18ydTFadGtRMUpRZGF5Vg?oc=5",
    "paras": [
     "Trump signed a bill that speeds up clean energy. Environmentalists hate it. Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-invw-KenhWMmFUeWZicFRabW9EYkRsWmp5dWVFQzJsoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "Government - InvestigateWest",
+   "author": "",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkT1N4R3l0LUdkdlVRU3Z1Z2dkS3FmWWJZbmFSUkF4SVFVN2N2cDUtYm9wZGxMcXdPVGgwN1ZIaC1Ua0t3d285VzE4VFNKenhWMmFUeWZicFRabW9EYkRsWmp5dWVFQzJs?oc=5",
+   "paras": [
+    "Government InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-GSHdYZW5DTGctc3JLWllLNGxKQWRmcmkzOW9noc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "I-638 is headed to court. Here’s what’s behind legal, medical, and political divides over trans girls in girls’ sports",
+   "author": "",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM1M0VGdlSHJCNHpBTmJDU1BlVkZaRlo2TV92OFZleXBUbjVzR21NcXZJMDlRM3VKeFoyN1dobXdoRGtnRDZOUEdXM0pYN0xxcFhmZkZ1bXBSaG0zM3BOWXVOVGpSZHlCWHJuamJENjBXSmcxd19ZbWhWUHh6MEs1ODdBcjZXbVVOTEpsTlE4X0dmMzY3RkVpUUk0clNlMG82cG5xMnM4RVdLVzZDX1JlSEJYa1F5eWxmSktsTGcwU3lLejdyYXFwNGJVUlJlQ0dCdW1GSHdYZW5DTGctc3JLWllLNGxKQWRmcmkzOW9n?oc=5",
+   "paras": [
+    "I-638 is headed to court. Here’s what’s behind legal, medical, and political divides over trans girls in girls’ sports KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-FFYXR2WHBzODVwSnVYZ3BERmJyVEFrUUxzN3coc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Washington restaurants face perfect storm of economic pressures",
+   "author": "",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlRTcUh0N240ZXhtZUxXUlpLcmVCaXBrazBxSk5LcjNiUlV2TWVlZVBrTG9iYmZ0aTdmM1RPMExmUVUzTGNfbDY5WTIzN2FuczdvOE9YeUZUX3laajB3eVlNakJOV0xPbTRPM2I4LXFjQTF4OXIxMjBYSTZ4S3hBUmdFS21ZeHFFYXR2WHBzODVwSnVYZ3BERmJyVEFrUUxzN3c?oc=5",
+   "paras": [
+    "Washington restaurants face perfect storm of economic pressures KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1728,23 +1715,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-GSHdYZW5DTGctc3JLWllLNGxKQWRmcmkzOW9noc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "I-638 is headed to court. Here’s what’s behind legal, medical, and political divides over trans girls in girls’ sports",
-   "author": "",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM1M0VGdlSHJCNHpBTmJDU1BlVkZaRlo2TV92OFZleXBUbjVzR21NcXZJMDlRM3VKeFoyN1dobXdoRGtnRDZOUEdXM0pYN0xxcFhmZkZ1bXBSaG0zM3BOWXVOVGpSZHlCWHJuamJENjBXSmcxd19ZbWhWUHh6MEs1ODdBcjZXbVVOTEpsTlE4X0dmMzY3RkVpUUk0clNlMG82cG5xMnM4RVdLVzZDX1JlSEJYa1F5eWxmSktsTGcwU3lLejdyYXFwNGJVUlJlQ0dCdW1GSHdYZW5DTGctc3JLWllLNGxKQWRmcmkzOW9n?oc=5",
-   "paras": [
-    "I-638 is headed to court. Here’s what’s behind legal, medical, and political divides over trans girls in girls’ sports KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-invw-xWERFX0Q5QzYtS0lJcnBFVzVFVGEzV05PQ2VZoc5",
    "srcKey": "invw",
    "cat": "local",
@@ -1754,23 +1724,6 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3REY1JwcllOZEF5NVdwa19vR0J3YkVudVFNZmVHUFZUcUZFcGtyUzZ5SXBLQkpId2Rmbi1XRml3YTVjYllvWHpWeF9hc19aQ3E5NUtvS2ZaU3hSTDJ3cm1fQTNuS3oycjkxOEJzaGFFODN1UTZMQUhqaWhZSkk2V3llbUlMVkxiRDVTaElSeE5GWHhHNE1xNXctQTY1U2lIUWVheXdXc2ZzdGcxWERFX0Q5QzYtS0lJcnBFVzVFVGEzV05PQ2VZ?oc=5",
    "paras": [
     "Idaho parole reforms barely eased prison growth. Twelve years later, lawmakers seek new solutions InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-lNRY044OE8tYmdnQW9idXQzZVRaWG5VdlBxZAoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.",
-   "author": "",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVS1mV293U0N1Tm1NU1BwajZJdllsU0c0TDhlcHpTV1ZiWm9VUTdwc1ZkM3lmRmNZWmV2UVlGelZrOTMtRXNBMm9pQVA0a2R4SWFEOHMzM1VQVG40blNRY044OE8tYmdnQW9idXQzZVRaWG5VdlBxZA?oc=5",
-   "paras": [
-    "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong. ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1796,6 +1749,40 @@
    "annos": null
   },
   {
+   "id": "f-propublica-lNRY044OE8tYmdnQW9idXQzZVRaWG5VdlBxZAoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.",
+   "author": "",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVS1mV293U0N1Tm1NU1BwajZJdllsU0c0TDhlcHpTV1ZiWm9VUTdwc1ZkM3lmRmNZWmV2UVlGelZrOTMtRXNBMm9pQVA0a2R4SWFEOHMzM1VQVG40blNRY044OE8tYmdnQW9idXQzZVRaWG5VdlBxZA?oc=5",
+   "paras": [
+    "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong. ProPublica"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-ZjdFNic24tRkc1VkpFYjNXb0pCeURfSFM3ZUEoc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "What's Next for Columbia City Small Businesses as Some Storefronts Sit Empty?",
+   "author": "",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNST0lhOVZVLXBNNjVyV2xPYWZrNzNXNzUyWnFCb28wTmlRUkNmdXdOaG9qUW5pbFo3eDVtc1FMcXUwbEtzUWtJR3VtVWVBTTRGUUt3YmZtWjB5UktRSnItOGlZc1h1R0F1NE5ybDFtMmVDNU40clkyaHlwTldrc2xOTVVsdlFaQU95YnZ2VW1ZSml5di02UGxRdUU4YVBTeDBST1dMRGNpa1B6RjEyX3Rpbi1WMjhMSkhSLVBEUXrSAc4BQVVfeXFMT1JYdmpuOVMyOVhKOWRsd0VIT2N3UG1mcjY1ZlJSUWtZaVBSajVMNWNHeG5xRTh6d1U0QWxreDU0SWxWNXRYLWlLQXhFdlUxM1dFUjJaMVVTUllxQ1J0LVJpeVYyelkzSUhkMXM0U1ZwT29lSkktaTR6WDRMZlZTTTVEMkdYZVV2LWJ0MU54OXE2SWRKVnhNdmkwZHpZa0IxUTRtVEJZY0JfeklJcTU5dExvX2ZjdFNic24tRkc1VkpFYjNXb0pCeURfSFM3ZUE?oc=5",
+   "paras": [
+    "What's Next for Columbia City Small Businesses as Some Storefronts Sit Empty? South Seattle Emerald"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-grist-FENHhsQ0doS2NuemdCNS1QSnNiR3NtVlh1YWcoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1805,40 +1792,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzloUkQwVGE1VGFlQlpKOV9pa05uZkFsdlltQl9BcGpaaG9XS3J5RGpxNGtEZnNrZDJrOVg3eFRGOXdLLWZaUktxSE9aOG1iMnVreXI4MXZpeGp0aVU4X2gtb0NMU2JQS1I2UmVlY3NkdGl1TEFheG9vRkpYcGZGcTVVajBqbWFENHhsQ0doS2NuemdCNS1QSnNiR3NtVlh1YWc?oc=5",
    "paras": [
     "The surprising climate benefits of modernizing air traffic control Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-FQtNDFMdjA1N29kNzQxbWVJUVM3OVVoblNsNAoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "How the bipartisan permitting bill could drive up natural gas exports",
-   "author": "",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2RYTDN0Q2EwYjlaVUJvTndDcEtxcVQyVDhjMXh1bGM2QUZ0akstS2FRTzFGUllNdDg4bXo2RWhWMkpTNzlDTjJ3TG1IWGFBVWxOMWptZnBIazBZV0R2a1BYUGdzTUVSNVJFVlBkeDY3bWFLUXVvcGZqTjROUFNEOFQtNDFMdjA1N29kNzQxbWVJUVM3OVVoblNsNA?oc=5",
-   "paras": [
-    "How the bipartisan permitting bill could drive up natural gas exports Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-VhODJzX3VWVF9TcU40c1Fmb3pGbV9lejhYamUoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle’s 2027 election season kicks off with 2 West Seattle candidates",
-   "author": "",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlJ0YnY1ckJpb2VDMFhRdTdvUUp0Y0JYZUpxT1JXTVNCOEZJY2NmYWpuQW1GZ19vS011MkFIMGFrMEExanV4eGpoSzRXZTlwNGNwWkpuU0RxdXBwOXhwcnl4dEp1MUcwSHNRclJpcXg0UE40b0VjUmptTF9faGJBdHdBaXNTVDA4M0NBN0VRTU9zVTBGR2RVeUVhODJzX3VWVF9TcU40c1Fmb3pGbV9lejhYamU?oc=5",
-   "paras": [
-    "Seattle’s 2027 election season kicks off with 2 West Seattle candidates KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1869,6 +1822,23 @@
    "img": "",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-EF0eE1qNnptWTlzbmlIczFzRW1LQ0xoZlFUNAoc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "DOOM LOOP: Ethics and Elections Commission",
+   "author": "",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXZmRThUbFY0bUpaVXdKLV9WRjZhN2xUdTNyaVJpbkw2Njh3aVdiRm5lTl9vRTlQekhUVFIyYUk0ZG1SSUxGaVdDSEVCNk9VSkwySVZWS1BXWE13RjdpdzhJazZGdlpVR25EYVdBaUdKU3lyYVlsQUhnSTU5a2lFcmM2bWVaSkt6b1Q5X2dDM1RoaGNJQVHSAaMBQVVfeXFMTlA3WlZlQ3hOV0RXZ0NCNGRSTHIxVXFxRGI2cVFTcTN1VFJLa0N0anVCQjNMSk5LTV84T0pBTURqY0hjSkpjLVdGUVJmeHlGd1dTSldKaHl5akVyVHpNbzlOd3JvLW1Mc0l3SXl1QVNIaTVKYXE5MDNyVjJQRU1zcmdsaG5sa1lYZEF0eE1qNnptWTlzbmlIczFzRW1LQ0xoZlFUNA?oc=5",
+   "paras": [
+    "DOOM LOOP: Ethics and Elections Commission South Seattle Emerald"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -2009,23 +1979,6 @@
    "annos": null
   },
   {
-   "id": "f-invw-QxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0Eoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "SpaceX fights $6,000 WA fine for toxic exposure",
-   "author": "",
-   "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEhDR2RXMFlwUUo2X3dHSnUzV3hqRkUxQk13T0FvWlJiLXVBbEpwMjVWOFpzb1BOMzlIM2phRVJCenY0V0I2NXU4MXc2aFFvNzVsSXZNdV9LUU5lNnpkSkVTLTdjbWI2VWZzMDlKSk1UUHJ3LXZ3VERSSTJsREd5LTUyeWtxQ0c1ZEFXUTYzTGIwckpNWnpDVGhJM3owcDBOZ1ZFZEw2b0RTMjQxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0E?oc=5",
-   "paras": [
-    "SpaceX fights $6,000 WA fine for toxic exposure InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-invw-jU1Q2aWVqUWdxQ3h3YzlhaWxlMFNLdDNHcG9noc5",
    "srcKey": "invw",
    "cat": "local",
@@ -2043,15 +1996,15 @@
    "annos": null
   },
   {
-   "id": "f-propublica-XBNTjNvN296aVN1MXNYazdlVVVXcE9zWndxSQoc5",
-   "srcKey": "propublica",
+   "id": "f-invw-QxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0Eoc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "Spotted on the D.C. Metro: Trump Staffer Accidentally Reveals Plan for Smithsonian Overhaul",
+   "title": "SpaceX fights $6,000 WA fine for toxic exposure",
    "author": "",
    "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUzRlV2w4T3lLaDhwbWNNUTNIZ09ENXQxejRtREpfRzM3Z3RWWTF3bHZXRzBBUkJPLXhidjRNWm9NYlZuS3otTkwxYWh0ZG1GT1ZYSV9yUG1GSFNjTWJzZ0lRaDkzYTY3eXBNTjNvN296aVN1MXNYazdlVVVXcE9zWndxSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEhDR2RXMFlwUUo2X3dHSnUzV3hqRkUxQk13T0FvWlJiLXVBbEpwMjVWOFpzb1BOMzlIM2phRVJCenY0V0I2NXU4MXc2aFFvNzVsSXZNdV9LUU5lNnpkSkVTLTdjbWI2VWZzMDlKSk1UUHJ3LXZ3VERSSTJsREd5LTUyeWtxQ0c1ZEFXUTYzTGIwckpNWnpDVGhJM3owcDBOZ1ZFZEw2b0RTMjQxV3VBSHVkT05Bam1HRmFDVmNrYm1laVJ2N0E?oc=5",
    "paras": [
-    "Spotted on the D.C. Metro: Trump Staffer Accidentally Reveals Plan for Smithsonian Overhaul ProPublica"
+    "SpaceX fights $6,000 WA fine for toxic exposure InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -2069,23 +2022,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBDaVlEWlJvYk9wVV9aakNtam43Z1dtckUzZ25HckxKaWZCQXFMNDZYT0lOd3hzQ1k3RTFUN0NidDlLTmJ6V2JYenEtT0dqSUNCRjUxTVVCc2lpZzBoZHpZZkdyRmxoZ0ZORHhveU5mMjVTVHBlOFIwTDFDYTVjMVlWNE9OMlBaNjFKa0YtczRoS2NjOU5JSFllMVVMOTNlMVp6TC1CZVZmVDlpWEVxQXU1TC1UQTd1M214SThWU0o?oc=5",
    "paras": [
     "Spokesman-Review nonprofit plan dies with editor's departure InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-9Kd2Rpek9rdG43RFlmYTZJNlBiM1lzRkVBTFAoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro",
-   "author": "",
-   "date": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41RFBjWkY1VkNPODY5ZF9HRWd6aS1hcTVSX1BJWl8ySnczR041ZFVjWi1KZHlFSi1aOTEwSzF6c01TTG5jNFE5dEFsV0RHVVZIZlQ5Unh5Ni1Fc0FBMjM5Q19Kd2Rpek9rdG43RFlmYTZJNlBiM1lzRkVBTFA?oc=5",
-   "paras": [
-    "The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro ProPublica"
    ],
    "img": "",
    "fetched": true,
