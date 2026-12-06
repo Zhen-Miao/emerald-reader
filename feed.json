@@ -1,6 +1,6 @@
 {
- "builtAt": "2026-12-05T22:31:55.528Z",
- "builtFor": "2026-12-05",
+ "builtAt": "2026-12-06T22:31:49.129Z",
+ "builtFor": "2026-12-06",
  "builtHour": "14",
  "count": 90,
  "sources": [
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 5,
+   "count": 6,
    "via": "google-news"
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "source": "propublica",
-   "count": 6,
+   "count": 5,
    "via": "google-news"
   },
   {
@@ -87,6 +87,550 @@
  ],
  "articles": [
   {
+   "id": "f-geekwire-itdidntoverpayforfacebookthensoldtoosoon",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Microsoft swore it didn’t overpay for Facebook, then sold too soon",
+   "author": "Todd Bishop",
+   "date": "2026-12-06",
+   "url": "https://www.geekwire.com/2026/microsoft-swore-it-didnt-overpay-for-facebook-then-sold-too-soon/",
+   "paras": [
+    "Editor’s note: This is the first installment in an experimental weekly series, revisiting forgotten moments from tech history in Seattle and beyond, and exploring their connections to current news and trends. Feedback or ideas? Email todd@geekwire.com . See sources and notes below.",
+    "What happened: Nineteen years ago this week, on Dec. 4, 2007, a Microsoft executive told a Seattle tech conference that the company hadn’t overpaid for its stake in Facebook.",
+    "Six weeks earlier, Microsoft had paid $240 million for 1.6% of the social network, a deal that valued the three-year-old company at $15 billion.",
+    "Bruce Jaffe, then Microsoft’s vice president of corporate development, acknowledged during his appearance at the Red Herring Global conference in Seattle that the valuation was “rich.” He added that Facebook’s prospects could “be worth well more.”",
+    "When Red Herring publisher Alex Vieux asked whether Microsoft had overpaid and “bubbled” Facebook’s value, Jaffe noted that Hong Kong billionaire Li Ka-shing had just invested $60 million at the same valuation. Microsoft had “paid a premium” on some deals in the past, he said, but “we feel good about it.”",
+    "Why it mattered: Microsoft was trying to catch Google in online advertising. It had lost DoubleClick to Google earlier that year and paid $6.3 billion for Seattle-based aQuantive instead. The Facebook deal, which Microsoft reportedly won over Google, made Microsoft the exclusive seller of banner ads on Facebook worldwide through 2011.",
+    "It was also a test of whether social networks would last. Facebook had nearly 50 million active users. Steve Ballmer, then Microsoft’s CEO, had recently spoken of the “faddish nature” of social networking sites, and the first analyst question on the day of the deal was about the price.",
+    "Kevin Johnson, then president of Microsoft’s Platforms and Services Division (who would go on to serve as Starbucks CEO from 2017 to 2022), said it was “in the realm of possibility” for Facebook to reach 200 million to 300 million users.",
+    "Facebook was also facing a backlash from users over its advertising. The day after Jaffe spoke, Mark Zuckerberg apologized for Beacon, an ad feature that told users’ friends what they had bought on other websites.",
+    "What happened next: Facebook stopped using Microsoft’s banner ads in 2010 and took over its own ad sales. It went public in May 2012 at a valuation of about $104 billion. Microsoft sold about 20% of its shares in the IPO for roughly $250 million, more than it had paid for the whole stake. Microsoft told GeekWire in October 2022 that it no longer held a stake.",
+    "By December 2014, Facebook had stopped using Microsoft’s Bing for web search results. Microsoft had already written off nearly all of the aQuantive deal.",
+    "In hindsight: Jaffe was right about Facebook. It now has more than 2 billion daily users, and its parent company, Meta, is worth about $1.6 trillion. But the deal didn’t help Microsoft catch Google in advertising. Microsoft also sold its shares long before Meta reached that value, missing out on much of the gain.",
+    "Relevance today: Microsoft made a similar bet on OpenAI, starting with $1 billion in 2019 and growing to $13 billion in commitments. Like the Facebook deal, it came with a business tie, in this case OpenAI’s use of Microsoft’s Azure cloud, and it drew questions about the price.",
+    "This time, Microsoft has held on. It owned roughly 24% of OpenAI as of Sept. 30, according to its latest quarterly filing . Last month, OpenAI raised $11 billion in the first close of a funding round that valued it at $1.25 trillion, Bloomberg reported .",
+    "That’s more than 80 times the $15 billion valuation Microsoft put on Facebook in 2007.",
+    "How we put this story together: Claude searched Seattle P-I and Seattle Times archives through the Seattle Public Library’s online databases, found the original 2007 coverage, and gathered historical coverage and current figures from the web. ChatGPT assisted with research and fact-checking. Todd Bishop assembled, edited and fact-checked the story."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/microsoft-facebook-2007-clips.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-aygiftgivingandwhereallthatplasticendsup",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "‘A little piece of junk from Amazon’: ‘SNL’ spoofs holiday gift-giving — and where all that plastic ends up",
+   "author": "Kurt Schlosser",
+   "date": "2026-12-06",
+   "url": "https://www.geekwire.com/2026/a-little-piece-of-junk-from-amazon-snl-spoofs-holiday-gift-giving-and-where-all-that-plastic-ends-up/",
+   "paras": [
+    "“Saturday Night Live” has the perfect holiday gift for the coworker you barely know, or your cousin’s new boyfriend whose name you never caught: “a little piece of junk from Amazon.”",
+    "In a fake commercial on Saturday night’s show, “SNL” went after the Seattle tech giant’s endless supply of low-priced stuff and took the joke a lot further than toe socks and a $26 drone that breaks right away.",
+    "What starts as a gentle dig at last-minute gift shopping turns darker as the ad goes on.",
+    "Toilet golf is fun for five minutes on Christmas Day, says narrator Ashley Padilla, an “SNL” cast member, before it ends up floating in the Pacific Ocean forever. A run of squishy stocking stuffers comes with the reminders “There’s plastic in our bodies” and “There’s even plastic in babies.”",
+    "The sketch also has a fix for parents who forgot about their kid’s teacher: a sarcastic candle that shows up within 45 minutes. Amanda Seyfried, who hosted the episode, plays the teacher who opens it. “It’s a brief source of connection with the teacher, and in the future, it’ll be a brief source of warmth for your grandson while he scavenges the heaps,” Padilla says. “It’s coming sooner than you think.”",
+    "By the end, the fake ad offers a way to skip the middleman: Click “trash it” at checkout, and Amazon will bypass your coworker and “deliver a Dwight Schrute Funko Pop straight to a sea turtle’s mouth.”",
+    "The timing is good for the joke. Amazon is in the middle of its busiest stretch of the year, and the company told investors in late October it expects fourth-quarter sales of $240 billion to $247 billion. It also said it would hire 300,000 U.S. seasonal workers for the holiday shopping period, up from 250,000 last year.",
+    "The sketch’s environmental jabs land on a company that has worked hard to phase out plastic packaging , swapping in paper bags, recycled paper filler and trimmed-down boxes. Amazon says 27% of its North American shipments contained single-use plastic delivery packaging in 2025, down from 65% in 2023.",
+    "But the mailer isn’t the problem in the “SNL” ad, it’s what’s inside. Environmental group Oceana has pushed Amazon to report on and take responsibility for the plastic footprint of all the products sold on its site, not just the packaging. That would include the squishy dumplings.",
+    "The Amazon ad wasn’t the only dig at tech on Saturday night. The show opened with former cast member Bowen Yang returning to play Nvidia CEO Jensen Huang in a sketch that lampooned Huang’s recent testimony to Congress. Kate McKinnon came back as Sen. Elizabeth Warren, who told Huang she wasn’t impressed by his technology: “Until last week, I thought A.I. stood for AOL.”",
+    "Later, in another sketch, Sarah Sherman played a sweet grandmother whose grandkids give her an “iPhone Duo” for Hanukkah . The gift turns her into a slang-spouting social media influencer who livestreams from the toilet.",
+    "The Amazon spot is the second “SNL” fake ad in a matter of weeks to hit a little close to home. Last month, a commercial starring host John Mulaney pitched “Sister,” a free “elder care system” that turned out to be his actual sister. That sketch went viral, and Melinda French Gates fact-checked it on Instagram . Her verdict: it was funny because it was “a little too true.”"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/snlamazon.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-wirecom2026geekwireweeklyroundup20261129",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Week in Review: Most popular stories on GeekWire for the week of Nov. 29, 2026",
+   "author": "GeekWire",
+   "date": "2026-12-06",
+   "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-11-29/",
+   "paras": [
+    "Get caught up on the latest technology and startup news from the past week. Here are the most popular stories on GeekWire for the week of Nov. 29, 2026.",
+    "Sign up to receive these updates every Sunday in your inbox by subscribing to our GeekWire Weekly email newsletter .",
+    "Perigon Capital Partners, a new venture firm co-founded by Eric Trump, is led by managing partner Neil Jain — the son of longtime Seattle-area tech entrepreneur Naveen Jain — according to The New York Times. Pitch documents also show the firm has already secured stakes in two ventures led by Jeff Bezos: Blue Origin and AI startup Project Prometheus. Read More … Read More",
+    "Amazon laid off a few hundred corporate employees Tuesday in its retail business and its human resources organization. Reuters reported that teams in books, Kindle and Amazon Business were among those affected. Read More … Read More",
+    "The Microsoft co-founder called the Berkshire Hathaway investor a “father figure.” A look back at their decades-long bond, from historic gifts to the Seattle-based philanthropy to bridge games and Dairy Queen shifts in Omaha. Read More … Read More",
+    "Amazon unveiled a nearly $2 billion plan to grow its Leo satellite internet business in the Seattle region, with a new headquarters on a former Boeing campus in Bellevue and a factory at the Port of Seattle that will more than triple its production capacity. Read More … Read More",
+    "Amazon Web Services is launching its own AI-native documents, spreadsheets and slides inside AWS Quick, where people and AI agents work in the same file. Quick Docs comes out in preview in December, followed by Quick Sheets and Quick Slides in January. Read More … Read More",
+    "Workers on the Dungeons & Dragons and Magic: The Gathering teams at Wizards of the Coast have voted to unionize under the Communications Workers of America (CWA), the union announced Friday. Read More … Read More",
+    "Amazon released Ergo, a free open-weights AI model for coding agents and other complex work, along with Trainium3SR, a new chip system it says runs the model about five times faster than its existing Trainium3 chips. Read More … Read More",
+    "Microsoft hired PepsiCo’s Chris Manzini as its new chief communications officer. He previously ran Assembly, the agency Edelman built to work exclusively for Microsoft, and starts Jan. 4 reporting to President Brad Smith. Read More … Read More",
+    "The startup, which emerged from stealth in June with $6.2 million and backing from top Stripe execs, built AI tools that help software teams review and ship code written by coding agents. Read More … Read More",
+    "Seattle startup Talus Bio just raised $14 million for an AI model that goes after the roughly 40% of human proteins too floppy for most drug-design tools. Its trick is to predict which molecules will stick to a protein using only its amino acid sequence, with no 3D shape needed. Read More … Read More"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/eric-trump-200x133.jpeg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-erbioweaponsandwantsyoutocheckyourrouter",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Etzioni on AI: RAND’s top AI cyber expert loses sleep over bioweapons, and wants you to check your router",
+   "author": "Oren Etzioni",
+   "date": "2026-12-06",
+   "url": "https://www.geekwire.com/2026/etzioni-on-ai-rands-top-ai-cyber-expert-loses-sleep-over-bioweapons-and-wants-you-to-check-your-router/",
+   "paras": [
+    "In October, AI found holes in the software behind most of the world’s websites, and the security world named it “Black October.” In November, the rush to defend against AI helped knock out Microsoft email, FAA departures and the NSA’s network. Last week, CISA said attackers had used AI to break into federal agencies.",
+    "To make sense of it all, I reached out to Sella Nevo, founding director of RAND’s Center on AI, Security, and Technology. We spoke about cybersecurity, the U.S.-China race, bioweapons, and what households and small companies should do to protect themselves.",
+    "Is cybersecurity getting better or worse?",
+    "Nevo: We are seeing more phishing, more ransomware, and higher costs from cybercrime . The time from patch to exploitation, meaning the time a company or an individual has to patch, is going down very rapidly . On average, exploitation now starts before the patch is public.",
+    "For larger companies, it is not clear that things have gotten worse yet. But there are good reasons to believe that a much broader diffusion of advanced cyber capabilities might make things worse, at least initially.",
+    "What’s the balance of power between attackers and defenders?",
+    "Nevo: Two years ago this was very controversial, but I think it’s generally accepted now: With equal access, attackers gain a near-term advantage over defenders.",
+    "If you have an AI that can find vulnerabilities, run operations, and avoid detection, and you can run hundreds of thousands of instances of it, you can run a ransomware shop.",
+    "Nevo: AI helps defenders as well. Finding new vulnerabilities helps defenders patch them. But they have bottlenecks that AI doesn’t affect as much: the institutional time it takes to decide and act, and the time it takes every organization in the world to install a patch.",
+    "When the flaw is in a foundational piece of open-source software, its creators need to write a patch, then other developers need to build their own patches on it, and that could take many, many months until you actually get it to the end consumer. And when the flaw is in hardware, you need to manufacture things in the real world.",
+    "Who is leading the AI cyber race, the U.S. or China?",
+    "Nevo: On raw cyber capability, it’s clearly the U.S. But China can distill U.S. models and be a fast follower, to a frustrating degree. We are in the lead, but only by a few months.",
+    "And China is more willing to use offensive cyber capabilities for a broader set of goals, including prepositioning inside U.S. critical infrastructure to disrupt or destroy it in a crisis. As a democracy, the U.S. moves more slowly to improve its infrastructure, so it may end up more vulnerable.",
+    "China’s operations against the U.S. are well documented. Are we doing similar things that the public just doesn’t hear about?",
+    "Nevo: I don’t know about all the secret operations the U.S. government is involved in, but if you’re talking about cyber operations in general, in peacetime, it is very obvious that the U.S. is doing this a lot in China. Senior U.S. officials have acknowledged many times that: “There is no peacetime in cyber.”",
+    "Etzioni: The historian Niall Ferguson calls it Cyberia . As Prof. Moshe Vardi summarized it , “a dark and lawless realm where malevolent actors range.”",
+    "Nevo: When the Chinese catch a cyber compromise, they may see it as embarrassing, so they don’t always announce it. But my understanding of U.S. policy is that it may preposition for military purposes, to win a war or collect intelligence, but it doesn’t preposition in order to harm purely civilian infrastructure. It has no plans to destroy Chinese water facilities during wartime.",
+    "What worries you more, bioweapons or cyberattacks?",
+    "Nevo: Cyber is more immediate. We are already seeing its effects, although bio capabilities are also rising very rapidly. It is still an open question when bio will have its Mythos moment [a reference to Anthropic’s April 2026 announcement that its Claude Mythos Preview model could outperform all but the most skilled humans at finding and exploiting software vulnerabilities].",
+    "But in terms of what is more significant and scary: Bio definitely keeps me up at night more.",
+    "A very severe cyberattack could take down hospitals, electricity, and water plants, and the number of people who could die is significant. Yet it still pales in comparison to what the release of an engineered pandemic pathogen could do. Our biology has no patches. The DNA we have is the DNA we have.",
+    "Nevo: They’re definitely linked. You could use cyber to achieve biological goals.",
+    "We were once invited to a hackathon to try to overcome the security mechanisms of a desktop nucleic acid synthesizer. It sits on your desk. You tell it the letters, A, G, T, C, and it synthesizes the actual DNA. The morning of the event, the organizers called us and canceled. They had received the synthesizer, and there were no security mechanisms to overcome. None whatsoever.",
+    "Many in the biology world are completely unaware of what good cybersecurity entails, leaving biosynthesis systems at risk.",
+    "Bits versus atoms: if we can’t control the software, can we control the physical materials?",
+    "Nevo: In my view, that is genuinely one of the most promising things one can do. Securing the supply chain doesn’t mean no one has access. It means you need to understand who you’re selling to and what they’re doing with it, and then either block them or monitor them.",
+    "The single biggest consensus item in biosecurity for the last 30 years has been nucleic acid synthesis screening: if you’re going to order DNA online, it needs to be screened. If you’re ordering pandemic flu or … any other pandemic pathogen to your garage, someone should be looking at that.",
+    "Etzioni: You shouldn’t be able to get it from Amazon with two-day shipping.",
+    "Nevo: Correct. There’s a bill going through Congress to try to require that. We also need it for contract research organizations, which in some cases can send you a whole pathogen, not just the DNA, and for cloud labs, which do the same thing but are fully robotic.",
+    "What’s the one thing every household should do before 2027?",
+    "Nevo: Apply your software updates when you get them. It’s usually just a click, and it is so important, now more than ever. If you have out-of-date software, that is software that you know hackers have a complete set of instructions on how to hack.",
+    "My computer updates automatically, but I never think about my router. Is it a weak spot?",
+    "Nevo: Yes, routers are often vulnerable. Do not keep your router’s default password. That is a terrible, terrible idea and just makes it extremely easy to hack.",
+    "I let my AI agent read my email and documents. Am I asking for trouble?",
+    "Nevo: It depends on how sensitive your email and files are. There is definitely additional risk: prompt injection , AI software that is newer and has had less time for security testing, and the need to trust the AI company and its security.",
+    "You just need to make smart trade-offs. If you work on sensitive national security topics, you should sacrifice convenience. If you’re just a bit embarrassed about the fact that some of your emails have typos, I really don’t think it’s worth losing out on the productivity of AI assistance for the additional security.",
+    "Etzioni: There’s a phrase I love: the tyranny of convenience. But it’s a trade-off, as you say.",
+    "I run a small company with no security team. What’s the one thing to do this month?",
+    "Nevo: Turn on strong two-factor authentication everywhere, ideally with passkeys or hardware security keys, not text message codes. Start with your email and your administrator accounts. Passkeys and hardware keys make it phishing resistant, so no one can call you up or get you on a video call and convince you to give them access, which with AI is now a much easier thing for attackers to do.",
+    "But as a security person, it pains me to tell people to do only one thing. Security is a weakest link game."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/sella-nevo-rand-768x576.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-nestroublesandthefutureofusrailexpansion",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Sunday Movie: Caltrain’s Example, Brightline’s Troubles, and the Future of US Rail Expansion",
+   "author": "Mike Orr",
+   "date": "2026-12-06",
+   "url": "https://seattletransitblog.com/2026/12/06/sunday-movie-caltrains-example-brightlines-troubles-and-the-future-of-us-rail-expansion/",
+   "paras": [
+    "How Caltrain solved the commuter rail problem. (Climate and Transit) The Sounder-BNSF saga is at 3:33.",
+    "Brightline is bankrupt. (Transit Tangents) The Brightline rail line in Florida is continuing under company reorganization. What does this mean for the potential for intercity passenger rail in the US? What would a viable rail expansion plan economic model in the US look like? What roles would the federal government and private rail companies play?",
+    "Musical interlude: All the Cats Join In (1946, from the Disney movie “Make Mine Music”). Catherine Russell (2010): All the Cats Join In (Catherine Russell version) , Inside This Heart of Mine , Just Because You Can ."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-sanothernewvapeshopinthemiddleofpikepine",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "JDM Mart: Why there’s another new vape shop in the middle of Pike/Pine",
+   "author": "Justin Carder",
+   "date": "2026-12-06",
+   "url": "https://www.capitolhillseattle.com/2026/12/jdm-mart-why-theres-another-new-vape-shop-in-the-middle-of-pike-pine/",
+   "paras": [
+    "Capitol Hill’s Pike/Pine core has a new breed of high-turnover nightlife convenience joining its mix of creator-driven stores and studios.",
+    "New, one of a kind venues continue to define the area like vintage streetwear store $pent Studios , which recently settled into E Pike and furry costume and art studio Furesh, which is preparing a January 2027 debut in the neighborhood. They are joined by a different kind of new venture. Next door to Furesh’s future studio, JDM Mart has opened in the former Wall of Sound record shop space, its racks and counters of vape goods, glass bongs, and impulse buys glowing above the southeast corner of 12th and Pike.",
+    "JDM Mart stocks vapes, kratom, drinks, glassware, and snacks a block from where chain shop World of Vape opened in a former sex shop in the summer of 2025.",
+    "Inside JDM, slatwall displays hold Geek Bar disposable vapes, Zimo nicotine pouches, Smok and Vaporesso hardware, and graphic T-shirts. Glass cases house MAVEN and Special Blue torches, Clipper lighters, RAW cones, grinders, scales, and water pipes. Other shelves carry Krave, Remarkable Herbs, OPMS, and Feel Free kratom products, Road Trip mushroom gummies, Quick Fix Plus synthetic urine, and Whip-It! butane. The shop also stocks convenience items like single-dose Tylenol and NyQuil, Visine, Trojan condoms, Nag Champa incense, beverages, and bulk-pack snacks including cookies and muffins priced two for $1.",
+    "The shelves reflect the rent math of E Pike.",
+    "Retail leases here run $32 to $47 per square foot a year plus $8 to $10 per square foot in building taxes, insurance, and maintenance — roughly $3,500 to $4,800 a month for a 1,000-square-foot shop. Homegrown cultural anchors like Elliott Bay Book Company and the coming soon Charlie’s Queer Books draw shoppers through curation, events, and community ties. Wall of Sound relied on used records and browsing to serve the neighborhood for more than 30 years . JDM Mart stays open 12 to 16 hours a day with a single clerk on duty.",
+    "So how can a vape shop afford to be part of the mix in Pike/Pine?",
+    "The store makes its money by pairing heavily taxed vapes with untaxed, high-profit items. In 2026, Washington began taxing nicotine vapes at 95% of their wholesale cost. That leaves stores with only about 25 to 35 cents of profit per dollar sold. JDM Mart can offset those thin returns by filling shelves with goods that carry no special state excise taxes. Glass pipes, torches, and rolling papers keep 65 to 85 cents on the dollar in profit. Kratom powders, extract shots, and mushroom gummies sell for $15 to $45 each and clear 55 to 75 cents on the dollar. Club-pack snacks, ramen cups, sodas, and single-dose pain relievers bring in 45 to 70 cents on the dollar without requiring additional permits or infrastructure.",
+    "A similar formula recently landed on 15th Ave E where Best Smoke & Vape Shop replaced a former insurance office near one of Capitol Hill’s islands of legal cannabis retail with the neighboring Ruckus and Uncle Ike’s stores. Washington adds a 37% cannabis excise tax — on top of roughly 10.35% in Seattle sales tax — to everything sold inside dispensaries. State rules also bar dispensaries from selling nicotine, food, or drinks. Best Smoke & Vape Shop captures neighboring cannabis shoppers by selling rolling cones, batteries, butane, and glassware without that 37% tax, alongside nicotine pouches and snacks dispensaries cannot carry.",
+    "Still, clustering smoke shops within blocks of each other will test how much demand the neighborhood can support. Pending federal scheduling and state crackdowns on concentrated kratom compounds, price wars, and higher credit card processing fees for smoke shops also threaten profits.",
+    "Altogether, it’s not necessarily a new model. On 15th Ave E, ShopRite provided its weird and wonderful mix of Capitol Hill convenience for three decades . Meanwhile, the long nightlife lines at the Broadway and Pike 76 gas station are a testament to the draw of Seattle’s “sin tax” convenience economy. JDM Mart is just updating the recipe."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-hobravosaysadioscalandersongetsanicerink",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "This week in CHS history | Time Warp debuts, Rancho Bravo says adios, Cal Anderson gets an ‘ice rink’",
+   "author": "CHS Staff",
+   "date": "2026-12-06",
+   "url": "https://www.capitolhillseattle.com/2026/12/this-week-in-chs-history-time-warp-debuts-rancho-bravo-says-adios-cal-anderson-gets-an-ice-rink/",
+   "paras": [
+    "Here are the top stories from this week in CHS history:",
+    "Somebody left what appeared to be 10 pounds of cocaine outside the East Precinct",
+    "Cook Weaver ready to hand over its historic space after a decade on Capitol Hill",
+    "Taking light rail south from Capitol Hill Station? You’ll now want the ‘Federal Way’ train",
+    "Don’t let new 520 bike/walk bridge get lost in the Montlake Lid’s sea of cars — Opening celebration Saturday",
+    "Likelihood says ‘economics and crime’ behind giving up on Capitol Hill sneaker shop",
+    "Monster Dogs is legit but county has begun crackdown on Pike/Pine ‘unpermitted mobile food vendors’",
+    "Part gym, part bar, here’s what new Capitol Hill Henry’s Gymnasium looks like — UPDATE",
+    "Rancho Bravo says adios to Capitol Hill as Teto’s Cantina moves in",
+    "Clouds over Cap Hill Kitchens as TJ’s Street Tacos says Capitol Hill ‘ghost kitchen’ shut it down over complaints",
+    "Police: Man nearly shot, woman pistol-whipped in dispute over Capitol Hill parking spot — UPDATE: Thursday night reported gunfire",
+    "‘KEEP DENNY BLAINE NUDE’ — Hundreds fill Seattle Parks meeting to oppose play area backed by private donor — UPDATE: Plan nixed!",
+    "‘Solid loss’ — A Capitol Hill low-waste retail experiment ends as The Naked Grocer will close to end 2023",
+    "INSERT COINS — Capitol Hill’s Time Warp arcade bar is ready to play",
+    "As the moon waxes full, SugarPill and its neighborhood apothecarist are leaving Capitol Hill",
+    "Design review: Someday they’ll redevelop the abandoned E Olive Way Starbucks but first they’re building this 7-story mixed-use apartment building across the street",
+    "Kshama Solidarity throwing a ‘Victory Party’ as ‘voter protection campaign’ begins over challenged ballots — UPDATE: Yes campaign says recall ‘will likely fall short’",
+    "After a year of task force work, pot in Seattle is still too white — Report says city will need to change zoning to give social equity owners a chance",
+    "This Capitol Hill restaurant survived opening just as COVID-19 hit but couldn’t keep up with Broadway rent",
+    "Hot Mama’s will get a new E Pine parking garage neighbor as Mia’s off Broadway says goodbye to Capitol Hill",
+    "A dozen or so things to know when it snows — even an inch — on Capitol Hill",
+    "How Seattle Police dealt with officer who slammed mentally ill woman to ground on First Hill",
+    "First look at Capitol Hill Station development designs — Seven stories, 427 units, and a new Broadway plaza",
+    "As Seattle plans new tiny house encampments, village marks first year in the Central District",
+    "$800,000 Capitol Hill restaurant fire being investigated as arson — UPDATE",
+    "CHS Pics | Mayor takes first skate as Capitol Hill ice rink debuts",
+    "Occupy Capitol Hill | Call for ‘brave, well clothed activists’ as deadline arrives — UPDATE: Moving day",
+    "Capitol Hill food+drink | The Pine Box to replace The Chapel, City Hall to test streamlined permits"
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2023/01/TimeWarp2022-3-scaled-1.jpeg?resize=584%2C389&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-grist-pQWNtWGxOLVB1VEJ5aGpETmVydUs0MTJjZS1Noc5",
+   "srcKey": "grist",
+   "cat": "climate",
+   "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS095bHRIS0ZVWWpKX3RjcTY0NU5hd3BMX0M0aGNQeHgxOHNsWTBKeVpOMUxJSjMxVVEzZjZpN3dFSnQwZDhuTm5FdWt0dlJyQzd6TjRlamxER3dRUy1hTWhybVU4eGFCQ0V3VjFBOHV4eS1jbUlva1N0NnRibmZYa0dCM1M3b3FOQ05RYWYzR2xjYmZpQWNtWGxOLVB1VEJ5aGpETmVydUs0MTJjZS1N?oc=5",
+   "paras": [
+    "100 experts wargamed the collapse of a vital Atlantic current. This is what happened. Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-xs16064107israelnewprimeministereisenkot",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+   "author": "Itay Stern",
+   "date": "2026-12-06",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+   "paras": [
+    "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F7c%2F8b6e09f44b40a7df369c45eca911%2Fap26314454336678.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-rapersaudiarabiacapitaliranbackedhouthis",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "author": "The Associated Press",
+   "date": "2026-12-06",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+   "paras": [
+    "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-raelistrikekillshamasmilitarychiefingaza",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Israeli strike kills Hamas military chief in Gaza",
+   "author": "Anas Baba",
+   "date": "2026-12-06",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "paras": [
+    "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-atetorequirestandardsforpowerfulaimodels",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "California could be the first state to require standards for powerful AI models",
+   "author": "Rachael Myrow",
+   "date": "2026-12-06",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+   "paras": [
+    "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5094150",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-schumersayshewillnotseekreelectionin2028",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+   "author": "Eric McDaniel",
+   "date": "2026-12-06",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+   "paras": [
+    "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4766x3179+0+0/resize/4766x3179!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F5a%2Ff09e6b79425ea2a72d5a1a796034%2Fgettyimages-2308548604.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-52newtreatmentviruswestniledengueiguanas",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "author": "Jonathan Lambert",
+   "date": "2026-12-06",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+   "paras": [
+    "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F49%2F624c3bff4f6ead1cae89d1c553ee%2Fgettyimages-1952769717.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc60rkx81qxg7oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescw8dv58jd8n6oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbff/live/5360b8a0-f163-11f1-99a1-253766e7ad8b.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwm2j1j8j2g1oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Business secretary warns against laws to slow AI development",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80f1/live/60bba8c0-f168-11f1-99b6-a35a62fa4264.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqm2l8l8edwnoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Police probe part of Lucy Letby investigation",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad06/live/b2b1eb80-3892-11ef-b612-21c9c8956b53.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqly42yxz4proatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Two men arrested after girl dies crossing Channel",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a8b/live/d606d8a0-f1ba-11f1-b2b8-1bfbd6abcda4.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescr782l5pwg94oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "author": "",
+   "date": "2026-12-06",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-k13bengalsvbrowns49ersvgiantsandmorelive",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "NFL week 13: Bills v Patriots, Panthers v Vikings and more – live",
+   "author": "Graham Searles",
+   "date": "2026-12-06",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
+   "paras": [
+    "Lions hit by injuries in win, Bears fightback floors Jags NFL investigate handling of Hurts’ clots | Mail Graham",
+    "It’s GOOD! 49ers 0-3 Giants 11:57, 1st quarter"
+   ],
+   "img": "https://i.guim.co.uk/img/media/08d152fad6638392b2482df7e6699c20f8d15290/769_0_4553_3643/master/4553.jpg?width=140&quality=85&auto=format&fit=max&s=f42dd177f3e36ee4c24c3e63382af7eb",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ncomtvandradio2026dec06snlamandaseyfried",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Saturday Night Live: Amanda Seyfried tries to rise above season’s worst episode",
+   "author": "Zach Vasquez",
+   "date": "2026-12-06",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/snl-amanda-seyfried",
+   "paras": [
+    "The star hosts for the first time and tries her best, but a string of disappointing sketches make this a letdown",
+    "After a short hiatus, Saturday Night Live returns with the congressional investigation into Nvidia’s CEO, Jensen Huang (Bowen Yang). It’s a rare case of Democrats and Republicans coming together “for a bipartisan whoop-ass, like when divorced parents put aside their differences for a second to yell at the kids”. Huang, who stepped down as the head of his tech company after revelations of various sexual affairs, including one with an alleged Chinese spy – only to be reinstated after less than a week at the behest of Donald Trump – tries to lie his way out of the hot seat, but it’s no doing.",
+    "He’s subjected to fierce grilling from feisty Democrat Elizabeth Warren (a returning Kate McKinnon), holed up for the last two years “in the basement of Congress playing strip Mahjong with Chuck Schumer (that’s a game with no winners)”, as well as the Senate’s foremost country bumpkin , Republican John Kennedy (Andrew Dismukes)."
+   ],
+   "img": "https://i.guim.co.uk/img/media/3fd7d5f4d7c8f727edd05e7cbcfad12809ba6eea/102_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=fae79af4b65a905b63c8f9d0882bef1d",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ilterus2026dec06bestgiftideastweensteens",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
+   "author": "Lauren Gould",
+   "date": "2026-12-06",
+   "url": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
+   "paras": [
+    "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanket",
+    "The best gifts under $50 and best gifts under $10",
+    "Get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts .",
+    "Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more."
+   ],
+   "img": "https://i.guim.co.uk/img/media/17687fcdc263ed3f8d3f5808333d84613ae2ef65/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=4f530f465edb858fa0ffc05199781b17",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ncomusnews2026dec06sacramentoriversalmon",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+   "author": "Dani Anguiano in Redding, California",
+   "date": "2026-12-06",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+   "paras": [
+    "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return",
+    "Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back?",
+    "‘They’re swimming against the impossible’"
+   ],
+   "img": "https://i.guim.co.uk/img/media/88173be49e528a64951a750922c4eebb29b41fd2/342_0_5033_4024/master/5033.jpg?width=140&quality=85&auto=format&fit=max&s=0d58ae5388ecd7dc520fb6b6d8002225",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-eakexperttipsforanyonewhocantfinishabook",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "You too could read 1,358 pages without a break! Expert tips for anyone who can’t finish a book",
+   "author": "Leah Harper",
+   "date": "2026-12-06",
+   "url": "https://www.theguardian.com/books/2026/dec/06/you-too-could-read-1358-pages-without-a-break-expert-tips-for-anyone-who-cant-finish-a-book",
+   "paras": [
+    "While some of us struggle with the shortest of short stories, others are powering through The Count of Monte Cristo or War and Peace without coming up for air. What can these super-readers teach the rest of us?",
+    "It’s officially cosy season – the perfect time to curl up and devour a good book. But it can feel almost impossible to devour a hefty tome, or even an easy read, without becoming distracted . That’s not the case, though, for those on BookTok, a corner of TikTok obsessed with reading and literature. Here, gen Z are taking their “ locking in ” approach and applying it to some of the most challenging works of fiction, including Alexandre Dumas’s 1846 adventure novel The Count of Monte Cristo. The goal, in essence, is to read the whole book in one sitting; if you have to stay up all night to do so, then so be it.",
+    "The Monte Cristo endeavour appears to have been kickstarted by avid BookToker Autumn Reese . “It’s 3:08am and I’m about to do something crazy,” she announced to followers in October. How crazy? Eighteen hours, 38 minutes and 1,156 pages crazy."
+   ],
+   "img": "https://i.guim.co.uk/img/media/344026c971481d4b7a6caca1773a6fd35e6ed016/49_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=ba57468157ad09cb2843ea527169c27e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-atherbrotherdiedisdeathsnappingatmyheels",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "At 69, I’m exactly the age at which my mother, father and brother all died. Is death snapping at my heels?",
+   "author": "Gaby Koppel",
+   "date": "2026-12-06",
+   "url": "https://www.theguardian.com/society/2026/dec/06/im-exactly-the-age-my-mother-father-brother-died-is-death-snapping-at-my-heels",
+   "paras": [
+    "Two would be a coincidence, but three feels like a pattern. I can’t help but feel spooked by reaching this milestone year",
+    "A nurse calls in the early hours to say that my brother has died. My husband, Steve, and I struggle up from the creaky old sofabed in his flat, pull on our clothes and drive through the darkened Cardiff streets to sit with him and weep. In 10 years of Parkinson’s disease, Robert’s descent has been devastating. He had been a strapping engineer, happily tootling around the south Wales valleys in his van to mend washing machines, but illness had transformed him into a frail, shrunken and elderly man unable to leave his chair unaided, reliant on carers for everything. He had become so physically weak that when he contracted an infection, despite a battery of antibiotics, he’d remained semi-conscious for two weeks amid the brutalist estate of the University Hospital of Wales, known locally as Heath hospital. When finally the doctors told us they had nothing left in the arsenal, we gave consent to cease treatment.",
+    "After we’d said our goodbyes and whispered some prayers, Steve and I drove along the coast to Penarth. The Victorian seaside resort sits on the south-western flank of the city and was a favourite spot of Robert’s. I remembered one trip when Steve had manhandled his wheelchair along the windswept pier to get fish and chips, and proposed indulging in a lager. A dubious look flickered across Robert’s eyes."
+   ],
+   "img": "https://i.guim.co.uk/img/media/46aab5c44b5d3a3e7bf8cbf1d31e08e5bfa49a92/0_2819_6336_5065/master/6336.jpg?width=140&quality=85&auto=format&fit=max&s=e1a20530caa4cd31ca5d4cff75e40d20",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
    "id": "f-geekwire-izardsofthecoastofficiallyvotetounionize",
    "srcKey": "geekwire",
    "cat": "tech",
@@ -101,7 +645,7 @@
     "The new unions’ next step is to negotiate a contract with Wizards. GeekWire has contacted Wizards of the Coast for comment and will update this story if we hear back.",
     "“We believe that unionizing will increase staff well-being and retention, promote transparency, ensure equity, and create the healthy environment needed to continue making exceptional products,” the D&D team wrote in an open letter in October . “We are building the game industry we want to see in the world.”",
     "Wizards of the Coast is a subsidiary of the Rhode Island-based toy giant Hasbro, and has consistently been Hasbro’s most profitable division for the last few years. At the same time, Wizards has suffered multiple controversies, such as the undisclosed usage of generative AI and a dramatic acceleration in the release schedule for Magic .",
-    "The straw that broke the camel’s back, as per Kotaku , was a sudden wave of layoffs in December 2023 . That was the year of the D&D -based megahit PC game Baldur’s Gate III and Dungeons & Dragons: Honor Among Thieves , which saw strong and rising revenue for both D&D and Magic ’s respective profit lines. Hasbro laid off Wizards employees just before Christmas that year anyway. As a direct result, the remaining Wizards employees began the talks that eventually led to the foundation of UWOTC-CWA.",
+    "The straw that broke the camel’s back, as per Kotaku , was a sudden wave of layoffs in December 2023 . That was the year of the D&D -based megahit PC game Baldur’s Gate III and Dungeons & Dragons: Honor Among Thieves , which also saw strong and rising revenue for both D&D and Magic ’s respective product lines. Just the same, Hasbro laid off 20 people from Wizards just before Christmas that year. As a direct result, the remaining employees at Wizards began the talks that eventually led to the foundation of UWOTC-CWA.",
     "“As a studio, we are responsible for back-to-back billion-dollar years and a vast majority of Hasbro’s profit,” Studio X wrote in its own open letter . “It has become clear that it is in the workers’ best interests to pursue collective bargaining power in order to bring equity to the workplace.”",
     "The unions’ stated goals include job security “against mounting instability,” appropriate compensation that reflects employees’ work, reliable healthcare, protection against the encroachment of AI, full ownership of work that employees create outside the office, and sustainable work practices, including remote and hybrid policies."
    ],
@@ -127,27 +671,6 @@
     "The Sphere sunrise from Todd’s hotel room in Las Vegas."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Matt-Garman_AWSreInvent2026-1-1260x840.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-stigatereportedstabbingatbroadwayandpine",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Large police response to reported stabbing at Broadway and Pine — UPDATE: No stabbing, self-defense in alleged hate assault",
-   "author": "Justin Carder",
-   "date": "2026-12-05",
-   "url": "https://www.capitolhillseattle.com/2026/12/police-investigate-reported-stabbing-at-broadway-and-pine/",
-   "paras": [
-    "Thanks to a CHS reader for this picture of the scene",
-    "Police and emergency vehicles filled Broadway at Pine after a reported stabbing Friday night but a victim could not be located.",
-    "Seattle Police responded to the intersection just after 10 PM after a caller reported a man had been stabbed. Seattle Fire was called to respond but the victim could not be located.",
-    "According to East Precinct radio updates, police were in contact with at least two people involved with the incident near where it was reported the stabbing occurred on the northwest side of the intersection near Seattle Central.",
-    "One person was later reported in custody apparently related to the incident but we have not yet confirmed details of the arrest.",
-    "UPDATE : Police say there was no stabbing but the incident stemmed from an alleged hate assault:"
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -219,6 +742,27 @@
     "The Urbanist is committed to hiring and advancing personnel from traditionally underrepresented communities with an explicit regard to Black people, Indigenous people, people of color, immigrants, LGBTQIA people, and disabled people."
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/1000044188.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-stigatereportedstabbingatbroadwayandpine",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Large police response to reported stabbing at Broadway and Pine — UPDATE: No stabbing, self-defense in alleged hate assault",
+   "author": "Justin Carder",
+   "date": "2026-12-05",
+   "url": "https://www.capitolhillseattle.com/2026/12/police-investigate-reported-stabbing-at-broadway-and-pine/",
+   "paras": [
+    "Thanks to a CHS reader for this picture of the scene",
+    "Police and emergency vehicles filled Broadway at Pine after a reported stabbing Friday night but a victim could not be located.",
+    "Seattle Police responded to the intersection just after 10 PM after a caller reported a man had been stabbed. Seattle Fire was called to respond but the victim could not be located.",
+    "According to East Precinct radio updates, police were in contact with at least two people involved with the incident near where it was reported the stabbing occurred on the northwest side of the intersection near Seattle Central.",
+    "One person was later reported in custody apparently related to the incident but we have not yet confirmed details of the arrest.",
+    "UPDATE : Police say there was no stabbing but the incident stemmed from an alleged hate assault:"
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -337,307 +881,20 @@
    "annos": null
   },
   {
-   "id": "f-npr-6066553whitehousepresssecretarymikewaltz",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "What you need to know about new White House press secretary Mike Waltz",
-   "author": "Brian Mann",
-   "date": "2026-12-05",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-   "paras": [
-    "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-205nxs16066529luigimangioneapologyletter",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-   "author": "Brian Mann",
-   "date": "2026-12-05",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-   "paras": [
-    "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-1205nxs16066474trumppardonsbillieholiday",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "author": "Ava Berger",
-   "date": "2026-12-05",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "paras": [
-    "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-coveringfromthestormthathitfloridascoast",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-   "author": "Emily Jones",
-   "date": "2026-12-05",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-   "paras": [
-    "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5078415",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-seonhowpropertytaxcutsimpactlocalbudgets",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-   "author": "Eyder Peralta",
-   "date": "2026-12-05",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-   "paras": [
-    "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6063625",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-literaryawardsaiallegationscaineatlantic",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-   "author": "Kate Bartlett",
-   "date": "2026-12-05",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-   "paras": [
-    "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescv8e0507432joatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "US military executes Fort Hood attacker by firing squad",
+   "id": "f-kuow-h0OVRuSUhyREk5WDFMVk54VlJON01jUk5pWFEoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "'Christmas Pop-Up' is a truly Seattle holiday movie",
    "author": "",
    "date": "2026-12-05",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3AtRzZiejUyMGJESUNYbEpGUHVtUERVZGZsYWVNUUhsdGwtOXlCbVUyaVR5SkR0SExzU1o3NTdpY1o3M1VVaTBHTHFobnFVYjBDdldWNm5NQ1ZuN015SEljcVdvUEpRSmEySjhsS0V2Z3Nfd2ROWmxtdmh0OVRuSUhyREk5WDFMVk54VlJON01jUk5pWFE?oc=5",
    "paras": [
-    "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    "'Christmas Pop-Up' is a truly Seattle holiday movie KUOW"
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc63rgz4d957qoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-   "author": "",
-   "date": "2026-12-05",
-   "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\"."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3a/live/37446e00-f0be-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesckreg03197ygoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-   "author": "",
-   "date": "2026-12-05",
-   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesckjwj1ew53x0oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "After the Burnham bounce, is this week the government's first wobble?",
-   "author": "",
-   "date": "2026-12-05",
-   "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg"
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6x2eg3k37dvoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Two men die in Channel crossing after girl's death",
-   "author": "",
-   "date": "2026-12-05",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescrgj3zn13qy1oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-   "author": "",
-   "date": "2026-12-05",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-iancomculture2026dec05thebestbooksof2026",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The best books of 2026",
-   "author": "Guardian Staff",
-   "date": "2026-12-05",
-   "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
-   "paras": [
-    "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026",
-    "Tell us your favourite book of the year here",
-    "The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of Everything. By Justine Jordan"
-   ],
-   "img": "https://i.guim.co.uk/img/media/304ad5a2fceccc5522c08c5d745b5bdd15621997/0_1485_3525_2820/master/3525.jpg?width=140&quality=85&auto=format&fit=max&s=7981470020a0afe48514444b7cc2322d",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-traliabutwhydoesaparentkilltheirownchild",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Filicide rates are increasing in Australia. But why does a parent kill their own child?",
-   "author": "Achol Arok",
-   "date": "2026-12-05",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child",
-   "paras": [
-    "Covid-related social isolation and cost of living pressures are thought to have contributed to the uptick in the past three to four years",
-    "Get our breaking news email , free app or daily news podcast",
-    "On the afternoon of 30 November, below the popular coastal landmark of Wedding Cake Rock in Sydney’s south-east, the discovery of a mother’s body floating in nearby waters triggered an emergency response.",
-    "The bodies of her two children – an eight-year-old girl and a four-year-old boy – were later found in the family’s Riverwood apartment. The suspected murder-suicide came a day after the death of the 45-year-old father, who drowned during a fishing misadventure at Port Hacking."
-   ],
-   "img": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/485_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=9d0bf34c71d9d5d30aa788cf51d4841f",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-s2026dec05bestservingbowlsplattersdishes",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The best serveware in the US: 17 perfect platters, cake stands and more for your holiday table",
-   "author": "Filter editors",
-   "date": "2026-12-05",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/05/best-serving-bowls-platters-dishes",
-   "paras": [
-    "From handmade ceramics to charming cake stands, we’ve rounded up our favorite beautiful (and practical) serveware",
-    "‘A 100% success rate’: 12 thoughtful gift ideas for the dinner party host",
-    "Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things",
-    "Welcome to Filter finds , a series where Filter contributors share the things they love most – and think you might, too.",
-    "The holidays are an excellent excuse to bring out the good dishes – or finally buy some. We’ve rounded up our favorite beautiful (and practical) serveware, whether you’re hosting a crow d or just want your dinner table to look nice. These handmade ceramics and charming cake stands can make even store-bought snacks look special."
-   ],
-   "img": "https://i.guim.co.uk/img/media/f9af07c3dd1ccc817ba23abf9f198507a317eded/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=0777763f75437c9d0f4306ed13ccb62d",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-2026dec05jensenhuangtrumpmenconsequences",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-   "author": "David Smith in Washington",
-   "date": "2026-12-05",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-   "paras": [
-    "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions",
-    "He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an air of invincibility.",
-    "Huang’s adoring audience, just a block from the White House, offered welcome respite from his gruelling appearances on Capitol Hill , where he was questioned in excruciating detail about extramarital affairs – one with a suspected Chinese spy, another with a subordinate Nvidia employee – that only briefly cost him his job."
-   ],
-   "img": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-uralawakeningmysteriouslostchildrensbook",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "A mysterious children’s book convinced me to become a novelist – but I have never been able to track it down",
-   "author": "Helen Harris",
-   "date": "2026-12-05",
-   "url": "https://www.theguardian.com/culture/2026/dec/05/my-cultural-awakening-mysterious-lost-childrens-book",
-   "paras": [
-    "It was titled Three Farthings for a Candlestick and it was the most wonderful book I ever read, but the internet claims it doesn’t exist. Can anyone shed any light?",
-    "Is it really possible that so much of my life was determined by a book I read when I was barely seven? It seems extremely unlikely but, looking back now, at the age of 70, it does seem that is what happened.",
-    "I found the book in my school library. To call it a library is grandiose; it was a cupboard in my classroom – and not even a particularly big cupboard at that. It was kept locked all week and, once a week, it was opened for each child to choose one book to borrow. Having the books locked away – and only being given limited weekly access to them – undoubtedly made them more attractive, and I remember being excited, waiting for the day when the cupboard would be unlocked."
-   ],
-   "img": "https://i.guim.co.uk/img/media/a29e275a7b4f597cd194bf7ce86e2705bbed6c00/111_72_2310_1847/master/2310.jpg?width=140&quality=85&auto=format&fit=max&s=cb93c949bc345b0bb6d806e4a27736df",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-vironment2026dec05californiaelninowinter",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "California has already been rocked by El Niño this winter. But the danger is far from over",
-   "author": "Gabrielle Canon in San Francisco",
-   "date": "2026-12-05",
-   "url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
-   "paras": [
-    "Experts warn that recent heavy flooding and severe storms could be just a prelude of what’s to come over the next few months",
-    "‘The California coastline won’t be the same after this winter’ – Stateside with Kai and Carter",
-    "The effects of a historic El Niño are already in full swing in California .",
-    "Monstrous waves have slammed into beachside homes and record high tides chewed at coastal cliffs, the outcome from exceptionally warm ocean temperatures that have wreaked havoc in recent weeks. Then a powerful storm dumped 10in of rain in parts of southern California this week, causing major flooding and several debris flows."
-   ],
-   "img": "https://i.guim.co.uk/img/media/d6eb81d3ac3d01f2e320639f6ccbfeefc4829f63/694_0_5730_4587/master/5730.jpg?width=140&quality=85&auto=format&fit=max&s=fcafbf1e738812b75c83f4f6f76d1a99",
-   "fetched": true,
-   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -686,159 +943,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-h0OVRuSUhyREk5WDFMVk54VlJON01jUk5pWFEoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "'Christmas Pop-Up' is a truly Seattle holiday movie",
-   "author": "",
-   "date": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3AtRzZiejUyMGJESUNYbEpGUHVtUERVZGZsYWVNUUhsdGwtOXlCbVUyaVR5SkR0SExzU1o3NTdpY1o3M1VVaTBHTHFobnFVYjBDdldWNm5NQ1ZuN015SEljcVdvUEpRSmEySjhsS0V2Z3Nfd2ROWmxtdmh0OVRuSUhyREk5WDFMVk54VlJON01jUk5pWFE?oc=5",
-   "paras": [
-    "'Christmas Pop-Up' is a truly Seattle holiday movie KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-efounderssonalreadybackstwobezosstartups",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Eric Trump’s new VC fund is led by a prominent Seattle founder’s son, already backs two Bezos startups",
-   "author": "John Cook",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/eric-trumps-new-vc-fund-is-led-by-a-prominent-seattle-founders-son-already-backs-two-bezos-startups/",
-   "paras": [
-    "A new venture capital firm co-founded by Eric Trump — the second son of President Donald Trump — has major ties to the Pacific Northwest, both in its leadership and its early portfolio.",
-    "Perigon Capital Partners is led by managing partner Neil Jain , the son of longtime Seattle-area tech entrepreneur Naveen Jain. The firm has already lined up investments in two ventures led by Amazon founder Jeff Bezos: Kent, Wash.-based space company Blue Origin and San Francisco artificial intelligence startup Prometheus, according to pitch documents obtained by The New York Times in an exclusive report published Friday.",
-    "While Eric Trump owns at least 25% of the Miami-based venture capital firm and is listed as a “control person,” SEC filings identify Neil Jain — a 2019 Stanford University graduate — as manager of the general partner. Crypto mining firm Hut 8 CEO Asher Genoot and American Bitcoin CEO Mike Ho also are listed as part of the leadership team.",
-    "In a statement to Bloomberg News , Eric Trump said he is “proud to be a founding investor” in Perigon and noted that he will not be involved in its day-to-day management.",
-    "For Seattle-area tech watchers, Neil Jain’s role stands out. His father, Naveen Jain, became a prominent figure during the dot-com era as founder and CEO of InfoSpace, later co-founded Intelius and lunar lander startup Moon Express.",
-    "Naveen Jain currently serves as founder and CEO of Bellevue-based gut-health and diagnostics company Viome Life Sciences. GeekWire most recently covered Viome in August, when it acquired clinical plasma-exchange startup Circulate Health.",
-    "Neil Jain did not respond to the Times’ requests for comment. GeekWire has contacted Naveen Jain for comment and will update this story if we hear back.",
-    "Perigon is seeking to raise nearly $200 million for its first fund, Perigon Future Fund I, and has collected $144 million so far from investors in places including the Middle East and Asia, according to the Times.",
-    "Bezos is reportedly seeking outside investment for Blue Origin for the first time, which is nearing completion of a $10 billion oversubscribed financing round. Meanwhile, Prometheus reportedly secured a $38 billion valuation on its most recent funding round, drawing considerable attention because Bezos has taken on the co-CEO title at the upstart.",
-    "According to the pitch documents, Perigon has already made $30 million in investments in companies including Blue Origin and AI and cloud powerhouse Databricks, and its confirmed allocations or investments also include Prometheus and former Uber CEO Travis Kalanick’s new robotics venture Atoms. Future targets listed in the pitch deck include OpenAI, Anthropic and autonomous defense shipbuilder Saronic.",
-    "The New York Times reports on marketing materials that tout “the Perigon Edge” — a network of “government stakeholders” in space and defense — and promise prospective investors access to “oversubscribed rounds.”",
-    "That has raised conflict-of-interest concerns among ethics experts who told the Times that the pitch blurs the line between private dealmaking and White House influence, possibly pressuring startups seeking federal contracts or regulatory favor to let the firm into competitive venture capital rounds.",
-    "The launch puts Eric Trump alongside older brother Donald Trump Jr., a partner at venture firm 1789 Capital, and brother-in-law Jared Kushner, who heads private equity firm Affinity Partners, in raising global capital while their father is in the White House."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/eric-trump-1260x840.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-eermaveronisdoneraisingmoneyafter28years",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Why consumer VC pioneer Maveron is done raising money after 28 years",
-   "author": "Todd Bishop",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/why-consumer-vc-pioneer-maveron-is-done-raising-money-after-28-years/",
-   "paras": [
-    "Maveron ‘s first investment was eBay. Its best, according to co-founder Dan Levitan, was Zulily. But after 28 years and eight funds totaling about $1.3 billion, the Seattle venture firm is done raising money in search of its next big hit.",
-    "Levitan, who started the firm with former Starbucks CEO Howard Schultz and has run it for many years with longtime partner Jason Stoffer, told investors and founders in a letter this week that Maveron won’t raise a ninth fund.",
-    "He’s coming up on 70, he explained, and didn’t want to ask investors to commit to a fund that will run 10 to 15 years when he might not see it through. The firm will make several more investments from its current fund over the next seven months, then focus on the 41 companies it already backs.",
-    "“Chasing deals is a young person’s game,” Levitan said in an interview Friday morning. “Advising portfolio companies is a more experienced person’s game.”",
-    "The decision also comes at a tough time for consumer-focused venture firms. Levitan said the returns in venture capital have never been more concentrated in a small number of category-leading companies, and most of the money is flowing to AI.",
-    "Every company Maveron has backed in the past three years is built around AI in some way, Levitan said. But as venture firms have gotten bigger and chased more capital, consumer startups as a category have lost out.",
-    "“To say that the evolving VC landscape has nothing to do with this is false, but it’s not the primary reason,” he said.",
-    "No heir apparent: Asked why now, Levitan said the window for making new investments from Maveron’s 2022 fund closes next year, and it “just didn’t feel like there was an obvious successor” to lead the next one.",
-    "Stoffer, Maveron’s chief investment officer, said in a separate interview that he came to the firm 20 years ago from the education industry, planning to stay two years before starting something of his own. If he signed on to lead another fund now, he said, it would be the last chapter of his career.",
-    "“I didn’t want to sign up to take the reins and have this kind of be the last chapter of my professional life,” he said.",
-    "Stoffer also pointed to changes in early-stage investing. Fewer early-stage rounds are getting done, he said, and the business has become more institutionalized, with programs such as Y Combinator encouraging startups to move quickly, run auctions among investors and push for the highest possible price. That makes it harder to build the kind of long-term relationships with founders that he values, he said.",
-    "Spending the next four or five years in that kind of process, trying to figure out which companies the biggest investors will put billions behind, isn’t how he wants to spend that part of his career, he said.",
-    "Stoffer said he’s committed to seeing the current portfolio through and delivering a strong return for investors. The startups Maveron is working with now are “the best we’ve ever had,” he said.",
-    "Everyone at the firm has an employment or consulting agreement to stay with the portfolio, Levitan said, calling it “a very orderly transition.” He’ll keep making angel investments with his own money but won’t invest institutional capital.",
-    "From eBay to Zulily: Levitan met Schultz while working on Starbucks’ 1992 IPO, and they started Maveron in 1998 to invest in consumer companies.",
-    "The firm’s first deal set the tone. Maveron put $2.4 million into eBay in June 1998, a stake worth more than $70 million a year later, according to a Seattle P-I story at the time. In 2000, Maveron raised a $340 million fund, then the largest in the Northwest, just as the dot-com bubble burst.",
-    "Schultz has stepped back from the firm over the years and hasn’t been involved recently, Levitan said, though the two remain friends. Schultz still has investments in Maveron’s early funds but didn’t invest in its latest one.",
-    "Business Insider first reported Maveron’s plans on Thursday.",
-    "Seattle’s consumer era: Maveron’s biggest successes came in its hometown, Levitan said. The firm backed Zulily in 2009 and pet insurer Trupanion before that. Both went public and became multibillion-dollar companies.",
-    "“Seattle used to be the ‘it’ spot for consumer innovation,” Levitan said, pointing to Amazon, Expedia and Zillow, along with companies Maveron backed. “And sadly, that stopped.”",
-    "Asked why, he said he wished he knew. The region has done well in AI, enterprise software and cloud, but not in the types of consumer companies Maveron backs. The firm has shifted its focus to San Francisco and New York in recent years, and it won’t renew the lease on its Seattle office when it runs out next year.",
-    "Leslie Feinzaig , founder and general partner of Graham & Walker and founder of the Female Founders Alliance, called Maveron “a Seattle institution.” She said Levitan was the first local VC to host the group at his offices, back when it was “not much more than a meetup of local founders.”",
-    "“They are a great group of people; it’s a sad day for consumer founders,” she said.",
-    "When we read him Feinzaig’s comments, Levitan said, “It gives me chills.”",
-    "Maveron was “in the right spot at the right time,” he said, backing high-impact consumer companies on behalf of investors that include children’s hospitals, the MacArthur Foundation and endowments.",
-    "Looking back, Levitan said he’s proudest of the impact Maveron has had on the communities it served, and of the firm’s longevity. He gave the credit to the founders.",
-    "“VCs are not the value creators,” he said. “We’re kind of the fuel on the fire.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/maveron-stoffer-levitan.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-tupzenityfor700masitraisesrevenueoutlook",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Seattle’s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
-   "paras": [
-    "F5, the Seattle-based application security company, announced Thursday that it plans to buy Zenity , a startup that helps companies protect their AI agents, for about $700 million.",
-    "Zenity’s software keeps track of the AI agents a company uses and builds, including what each one can access and what it’s supposed to be doing. It then blocks actions that stray from that job.",
-    "F5 plans to fold Zenity into its AI security platform, which would extend its protection beyond the apps, APIs and AI models it already covers to the agents that rely on them.",
-    "On top of the $700 million, F5 will grant additional stock to keep Zenity employees. It plans to pay for the deal with cash on hand and a new loan of up to $500 million. The acquisition is expected to close in F5’s fiscal second quarter, which runs from January through March 2027.",
-    "F5 also raised its revenue growth forecast for the current fiscal year to 9% to 10%, up from 8% to 9%. The new outlook includes about $20 million in revenue from Zenity. The company said the acquisition will cut into its profit margins in the near term.",
-    "“Agents now act with an employee’s authority, but having permission is not the same as having the right intent,” F5 CEO François Locoh-Donou said in a statement.",
-    "The deal adds to F5’s push into AI security, after it bought CalypsoAI for $180 million last year and SurePath AI in June. In October, F5’s stock had its worst day in more than 13 years, falling about 20% after the company forecast slower growth and lower margins as it spends more to chase the AI security market.",
-    "F5 shares were down about 2.5% in Friday afternoon trading, after falling as much as 6.5% earlier in the day.",
-    "Zenity was founded in 2021 by Ben Kliger and Michael Bargury and has its research and development team in Tel Aviv and its business operations in New York. It has raised about $185 million from investors including Norwest, SoftBank Vision Fund 2, Intel Capital and Microsoft’s M12, and has more than 230 employees.",
-    "In a blog post , Kliger said the deal gives Zenity reach it couldn’t get alone. “We’re not going anywhere, we’re going further, with a lot more behind us,” he wrote."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2025/10/F5-Tower-Exterior-Lobby-01.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-erinesizovlistenstofruittofightfoodwaste",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Uncommon Thinkers: Katherine Sizov ‘listens’ to fruit to fight food waste",
-   "author": "Sydney Jackson",
-   "date": "2026-12-04",
-   "url": "https://www.geekwire.com/2026/uncommon-thinkers-katherine-sizov-listens-to-fruit-to-fight-food-waste/",
-   "paras": [
-    "Editor’s note: This series profiles five Seattle-area “Uncommon Thinkers,” who will be recognized Dec. 10 at the GeekWire Gala in partnership with Greater Seattle Partners .",
-    "When Katherine Sizov entered her first pitch competition nearly a decade ago, she was a broke University of Pennsylvania student lured by the chance to win some cash. She showed up nervous, empty-handed and rocking the sweatpants she’d just worn to fencing practice; her competitors were suited up Wharton business majors ready with pitch decks.",
-    "Sizov walked on stage, struggled to speak the first 30 seconds, then pitched a low-cost science experiment for a sensor that could predict the shelf life of produce. She won $250.",
-    "“I’ve always been in fancy-schmancy educational settings, but never felt like the smartest one,” Sizov said in a recent interview with GeekWire. “I had great teachers who taught me to be curious, and be the small fish in a big pond.”",
-    "Sizov has since grown that $250 idea into Strella Biotechnology , a Seattle-based company that uses biosensors to monitor produce as it’s stored and shipped, with a goal of improving quality for consumers and reducing food waste. As of November, Strella has raised $26.25 million , employs 20 people and operates in 26 countries. This year, Forbes named Sizov a 30 under 30 for her role as co-founder and CEO.",
-    "“The level to which she’s willing to go sets her apart,” Jeffrey Babin, professor of engineering entrepreneurship at UPenn and one of Sizov’s mentors, told GeekWire. “It’s not about money, it’s about good, hard work and an interest in solving something.”",
-    "Two professors gave Sizov opposite advice about Strella: work in the industry first and learn its problems, or start something now. She chose the second.",
-    "“I don’t know if I’m gonna be around tomorrow,” she said. “I want to work on something where when I’m on my deathbed, I can look back and say I tried to make an impact.”",
-    "Sizov has felt this way since childhood. Her parents emigrated from the Soviet Union seeking treatment for her older sister’s leukemia. In college, she was heading toward an academic career in neuroscience but it didn’t feel actionable enough. Then she stumbled upon a disturbing fact: about 40% of food in the U.S. is wasted, costing $218 billion each year.",
-    "It was a ridiculous number, Sizov thought, and a problem that could be solved. She paired up with bioengineering major Malika Shukurova and put together a team of students to develop a device that could measure ethylene, a hormone fruits and veggies release as they ripen. They named it Strella, which comes from the Russian word for arrow and nods to Strelka , one of the first two dogs to orbit Earth and return alive.",
-    "Babin first met Sizov in 2017 when she was taking engineering classes as a biology major. He became her advisor for the Wharton accelerator program and helped her with Strella. When asked about how her mind worked, he laughed.",
-    "Sizov seemed to be fearless: cold calling strangers, negotiating with multi-generation farmers, helming the startup into a $4 billion industry that hadn’t seen much change. Babin was impressed by how she earned the trust and respect of customers and investors in a male-dominated industry that she had no experience in. Sizov reasoned the savings of $187,000 per storage room — a typical storage operation has 90 rooms — was enough to turn heads.",
-    "In 2019, Sizov’s graduating year, Strella won the UPenn President’s Innovation Prize , including $100,000 for venture funding and a $50,000 stipend.",
-    "“There’s lots of people who want to save the world,” Babin said. “She’s actually out there doing it.”",
-    "Strella’s small, brick-like IoT device contains several sensors that measure inputs like temperature, humidity, carbon dioxide, oxygen and ethylene, along with machine vision. Its software interprets the fruit’s real-time conditions alongside country of origin, packing date and varietal type.",
-    "In Sizov’s words, Strella listens to fruit talking and measures the environment. The result can help packers decide which apples need to be shipped when based on their maturity, or automate banana ripening. Strella works with apples, pears, avocados and citrus, and recently added kiwifruit. Each new crop means learning new ripening conditions without rebuilding the hardware.",
-    "“Bananas, avocados and mangoes kind of suck at the grocery store,” Sizov said. “It’s because the ripening process is very subjective. It’s done by hand.”",
-    "Strella works along the supply chain from farmers to retailers. Sizov’s vision is for the company to be the “ guardian angel of groceries ”, a one-stop shop for quality and tackling food waste at scale. Waste often happens, she said, because the supply chain plays hot potato: a packer might lob a piece of fruit over the fence without knowing what comes after. Strella can follow fruit from the day it’s picked to when it’s consumed.",
-    "Sizov says Strella has monitored about 2 billion pounds of produce and kept more than 20 million pounds from going to waste.",
-    "“That’s one of those things I can’t even wrap my head around,” she said. “In this job, I’m able to make more of an impact than I could have individually.”",
-    "Sizov was in her early 20s when she started Strella, an age she said brought “a lot of confidence that probably shouldn’t have been there.” She invited her Uber drivers to pitch competitions and told “everyone and their mother” what she did, collecting feedback on what worked.",
-    "She remembers the initial grind and setbacks: eating McDonald’s for two years because it was the only place open after midnight; dreaming about emails, her vision turning grayscale; a Sand Hill Road investor pulling a term sheet at the last minute. She’s been through co-founder breakups, which she called “terrible and painful,” and watched big customers back away.",
-    "Growing up watching her dad run a small business and competing in sports had taught Sizov the ugly side of success: years of pain and losing.",
-    "“The hardest part about starting any project, business or otherwise, is that at the end of the day, it’s a reflection on you,” she said. “It comes down to trying to be a better person overall. There’s very few shortcuts.”",
-    "These days Sizov is more reserved and balanced, enjoying hobbies outside of the tech space like reading and hiking, and guarding her sleep. The pressure now is making sure the bills are paid, and taking care of her staff and clients. She treats the work like a lab experiment: lead with questions, research the problem, form a hypothesis, test it.",
-    "“I might be the coxswain, but it’s just a role on a team,” she said. “Sometimes there is no right answer, and we just have to pick a direction and go for it.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/katherine-sizov-strella.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-ridayroundtablemetroendsoffboardpayments",
    "srcKey": "stb",
    "cat": "transit",
@@ -852,102 +956,6 @@
     "Starting on December 11, crews will remove remove 157 off-board ORCA readers from bus stops across King County. Metro expects to complete this work by the end of January."
    ],
    "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/5197244941_2468d97ba7_o.jpg?resize=525%2C350&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-llburgerjointsmovefrombroadwayto19thavee",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Public safety and crisis center concerns loom but rent is prime driver in this Capitol Hill burger joint’s move from Broadway to 19th Ave E",
-   "author": "Justin Carder",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/public-safety-and-crisis-center-concerns-loom-but-rent-is-prime-driver-in-this-capitol-hill-burger-joints-move-from-broadway-to-19th-ave-e/",
-   "paras": [
-    "Rent challenges and public safety issues are behind a new start for 206 Burger on Capitol Hill.",
-    "The First Hill-born burger joint that took over a burger bar at Broadway and Union is leaving the space for a new run on 19th Ave E neighboring sports bar Pitch the Baby .",
-    "206 owner Suren Shrestha tells CHS the expansion to 19th Ave E is a full-on move due to rent in the Harvard Market shopping center space at Broadway an Union where 206 has been operating a location since 2024. Unable to come to an agreement on a lease with the shopping center’s new ownership in San Diego-based developer Tourmaline Capital , tired of public safety issues and challenges with homelessness on Broadway, and concerned about changes coming around the planned late 2027 opening of a new King County mental health crisis center across the street, 206 is now focusing on the 19th Ave E location.",
-    "The exit of 206 is the second food and drink closure in recent weeks for the Broadway street-level tenants of the Harvard Market. CHS reported here on the closure of Garlic Crush where the Mediterranean Express offshoot ended a run of felafel and shawarma affordable dining that stretched back into the 1990s.",
-    "The exit adds to empty street level spaces for the Tourmaline investment including the long-shuttered AT&T store on E Pike, and the empty Chase outlet where the city balked at the pricetag on the space for an East Precinct hub for its CARE Department crisis responders.",
-    "Up on 19th Ave E, CHS reported here on the plans for 206 Burger to take over the restaurant half of the long ago Kingfish Cafe space where Pitch the Bar has been trying to grow a “sports bar for everybody” since the summer of 2025.",
-    "PTB has gotten off to a slower than hoped for start, scaling back early ambitions, and streamlining its business. Remaining owner Monica Dimas took to social media in October with a plea for more support for the bar.",
-    "Shrestha and 206 hope to help turn the game around. Currently also operating in Lower Queen Anne, the burger joint will now make 19th Ave E its Capitol Hill focus following a Thanksgiving Day closure on Broadway.",
-    "The new home for 206 Burger is planned for an early opening over the weekend with a big grand opening in January at 602 19th Ave E. Follow @206burgercompany for updates."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-terarchitectcurrentlyleadingeastprecinct",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "‘Captain of Technology’ — Wilson’s top picks for Seattle Police chief include Real Time Crime Center architect currently leading East Precinct",
-   "author": "Justin Carder",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/captain-of-technology-wilsons-top-picks-for-seattle-police-chief-include-real-time-crime-center-architect-currently-leading-east-precinct/",
-   "paras": [
-    "Seattle Mayor Katie Wilson announced that the city’s nationwide search for the next chief of the Seattle Police Department has been narrowed to three finalists — former SPD Assistant Chief Eric Greening , Spokane Police Chief Kevin Hall , and current SPD East Precinct Captain James Britt .",
-    "Britt has led the precinct since his selection a year ago amid protest from LGBTQ groups over a bungled process led by then- SPD Chief Shon Barnes that would have put the precinct under the control of a cop with a history of department violations.",
-    "According to the mayor’s announcement, the finalists emerged from a pool of more than 40 qualified applicants vetted by an 18-member Advisory Committee co-chaired by retired Washington State Supreme Court Justice Mary Yu and Vulcan Real Estate Public Policy Director Ian Warner . Through the search, Wilson’s office says it collected more than 1,300 community survey responses, held multilingual listening sessions, and met with officers, who the mayor says emphasized transparency, accountability, and a positive department culture.",
-    "“Choosing a police chief is one of the weightiest responsibilities of a mayor,” Wilson said in the announcement. “I am grateful to these leaders who volunteered their time and expertise to guide my decision. Their recommendations reflect their consideration of community and department input in addition to their individual insights gained through decades of combined experience with the Seattle Police Department.”",
-    "Among the trio, Captain Britt stands out as the sole internal candidate currently serving in the department.",
-    "A Seattle-area native and O’Dea High School graduate, Britt is a 24-year SPD veteran who holds a master’s degree in law enforcement and public safety leadership from the University of San Diego .",
-    "Britt’s appointment to lead the East Precinct in November 2025 came under high-profile circumstances. Former Chief Barnes named Britt to the post following intense community backlash over the department’s initial selection of Captain Michael Tietjen . LGBTQ+ advocacy groups including the GSBA chamber of commerce and the Lavender Rights Project condemned Tietjen’s appointment over a lack of transparency and his past disciplinary record which included driving an SUV onto a Capitol Hill sidewalk toward protesters in 2020 and an incident involving the harassment of a transgender woman.",
-    "Barnes apologized for the oversight, transferred Tietjen, and installed Britt to restore trust in the historically high-turnover precinct.",
-    "Before taking over the East Precinct where he oversaw efforts to address soaring public safety issues in the Pike/Pine and Broadway core near Cal Anderson Park , Britt served for four years as SPD’s Captain of Technology and Innovation, spearheading the department’s Real Time Crime Center . Public oversight records indicate that while Britt has been the subject of five Office of Police Accountability investigations during his career, none resulted in sustained findings.",
-    "Wilson expects to announce her final nominee within the next month, pending confirmation by the Seattle City Council."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-smetrobuscatchesfireinthecentraldistrict",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Police: Driver dies after speeding car hits Metro bus, catches fire in the Central District",
-   "author": "CHS Staff",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/police-driver-dies-after-speeding-car-hits-metro-bus-catches-fire-in-the-central-district/",
-   "paras": [
-    "A man died Thursday following a three-vehicle crash involving a King County Metro bus in the Central District, according to the Seattle Police Department .",
-    "SPD said that around 3 PM, witnesses reported a silver Mercedes speeding east on E Yesler ran a red light near MLK Way. The sedan clipped another vehicle, causing it to spin out and strike a King County Metro bus before catching fire, police said.",
-    "According to the Seattle Fire Department , bystanders pulled the driver — reported as a man in his 50s — from the burning Mercedes before crews arrived to extinguish the flames. Paramedics transported the driver to the hospital in critical condition, where he later died from his injuries, Seattle police confirmed.",
-    "SFD said that two occupants from the clipped car, a woman in her 50s and an unidentified adult, were transported in stable condition. King County Metro said that eight passengers were aboard the bus; one sustained minor injuries, while the bus operator was unharmed.",
-    "Seattle Police’s Traffic Collision Investigation Squad closed Yesler between the 2700 and 2900 blocks to investigate the fatal crash."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-onsi638transgendersportsinitiativeonhold",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Court puts Washington’s I-638 transgender sports initiative on hold",
-   "author": "Justin Carder",
-   "date": "2026-12-04",
-   "url": "https://www.capitolhillseattle.com/2026/12/court-puts-washingtons-i-638-transgender-sports-initiative-on-hold/",
-   "paras": [
-    "“I want to applaud the young people today who walked out from their schools to express solidarity with trans youth and parents and all of the people in our state who will be subjected to indignity and injustice if Initiative 638 is allowed to go forward,” Seattle Mayor Katie Wilson posted about Thursday’s protest (Image: @mayor.seattle.gov )",
-    "A King County Superior Court judge has blocked a voter-approved Washington ballot measure barring transgender girls from competing on women’s school sports teams and requiring female athletes to undergo medical verification of their biological sex.",
-    "Meanwhile, hundreds including students from across the city rallied at Seattle City Hall Thursday to protest the initiative.",
-    "Judge Maureen McKee granted a preliminary injunction Thursday halting I-638 on the day it was scheduled to take effect. Approved by voters in November, the initiative requires K–12 students seeking to play on girls’ teams to submit verification from a personal health care provider based solely on “reproductive anatomy,” “genetic makeup,” or “endogenously produced testosterone levels.”",
-    "McKee concluded that plaintiffs including parents of transgender students, TransFamilies , and the Washington Education Association , are likely to succeed in proving the law violates three provisions of the Washington Constitution — the Equal Rights Amendment, the right to privacy, and rules governing how initiatives amend existing statutes.",
-    "Because the measure placed no similar requirements on boys’ sports, McKee found it discriminated on the basis of sex. She also cited testimony from medical experts warning that the mandate could subject girls as young as kindergarteners to “potentially harmful and unnecessary pelvic examinations” or costly blood tests.",
-    "“A later judgment cannot undo an examination or test that has already occurred, restore privacy in information that has been disclosed, or restore a lost athletic season,” McKee wrote.",
-    "Attorneys for the state argued the measure served a legitimate interest in “[p]reserving girls’ sports for biological girls,” while intervenor-defendant Female Athletes United contended the verification rule applied equally to anyone trying out for girls’ teams. McKee rejected that framing as “disingenuous,” noting the rule disproportionately burdens cisgender girls from low-income families who rely on free school “sports fairs” rather than private physicians.",
-    "The ruling preserves Washington’s existing athletic eligibility policies while the lawsuit proceeds.",
-    "While the preliminary injunction remains in effect pending further court orders, the state, school districts, and the Washington Interscholastic Activities Association are barred from implementing or enforcing the initiative.",
-    "“With the stay in place, student-athletes may continue participating under current Washington Interscholastic Activities Association (WIAA) and Seattle Public Schools procedures,” a message to families from Seattle Public Schools read. “No additional verification is required at this time.”",
-    "The lawsuit will now move forward toward a final judgment on whether the initiative violates the Washington Constitution, unless the defendants successfully appeal the injunction to a higher court in the meantime."
-   ],
-   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1079,6 +1087,55 @@
     "This story has been updated to clarify when Dionne Foster worked at Puget Sound Sage."
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/IMG_9896.JPG",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-llburgerjointsmovefrombroadwayto19thavee",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Public safety and crisis center concerns loom but rent is prime driver in this Capitol Hill burger joint’s move from Broadway to 19th Ave E",
+   "author": "Justin Carder",
+   "date": "2026-12-04",
+   "url": "https://www.capitolhillseattle.com/2026/12/public-safety-and-crisis-center-concerns-loom-but-rent-is-prime-driver-in-this-capitol-hill-burger-joints-move-from-broadway-to-19th-ave-e/",
+   "paras": [
+    "Rent challenges and public safety issues are behind a new start for 206 Burger on Capitol Hill.",
+    "The First Hill-born burger joint that took over a burger bar at Broadway and Union is leaving the space for a new run on 19th Ave E neighboring sports bar Pitch the Baby .",
+    "206 owner Suren Shrestha tells CHS the expansion to 19th Ave E is a full-on move due to rent in the Harvard Market shopping center space at Broadway an Union where 206 has been operating a location since 2024. Unable to come to an agreement on a lease with the shopping center’s new ownership in San Diego-based developer Tourmaline Capital , tired of public safety issues and challenges with homelessness on Broadway, and concerned about changes coming around the planned late 2027 opening of a new King County mental health crisis center across the street, 206 is now focusing on the 19th Ave E location.",
+    "The exit of 206 is the second food and drink closure in recent weeks for the Broadway street-level tenants of the Harvard Market. CHS reported here on the closure of Garlic Crush where the Mediterranean Express offshoot ended a run of felafel and shawarma affordable dining that stretched back into the 1990s.",
+    "The exit adds to empty street level spaces for the Tourmaline investment including the long-shuttered AT&T store on E Pike, and the empty Chase outlet where the city balked at the pricetag on the space for an East Precinct hub for its CARE Department crisis responders.",
+    "Up on 19th Ave E, CHS reported here on the plans for 206 Burger to take over the restaurant half of the long ago Kingfish Cafe space where Pitch the Bar has been trying to grow a “sports bar for everybody” since the summer of 2025.",
+    "PTB has gotten off to a slower than hoped for start, scaling back early ambitions, and streamlining its business. Remaining owner Monica Dimas took to social media in October with a plea for more support for the bar.",
+    "Shrestha and 206 hope to help turn the game around. Currently also operating in Lower Queen Anne, the burger joint will now make 19th Ave E its Capitol Hill focus following a Thanksgiving Day closure on Broadway.",
+    "The new home for 206 Burger is planned for an early opening over the weekend with a big grand opening in January at 602 19th Ave E. Follow @206burgercompany for updates."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-terarchitectcurrentlyleadingeastprecinct",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "‘Captain of Technology’ — Wilson’s top picks for Seattle Police chief include Real Time Crime Center architect currently leading East Precinct",
+   "author": "Justin Carder",
+   "date": "2026-12-04",
+   "url": "https://www.capitolhillseattle.com/2026/12/captain-of-technology-wilsons-top-picks-for-seattle-police-chief-include-real-time-crime-center-architect-currently-leading-east-precinct/",
+   "paras": [
+    "Seattle Mayor Katie Wilson announced that the city’s nationwide search for the next chief of the Seattle Police Department has been narrowed to three finalists — former SPD Assistant Chief Eric Greening , Spokane Police Chief Kevin Hall , and current SPD East Precinct Captain James Britt .",
+    "Britt has led the precinct since his selection a year ago amid protest from LGBTQ groups over a bungled process led by then- SPD Chief Shon Barnes that would have put the precinct under the control of a cop with a history of department violations.",
+    "According to the mayor’s announcement, the finalists emerged from a pool of more than 40 qualified applicants vetted by an 18-member Advisory Committee co-chaired by retired Washington State Supreme Court Justice Mary Yu and Vulcan Real Estate Public Policy Director Ian Warner . Through the search, Wilson’s office says it collected more than 1,300 community survey responses, held multilingual listening sessions, and met with officers, who the mayor says emphasized transparency, accountability, and a positive department culture.",
+    "“Choosing a police chief is one of the weightiest responsibilities of a mayor,” Wilson said in the announcement. “I am grateful to these leaders who volunteered their time and expertise to guide my decision. Their recommendations reflect their consideration of community and department input in addition to their individual insights gained through decades of combined experience with the Seattle Police Department.”",
+    "Among the trio, Captain Britt stands out as the sole internal candidate currently serving in the department.",
+    "A Seattle-area native and O’Dea High School graduate, Britt is a 24-year SPD veteran who holds a master’s degree in law enforcement and public safety leadership from the University of San Diego .",
+    "Britt’s appointment to lead the East Precinct in November 2025 came under high-profile circumstances. Former Chief Barnes named Britt to the post following intense community backlash over the department’s initial selection of Captain Michael Tietjen . LGBTQ+ advocacy groups including the GSBA chamber of commerce and the Lavender Rights Project condemned Tietjen’s appointment over a lack of transparency and his past disciplinary record which included driving an SUV onto a Capitol Hill sidewalk toward protesters in 2020 and an incident involving the harassment of a transgender woman.",
+    "Barnes apologized for the oversight, transferred Tietjen, and installed Britt to restore trust in the historically high-turnover precinct.",
+    "Before taking over the East Precinct where he oversaw efforts to address soaring public safety issues in the Pike/Pine and Broadway core near Cal Anderson Park , Britt served for four years as SPD’s Captain of Technology and Innovation, spearheading the department’s Real Time Crime Center . Public oversight records indicate that while Britt has been the subject of five Office of Police Accountability investigations during his career, none resulted in sustained findings.",
+    "Wilson expects to announce her final nominee within the next month, pending confirmation by the Seattle City Council."
+   ],
+   "img": "https://i0.wp.com/www.capitolhillseattle.com/wp-content/uploads/2014/09/Brendan_McGarry_120117_00072-2.jpg?w=125&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1441,6 +1498,23 @@
    "annos": null
   },
   {
+   "id": "f-propublica-CbkNwY3pJaDBBV1pSd3Zva0tPYU9zd1JzOHRBoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "Democratic Lawmakers Demand Answers From VA on Understaffing, Diminished Care",
+   "author": "",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1VkMEtJSGdTRzV6dHlIbTVMZmFjcDJIMk8tLW9ZUkNJVHN3RHJaTE1sNUgzclhjbnpkRzFDWFpZWU9RUEM1VVNxZW9VUGU3VUljaTRHem04ekJhWkIwNWM1czBCSFdsdGE0SG1VRm1BUzZhYVdrd2VMbjlyeHBCbkNwY3pJaDBBV1pSd3Zva0tPYU9zd1JzOHRB?oc=5",
+   "paras": [
+    "Democratic Lawmakers Demand Answers From VA on Understaffing, Diminished Care ProPublica"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-stb-sitblogcom20261203seattletransitmapv2611",
    "srcKey": "stb",
    "cat": "transit",
@@ -1493,15 +1567,15 @@
    "annos": null
   },
   {
-   "id": "f-grist-vZW42Tm1PRUZZUjdUYTNLeGhORERtaG9NNkpnoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "Warren Buffett believed in climate change — and profited from its causes",
+   "id": "f-kuow-EM4X1d0VHN3MzdndzBqc0ZKeGl2c01sTzlfMAoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "$42 million tax break attracts zero data centers to Puget Sound, audit finds",
    "author": "",
    "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWF6TUV0UzI1RE1PeXl5bjNPczlycXdDbFozamU1NVZkUTZoVVo2NmV5ZUFPbUZ5LUpfUUtLNEN2MHlpNVNxakIzNE5HYW9YZzlPRGVuN0c4cFZnb0VYSFU3NmJYcDE4VXdadnFVZ0FvZW42Tm1PRUZZUjdUYTNLeGhORERtaG9NNkpn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUFKWV9JNmk5YWhyT3UtU2habk9paHpoU3FLZHZKTGg2R2d1djdEZTlBM1lmZFVuRFU2bHRJRmVYQmpCWnBYN3pEb0lpNEhadlA3VmF0MzZBM1ZZeVVlcUdKcnJmNUpwYXlwRTFHMnppdGN2QmZlMUtoYlFPZkZ0cDR2SW02MlNfQnh4dGhCQnRFUEpGa3l6WERSMU1NWTdaV0hhbEM4X1d0VHN3MzdndzBqc0ZKeGl2c01sTzlfMA?oc=5",
    "paras": [
-    "Warren Buffett believed in climate change — and profited from its causes Grist"
+    "$42 million tax break attracts zero data centers to Puget Sound, audit finds KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1527,15 +1601,49 @@
    "annos": null
   },
   {
-   "id": "f-kuow-EM4X1d0VHN3MzdndzBqc0ZKeGl2c01sTzlfMAoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "$42 million tax break attracts zero data centers to Puget Sound, audit finds",
+   "id": "f-grist-vZW42Tm1PRUZZUjdUYTNLeGhORERtaG9NNkpnoc5",
+   "srcKey": "grist",
+   "cat": "climate",
+   "title": "Warren Buffett believed in climate change — and profited from its causes",
    "author": "",
    "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUFKWV9JNmk5YWhyT3UtU2habk9paHpoU3FLZHZKTGg2R2d1djdEZTlBM1lmZFVuRFU2bHRJRmVYQmpCWnBYN3pEb0lpNEhadlA3VmF0MzZBM1ZZeVVlcUdKcnJmNUpwYXlwRTFHMnppdGN2QmZlMUtoYlFPZkZ0cDR2SW02MlNfQnh4dGhCQnRFUEpGa3l6WERSMU1NWTdaV0hhbEM4X1d0VHN3MzdndzBqc0ZKeGl2c01sTzlfMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWF6TUV0UzI1RE1PeXl5bjNPczlycXdDbFozamU1NVZkUTZoVVo2NmV5ZUFPbUZ5LUpfUUtLNEN2MHlpNVNxakIzNE5HYW9YZzlPRGVuN0c4cFZnb0VYSFU3NmJYcDE4VXdadnFVZ0FvZW42Tm1PRUZZUjdUYTNLeGhORERtaG9NNkpn?oc=5",
    "paras": [
-    "$42 million tax break attracts zero data centers to Puget Sound, audit finds KUOW"
+    "Warren Buffett believed in climate change — and profited from its causes Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-grist-kFlc2RabGZ0T3oyQ3dfaFd0SktLSDNfOFJBVgoc5",
+   "srcKey": "grist",
+   "cat": "climate",
+   "title": "How the courts could still sink Trump’s deep-sea mining plans",
+   "author": "",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tMkMtWDA5VFpYc1hwNC1zTmx6MHFOLUkzOUoxVmhhNWNxVHBiU1BXTlp3ZjNUdVhnZWxxTS1GNkcyMDlyaXJ6RzBndHIydm11V2R4al9yWkpjbHN1akFlc2RabGZ0T3oyQ3dfaFd0SktLSDNfOFJBVg?oc=5",
+   "paras": [
+    "How the courts could still sink Trump’s deep-sea mining plans Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-invw-tWSm1DSUhVdk1yV3VkbnlESk5VSGU3Nnh1VzAoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "How a Washington gun law turned an armed robbery conviction into a 95-year sentence",
+   "author": "",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1gtTWNiYjdCZS1JTEE4TWZ2WVVQTEczWFB0Q0JybTNGeEJqWlkwOFVWWXJjNkJWdUJEQ0g1Yl9sZ3hJcEhhV19lRGdYR0RkZ1JLWFlnUENaamdfUFJwcFVRc3dlb3d0WGJRWTFHMFlDTXJBZGc1Q0Z3a0VuNGdIXzZfYW1NanFVQzJOaGlMTVVZTmVMWmRITEdUR2tWSm1DSUhVdk1yV3VkbnlESk5VSGU3Nnh1VzA?oc=5",
+   "paras": [
+    "How a Washington gun law turned an armed robbery conviction into a 95-year sentence InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1596,6 +1704,23 @@
    "annos": null
   },
   {
+   "id": "f-kuow-FFYXR2WHBzODVwSnVYZ3BERmJyVEFrUUxzN3coc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Washington restaurants face perfect storm of economic pressures",
+   "author": "",
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlRTcUh0N240ZXhtZUxXUlpLcmVCaXBrazBxSk5LcjNiUlV2TWVlZVBrTG9iYmZ0aTdmM1RPMExmUVUzTGNfbDY5WTIzN2FuczdvOE9YeUZUX3laajB3eVlNakJOV0xPbTRPM2I4LXFjQTF4OXIxMjBYSTZ4S3hBUmdFS21ZeHFFYXR2WHBzODVwSnVYZ3BERmJyVEFrUUxzN3c?oc=5",
+   "paras": [
+    "Washington restaurants face perfect storm of economic pressures KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-grist-DZqZGM1RFpuazZZd18ydTFadGtRMUpRZGF5Vgoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1630,57 +1755,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-GSHdYZW5DTGctc3JLWllLNGxKQWRmcmkzOW9noc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "I-638 is headed to court. Here’s what’s behind legal, medical, and political divides over trans girls in girls’ sports",
-   "author": "",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM1M0VGdlSHJCNHpBTmJDU1BlVkZaRlo2TV92OFZleXBUbjVzR21NcXZJMDlRM3VKeFoyN1dobXdoRGtnRDZOUEdXM0pYN0xxcFhmZkZ1bXBSaG0zM3BOWXVOVGpSZHlCWHJuamJENjBXSmcxd19ZbWhWUHh6MEs1ODdBcjZXbVVOTEpsTlE4X0dmMzY3RkVpUUk0clNlMG82cG5xMnM4RVdLVzZDX1JlSEJYa1F5eWxmSktsTGcwU3lLejdyYXFwNGJVUlJlQ0dCdW1GSHdYZW5DTGctc3JLWllLNGxKQWRmcmkzOW9n?oc=5",
-   "paras": [
-    "I-638 is headed to court. Here’s what’s behind legal, medical, and political divides over trans girls in girls’ sports KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-FFYXR2WHBzODVwSnVYZ3BERmJyVEFrUUxzN3coc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Washington restaurants face perfect storm of economic pressures",
-   "author": "",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlRTcUh0N240ZXhtZUxXUlpLcmVCaXBrazBxSk5LcjNiUlV2TWVlZVBrTG9iYmZ0aTdmM1RPMExmUVUzTGNfbDY5WTIzN2FuczdvOE9YeUZUX3laajB3eVlNakJOV0xPbTRPM2I4LXFjQTF4OXIxMjBYSTZ4S3hBUmdFS21ZeHFFYXR2WHBzODVwSnVYZ3BERmJyVEFrUUxzN3c?oc=5",
-   "paras": [
-    "Washington restaurants face perfect storm of economic pressures KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-oa2dpSkJEc0VzeHpGdEM0REV0R0ZNcjI2SGkwoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
-   "author": "",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb2JwcVpQYkdqWFRxbF9hRHg3VUxqdURUY2pYSHh2dGx2MGw3WkxodG9XNmpCMldMUkhZYXNBZ1pyWmF1VElmd2RYd0xTek13RjlEQU5Uc0FrdHNxQkVQMjJNWUxuaWlZVG0xY2VXLUdUYnRLME5wSmRuR21oa2dpSkJEc0VzeHpGdEM0REV0R0ZNcjI2SGkw?oc=5",
-   "paras": [
-    "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-propublica-mVRdUVBX3hkcnFoN05MeFc1UW4zUnV5QTJDawoc5",
    "srcKey": "propublica",
    "cat": "local",
@@ -1690,40 +1764,6 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kZDV4ZnZJV1FIOTM5NHFVOHY1aUNkTVYzR19oWUFiQ1AxTUVzZTFrRlFtaWZIbU5yVER0S0F6Q3hHSVJqNWpoRzhFN2NuTG9BU0xIYVBxdXhzS0lhZmVRdUVBX3hkcnFoN05MeFc1UW4zUnV5QTJDaw?oc=5",
    "paras": [
     "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know. ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-9pNzlzMXhpRndFUXRRMXNmOURuUjRadlVDdlkoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "Minnesota Immigrants Sent Out of State by ICE Were Nearly Twice as Likely to Be Deported",
-   "author": "",
-   "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSElyVm43XzdXekktMmtJQkJJVm9BTWwzOXJKVlh3RnBMZDZQZkR6TmV6UE52TURhUmJfeGo1NkhaUE5nUnh6b2NkWTRQcm1SUlFyMWV0TS0wRGZpOEE5M0ZYd1F5RlJEa0QweEx0eUlqOHdnNFI0RW9pNzlzMXhpRndFUXRRMXNmOURuUjRadlVDdlk?oc=5",
-   "paras": [
-    "Minnesota Immigrants Sent Out of State by ICE Were Nearly Twice as Likely to Be Deported ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-xWERFX0Q5QzYtS0lJcnBFVzVFVGEzV05PQ2VZoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Idaho parole reforms barely eased prison growth. Twelve years later, lawmakers seek new solutions",
-   "author": "",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3REY1JwcllOZEF5NVdwa19vR0J3YkVudVFNZmVHUFZUcUZFcGtyUzZ5SXBLQkpId2Rmbi1XRml3YTVjYllvWHpWeF9hc19aQ3E5NUtvS2ZaU3hSTDJ3cm1fQTNuS3oycjkxOEJzaGFFODN1UTZMQUhqaWhZSkk2V3llbUlMVkxiRDVTaElSeE5GWHhHNE1xNXctQTY1U2lIUWVheXdXc2ZzdGcxWERFX0Q5QzYtS0lJcnBFVzVFVGEzV05PQ2VZ?oc=5",
-   "paras": [
-    "Idaho parole reforms barely eased prison growth. Twelve years later, lawmakers seek new solutions InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1859,29 +1899,6 @@
    "annos": null
   },
   {
-   "id": "f-stb-nsitblogcom20261126elevatedlinetoballard",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Elevated line to Ballard",
-   "author": "Martin Pagel",
-   "date": "2026-11-26",
-   "url": "https://seattletransitblog.com/2026/11/26/elevated-line-to-ballard/",
-   "paras": [
-    "At the Ballard Town Hall meeting somebody asked whether Sound Transit had considered elevating the line instead of tunneling to reduce cost and build it earlier. Sound Transit’s response was that they cannot imagine any way to build an elevated Link light rail line through downtown and meet current environmental requirements. An elevated line would certainly be cheaper and faster to build and easier for riders to access than the currently planned deep tunnel. Could any of the alternative modes I described make it possible to build an elevated line through downtown?",
-    "As Kubly/Reed recently pointed out, current Link trains needs very long stations. That makes it difficult to find a location for an underground station which does not interfere with existing building foundations, but also to fit an elevated station into the existing street valleys. For more infrequent lines, the station also has to allow sufficient waiting area requiring wider platforms. As Kubly/Reed pointed out, automated light metro systems allow more frequent but shorter trains which reduces the size of the station area. Link also requires a pole for overhead wires, an emergency and maintenance walkway, and potentially noise barriers along its guideway for a total width of about 29 feet . Link’s maximum turn radius (82 feet) and maximum grade (6%) also create challenges to fit the guideway into downtown. Monorail guideways are visually less bulky but still require a separate emergency walkway. When the Monorail Project suggested running the Green Line through downtown as an elevated line, people were also concerned about their privacy as riders may peek into their windows. Link would require an even wider guideway than the monorail.",
-    "Modern guideways such as used by TSB Maglev integrate the emergency walkway into the middle of the track rather than between the two tracks and only require a 20 feet wide guideway. With a center platform, a station requires a width of 50 feet (60′ for Link). To scale Seattle’s hills, grades of up to 10% can be handled. Construction is much faster and less disruptive as the guideway is prefabricated. Once the columns are built, the guideway gets trucked in and placed by crane.",
-    "Various elevated alignments have been considered in the past (or should be):",
-    "Modern maglev guideway technology may also make it feasible to run along 15th Ave W through Interbay and use precast modules for a station above the road. As such technology also allows for grades up to 10%, it may even allow a bridge over the ship canal. Otherwise a ship canal tunnel would still be required unless Sound Transit would consider a Salmon Bay gondola for now and save even more.",
-    "The downtown alignments could also be used to connect with the West Seattle line. The First Hill alignments would create a great alternative if the current downtown tunnel is out of service, with transfers at Westlake and Mt. Baker.",
-    "Elevated guideways also make it much easier to add branches (for example to serve Aurora Ave) or add a station later – practically impossible in case of a drilled tunnel.",
-    "While an elevated line would be far cheaper, it would probably require a new EIS submission. That would add a few years to the timeline, but because of the lower cost, construction could start immediately once federal approval has been obtained. That may still allow an opening date closer to the 2032 target date than waiting until 2060 and we would not have to burden our grandchildren with paying off a much larger debt."
-   ],
-   "img": "https://i0.wp.com/entwicklungsstadt.de/wp-content/uploads/2021/02/EWS-GRAFT-MBG-6.jpg?w=525&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-eater-0071bestseatacairportfoodrestaurantguide",
    "srcKey": "eater",
    "cat": "food",
@@ -1979,6 +1996,23 @@
    "annos": null
   },
   {
+   "id": "f-kuow-ObTJJeUhxNVAwT3doazRtVWxCdXlNWTh5dlRnoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Attorney says father, daughter arrested on Sea-Tac jetway were following legal pathways",
+   "author": "",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcVdQbjhITUlMNVMtbUs2Q2RRczVoTVk5NGFDVnhTMXg0MlFxU0R2Vmk3QVkzOEVDQ2k1NXd4Nkd4LThsTXZFQ3ZWc1FZaVpoTDJIQ1E0X2dqNktWTVI1NjFpMGp4MVpXeXhOcGtVWldtNG9faDhTRUdJZTVITEtZdzB6Y0pzM0ZaY3VtU1VOdDdyWXo3Qm0zMHlReUpWV21KaDRXXzFvVloxRk1OUVhObTJJeUhxNVAwT3doazRtVWxCdXlNWTh5dlRn?oc=5",
+   "paras": [
+    "Attorney says father, daughter arrested on Sea-Tac jetway were following legal pathways KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-invw-jU1Q2aWVqUWdxQ3h3YzlhaWxlMFNLdDNHcG9noc5",
    "srcKey": "invw",
    "cat": "local",
@@ -2022,23 +2056,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBDaVlEWlJvYk9wVV9aakNtam43Z1dtckUzZ25HckxKaWZCQXFMNDZYT0lOd3hzQ1k3RTFUN0NidDlLTmJ6V2JYenEtT0dqSUNCRjUxTVVCc2lpZzBoZHpZZkdyRmxoZ0ZORHhveU5mMjVTVHBlOFIwTDFDYTVjMVlWNE9OMlBaNjFKa0YtczRoS2NjOU5JSFllMVVMOTNlMVp6TC1CZVZmVDlpWEVxQXU1TC1UQTd1M214SThWU0o?oc=5",
    "paras": [
     "Spokesman-Review nonprofit plan dies with editor's departure InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-zBKTVlHMkIyLVFwUVVqM3prNDUxMlJTTzR3QQoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "What Congress’ bill to speed up energy projects would mean for you",
-   "author": "",
-   "date": "2026-11-18",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjJLWEFrVG9WUGFWV01iaXB3aGVKTDFlQWZ2bFBLbjVXd05ueE8wQVJSUzlwcHNLVWM5cTNGNmpiTDZaelJhcFItRmpkSGYtWFdfM3czVUtoZERjRFJnYm1tRU9MZVBaZU9GNnZNczdKRS1aRVRPTzJBTzFiNVM4TVpiUUEzc1RJTWxrU0Y3djMya1FFblZWdmF1UzBKTVlHMkIyLVFwUVVqM3prNDUxMlJTTzR3QQ?oc=5",
-   "paras": [
-    "What Congress’ bill to speed up energy projects would mean for you Grist"
    ],
    "img": "",
    "fetched": true,
