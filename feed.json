@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-12T07:57:04.073Z",
- "builtFor": "2026-12-11",
- "builtHour": "23",
+ "builtAt": "2026-12-13T06:09:07.778Z",
+ "builtFor": "2026-12-12",
+ "builtHour": "22",
  "count": 84,
  "sources": [
   {
@@ -87,10 +87,183 @@
  ],
  "articles": [
   {
+   "id": "f-npr-1212gs1159087milwaukeemosquevictimgunman",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+   "author": "The Associated Press",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+   "paras": [
+    "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm5y14z7rdp5oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Burnham says plan will address 'social vandalism' of austerity",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc64gnyz3ryepoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Buckingham Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescw80820g2ppkoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc6n839e57d0noatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescj752gxznryxoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc59/live/52ebaab0-f67c-11f1-93d4-672fc7cf94f5.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-akeaway17tipsforhostingathomeandlovingit",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Delegate, dim the lights and order takeaway: 17 tips for hosting at home – and loving it",
+   "author": "Sarah Phillips",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/delegate-dim-lights-order-takeaway-17-tips-for-hosting-at-home-and-loving-it",
+   "paras": [
+    "Do you overprepare, leave things until the last minute and panic about creating the right ambience? Experts explain how to organise a party you’ll enjoy as much as your guests",
+    "Some people are natural hosts while others crumble at merely sending out the invites. How can you throw a party that is enjoyable for guests and doesn’t leave you on the verge of a nervous breakdown? Hosting experts share their advice on the secrets to having a low-stakes gathering that is high on fun – even for the host."
+   ],
+   "img": "https://i.guim.co.uk/img/media/71fe128d8031708b9d384c12b62c9a7e7e4d4b51/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=13b92d000c4c1be9d0bf90d719e5c281",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-alandharmdoctorwhotoldmeihadbreastcancer",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer?",
+   "author": "Annalisa Barbieri",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/guardian-advice-columnist-words-can-heal-and-harm-doctor-who-told-me-i-had-breast-cancer",
+   "paras": [
+    "This man delivered terrible news as if he were telling me a package had been lost in the post",
+    "We are in a room in the breast care unit of my local hospital. It is September 2024 and the last of the summer sunlight is streaming in through the window, catching rays of hospital dust. I’m sitting with my husband and my childhood friend Alex who has come with us for moral support. Then there is a breast surgeon and specialist nurse. My heartbeat is in three figures. I already know what the surgeon is going to say; two weeks previously the radiographer at my mammogram had told me I had breast cancer.",
+    "So for me, today is a confirmation, but of course I’m hoping that somehow a terrible mistake has been made, because I feel fine."
+   ],
+   "img": "https://i.guim.co.uk/img/media/0d3754a92325053edfe535d81a04d75453824675/0_0_7559_6047/master/7559.jpg?width=140&quality=85&auto=format&fit=max&s=4a7855a8bfae2c388fc0b00a61bf1ca7",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-pecreatesatelliterivaltoelonmuskstarlink",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+   "author": "Mark Sweney",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+   "paras": [
+    "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications",
+    "Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race.",
+    "In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites."
+   ],
+   "img": "https://i.guim.co.uk/img/media/1491298b2d2c7d614f49b175b911e3f2debb131b/24_0_975_780/master/975.jpg?width=140&quality=85&auto=format&fit=max&s=0b3e6222b9a5f1b8cb2f787e48d4153e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-trunonexplosionsanobelprizewinnerandmore",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "What drives our 2026 Uncommon Thinkers, from the ocean floor to outer space",
+   "author": "Todd Bishop",
+   "date": "2026-12-12",
+   "url": "https://www.geekwire.com/2026/uncommon-thinkers-fruit-that-talks-rockets-that-run-on-explosions-a-nobel-prize-winner-and-more/",
+   "paras": [
+    "Recorded backstage at the GeekWire Gala , this episode of the GeekWire Podcast features conversations with our 2026 “Uncommon Thinkers” — five inventors, scientists and entrepreneurs from the Seattle region recognized for taking on big problems in new ways.",
+    "Nobel Prize-winning molecular biologist Mary Brunkow is a distinguished investigator at the Institute for Systems Biology. Letters from patients with autoimmune diseases have shown Brunkow how common and serious those disorders are. She’s now using the platform the Nobel gave her to speak up for research funding and for women in science.",
+    "Katherine Sizov is co-founder and CEO of Strella , which makes sensors that tell when fruit is ripening. Sizov took on the problem after reading that 40% of food is wasted before anyone eats it. The company is expanding to citrus and kiwi next, and her long-term hope is a food supply chain designed for people, not the other way around.",
+    "Saf Rabah , founder and CEO of Govstream.AI , is using AI to speed up building permits. Rabah says every month of delay adds $3,000 to $7,000 to the cost of a typical housing unit, which keeps people from affording homes where they work. The company’s long-term goal is same-day approval for any permit application that’s complete and meets the requirements, compared with a median of 22 months today.",
+    "Alexis Harroun is co-founder and CEO of Juno Propulsion , which plans to fly a new kind of rocket engine in orbit next year. Harroun was hooked on rockets after watching her first engine test with the University of Washington’s rocketry team. She says the technology could eventually let a rocket like the Falcon 9 carry twice as much cargo to space on each launch.",
+    "Andrew Redd is founder and CEO of Endurance Energy , which is trying to pull power from volcanoes on the ocean floor. Redd says he left his prior role at SpaceX because this was his dream job, and he felt that if he didn’t do it, no one would. The company plans to put its first multi-megawatt generators in the water in 2027 and start commercial operations by 2028.",
+    "Uncommon Thinkers is presented in partnership with Greater Seattle Partners .",
+    "Subscribe to GeekWire in Apple Podcasts , Spotify , or wherever you listen.",
+    "Audio editing and production by Curt Milton."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/saf-alexis-mary-andrew-katherine-20261210_GeekWire_Gala_182-1260x840.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
    "id": "f-geekwire-ftleaderreturnsseekoutceodepartsforunify",
    "srcKey": "geekwire",
    "cat": "tech",
-   "title": "Tech Moves: Impinj names COO; Microsoft leader returns; Unify taps new CEO after SeekOut departure",
+   "title": "Tech Moves: Impinj names CCO; Microsoft leader returns; Unify taps new CEO after SeekOut departure",
    "author": "Lisa Stiffler",
    "date": "2026-12-12",
    "url": "https://www.geekwire.com/2026/tech-moves-impinj-names-coo-microsoft-leader-returns-seekout-ceo-departs-for-unify/",
@@ -129,6 +302,51 @@
     "— Washington Technology Industry Association has promoted Amy Harris from director to VP of government affairs. She joined the association in 2025 from Red Strategies, which provides fundraising and consulting for conservative candidates and organizations."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Aileen-Ryan.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-sunamielectiontakeawaysinwashingtonstate",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Five Blue Tsunami Election Takeaways in Washington State",
+   "author": "Zane Gustafson",
+   "date": "2026-12-12",
+   "url": "https://www.theurbanist.org/five-blue-tsunami-election-takeaways-in-washington-state/",
+   "paras": [
+    "Now that the votes have all been counted and the dust has settled on the 2026 midterms, a proper analysis is finally possible.",
+    "To recap the headline results: Washington State will once again send eight Democrats and two Republicans to Congress. And come January 2027, Democrats will have a 69 to 29 supermajority in the state House and a 30 to 19 majority in the state Senate, falling just three seats short of a supermajority in the upper chamber.",
+    "Here are five takeaways that go beyond the headlines.",
+    "The nationwide popular vote shifted more than 15 points toward Democrats from R+1.5 in 2024 to D+14 in 2026. However, the shift in already-blue Washington was a mere 8.5 points. Kamala Harris won the state in 2024 by 18.2 points, 57.2% to 39.0% for Donald Trump. Adding up the congressional results in 2026, Democrats won by 26.7 points, with 63.1% of the vote compared to just 36.4% for Republicans.",
+    "The two districts won by Republicans, WA-4 in Central Washington and WA-5 in Eastern Washington, both shifted by more than the national average. WA-5 shifted by 17 points. U.S. Rep. Michael Baumgartner won in 2024 by more than 21 points, but won in 2026 by a margin of just 52% to 48%.",
+    "WA-4 likely shifted even more, from having a choice between two Republicans in the 2024 general election to electing Republican Amanda McKinney in 2026 by a margin of just 54% to 46%.",
+    "Figure 1: Blue shift by state (2024 presidential to 2026 congressional)",
+    "When the 2027 legislative session begins, the Democratic party will have the largest state House majority either party has had since Republicans controlled 72 seats following the 1946 elections.",
+    "But as the map below shows, even those numbers do not show the scale of the Democratic victory. Concentrated along the I-5 corridor from Everett to Olympia, Democrats won 25 legislative districts by more than 20 points (dark blue).",
+    "Figure 2: Washington State 2026 House Results by Average Margin of Victory",
+    "In other words, Democrats won a majority of the 49 state legislative districts by more than 20 points!",
+    "Democrats won 10 more seats in five districts by an average of at least 15 points (medium blue). The closest race in these districts was LD24 position 2, in which Democrat Kaylee Kuehn beat Marcia Kelbon by 9.5%. Tellingly, Marcia Kelbon eschewed the Republican label to run as an independent.",
+    "Democrats secured the 66 seats necessary for a supermajority by sweeping LD17, LD18, and LD26 (light blue). The only true swing districts were LD25 (Puyallup), which Democrats won both seats by less than 2%, and LD 12 (Monroe to Chelan), which elected one Democrat and one Republican.",
+    "On the other side, Republicans won just six districts by more than 20 points (dark red), and another six districts by between 10 and 14 points (medium red). Democrats even came with 5 points of winning three more seats in the House: both seats in LD35 and one seat in LD39 (light red).",
+    "It is only due to the fact that only half of the senators are elected in each cycle that Democrats do not already have a majority in the state Senate.",
+    "Four Republican Senators who will be up for reelection in 2028 saw their districts elect two Democrats to the House in 2026. The Senate races in LD25 (Puyallup), LD17 (Camas), LD10 (Whidbey Island), and LD14 (Yakima Valley) will be key battlegrounds as Republicans try to maintain any relevance in Olympia. Republicans will also have to defend mountain-straddling LD12, which elected one Democrat and one Republican to the House.",
+    "Democrats only need to flip three of these five Senate seats to win the supermajority.",
+    "The easiest to flip, thanks to court-mandated redistricting to draw a majority-Latino district, will likely be LD14. Redrawing the 14th to include parts of Yakima, Sunnyside, Kennewick, and Pasco affected the boundaries of all the surrounding districts. Democrats won the two House seats in LD14 by an average of 16 points, while Republicans won in LD15 (northern Yakima) by 23 points and Republican incumbents in LD8 (Kennewick) were reelected unopposed.",
+    "However, because Democrats won LD17 by an average of 11 points, the redrawn Yakima Valley likely netted Democrats only two seats in the House.",
+    "Even without this redistricting, Democratic supermajorities in both chambers would be within reach.",
+    "Figure 3: 2026 House Results in Vancouver, Yakima, and the Tri-Cities",
+    "Some of the most interesting races in 2026 were between Democrats in heavily blue-areas. Shown below in green are the 11 districts that featured at least one Democrat vs Democrat contest.",
+    "Figure 4: Eleven districts featured Democrat vs Democrat contests (green)",
+    "The divisions between Democrats played out along different lines in different districts. Depending on the race, ideology (centrist vs progressive), age (experience vs youth), and temperament (uniter vs fighter) were more or less important factors. Sometimes the more progressive candidate won, sometimes they lost, and sometimes it was difficult to tell which candidate was more progressive.",
+    "Based on the 2026 results, neither faction can claim a clear victory. The only clear takeaway is that there are differences of opinion within the near-supermajority Democratic Party in Washington State.",
+    "Each legislative district in Washington currently elects two representatives in separate elections.",
+    "In a highly partisan time like today, 48 of the 49 districts elected representatives of the same party. Only LD12 elected two representatives of different parties. LD25 nearly did the same, but Democrat Jenn Marie Strickland narrowly defeated Republican Cyndy Jacobsen by 0.14%.",
+    "This voting system – two concurrent single-winner elections – makes the House a near copy of the Senate, just twice the size.",
+    "With the Republican party so far from regaining power, Washington is increasingly a one-party state. But while most of the Democrat vs Democrat races lacked clear distinction, trailblazing democratic socialist 43rd LD Rep. Shaun Scott (Capitol Hill) was joined by a second democratic socialist, newly elected 37th LD Rep. Jaelynn Scott (Central District).",
+    "Only time will tell if the incoming Democratic supermajority will act together or if the already existing factions will harden in such a way that creates a true multiparty system."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/olympia-capitol-dome-by-doug-trumm-20241129-1-.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -230,132 +448,229 @@
    "annos": null
   },
   {
-   "id": "f-bbc-lesckreglqz01e2oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
+   "id": "f-npr-trycanhelpyouwhenyouhaveabeautyemergency",
+   "srcKey": "npr",
    "cat": "national",
-   "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-   "author": "",
+   "title": "How poetry can help you when you have a beauty emergency",
+   "author": "Sarah Robbins",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
    "paras": [
-    "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry."
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6070981",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-bbc-lescm5y1zypdy9noatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
+   "id": "f-npr-dntcomeasasurprisetothosewhowerewatching",
+   "srcKey": "npr",
    "cat": "national",
-   "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-   "author": "",
+   "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+   "author": "Adam Raney",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
    "paras": [
-    "The prime minister is due to set out his long-term vision for the country next week."
+    "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid."
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c25/live/31503250-f5ae-11f1-8195-9b194497d3ab.jpg",
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076323",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-bbc-lescry86e9jv18woatmediumRSSatcampaignrss",
+   "id": "f-npr-1212nxs16076837geminidsmeteorshowerpeaks",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+   "author": "Chandelis Duster",
+   "date": "2026-12-12",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+   "paras": [
+    "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6560x4791+0+0/resize/6560x4791!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2Fd5%2Fe891d97449b29cf1d330a9f20891%2Fgettyimages-2251246446.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-g20261212nxs16076840jackyliangdeathrally",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+   "author": "Ava Berger",
+   "date": "2026-12-12",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+   "paras": [
+    "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-atalanseparatistpuigdemontreturnstospain",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+   "author": "The Associated Press",
+   "date": "2026-12-12",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+   "paras": [
+    "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7936x5291+0+0/resize/7936x5291!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fc5%2F24f0fb6d41dcad13cb74e84294be%2Fap26346353838663.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm62p9gw82kyoatmediumRSSatcampaignrss",
    "srcKey": "bbc",
    "cat": "national",
-   "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+   "title": "Lacey Turner forced to withdraw from Strictly after injury",
    "author": "",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
    "paras": [
-    "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff."
+    "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show."
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/34bf2a00-f661-11f1-8195-9b194497d3ab.jpg",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-bbc-lesc8zx9qzlpwk9oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
+   "id": "f-conversation-afutureofsmallermorefocusedsummits298808",
+   "srcKey": "conversation",
    "cat": "national",
-   "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-   "author": "",
+   "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+   "author": "<name>Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service</name>\n      <foaf:homepage rdf:resource=\"https://theconversation.com/profiles/tamar-gutner-2212794\"/>",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808",
    "paras": [
-    "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines."
+    "Leaders of the world’s largest economies will gather in Miami on Dec. 14, 2026 for the start of a two-day summit that has sparked controversy before it has even kicked off.",
+    "The G20 summit in Florida marks the end of the U.S. rotating presidency of the G20 group of nations – and Washington has pointedly left some notable figures off the invite list. South Africa’s Cyril Ramaphosa has been left out in the cold despite being president of the nation that last hosted the G20, breaking a “troika” practice in which the past, present and incoming leaders work to ensure continuity in the group.",
+    "There is also no room for the heads of international organizations that are typically invited, including the World Bank, International Monetary Fund and the United Nations . The U.S. has also shut down most of the working groups that were part of previous G20s, and plans a much narrower agenda than recent G20 summits.",
+    "As an expert on global governance and international financial institutions , I see this as another example of the Trump administration’s efforts to sideline multilateralism , even as the world is struggling with ongoing conflicts and other major challenges.",
+    "But regardless of intent, the outcome will unlikely be a fatal blow for the G20. While the U.S. may have pulled the G20 back too far in an effort to move “back to basics ,” it has opened the door to rethinking the scope of the group’s work, which many believe has become too broad.",
+    "The G20 is what we call “ a club ” in international relations – it is an informal group of nations that meets regularly but has no formal structure or secretariat.",
+    "This club, which is actually 19 nations plus the European Union and, since 2023, the African Union , was created in 1999. The first meeting took place in Berlin, Germany, and it was initially for finance ministers and central bank chiefs to discuss the pressing global economic issues of the day.",
+    "The first G20 leaders’ summit took place in 2008 amid the financial crisis sparked by collapse of the U.S. subprime loan market, and since then the leaders have met annually.",
+    "The initial idea was to provide a platform for the heads of the world’s largest economies to converse freely, in part to get around the bureaucratic restrictions of formal organizations. The leaders could build relationships, discuss pressing economic and other issues, forge agreements and coordinate responses.",
+    "But because clubs like the G20 and G7 have no formal rules, they have always faced questions over inclusion and exclusion. Spain, for example, has a larger economy than several G20 members but has only been a permanent nonmember guest .",
+    "Since Russia’s annexation of Crimea in 2014, there has been pressure on G20 organizers to kick out Russia , which is the world’s eighth-largest economy. This intensified after Russia’s invasion of Ukraine in 2022.",
+    "Russia has not been forced out of the G20, although President Vladimir Putin has not attended a G20 in person since 2019 – and is not expected in Florida. Instead, Foreign Minister Sergey Lavrov will lead the Russian delegation.",
+    "U.K. Prime Minister Andy Burnham has already said Putin, who faces an outstanding arrest warrant from the International Criminal Court , will not be invited to the 2027 summit in Manchester, England.",
+    "Whoever holds the presidency of the G20, which rotates annually, is responsible for the invites, and it is up to the current holder to open the meetings up to nonmembers and international bodies as they choose. The U.S., for example, did not invite South Africa after President Donald Trump made baseless accusations that the South African government allowed “ white genocide ” to take place. The U.S. administration then invited Poland and supports its inclusion in the group.",
+    "Given that it is taking place amid a time of disunity among many of the members, it will be interesting to see whether the G20 can produce a communique at the end of the event. It usually does, but that can’t be taken for granted. The communique is a nonbinding record of what the leaders agreed on and committed to do.",
+    "The Miami summit’s agenda is focused on deregulation to boost economic growth, energy abundance – which is a move away from previous summits’ focus on climate change – and innovation, emphasizing AI. Dropped was any discussion of inequality and debt sustainability, among other issues addressed in recent summits. A meeting on the sidelines between Trump and Chinese President Xi Jinping is expected.",
+    "My own expectations of the summit are very low.",
+    "There are some countries that are already viewing 2026 as a year of not much happening with the G20 summit , with the expectation that the U.K. will move the agenda forward next year when it assumes the presidency. The British are already working on their agenda and have consulted with the 2028 host, South Korea.",
+    "But there may be some positive impacts from the Florida summit. While the G20 is not a formal organization, it has suffered from mission creep over the years. In addition to the various working groups, the summits have also addressed a growing number of issues. There are also a number of so-called engagement groups on the sidelines, from business (the B20) to youth (the Y20). These are not part of the official G20, but they bring together a wide variety of other stakeholders to engage with G20 members.",
+    "The U.S. wants to narrow the G20’s work for ideological reasons – Trump and some other members of the administration are no fans of multilateralism. But by narrowing the scope of the summit dramatically, U.S. actions have prompted thinking over what the proper balance is between broad and narrow G20 agendas. The British have signaled that they are thinking about making the G20 less unwieldy without going as far as the U.S. has.",
+    "The heads of the IMF and the World Bank, which since the end of World War II have been at the heart of Western-led global financial governance, have been present at the G20 summits since their inception in the late 1990s.",
+    "Not inviting them to the Florida gathering is more a matter of signaling than substance. That said, the World Bank and IMF have been actively involved in some of the major working groups, and the G20 over the years has asked them and other international organizations, such as the OECD, to brief leaders, provide analysis and carry out some decisions.",
+    "Snubbing them at the G20 follows U.S. Treasury Secretary Scott Bessent’s decision not to attend the IMF and World Bank annual meetings in Thailand in October, which surprised many.",
+    "Under Trump, the U.S. has also pulled out of some United Nations bodies and refused to pay dues to others, and is lukewarm toward its NATO membership .",
+    "Most countries in the world see the value of cooperation, and are finding other ways to cooperate, as U.S. actions have weakened international bodies. They are strategizing their responses to U.S. actions: Do they agree with U.S. strategies, sit quietly and wait for change, push back, or find other ways to work together? Many nations are pursuing more than one of these approaches. For example, we are seeing an increase in U.S. trade partners signing deals with each other, in part as a means to diversify away from the United States. Canada and the EU recently concluded negotiations on a digital trade agreement .",
+    "The upshot for Washington is that the noninvites to the G20 represent another action that reflects the U.S. administration’s desire for less engagement in international cooperation. This has been to the advantage of nations such as Russia and China that have longed to reduce U.S. influence in global governance.",
+    "Nonetheless, I don’t think this will be the end of the G20 – there are too many problems that cross borders and need to be discussed.",
+    "Moreover, the U.S. push to narrow the G20’s work has resonated with other G20 members, and the U.K. is considering a narrower summit in 2027. Rethinking the scope of the G20’s work to strike the balance between expansive and bare-bones agendas may be to the G20’s advantage.",
+    "Tamar Gutner does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11eb/live/570f6140-f55f-11f1-a67a-55122d942ca0.jpg",
+   "img": "https://images.theconversation.com/files/778049/original/file-20261211-62-20zohg.jpg?ixlib=rb-4.1.1&rect=0%2C269%2C5361%2C3574&q=45&auto=format&w=1050&h=700&fit=crop",
    "fetched": true,
-   "fullText": false,
+   "fullText": true,
    "annos": null
   },
   {
-   "id": "f-bbc-lescwgkl47djn35oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "id": "f-kuow-dXQ08xUGp3UWVudnY1UV8zeVpMcTJlWUwyQkEoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "It takes an island: How Bainbridge helped film indie movie 'Detention'",
    "author": "",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUN1VnBmb1prTmZHNkV6dHJpckZLZ2ZYRU56V1ZZeW05ZzZxaUJzR0FtTElrbVRJSUNVbXp4YnlIb0wza3lQTUZlUjJrdjJRQmNJeTgzdUFoU1NuZVZxWlF4S2J2Z3haOXdVUTJic0gxYVdFcGhmenZnLXVRUWl1ZDVQa3hVa05SWXdEdlVGczhhNDdXQ08xUGp3UWVudnY1UV8zeVpMcTJlWUwyQkE?oc=5",
    "paras": [
-    "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+    "It takes an island: How Bainbridge helped film indie movie 'Detention' KUOW"
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "img": "",
    "fetched": true,
    "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-bbc-lesc6y80m73jd1goatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "id": "f-kuow-mJ5S01fS2tqbnNRelVGZVctUmRiUWtwOUdFdwoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Toxic algae keeps Northwest’s Dungeness crab fleet on the docks",
    "author": "",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVZnZ29zakJUa3pvaEpBLV9VMnFuYmx0TGJ4NlFDU1NRbjIzbDZtR2F2VVhPd1ZfOHNTQW5fTGZrT0puellOUjByZkpxbWk4dVZibDRRWFEwNF80OUZ5b21xMG9DUUsyNXJGcUJHWGtNdmI1WFl2TVI4SVdBQ3oxMndDU3RVbjBLRjdQSHBKUmJ5S01fS2tqbnNRelVGZVctUmRiUWtwOUdFdw?oc=5",
    "paras": [
-    "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+    "Toxic algae keeps Northwest’s Dungeness crab fleet on the docks KUOW"
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-guardian-offsettingsavingabattoirsnewvegantactics",
+   "id": "f-guardian-pinsidebalisanaesthesiatattootourismboom",
    "srcKey": "guardian",
    "cat": "national",
-   "title": "Salmon lice ads, steak offsetting, saving abattoirs: can the new tactics of vegan pragmatists win over meat-eaters?",
-   "author": "Mina Holland",
+   "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
+   "author": "Samantha Lock with additional reporting by Mike Hohnen",
    "date": "2026-12-12",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics",
+   "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
    "paras": [
-    "The plant-based movement has stalled and now some proponents are asking if there’s a better way to change minds – one that might involve working with the very industry they want to abolish",
-    "In May, influencer Gaz Oakley announced that he was no longer vegan. Since launching his Instagram feed, avantgardevegan, a decade earlier, the toned, twinkly-eyed chef had become a posterboy for vegan living at its most seductive, amassing 1.7 million followers who guzzled his aspirational plant-based content. When Oakley moved to rural Wales during the pandemic, he embraced a closer relationship with the origins of his food. He shared his adventures in growing vegetables, foraging and self-sufficiency – so far, so plant-based. But speaking on a wellbeing podcast , he painted a picture of a life that, though wholesome, wasn’t vegan: he kept rescue chickens for eggs, used honey in his cooking and was interested in eating “invasive species” such as crayfish, venison and pigeon. “I stopped defining myself as vegan,” he later said, “because the black and white rules no longer aligned with [the] lifestyle I was building.”",
-    "The backlash from vegans ran from disappointed to a vicious sense of betrayal. Reddit comments questioned Oakley’s rationale, from the “vague, non-specific health issues that were magically cured overnight by adding ‘small amounts’ of eggs and fish” to his idea of eating “invasive species” – would this extend to feral cats or foxes? He was “a tiny photogenic moron” who had used the vegan label “to get views”. “Veganism isn’t a diet,” one commentator wrote, a view echoed by prominent activist Ed Winters (known online as Earthling Ed ) in his Substack response to the furore . By rejecting the “vegan label”, Winters argued, Oakley had fundamentally misunderstood veganism itself: “[It] is not a label for us, it’s an ethical position for the animals.”"
+    "From beach clubs to operating theatres, some tattoo studios are pivoting to a whole new medical tourism frontier for those seeking to remake themselves",
+    "Surrounded by half a dozen men in surgical scrubs, Rob Capital lies unconscious on an operating table in Denpasar, Bali, unaware of the audible buzz of multiple needles penetrating his skin. He is not sick. Nor does he have an injury requiring surgical intervention.",
+    "Over five hours, six artists will work simultaneously on his body, covering his back, leg and ribs with ink. The 43-year-old British man from the Isle of Wight will wake up to a new body covered in tattoos and a $9,000 bill (£4,530), which includes the anaesthesia, hospital facilities and artists’ work."
    ],
-   "img": "https://i.guim.co.uk/img/media/2758744e65a505bee0373c27cdd3e4ba6404935c/406_432_5494_4395/master/5494.jpg?width=140&quality=85&auto=format&fit=max&s=fe1986ca880f0f5fb1b3cb84dc9a1f6e",
+   "img": "https://i.guim.co.uk/img/media/4e6ab50230e45988f7a09a870b2e1a6f5d245a04/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=c4d49ba37d6548fbc7b406b4babc75bd",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-guardian-feandstyle2026dec12blinddateandrewjennie",
+   "id": "f-guardian-justintimberlakedocumentarybritneyspears",
    "srcKey": "guardian",
    "cat": "national",
-   "title": "Blind date: ‘During the meal, I apologised for being late six times – Jennie counted’",
-   "author": "Guardian Staff",
+   "title": "Will we ever really know what happened between Justin Timberlake and Britney Spears?",
+   "author": "Owen Myers",
    "date": "2026-12-12",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/blind-date-andrew-jennie",
+   "url": "https://www.theguardian.com/culture/2026/dec/12/justin-timberlake-documentary-britney-spears",
    "paras": [
-    "Andrew, 73, a retired ski instructor, meets Jennie, 70, a gardener",
-    "What were you hoping for? Warmth and wit over a good meal, with the chance of a spark."
+    "In a new documentary, Timberlake disputes some troubling claims about the pop stars’ relationship from Spears’s 2023 memoir",
+    "I have often felt like the villainization of Justin Timberlake verged on extreme. Continuing to blame a 45-year-old man for breaking up with Britney Spears over two decades ago, exposing Janet Jackson’s nipple at the Super Bowl or greeting Ludacris in AAVE as a teenager seems awfully unforgiving. It’s admittedly fun to dunk on Timberlake because of his lack of self-awareness, a trait that was perfectly distilled in his response to an officer who pulled him over for drunk driving in 2024: “This is going to ruin the tour.” But I don’t believe that anyone should have to pay for decisions that they made – or had made for them – for an eternity.",
+    "So I tried to keep an open mind when I reviewed Timberlake’s most recent album in 2024. This was not easy: Everything I Thought It Was was mediocre, with rote electro-funk paired with creepy sex talk and tone-deaf pleas for listeners to feel sorry for this famous multimillionaire. As he put it in one song: “They say, ‘Just be great / Who cares if there’s too much on your plate?’”"
    ],
-   "img": "https://i.guim.co.uk/img/media/81f68b4d94ff73316b0dc933335087e65672fbdc/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=eb1ee8a18fea9d36f2d8ecb1a587fdfc",
+   "img": "https://i.guim.co.uk/img/media/2916f77f67fd9d176491f11bcb99cf00d60ae375/0_7_1111_889/master/1111.jpg?width=140&quality=85&auto=format&fit=max&s=dd07e323e8becad6bbb9168f69d1f139",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-omusnews2026dec12newyorksubwaycrimeliang",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Subway is focus of New Yorkers’ crime fears after killing that shocked a city",
+   "author": "Victoria Bekiempis in New York",
+   "date": "2026-12-12",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/new-york-subway-crime-liang",
+   "paras": [
+    "Safety statistics do little to reassure riders particularly after incidents such as the death of chef Jacky Jie Cai Liang",
+    "The New York subway is a fundamental part of the city’s cultural psyche – immortalized in movies and countless TV shows – as well as being a vital piece of infrastructure that transports millions of New Yorkers about their bustling metropolis every day.",
+    "But two weeks after the fatal beating of the immigrant chef Jacky Jie Cai Liang on a subway platform, New York City residents are once again engaged in a passionate debate over safety and crime – with rightwingers decrying the network as a dangerous hotbed of violence and Donald Trump’s administration weighing in to call for troops to be put in stations."
+   ],
+   "img": "https://i.guim.co.uk/img/media/1067970a32940397dd933905f33a222ec1db3510/967_0_4845_3875/master/4845.jpg?width=140&quality=85&auto=format&fit=max&s=17961eb7bc3a86be23f7505aefd93cd0",
    "fetched": true,
    "fullText": false,
    "annos": null
@@ -493,30 +808,6 @@
     "Reflection isn’t yet naming any of its customers. The company charges a flat monthly fee per robot, which customers can run around the clock, Mousavian said. The camera system and the computer that runs the model are included."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/reflection-robotics-founders.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-spacevehicleexecutesfirstorbitalmaneuver",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Mission accomplished: Portal Space Systems’ Starburst-1 space vehicle executes first orbital maneuver",
-   "author": "Alan Boyle",
-   "date": "2026-12-11",
-   "url": "https://www.geekwire.com/2026/mission-accomplished-portal-space-systems-starburst-1-space-vehicle-executes-first-orbital-maneuver/",
-   "paras": [
-    "Portal Space Systems says its Starburst-1 space platform has executed its first orbital maneuver, completing all of the primary objectives for the company’s first free-flying mission.",
-    "Starburst and Portal’s larger flagship space vehicle, Supernova, are designed to maneuver payloads between orbital locations quickly. The Bothell, Wash.-based startup sent Starburst-1 into orbit in October for a self-funded test mission to accelerate its flight timeline and prove out hardware for prospective customers.",
-    "Starburst-1 established communications, achieved stable on-orbit operations, returned imagery and completed a 45-day commissioning program that tested the desk-sized spacecraft’s systems. The climax came when Starburst-1 operated its ammonia-based resistojet thruster system to change its orbit as intended.",
-    "The mission has also been testing a video system from TRL11 and protective tiles from Atomic-6 , plus a superconducting magnet provided by Zenno Astronautics . The magnet is being tested during this mission for attitude control, but the technology could also be used for radiation shielding.",
-    "Portal CEO Jeff Thornburg credited his team with getting Starburst-1 off the drawing board and into orbit quickly. “In just 12 months, our team designed, built, launched and successfully maneuvered an entirely new spacecraft,” he said in a news release . “To have accomplished this on our very first free-flying mission speaks to both the strength of our spacecraft architecture and the caliber of the team we’ve built.”",
-    "Like Starburst, Supernova will use ammonia as its propellant. “With Starburst-1, we’ve demonstrated our ability to maneuver on orbit using the same propellant that underpins our future refueling architecture,” Thornburg said. “That’s a major step toward delivering the operational flexibility we’ve set out to provide our customers.”",
-    "Starburst-1 remains healthy, and Portal is working on additional demonstrations before shifting the spacecraft to autonomous operations.",
-    "Supernova will take the propulsion system a step further by using concentrated sunlight rather than an onboard electrothermal system as its heat source. Portal’s first Supernova space vehicle is due for launch in mid-2028 on a SpaceX Falcon 9 rocket for a mission known as Motus Via Sol (which is Latin for “Movement With the Sun”). The manifest for Motus Via Sol already includes 10 of Kepler Communications’ satellites .",
-    "Portal says it has raised $75 million in funding since its emergence from stealth in 2024. The company has also won support from SpaceWERX , the U.S. Space Force’s innovation program."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/starburst.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -841,40 +1132,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-veWthcDlzUzhMQ3hUY1FXRk0yZllpMEpVSWRloc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Is this the last year of Bellevue’s popular holiday parade?",
-   "author": "",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUVNNVQwOEtaMEozWFN2NU1KSFE3dlNYYmV3aTJ3bHQybm8xMmZWSGZPSVB2UnhlRmpVaWNWbk9tZDlRMVpzQnhkYnNjWFdoSVE3WjNUY2E2akpVLWhiZE5CYmM4MzgxWGw1eXlaX1pnelBjOFVFVHBaSl9UV3pNUktJMC1veWthcDlzUzhMQ3hUY1FXRk0yZllpMEpVSWRl?oc=5",
-   "paras": [
-    "Is this the last year of Bellevue’s popular holiday parade? KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-LdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4oc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "AI campaign ads test new laws in Washington, Oregon",
-   "author": "",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
-   "paras": [
-    "AI campaign ads test new laws in Washington, Oregon KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-grist-FDSFVCOXg0VTlhR1l6MkRTZ2ZKT1BmTzkzb3Qoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -889,177 +1146,6 @@
    "fetched": true,
    "fullText": false,
    "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-udingsuspectinshootingatamilwaukeemosque",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "What we know about the Milwaukee Islamic center shooting",
-   "author": "Maayan Silver",
-   "date": "2026-12-11",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-   "paras": [
-    "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076311",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-6076340principalretirementaccountsoutage",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-   "author": "Stephan Bisaha",
-   "date": "2026-12-11",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-   "paras": [
-    "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-069495fifawomensworldcupsoccerbrazil2027",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-   "author": "Carrie Kahn",
-   "date": "2026-12-11",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-   "paras": [
-    "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-xs16076309milwaukeeshootingislamiccenter",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-   "author": "Juliana Kim",
-   "date": "2026-12-11",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-   "paras": [
-    "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2c%2F3a262a34474c879e52557f7cc139%2Fgettyimages-2308850019.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-org20261211nxs16060359sportsromancebooks",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
-   "author": "Ella Mitchell",
-   "date": "2026-12-11",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-   "paras": [
-    "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6048x4024+0+0/resize/6048x4024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2F72%2F0cd87cdc40fe9d2bdfe693bf6c03%2Fsyracuse-crunch-3.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-0261211gs1158936abudhabiguggenheimuaeart",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-   "author": "Aya Batrawy",
-   "date": "2026-12-11",
-   "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-   "paras": [
-    "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8066x5377+0+0/resize/8066x5377!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fe4%2F11db280343ecbc5933637d148bb5%2Fap26345480003586.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-e2026dec11secretstolivinglonghealthylife",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The secrets to living a long and healthy life",
-   "author": "Zing Tsjeng",
-   "date": "2026-12-11",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
-   "paras": [
-    "Are supplements a waste of money? How important are genetics? Do blue zones really exist? Experts reveal the truth about longevity",
-    "In the Epic of Gilgamesh, the eponymous king sets out on a quest to achieve immortality (spoiler alert: it doesn’t happen.) Four thousand years on, humans are no less obsessed with chasing eternal life – and no more likely to succeed. While the booming longevity industry is estimated to be worth billions , nobody in recorded history has yet succeeded in living longer than Jeanne Calment, a French woman who lived to 122. But go online and you’ll find influencers and podcast bros hawking clinical-sounding supplements , labyrinthine fitness regimens , not to mention Bryan “Don’t Die” Johnson’s now abandoned experiment with blood transfusions from his teenage offspring – all in the name of extending your life. The US alone is home to an estimated 800 longevity clinics that aim to meet this growing demand by offering full-body MRI scans, tailored treatment and DNA tests, with some charging up to $50,000 (£37,900) a time.",
-    "“The problem is not longevity; it’s healthy longevity,” says Sir Muir Gray , the 82-year-old chair of the Oxford Longevity Project and the author of Sod 70! The Guide to Living Well . “Most of the work you see on ageing is just on longevity: living to 120 or 140. People don’t want that. They want to live longer, better, and have a good death as well as a good life.” So how do you tune out the hype when it comes to living both better and longer? Here we separate the science from the hype."
-   ],
-   "img": "https://i.guim.co.uk/img/media/a8179fc723d4f6a1f6343d279a68ac1cdc3ca62f/0_789_4810_3848/master/4810.jpg?width=140&quality=85&auto=format&fit=max&s=cef0a9bd4c7db7030f1dc9de4a8b87ae",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ilterus2026dec11christmasholidaywishlist",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "A duck lamp, a mini wrench and 18 more gems on our editors’ holiday wishlists",
-   "author": "Lauren Gould, Nick Mokey, Karen Yuan, Tracy Allison and Jessie Willms",
-   "date": "2026-12-11",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/11/christmas-holiday-wishlist",
-   "paras": [
-    "As we compiled gift guides for everyone, it was hard to resist adding a few to our own wishlists",
-    "This holiday season, we have shared meticulously curated gift guides, from buy-it-for-life staples to ideas for tweens and teens.",
-    "But that research doesn’t stop when we are off duty. Our staff has wishlists of their own, which, in typical Filter fashion, include household essentials , sustainable bedding and practical upgrades. There are, however, a few wild cards, such as a goose-shaped lamp and a teensy jam spreader ."
-   ],
-   "img": "https://i.guim.co.uk/img/media/3b7bf5a9570f74246ddc4e2a04c45ce639a3e299/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=6544f79423b85d2b813498a282eb7ba5",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-dec11newyorksubwayattackjackyjiecailiang",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang",
-   "author": "Alice Speri",
-   "date": "2026-12-11",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang",
-   "paras": [
-    "Since the fatal beating of the Chinese chef, rightwing commentators have leapt in to stoke racial fears and distort crime figures",
-    "Family of Jacky Jie Cai Liang urge people outraged after chef’s brutal killing to come together",
-    "The death of a 42-year-old chef after he was beaten unconscious by youths on the New York City subway has sparked protests and global condemnation, fueled fear and outrage among Asians and Asian Americans, prompted calls for consequences – from “ justice ” to “ retribution ” – and given rise to demands that at least one of the young assailants be prosecuted as an adult.",
-    "On 25 November, Jacky Jie Cai Liang, a Chinese immigrant, was attacked by three minors aged 17, 15 and 12 while returning home from work. Though officials have not commented on the race of the assailants, video and images circulating online suggest they are Black and/or Hispanic. Footage shows the group taunting Liang before assaulting and later stomping on him as he lay motionless on a Brooklyn train platform. Liang succumbed to his injuries nine days later."
-   ],
-   "img": "https://i.guim.co.uk/img/media/7a4308956d032abfae58432de00b889a65dc6982/310_0_4216_3373/master/4216.jpg?width=140&quality=85&auto=format&fit=max&s=3497f0c7f1fc68c6c52b3e314be1fcac",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-iesmiddleeasthopeisraelbenjaminnetanyahu",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland",
-   "author": "Jonathan Freedland",
-   "date": "2026-12-11",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu",
-   "paras": [
-    "Israel’s new PM represents a clean break from Netanyahu’s extreme government, but he has work to do to rehabilitate the nation’s reputation",
-    "Forget oil or water, the commodity in truly short supply in the Middle East is good news – so when some comes, it’s best to seize it with both hands. Late on Thursday came just such a moment, with the removal from power of Israel’s longest-serving prime minister, Benjamin Netanyahu, and the termination of the deadliest, most extreme government in the country’s history. The racist bigots Itamar Ben-Gvir and Bezalel Smotrich and the rest are out, their hands wrested at last from the levers of power. No wonder even some of Israel’s most seasoned observers felt moved to utter a blessing of thanks.",
-    "In some quarters, the sophisticated response is deemed to be a world-weary shrug, along with a declaration that Netanyahu’s replacement by Gadi Eisenkot is not that big a deal and won’t make much difference. This view draws on Eisenkot’s record as a former chief of staff of the Israeli military, the appointment of a hardliner as his defence minister and the fact that he has not promised a full and immediate Israeli withdrawal from the West Bank and Gaza, before concluding that the new boss is the same as the old boss.",
-    "Jonathan Freedland is a Guardian columnist",
-    "Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here ."
-   ],
-   "img": "https://i.guim.co.uk/img/media/4e0e81d659be18ba2958647b3a409f66b1806625/550_0_5516_4413/master/5516.jpg?width=140&quality=85&auto=format&fit=max&s=b1bd0e6a2d2eb6f61587d8517db02ab1",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -1267,49 +1353,20 @@
    "annos": null
   },
   {
-   "id": "f-conversation-researchexplainswhythatsagoodthing293421",
-   "srcKey": "conversation",
-   "cat": "national",
-   "title": "Open floor plans are on the outs – new research explains why that’s a good thing",
-   "author": "<name>Simin Nasiri, Ph.D. Researcher in Cognitive Psychology and Neuroscience, Georgia Institute of Technology</name>\n      <foaf:homepage rdf:resource=\"https://theconversation.com/profiles/simin-nasiri-2763647\"/>",
+   "id": "f-kuow-LdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "AI campaign ads test new laws in Washington, Oregon",
+   "author": "",
    "date": "2026-12-11",
-   "url": "https://theconversation.com/open-floor-plans-are-on-the-outs-new-research-explains-why-thats-a-good-thing-293421",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
    "paras": [
-    "In the 1940s, pioneering kidney disease researcher Edith Farnsworth commissioned renowned modernist architect Ludwig Mies van der Rohe to design her Plano, Illinois, home. Mies ended up building one large, undivided living space with floor-to-ceiling windows, rather than a conventional house with separate rooms. Farnsworth was so distraught with the final product – she called it “ almost totally unworkable ” – that she became embroiled in a yearslong legal dispute with the architect.",
-    "Looking back, Farnsworth was a canary in a coal mine.",
-    "For decades, open floor plans promised a better way to live and work , and the concept reached peak popularity in the late 1990s and early 2000s. Tearing down walls, the thinking went, would bring families closer together, encourage collaboration among colleagues and make spaces feel larger and more inviting.",
-    "But as open floor plans became more commonplace, so did grumblings about their drawbacks, like the distractions and lack of privacy that come with these layouts . And just as the sheen of large, open – and noisy – co-working spaces was starting to lose its luster, the COVID-19 pandemic put entire families under one roof all hours of the day.",
-    "All of a sudden, some extra walls started looking like a requirement.",
-    "Given that Americans spend approximately 90% of their time indoors , architectural decisions matter far beyond aesthetics: They shape how people think, see, learn and grow.",
-    "As an architect, cognitive psychologist and neuroscientist , I often think about how to build places that support human flourishing. My recent research points to one approach: putting curiosity at the heart of architectural design.",
-    "I’ve found that the displeasure with open floor plans runs deeper than privacy. There’s actually something rewarding about not being able to see everything at once. That being said, spaces with too many walls can still risk feeling cloistered and confusing.",
-    "Think about what happens when you receive money or a delicious treat. It feels good, in part, because our brains release dopamine as part of the brain’s internal reward system.",
-    "Curiosity also triggers these dopamine pathways . Your brain rewards you because information has always been important for survival. Our ancestors needed to learn where they could obtain food and which areas were populated with predators so they could avoid them. In this way, curiosity supports learning and memory .",
-    "Despite what you may think, curiosity is not simply something that some people have and others don’t. Everyone has experienced being more interested in some subjects than others, or being captivated by a problem that they want to solve.",
-    "This is called “ state curiosity ,” and it’s a more transient form of curiosity. A stranger on the subway might catch your eye, and you start wondering where they’re going. Or a news segment might grab your attention and compel you to turn up the volume.",
-    "The same can be true of places. A museum might entice you to explore its galleries by designing thoughtful sight lines and inviting transitions, and buildings with mazelike hallways might draw you deeper inside, making you wonder what lies around the next corner.",
-    "When anything – whether it’s a painting, a movie or a playground – offers the right combination of novelty, complexity and uncertainty, it can spark curiosity .",
-    "In my study, I wanted to explore how buildings designed in ways that elicited curiosity affected people’s emotions and memory.",
-    "I designed three virtual environments in which almost everything was the same: function, number of rooms, lighting, colors, textures. The main difference involved what architects call “ spatial enclosure ,” or simply how open or closed a space is.",
-    "On one end of the spectrum was a fully compartmentalized environment, with all rooms separated by walls and doors. Then I created a space that was almost completely open, similar to many modern open-floor-plan homes, without any walls or doors separating the kitchen, dining room and living room. The third environment fell somewhere in between. It did not have the same number of walls and doors as the enclosed environment, but it included visual and physical barriers that prevented people from seeing everything at once.",
-    "Next, I created virtual reality versions of the spaces. My study’s participants wore virtual reality headsets and navigated the spaces using controllers and joysticks. As they explored, I collected several measures associated with exploratory behavior and curiosity , including changes in head direction, pupil dilation and eye-gaze direction; how much time participants spent exploring each environment; and the paths they took through the spaces.",
-    "These measures pointed to the same general pattern: The in-between environment was the one that generated the most curiosity and interest in exploring.",
-    "I also interviewed the participants about their experiences. Most of them said that in the open, minimally enclosed environment, they could see almost everything from the entrance. Some felt as though they had already seen it all and did not need to explore. It struck them as boring.",
-    "The maximally enclosed environment created a different problem. Participants could not see enough of what lay ahead. Some felt confused or lost and became less interested in continuing to explore.",
-    "The in-between environment seemed to offer a sweet spot. It provided enough mystery to encourage curiosity and exploration, while maintaining enough coherence and flow to keep people from feeling lost. Participants also felt significantly more positive in this environment than in the closed environment. And they formed significantly better memories of it.",
-    "Previous studies in our lab have shown that open environments can reduce cognitive load , making them easier to remember.",
-    "Yet in my study, participants remembered the intermediate environment just as well as the fully open one, despite its more complex spatial configuration. One possible explanation is that their curiosity helped compensate for the extra complexity, in that it encouraged them to explore, notice and learn.",
-    "Furthermore, even if a fully open floor plan is easy to remember, such a design is not always feasible or desirable.",
-    "Take schools. They need classrooms, offices, a library, a gym and other spaces that require walls and separation. These divisions inevitably introduce spatial complexity. But when a complex environment is designed to balance mystery, coherence, complexity and legibility, it can encourage curiosity and exploration, potentially making it easier for students to learn and remember. Herman Hertzberger’s Delft Montessori School in the Netherlands creates a balance between visual openness and partial concealment. Completed in 1966, the school was arranged around a communal central hall – what Hertzberger called a “ learning street ” – that was lined with staggered walls and alcoves where children could gain a measure of privacy. Together, the layout encouraged children to move freely and interact with one another, but also peel off and work independently should they wish to do so.",
-    "This principle can apply to theme parks, museums and, on a larger scale, cities and urban spaces. Cities can be challenging to learn and navigate for people of all ages. Highly regular street grids, such as those found in Phoenix or the Eixample district in Barcelona, Spain, can create environments that are devoid of character.",
-    "At the same time, centuries of urban designers have used distinctive paths, landmarks, public squares and districts to make cities more comprehensible and memorable . A classic example is the Renaissance town of Pienza, Italy, where a coherent, planned urban layout is enriched by smaller passages, public spaces and framed views.",
-    "In other words, environments that balance novelty with legibility may encourage curiosity without causing too much confusion – and, as my research suggests, foster more positive emotions and more memorable experiences.",
-    "The goal, then, may not simply be to make spaces as open as possible or to eliminate complexity. It may be to find the right balance: giving people enough information to understand where they are, while leaving enough unseen to make them curious about what comes next.",
-    "This study was funded by National Institute of Health (NIH)."
+    "AI campaign ads test new laws in Washington, Oregon KUOW"
    ],
-   "img": "https://images.theconversation.com/files/777770/original/file-20261210-76-2op9d7.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C3840%2C2560&q=45&auto=format&w=1050&h=700&fit=crop",
+   "img": "",
    "fetched": true,
-   "fullText": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1367,40 +1424,6 @@
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/20260831_165306.jpg",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWMoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle parents weigh in on the future of school mergers",
-   "author": "",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnBmcE5iZVZLclBscXBJZDg3VXJLb2M3cmFnX3RmR1RKa2JUZC0xRlV3bkpSNzhobzhoeGlyTFl4UXVObUU3cUNTWWl2TTdVSEVqZ0hLYmdRRG1aSElqcVRUbnpkU1hRQWFjLVA2OG5ZeFRGWDNkTFNFTnhVWVlBODk1Rk5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWM?oc=5",
-   "paras": [
-    "Seattle parents weigh in on the future of school mergers KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-FfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmcoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle freeze? New study heats up solutions for social connection",
-   "author": "",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXQ2RkFHUDhocHd1ejgzcHhEc0czQ0x5UG5uT3MyZWRnMjlDZy1tQTROUXVaX1Z2V3JraEVVaU1id3Vwbm1yU0kxZFZqWnl2Nl90ZnZNbDNqLU95Z05Qc2gwTnVkNkZjTG1tMk9hVE1Ua191Y1NOMHRxSFJwUXlUM1RESkhiRnJXQjZRZXQ1WGZVaGFfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmc?oc=5",
-   "paras": [
-    "Seattle freeze? New study heats up solutions for social connection KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1490,6 +1513,40 @@
    "img": "https://www.propublica.org/wp-content/uploads/2026/12/20261204-Gordon-faith-healing-intrapartum-deaths_maxHeight_3000_maxWidth_3000.jpg?w=1149",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWMoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle parents weigh in on the future of school mergers",
+   "author": "",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnBmcE5iZVZLclBscXBJZDg3VXJLb2M3cmFnX3RmR1RKa2JUZC0xRlV3bkpSNzhobzhoeGlyTFl4UXVObUU3cUNTWWl2TTdVSEVqZ0hLYmdRRG1aSElqcVRUbnpkU1hRQWFjLVA2OG5ZeFRGWDNkTFNFTnhVWVlBODk1Rk5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWM?oc=5",
+   "paras": [
+    "Seattle parents weigh in on the future of school mergers KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-FfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmcoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle freeze? New study heats up solutions for social connection",
+   "author": "",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXQ2RkFHUDhocHd1ejgzcHhEc0czQ0x5UG5uT3MyZWRnMjlDZy1tQTROUXVaX1Z2V3JraEVVaU1id3Vwbm1yU0kxZFZqWnl2Nl90ZnZNbDNqLU95Z05Qc2gwTnVkNkZjTG1tMk9hVE1Ua191Y1NOMHRxSFJwUXlUM1RESkhiRnJXQjZRZXQ1WGZVaGFfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmc?oc=5",
+   "paras": [
+    "Seattle freeze? New study heats up solutions for social connection KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1586,58 +1643,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-lizenewlandusecommitteewithallstarlineup",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "House Democrats Finalize New Land Use Committee with All-Star Lineup",
-   "author": "Ryan Packer",
-   "date": "2026-12-09",
-   "url": "https://www.theurbanist.org/house-democrats-finalize-new-land-use-committee-with-all-star-lineup/",
-   "paras": [
-    "Democrats in Washington's state House have officially released their proposed slate of state committee assignments, in the lead up to the start of the legislative session on January 11. Following the lead of their Senate colleagues , the caucus will combine two standalone committees dealing with land use issues into one single Local Government & Housing Committee.",
-    "The full lineup on that committee is going to be an even more encouraging sign for urbanists, with well-established housing wonk Davina Duerr (1st LD, Bothell) at the helm.",
-    "The House's Democratic caucus will swell to 69 members in 2027, a record share in modern history. As a result, 20 brand new House members will be getting up to speed across the 105-day session. It also means the gulf between the number of Democrats and Republicans across all House committees will grow, with only three GOP members joining this new combined land use committee.",
-    "Duerr, a former Bothell City Councilmember and the only architect serving in the legislature, has four years of experience chairing the existing Local Government committee under her belt. Joining her as vice-chairs will be two freshmen legislators, candidates who clearly centered the issue of housing in their 2026 campaigns: Jessica Forsythe (48th LD, Redmond) and Kelabe Tewolde (37th LD, Rainier Valley).",
-    "Forsythe jumps into the legislature from the Redmond City Council, after unseating four-term incumbent Amy Walen in a hotly contested race that saw a significant amount of outside spending . She comes onto the committee after having a hands-on role in governing one of Puget Sound's fastest growing cities . Redmond added more than 10,000 residents during Forsythe's time on the Council, with neighborhoods like Overlake Village, Marymoor, and Downtown in full boomtown mode.",
-    "Tewolde, an educator and a soon-to-be former member of the Seattle Planning Commission, will take over for Sharon Tomiko Santos, the longest-serving member of the House. His generational challenge to Santos was bolstered by a broad array of endorsements including all of Seattle's major media outlets (including The Urbanist, where I serve on the elections committee) and big hitters like King County Executive Girmay Zahilay.",
-    "On the campaign trail, both candidates emphasized a dual emphasis on protecting existing tenants with stronger renter protections while redoubling efforts to increase supply of both affordable and market-rate units. Tewolde in particular pushed back on efforts by Santos to paint the state's Growth Management Act as playing a role in causing the housing crisis across Puget Sound, instead pointing to zoning restrictions that local cities keep in place.",
-    "\"King County's affordable housing crisis demands specific, urgent action at the state level,\" Tewolde wrote in his Urbanist elections committee questionnaire earlier this year. \"I will advocate for statewide investment in social housing developers, creating permanently affordable mixed income housing where lower and middle income residents are not paying over 30% of their income on rent. The social housing model is self-sustaining and keeps families in place long term. I will champion community land trusts as a pathway to homeownership for communities historically locked out by redlining. The state must partner with counties, cities, and local land trusts to make this real. And we must reform zoning to allow denser, affordable housing near transit, and streamline the development process to remove barriers that slow production without improving communities.\"",
-    "\"We need all of these tools working together. Not one at a time,\" Tewolde continued.",
-    "Rounding out the Local Government & Housing committee's membership on the Democratic side are former Issaquah Councilmember Zach Hall (5th LD), Spokane's Luc Jasmin III (3rd LD), the Skagit Valley's Debra Lekanoff (40th LD), Tacoma's Krista Perez (29th LD), and Bellingham's Joe Timmons (42nd LD).",
-    "\"I'm thrilled. I have four freshmen on the committee, so they're going to bring a lot of new ideas and energy from different parts of the state,\" Duerr told The Urbanist in a phone interview Monday just after the new assignments were announced.",
-    "On the Senate side, the combined Housing & Local Government Committee will be led by some of the biggest housing wonks in that chamber, including Chair Jessica Bateman (22nd LD, Olympia) and Vice-chair Emily Alvarado (34th LD, West Seattle). Bateman is the author of some of the state's biggest supply-side bills in recent years, including 2023's landmark Middle Housing Law .",
-    "\"For my part, having a partner in the Senate that is ideologically aligned with me is really, really exciting,\" Duerr said.",
-    "Duerr pointed to the larger committee size – the current Local Government committee has just five members – as leading to better outcomes when it comes to crafting legislation.",
-    "\"I think it's it's important to have conversations in committee, really robust conversations and doing a lot of the hard work on bill development in a committee where it's a microcosm of the larger caucus,\" Duerr said. \"You've got some people that are more local government oriented, and others that are housing advocates, and having those sort of robust conversations at the committee level, I think will ensure better outcomes with our bills, and they'll be more ready for for prime time.\"",
-    "Prefiled bills already started dropping on Monday, with the new committee likely to tackle issues that include performance-based building code, modular housing, inclusionary zoning requirements, and reforms to requirements for planning for affordable housing under 2021's House Bill 1220 . Duerr also said that a wildlife-urban interface bill is a high priority for her in the wake of recent wildfires in Spokane earlier this year.",
-    "But with many of the big-ticket housing reforms – like middle housing, parking reform, and transit-oriented zoning – now officially checked off the list, much of the legislature's work will be focused on refining bills that have already been approved, based on how things are shaping out on the ground. Having former councilmembers like Hall, Forsythe, and Duerr on the committee is likely to come in clutch.",
-    "\"We rely on local governments to implement policies, and we need to be partners in this work, and so that means they have to be heard, and their challenges have to be understood, and we have to collaborate on it,\" Duerr said.",
-    "Duerr also pointed to the long lead time between passing a housing policy at the legislature and being able to see its effects lead to actual units being built.",
-    "\"A lot of the work we've done hasn't been implemented yet, too. So people are impatient and, say 'Oh we haven't fixed this, or we haven't fixed that,' but the reality is we can pass something but it might be two years before it's even implemented,\" Duerr said. \"It's hard because economically, it's not the best time to build, and so it's stunting the result of all the things that we've done. But there's still bright spots, so we know that those policies – they work.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/20200312_133849kr-1.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-2hZZG9pX09pR1ljVHAxal9sQWNRTVBnYVpsZwoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Why meth addiction is on the rise in Seattle, and difficult to treat",
-   "author": "",
-   "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWQzLTl0bVhyOHQ2WENIa2hJVmljZ252bGNOckltRnNOQzhoSUVOdGhBRGUyWTJ6YmtNVnhxNmFsejY4d1ZvdExYcXEwazFKQ3ZYU25WMEpBa0FWQlFRTDV3YWZyeXZxTVJZMGdRM3RCSGpFbU5hR0Jidmd4YlhFa2ZlQngxNUc1cjR5N0hfV2hZZG9pX09pR1ljVHAxal9sQWNRTVBnYVpsZw?oc=5",
-   "paras": [
-    "Why meth addiction is on the rise in Seattle, and difficult to treat KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-208ballardlinkextensiondeisreleasedearly",
    "srcKey": "stb",
    "cat": "transit",
@@ -1658,23 +1663,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-F9OWmFtRjY2S2I3UXRORFRITUt0Z0lhbzlxUgoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Italy’s ‘beaver bombers’ illegally release animals into the wild they once knew",
-   "author": "",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamtrODNqMlllVjBrYTFKM2tJcTllOENRZGYwRGZrb1l1VGNfSDJBbGpqTGR1dXFMTlZ5TGVEc0lIZjF1U1hpOFdCMWhLTFgwVXhsd0VIcGtNQVpxejI4SEFyaGtHdGIzZmRiMDBaMXFTdVVvZlZuUDl6S1JYeTJmUHVVc2NDbmIyTGRBZ2VNeC1vdk1VeEhyTHpaT1VDcW9hdF9OWmFtRjY2S2I3UXRORFRITUt0Z0lhbzlxUg?oc=5",
-   "paras": [
-    "Italy’s ‘beaver bombers’ illegally release animals into the wild they once knew KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-invw-XEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZwoc5",
    "srcKey": "invw",
    "cat": "local",
@@ -1684,6 +1672,23 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWJkc1ZJejlockRvY19LYkdxNklZeG1lS3NMb0hkMmIyOGR3UEd6TUdqMVpyTC0zNlltXzlCQUFndlFLTzVMalg5UlE1MVRra0JqZXRORklYQVhFWFQ5a3YwdUdXM19rQ0xlQXEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZw?oc=5",
    "paras": [
     "Oregon Health & Science University to ask state for help with newborn ICU expansion InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-F9OWmFtRjY2S2I3UXRORFRITUt0Z0lhbzlxUgoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Italy’s ‘beaver bombers’ illegally release animals into the wild they once knew",
+   "author": "",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamtrODNqMlllVjBrYTFKM2tJcTllOENRZGYwRGZrb1l1VGNfSDJBbGpqTGR1dXFMTlZ5TGVEc0lIZjF1U1hpOFdCMWhLTFgwVXhsd0VIcGtNQVpxejI4SEFyaGtHdGIzZmRiMDBaMXFTdVVvZlZuUDl6S1JYeTJmUHVVc2NDbmIyTGRBZ2VNeC1vdk1VeEhyTHpaT1VDcW9hdF9OWmFtRjY2S2I3UXRORFRITUt0Z0lhbzlxUg?oc=5",
+   "paras": [
+    "Italy’s ‘beaver bombers’ illegally release animals into the wild they once knew KUOW"
    ],
    "img": "",
    "fetched": true,
