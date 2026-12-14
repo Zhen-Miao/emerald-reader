@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-13T06:09:07.778Z",
- "builtFor": "2026-12-12",
- "builtHour": "22",
+ "builtAt": "2026-12-14T05:58:54.132Z",
+ "builtFor": "2026-12-13",
+ "builtHour": "21",
  "count": 84,
  "sources": [
   {
@@ -31,7 +31,7 @@
   },
   {
    "source": "emerald",
-   "count": 1,
+   "count": 2,
    "via": "google-news"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 5,
+   "count": 4,
    "via": "google-news"
   },
   {
@@ -87,152 +87,546 @@
  ],
  "articles": [
   {
-   "id": "f-npr-1212gs1159087milwaukeemosquevictimgunman",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-   "author": "The Associated Press",
-   "date": "2026-12-13",
-   "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+   "id": "f-geekwire-uptsflightsschoolsoftwareandbusinessapps",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+   "author": "Todd Bishop",
+   "date": "2026-12-14",
+   "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/",
    "paras": [
-    "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself."
+    "Parts of Microsoft’s Azure cloud platform struggled Sunday after software that keeps its storage servers running began crashing, knocking out databases, virtual machines and apps for customers around the world.",
+    "India’s largest airline, IndiGo, canceled more than 260 flights . Companies including Snowflake , MongoDB and Elastic warned that their own services running on Azure could fail or slow down. PowerSchool, which makes software that tracks grades and attendance, said the outage caused intermittent problems with its student information system starting Sunday afternoon.",
+    "Microsoft said late Sunday that it had restored services, and that its engineers were working to resolve “any residual impact.” Its status page said the problem was broadly mitigated as of 8:30 p.m. Pacific, with a small number of resources and services possibly still having problems.",
+    "The outage started around 9:30 a.m. Pacific, when software that manages the servers behind Azure Storage began crashing or failing to start, according to an earlier status update. That left the affected servers unable to handle storage requests.",
+    "Microsoft said it found signs of memory corruption in the software, known as the Host Agent, and no evidence of a cyberattack. It said the failures may be tied to a recent software or configuration change, and that it had identified and stopped “the activity responsible for triggering the issue,” but it hasn’t said what that activity was.",
+    "It’s the latest problem for Microsoft’s cloud, after a global Microsoft 365 outage on Nov. 12 cut off Outlook email in more than 70 countries. This outage was not as widespread.",
+    "Microsoft CEO Satya Nadella acknowledged last month that the flood of AI-discovered bugs , and the rush to patch them, is making systems less stable. It’s not yet clear if Sunday’s problems were caused by AI-driven patching.",
+    "In a statement, a Microsoft spokesperson said the company recognizes “the impact this disruption has had on customers and businesses that depend on our services.”",
+    "Microsoft hasn’t said how many customers were affected."
    ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg",
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-outage-mugs.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
   },
   {
-   "id": "f-bbc-lescm5y14z7rdp5oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Burnham says plan will address 'social vandalism' of austerity",
-   "author": "",
-   "date": "2026-12-13",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+   "id": "f-geekwire-narytaleinalegendarytechindustryflameout",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "As AI changes jobs, Microsoft sees a cautionary tale in a legendary tech industry flameout",
+   "author": "Todd Bishop",
+   "date": "2026-12-14",
+   "url": "https://www.geekwire.com/2026/as-ai-changes-jobs-microsoft-sees-a-cautionary-tale-in-a-legendary-tech-industry-flameout/",
    "paras": [
-    "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+    "At Microsoft’s annual shareholder meeting last week, Brad Smith fielded a question about AI and jobs. The Microsoft president and vice chair said technology is reshaping work, and acknowledged that people are asking why tech companies are laying off workers.",
+    "In tech, he explained, “change is not optional.”",
+    "Then he offered a history lesson. Smith pointed to the fall of Digital Equipment Corp., saying it has always served as a cautionary tale for him and Microsoft CEO Satya Nadella, both of whom joined Microsoft in the 1990s as DEC was unraveling.",
+    "DEC was once the world’s second-largest computer company, with 123,000 employees in 1990. Eight years later, it had fewer than half that many and was swallowed by PC maker Compaq. Its problem, Smith said, was that it was too slow to change.",
+    "“Their stock price was down, their revenue was down, their employment level was down, and they basically disappeared,” he said at the Dec. 8 meeting .",
+    "The lesson: Microsoft needs to keep changing, Smith said, especially now that technology is reshaping how tech companies themselves work.",
+    "Smith said Microsoft is focused on getting its own employees “more tokens and more compute,” along with AI training, while rethinking how big its teams need to be.",
+    "He said the company also wants to help people grow in their careers, using technology “not just to do things faster, but in some ways to do things they could never have done before.”",
+    "The last thing, he said, is to “almost overcommunicate and frankly, give people choice.” Smith said Microsoft wants to let employees know where the company is going, and to “give people more agency so they can make choices.”",
+    "That way, he said, they can decide if Microsoft is the right place for them. “Or if they don’t like this way of working,” he added, “they can choose to go somewhere else.”",
+    "Microsoft has made two voluntary buyout offers this year: a retirement offer in the spring for longtime U.S. employees, and a broader Voluntary Exit Offer this fall, open to about 60,000 people. U.S. employees had until last Wednesday to accept it.",
+    "Nadella referenced an example he has been citing recently : Microsoft’s Cowork product is being built by a team of 11 developers who use AI agents heavily, and he wants every team at the company to look at that group as a model.",
+    "Smith recalled a precedent from Nadella’s first year as CEO, in 2014, when Nadella said the company had to “readjust our employee base” before it could grow its cloud business. Microsoft announced plans that year to cut up to 18,000 jobs.",
+    "A similar dynamic is playing out now, Smith said: “That’s what the world is going through. That’s what Microsoft is going through.”",
+    "Microsoft cut about 15,000 jobs in 2025 and another 4,800 in July .",
+    "The cuts come as Microsoft spends heavily to build out its AI infrastructure. The company said in October that it expects capital expenditures of about $170 billion this calendar year.",
+    "Smith’s remarks came in response to a question Microsoft picked from among those shareholders submitted in advance of the virtual meeting.",
+    "The DEC precedent: His comments inspired us to dig into the newspaper archives from the 1980s and 1990s to better understand the dynamics that DEC faced at the time, and what they might say about Microsoft’s situation now.",
+    "In fact, according to reports at the time, DEC tried something similar to what Microsoft is doing now. The company was famous for never laying anyone off, and when business slowed, it turned to voluntary buyouts in an attempt to keep that tradition intact.",
+    "In 1989, DEC offered at least 40 weeks’ pay to about 700 workers whose jobs were being phased out. The next year, it rolled out a broader voluntary severance program, hoping 6,000 U.S. employees would take it. Only 2,550 did, well under half its goal.",
+    "In January 1991, DEC announced plans to cut more than 3,000 U.S. jobs through layoffs and attrition, its first break from the no-layoff policy, the Worcester Telegram & Gazette reported. The central Massachusetts paper followed DEC closely because the company, based in nearby Maynard, was one of the region’s biggest employers.",
+    "The cuts shook workers’ sense of job security. “There are people who feel, if it comes to this at Digital, then really there is no place where they are safe,” Glenn Rifkin, co-author of a biography of DEC co-founder Ken Olsen, told the paper at the time.",
+    "The brain drain: The cuts kept coming, and so did the departures. In 1992, the Boston Herald reported that for more than a year, DEC had been losing “top guns to early retirement, resignation and buyout,” including its chief financial officer, the head of its PC business and a co-architect of Alpha, the chip DEC was betting its future on.",
+    "That’s one risk with voluntary programs: employees with the best options elsewhere are often among those who leave. Microsoft’s offer isn’t open to its sales organization, some engineering groups and some corporate functions, according to the company .",
+    "Microsoft itself had benefited from DEC’s struggles. In 1988, after DEC canceled a project he was leading, Microsoft hired David Cutler, who had led development of DEC’s VMS operating system, and a group of his engineers followed, The New York Times later reported.",
+    "Cutler went on to lead Windows NT, the foundation of the Windows that runs PCs and servers today. By 1992, DEC had agreed to run Windows NT on its Alpha chips — building on the work of an engineer it couldn’t keep.",
+    "What sank DEC: The company’s bigger problem was its products. Its minicomputers were losing ground to PCs and workstations, and analysts said the company was slow to respond, in line with Smith’s remarks last week. Olsen stepped down under pressure in 1992.",
+    "When Compaq agreed to buy DEC for $9.6 billion in January 1998, one analyst put it this way: “They sat on their proprietary technologies and thought they had an unassailable position, and some of these guys like Compaq started running up their tailpipe.”",
+    "At the time, DEC had about 55,000 employees. Before the deal closed that June, reports said as many as 15,000 more jobs could go.",
+    "As for Olsen, he saw at least part of this coming. In town to address the Bellevue Chamber of Commerce in 1987, he told the Seattle Post-Intelligencer that the biggest danger for an entrepreneur is success.",
+    "Less than three years later, DEC posted its first quarterly loss. A little more than a decade after Olsen’s Bellevue visit, DEC agreed to sell itself to Compaq.",
+    "Where things stand at Microsoft: The voluntary buyouts are still playing out. About 30% of the roughly 8,750 U.S. employees eligible for its first-ever voluntary retirement program took it in the spring, in line with the company’s expectations.",
+    "Microsoft hasn’t said how many people took the Voluntary Exit Offer, but Business Insider reported last week that executives in several organizations were seeing sign-ups of 5% to 8% of eligible employees, roughly 3,000 to 4,800 people if that held across the company.",
+    "A Microsoft spokesperson told the Seattle Times in October that the company expected an acceptance rate as low as 3% to 5%, or fewer than 3,000 people.",
+    "At the end of his answer during the shareholder meeting, Smith said no company can promise how many jobs it will have a decade from now. However, he said, “we can be committed to giving great people great jobs and great careers.”"
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/microsoft-shareholder-meeting-2026-qa.jpg",
    "fetched": true,
-   "fullText": false,
+   "fullText": true,
    "annos": null
   },
   {
-   "id": "f-bbc-lesc64gnyz3ryepoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Palace warning over Andrew bankers' North Korea links",
-   "author": "",
-   "date": "2026-12-13",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "id": "f-stb-blogcom20261213bonusmovieballardlinkdeis",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Bonus Movie: Ballard Link DEIS",
+   "author": "Mike Orr",
+   "date": "2026-12-14",
+   "url": "https://seattletransitblog.com/2026/12/13/bonus-movie-ballard-link-deis/",
    "paras": [
-    "Buckingham Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+    "I just saw this. Is this the first Link DEIS with its own promotional video?",
+    "Our authors are going through the 382-page DEIS to see what we might want to say about it. More later."
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
+   "img": "",
    "fetched": true,
-   "fullText": false,
+   "fullText": true,
    "annos": null
   },
   {
-   "id": "f-bbc-lescw80820g2ppkoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-   "author": "",
-   "date": "2026-12-13",
-   "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6n839e57d0noatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
-   "author": "",
-   "date": "2026-12-13",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescj752gxznryxoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-   "author": "",
-   "date": "2026-12-13",
-   "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc59/live/52ebaab0-f67c-11f1-93d4-672fc7cf94f5.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-akeaway17tipsforhostingathomeandlovingit",
+   "id": "f-guardian-myexforcedmeontoonlyfansexplicitpictures",
    "srcKey": "guardian",
    "cat": "national",
-   "title": "Delegate, dim the lights and order takeaway: 17 tips for hosting at home – and loving it",
-   "author": "Sarah Phillips",
-   "date": "2026-12-13",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/delegate-dim-lights-order-takeaway-17-tips-for-hosting-at-home-and-loving-it",
+   "title": "My ex forced me on to OnlyFans – and destroyed life as I knew it",
+   "author": "Amelia Gentleman",
+   "date": "2026-12-14",
+   "url": "https://www.theguardian.com/society/2026/dec/14/my-ex-forced-me-on-to-onlyfans-explicit-pictures",
    "paras": [
-    "Do you overprepare, leave things until the last minute and panic about creating the right ambience? Experts explain how to organise a party you’ll enjoy as much as your guests",
-    "Some people are natural hosts while others crumble at merely sending out the invites. How can you throw a party that is enjoyable for guests and doesn’t leave you on the verge of a nervous breakdown? Hosting experts share their advice on the secrets to having a low-stakes gathering that is high on fun – even for the host."
+    "After being widowed, Joanne Hadfield had been single for 15 years when she met Dean Holmes. She had a good job and grownup kids. Then he started pressuring her to post explicit pictures",
+    "Some time in 2023, Dean Holmes lost a lot of money. About £120,000-worth of garden furniture, prams, children’s toys and barbers’ chairs that he was importing from China was impounded by UK customs because they didn’t meet safety standards. Holmes, a wheeler-dealer businessman from Manchester, who had previously generated an income from importing and selling vapes, found himself on the brink of ruin.",
+    "Casting around for new ways to make money, he suggested to his new girlfriend, Joanne Hadfield, that perhaps she might like to start creating explicit content on the OnlyFans platform. They could split the profits 50/50, he suggested, which he said would be fair because he would be organising everything."
    ],
-   "img": "https://i.guim.co.uk/img/media/71fe128d8031708b9d384c12b62c9a7e7e4d4b51/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=13b92d000c4c1be9d0bf90d719e5c281",
+   "img": "https://i.guim.co.uk/img/media/da0e9244cec61891fd206b6d2b45be92a1606c34/361_211_3021_2417/master/3021.jpg?width=140&quality=85&auto=format&fit=max&s=af8b858419e5a86292c0b09c75ac3c27",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-guardian-alandharmdoctorwhotoldmeihadbreastcancer",
+   "id": "f-guardian-rthbiggestnuclearpowersspacetrumpputinxi",
    "srcKey": "guardian",
    "cat": "national",
-   "title": "As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer?",
-   "author": "Annalisa Barbieri",
-   "date": "2026-12-13",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/guardian-advice-columnist-words-can-heal-and-harm-doctor-who-told-me-i-had-breast-cancer",
+   "title": "Not content with destroying Earth, Trump, Putin and Xi have set their sights on space | Simon Tisdall",
+   "author": "Simon Tisdall",
+   "date": "2026-12-14",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
    "paras": [
-    "This man delivered terrible news as if he were telling me a package had been lost in the post",
-    "We are in a room in the breast care unit of my local hospital. It is September 2024 and the last of the summer sunlight is streaming in through the window, catching rays of hospital dust. I’m sitting with my husband and my childhood friend Alex who has come with us for moral support. Then there is a breast surgeon and specialist nurse. My heartbeat is in three figures. I already know what the surgeon is going to say; two weeks previously the radiographer at my mammogram had told me I had breast cancer.",
-    "So for me, today is a confirmation, but of course I’m hoping that somehow a terrible mistake has been made, because I feel fine."
+    "The world’s biggest nuclear powers are recklessly weaponising the cosmos. It is hard to fathom the mentality that believes any of this is remotely necessary or safe",
+    "China’s unprecedented test of an advanced space-based weapon , Russia’s reported plan to deploy a nuclear-armed satellite within 60 days and a US admission that it already possesses a space-based arsenal have highlighted how Earth’s big three nuclear powers are recklessly projecting their rivalries across the heavens. Weaponisation of space is not a new problem. But like the growth of AI, which is feeding this nightmare, it’s happening with accelerating speed and largely absent agreed legal or regulatory limits. Today’s race for space recalls neocolonialist 19th-century pioneering free-for-alls such as the US’s “ manifest destiny ” delusion and Europe’s destructive “ scramble for Africa ”. Everything is up for grabs; the strongest win. A new set of ground rules for space is urgently required.",
+    "Competitive despoliation and exploitation of once-pristine outer space is an abomination potentially surpassing even the degradation and pollution humankind has inflicted on Earth. It’s akin to spraying graffiti on a cathedral. It’s a moral offence against creation, an environmental obscenity that will come back to haunt its perpetrators, and an affront to fundamental ideas of international law and cooperation mirroring the implosion of the earthbound rules-based order. Fear and greed drive weaponisation . Still at work is Dr Strangelove’s quack logic that if we don’t do it, our enemies will. There are the commercial motives, exemplified by Elon Musk’s datacentres in space and the US government’s $300bn plans to mine the moon . And for military types, space is less the final frontier, more the ultimate battlefield.",
+    "Simon Tisdall is a Guardian foreign affairs commentator"
    ],
-   "img": "https://i.guim.co.uk/img/media/0d3754a92325053edfe535d81a04d75453824675/0_0_7559_6047/master/7559.jpg?width=140&quality=85&auto=format&fit=max&s=4a7855a8bfae2c388fc0b00a61bf1ca7",
+   "img": "https://i.guim.co.uk/img/media/5d80d838c0122c0519bd60127b14ae3a44f1f813/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e9910b7d9371b1f5d158461aba9dcb5b",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-guardian-pecreatesatelliterivaltoelonmuskstarlink",
-   "srcKey": "guardian",
+   "id": "f-bbc-lescmwy0zje01gloatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
    "cat": "national",
-   "title": "Can Europe create a rival to Elon Musk’s Starlink?",
-   "author": "Mark Sweney",
-   "date": "2026-12-13",
-   "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "author": "",
+   "date": "2026-12-14",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
    "paras": [
-    "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications",
-    "Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race.",
-    "In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites."
+    "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
    ],
-   "img": "https://i.guim.co.uk/img/media/1491298b2d2c7d614f49b175b911e3f2debb131b/24_0_975_780/master/975.jpg?width=140&quality=85&auto=format&fit=max&s=0b3e6222b9a5f1b8cb2f787e48d4153e",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
    "fetched": true,
    "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqvg25yvrlyyoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+   "author": "",
+   "date": "2026-12-14",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6734/live/e5015b60-f556-11f1-a177-cdd300155b36.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc9zr5zyk16r5oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "author": "",
+   "date": "2026-12-14",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm1j645ed4z0oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+   "author": "",
+   "date": "2026-12-14",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\"."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ed8/live/8d402940-f751-11f1-8ec1-fbfd4d9a5edf.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwyvd0j1ml0loatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+   "author": "",
+   "date": "2026-12-14",
+   "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf3b/live/606f5c30-f547-11f1-a11e-7d1d67700488.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-wirecom2026geekwireweeklyroundup20261206",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Week in Review: Most popular stories on GeekWire for the week of Dec. 6, 2026",
+   "author": "GeekWire",
+   "date": "2026-12-13",
+   "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-12-06/",
+   "paras": [
+    "Get caught up on the latest technology and startup news from the past week. Here are the most popular stories on GeekWire for the week of Dec. 6, 2026.",
+    "Sign up to receive these updates every Sunday in your inbox by subscribing to our GeekWire Weekly email newsletter .",
+    "University of Washington researchers built a helicopter as light as a paper clip with enough lift to eventually carry its own battery and flight electronics. A folded stabilizer borrowed from full-size helicopters keeps it upright, though it still flies on a tether for now. Read More … Read More",
+    "Apple has subleased the second office building at Seattle’s Arbor Blocks campus, CoStar News reported, calling it the city’s biggest office deal this year. The iPhone maker now has both buildings that Meta once filled, a block from its main Seattle office. Read More … Read More",
+    "Amazon confirmed Monday that it’s testing four-legged, wheeled robots that carry packages from delivery vans to doorsteps in Austin. The small-scale tests, closely supervised by Amazon staff, follow its March acquisition of robotics startup Rivr. Read More … Read More",
+    "Caffree raised $6 million to commercialize an enzyme-based system you can stir into brewed coffee or tea to convert some or all of the caffeine. The startup has its R&D lab in Seattle, and its scientists have ties to the University of Washington’s Institute for Protein Design. Read More … Read More",
+    "PastryPass rounds up limited-time specials from more than 300 Seattle bakeries, ice cream shops and dessert spots, and nudges you when you’re near a treat you’ve saved. Read More … Read More",
+    "Former Meta product manager Dom Remy and his wife Amanda opened Washington’s first Walk Your Plans studio, where six projectors beam blueprints onto a 50-by-50-foot floor so clients can catch costly mistakes before construction starts. Read More … Read More",
+    "Reflection Robotics unveiled RM-1, an AI model it says can learn precise assembly tasks from a single demonstration, and disclosed a $12 million seed round. The six-person company says a robot can go from demo to deployment in about half a day, using arms factories already own. Read More … Read More",
+    "Adobe has acquired Seattle startup Liminary, which spun out of Madrona Venture Labs two years ago. Sarah Andrabi, a former head of engineering for machine learning at Dropbox, founded the company. Read More … Read More",
+    "The Seattle-based UW spinout, whose self-driving vehicles are used by the Army and Marine Corps, plans to more than double its output. Read More … Read More",
+    "— Impinj has announced Aileen Ryan as chief commercial officer. … Read More"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Coin-Copter-palm-1200-200x133.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-ntafternintendoslockoutchipandthechipwon",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "The feds went after Nintendo’s ‘lockout chip,’ and the chip won",
+   "author": "Todd Bishop",
+   "date": "2026-12-13",
+   "url": "https://www.geekwire.com/2026/the-feds-went-after-nintendos-lockout-chip-and-the-chip-won/",
+   "paras": [
+    "Editor’s note: This mini-series revisits forgotten moments from tech history in Seattle and beyond, and explores their connections to current industry trends. Feedback or ideas for future installments? Email todd@geekwire.com . See sources and notes below.",
+    "What happened: Thirty-seven years ago this week, on Dec. 7, 1989, Rep. Dennis Eckart, an Ohio Democrat who chaired a House antitrust subcommittee, asked the Justice Department to investigate Nintendo of America. His main target was the “lockout chip,” which kept any game Nintendo hadn’t licensed from running on the NES.",
+    "In an 11-page letter, Eckart accused Nintendo of using the chip and restrictive licensing deals to shut out independent game makers, creating artificial shortages of some games, and pressuring retailers to keep rivals’ games off store shelves. “The net result is that there is only one game in town,” he said.",
+    "Howard Lincoln, then a senior vice president at Nintendo of America’s Redmond headquarters, said Eckart was “just grandstanding.” The chip, he said, kept out counterfeit and low-quality games. Eckart’s reply: “If it were a question of quality control, they would use a lock-out chip in Japan — which they don’t.”",
+    "Atari, which was suing Nintendo for monopolizing the video game business, backed the probe. The Wall Street Journal’s headline: “Nintendo-Atari Zapping Contest Goes to Washington.”",
+    "Why it mattered: Nintendo had revived the video game business after the crash earlier in the decade. By late 1989, it had 80% of a $3.4 billion U.S. market and expected its systems to be in 20% of U.S. households by year’s end.",
+    "It was also a Christmas story. Nintendo games and systems had been among the biggest draws at toy stores two years running, and parents were paying $30 to $60 a cartridge, often for games in short supply. Eckart said Nintendo’s control kept prices 20% to 30% higher than they should have been.",
+    "What happened next: In 1991, Nintendo settled FTC and state charges that it pressured retailers to sell the NES at $99.95. Customers got $5 coupons for Nintendo products. In 1992, a jury found that Nintendo had monopoly power but cleared it in an Atari antitrust suit. That December, the FTC closed its investigation without taking action.",
+    "In hindsight: None of it forced Nintendo to drop the lockout chip. Console makers still decide which games run on their machines.",
+    "Relevance today: Apple and Google make the same kind of decisions about apps on most phones. Apple says its App Store rules protect users’ security and privacy.",
+    "Epic Games has sued both companies. A jury found Google’s Play Store to be an illegal monopoly, and Google now has to make room for rival app stores . Apple’s case is before the Supreme Court .",
+    "Now the same fight is happening over AI agents, and Amazon is in a similar position to Nintendo in 1989. In September, it blocked Muse, Meta’s new AI agent , from shopping on Amazon.com. Shoppers who tried got a notice saying an unauthorized AI agent violated Amazon’s Conditions of Use.",
+    "Amazon said Muse didn’t identify itself as an AI and could reach customers’ account pages and order history when prompted. It’s also suing Perplexity over a similar shopping agent. In August, an appeals court overturned a temporary order that had kept Perplexity’s tools off the site.",
+    "Amazon says its own shopping agent is different, because it identifies itself and lets brands opt out. It’s called Buy for Me, and it shops other retailers’ websites.",
+    "Today’s lockout chip, in other words, is a few lines in a website’s terms of use.",
+    "How we put this story together: Claude searched Seattle Times, Seattle P-I and Wall Street Journal archives through the Seattle Public Library’s online databases, found the original 1989 coverage, and gathered current details from the web. ChatGPT assisted with research and fact-checking. Todd Bishop assembled, edited and fact-checked the story."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/nintendo-1989-headlines.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-com20261213sundaymoviegoodthingsindenver",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Sunday Movie: Good Things in Denver",
+   "author": "Mike Orr",
+   "date": "2026-12-13",
+   "url": "https://seattletransitblog.com/2026/12/13/sunday-movie-good-things-in-denver/",
+   "paras": [
+    "Exploring Denver transit. (Transit Tangents)",
+    "Denver has 15-minute commuter rail, light rail, BRT with center lanes, a huge local-bus station colocated with the multimodal train station, a 5-minute free bus route along a walkable transit mall, pedestrianized blocks that look like Barcelona superblocks, several TOD clusters under construction, etc.",
+    "Counting buses on Seattle’s 3rd Avenue busway. (J-Man Explores)."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-gtondemocratscouldusesupermajoritypowers",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Op-Ed: How Washington Democrats Could Use Supermajority Powers",
+   "author": "Kamau Chege",
+   "date": "2026-12-13",
+   "url": "https://www.theurbanist.org/op-ed-how-washington-democrats-could-use-supermajority-powers/",
+   "paras": [
+    "Last week, the Washington Secretary of State certified the results of this year’s midterm general election making it official that Democrats have secured a two -thirds supermajority in the state House. Democrats reached this milestone by flipping legislative districts (LDs) previously held by Republicans in Central Washington’s 12th LD Position 1, both House seats in the Yakima valley’s 14th LD, House seats in Pierce county’s 25th and 26th LDs, as well as both House seats in Southwest Washington’s 17th and 18th LD.",
+    "While Democrats weren’t able to forge a similar path to a supermajority in the Senate chamber this cycle, if they flip just three more seats in 2028 they would gain supermajorities in both chambers, which seems within reach as Republicans will be defending five seats in districts won by Democrats this year.",
+    "One would have to go back to 1948 to find the last time Democrats won a supermajority in the state House. The reason supermajorities are important and can be so powerful is because supermajorities in the state legislature allow the party in power to begin the process of amending the state constitution, with the final step being a vote of the people.",
+    "With the prospect of these new found powers on the horizon, it’s important that Democrats begin talking about what they would prioritize when it comes to amending our outdated state constitution. Here, I have three suggestions on where to start.",
+    "First, and perhaps most urgently, is reforming what is known as the “uniformity” clause. This can be found in Article VII, Section 1 of the state constitution and prevents legislators from instituting a progressive tax system in which the rich pay a higher rate than the poor, which is the opposite of the system we have today. Democrats could start by reforming the property tax system in our state to make it more progressive. Creating a “homestead” exemption for modest properties thereby giving poor and middle class Washingtonians a tax cut, and paying for it by creating higher property tax rates for wealthier properties.",
+    "Second, Democrats should look to overturn the “gift of public funds” clause found in Article VIII, Sections 5 and 7 of the state constitution. This provision prevents the state from providing funding directly to organizations providing state services, such as childcare. If Democrats want, for example, to implement universal childcare in Washington state, overturning this provision of the state constitution would remove a key obstacle.",
+    "Finally, Democrats could codify abortion rights in the state constitution as other states like Nevada and Virginia have done. This would prevent a future legislature and Governor from undoing the reproductive freedom laws we currently have and instead require a supermajority of the legislature and a vote of the people to overturn abortion rights.",
+    "Voters in our state are delivering a supermajority to Democrats in the state House and likely one in the state Senate in 2028. It’s critical that we begin having public discussions about how Democrats can use that newfound power to modernize our state constitution and deliver lower costs, more rights, and programs like universal childcare that would make life more affordable for our state’s working families.",
+    "It’s often said that elections have consequences and this year is no exception. We’re entering a new era of Democratic supermajorities in the state legislature and Democrats would be wise to make the most of it."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/MT2-2--1-.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-tocapitolhillandeasespeaktrafficsdotsays",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Numbers show Denny Way bus lane overhaul speeds Route 8 to Capitol Hill and eases peak traffic, SDOT says",
+   "author": "Justin Carder",
+   "date": "2026-12-13",
+   "url": "https://www.capitolhillseattle.com/2026/12/numbers-show-denny-way-bus-lane-overhaul-speeds-route-8-to-capitol-hill-and-eases-peak-traffic-sdot-says/",
+   "paras": [
+    "Eastbound transit trips on Denny Way toward Capitol Hill have sped up with the route’s bus lane and I-5 traffic improvements, according to an ..."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-chs-cafepressesaysgoodbyevoodoooncapitolhill",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "This week in CHS history | The Vajra closes, Cafe Presse says goodbye, Voodoo on Capitol Hill",
+   "author": "CHS Staff",
+   "date": "2026-12-13",
+   "url": "https://www.capitolhillseattle.com/2026/12/this-week-in-chs-history-the-vajra-closes-cafe-presse-says-goodbye-voodoo-on-capitol-hill/",
+   "paras": [
+    "Here are the top stories from this week in CHS history: 2025 After owner’s Republican run for city council, Capitol Hill crystal shop The Vajra ..."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-prorg20261213nxs16077505tigercaughtindia",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+   "author": "Chandelis Duster",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+   "paras": [
+    "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+    "(Image credit: Tamil Nadu Forest Department)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1299+0+0/resize/2000x1299!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F14%2Fac%2F09005e9a44cd81d4f00dfcfa0a94%2Fap26343334856124.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-ishopnamedamongpopeleosfirstnewcardinals",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "New York Archbishop named among Pope Leo's first new cardinals",
+   "author": "Ava Pukatch",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+   "paras": [
+    "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3598+0+0/resize/5397x3598!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F94%2F7044fa6f4078b947e1807bcd4617%2Fap26347429369335.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-577leemajorssixmilliondollarmanactordied",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+   "author": "Jeff Lunden",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+   "paras": [
+    "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
+    "(Image credit: Silver Screen Collection/Getty Images)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x3000+0+0/resize/2400x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2Fc4%2Fe6171e6f45beb5b19840a23c8856%2Fmajors.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-stpersoninworldamericannaomiwhitehead116",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+   "author": "Chandelis Duster",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+   "paras": [
+    "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1708x1470+0+0/resize/1708x1470!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F75%2F12d29bca4d4a8cfa66463bad0917%2Fimg-8546-1.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-6077377judgeblockstrumpsdcgolfcourseredo",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+   "author": "The Associated Press",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+   "paras": [
+    "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-077374protestagainstisraelsnewgovernment",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Protest against Israel's new government leads to arrests",
+   "author": "The Associated Press",
+   "date": "2026-12-13",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+   "paras": [
+    "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6627x4418+0+0/resize/6627x4418!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F26%2F72b73fda4a80a501f7ed25205ddc%2Fap26346754469246.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-s2026dec13beststockingstufferssmallgifts",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
+   "author": "Lauren Gould",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
+   "paras": [
+    "These little gifts prove good things come in small packages – no stocking required",
+    "For more obsessively vetted gifts ideas, visit our ultimate holiday gift guide or our full array of guides , including the best gifts for people who love sleep and gifts for minimalists .",
+    "Has the word “stocking stuffer” lost all meaning? It’s often associated with the random socks or chocolate bar you haphazardly add to a gift at the 11th hour. I myself am guilty of using the term when describing those small, cheap add-ons that get tossed into a gift bag."
+   ],
+   "img": "https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=140&quality=85&auto=format&fit=max&s=d2ffcc0dc2cf8cf6c64482948a337db0",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-dec13justiceforjackyjiecailiangasianhate",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like",
+   "author": "Iris Kim",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
+   "paras": [
+    "Some are calling for more police, while others are urging community investment to tackle the root of anti-Asian hate",
+    "In many ways, the past two weekends of protests have been reminiscent of weekends during the Covid-19 pandemic . Thousands of demonstrators, many Asian American, have taken to the streets to protest against anti-Asian hate. Debates about public safety, policing and race have taken center stage. But while the calls are similar, the names on protest signs have changed. This time they are demanding “justice for Jacky”.",
+    "Jacky Jie Cai Liang, a Chinese American immigrant restaurant worker, was attacked on the New York City subway by three youths and died from his injuries on 4 December. His death, plus the recent murders of massage parlor worker Shao Ling Huang in Queens and Jin Yu in Manhattan’s Chinatown, have reminded Asian American communities of the violent incidents during the pandemic, including older Asian Americans being shoved to the ground in Chinatowns and the murders of six Asian women workers at an Atlanta spa."
+   ],
+   "img": "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=2d179c158d7691208e1ffdde9649ae22",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-chnology2026dec13aichatbotshikingdangers",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+   "author": "Cecilia Nowell",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+   "paras": [
+    "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck",
+    "This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear.",
+    "The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots."
+   ],
+   "img": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-2026dec13unclenearestwhiskeyallegedfraud",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The rise and fall of Uncle Nearest: inside the alleged fraud of the billion-dollar whiskey brand",
+   "author": "Ramon Antonio Vargas",
+   "date": "2026-12-13",
+   "url": "https://www.theguardian.com/food/2026/dec/13/uncle-nearest-whiskey-alleged-fraud",
+   "paras": [
+    "Founders of Tennessee whiskey brand are accused of defrauding investors of more than $250m, raising questions about oversight in private markets",
+    "Perhaps few other liquors ever buoyed human spirits like Uncle Nearest whiskey did.",
+    "Named in tribute to a formerly enslaved Black man believed to have taught the namesake of Jack Daniel’s how to make whiskey, Uncle Nearest won recognition as spirit of the year by the respected publication Wine Enthusiast in 2020, months after a Minneapolis police officer’s murder of George Floyd ignited a racial justice reckoning in the US. It gained a billion-dollar valuation in 2024, seven years after its founding by Fawn Weaver and her husband, Keith – the first time a company started by a Black woman achieved that."
+   ],
+   "img": "https://i.guim.co.uk/img/media/3fad23afd67d389263c3885f75ffff33f01dce32/348_0_3480_2784/master/3480.jpg?width=140&quality=85&auto=format&fit=max&s=395fbcaa365ca58021c31d844b4b886f",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwg7lm9924kyoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Kane wins BBC Sports Personality of the Year 2026",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-1NUnFWbWRrRzRKTWc1X3d5QXhmajU1QndMclEoc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "DOOM LOOP: Eastbound on Denny",
+   "author": "",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1RSY3RHQ0VxejJnR1JVNlpxVUhndzdWUzRxMmdZUFBsUXlTbTNOdllRbzlYc3daalJ4bzhrYXc3TkVDdGhtYUpzdmZLOUNqZklvT04wUjVDQkxYTmoxVU9XS1UxRzVhWENkZDlpN19VenZvTGxoZXRIa01uOG1GTEJTV2vSAZIBQVVfeXFMTlVZZXpRY3NfRWFMU2ZWVVlURGJtaXMyUHZtZWw5ajc3SzVXd3dlS3k4OEZrMklic2JaTjJBUmR1a2Q3aUVVZzVBMFJBZUZ3OWdEd2kwbl9aVmV4M05yUG1jMEVWOGJPWHNhYXFFc2hZdWpRaWxuVy1NUnFWbWRrRzRKTWc1X3d5QXhmajU1QndMclE?oc=5",
+   "paras": [
+    "DOOM LOOP: Eastbound on Denny South Seattle Emerald"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -448,99 +842,37 @@
    "annos": null
   },
   {
-   "id": "f-npr-trycanhelpyouwhenyouhaveabeautyemergency",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "How poetry can help you when you have a beauty emergency",
-   "author": "Sarah Robbins",
-   "date": "2026-12-12",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-   "paras": [
-    "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6070981",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-dntcomeasasurprisetothosewhowerewatching",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-   "author": "Adam Raney",
-   "date": "2026-12-12",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-   "paras": [
-    "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076323",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-1212nxs16076837geminidsmeteorshowerpeaks",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
-   "author": "Chandelis Duster",
-   "date": "2026-12-12",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
-   "paras": [
-    "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6560x4791+0+0/resize/6560x4791!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2Fd5%2Fe891d97449b29cf1d330a9f20891%2Fgettyimages-2251246446.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-g20261212nxs16076840jackyliangdeathrally",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
-   "author": "Ava Berger",
-   "date": "2026-12-12",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-   "paras": [
-    "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-atalanseparatistpuigdemontreturnstospain",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-   "author": "The Associated Press",
-   "date": "2026-12-12",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-   "paras": [
-    "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7936x5291+0+0/resize/7936x5291!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fc5%2F24f0fb6d41dcad13cb74e84294be%2Fap26346353838663.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescm62p9gw82kyoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Lacey Turner forced to withdraw from Strictly after injury",
+   "id": "f-kuow-dXQ08xUGp3UWVudnY1UV8zeVpMcTJlWUwyQkEoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "It takes an island: How Bainbridge helped film indie movie 'Detention'",
    "author": "",
    "date": "2026-12-12",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUN1VnBmb1prTmZHNkV6dHJpckZLZ2ZYRU56V1ZZeW05ZzZxaUJzR0FtTElrbVRJSUNVbXp4YnlIb0wza3lQTUZlUjJrdjJRQmNJeTgzdUFoU1NuZVZxWlF4S2J2Z3haOXdVUTJic0gxYVdFcGhmenZnLXVRUWl1ZDVQa3hVa05SWXdEdlVGczhhNDdXQ08xUGp3UWVudnY1UV8zeVpMcTJlWUwyQkE?oc=5",
    "paras": [
-    "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show."
+    "It takes an island: How Bainbridge helped film indie movie 'Detention' KUOW"
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/34bf2a00-f661-11f1-8195-9b194497d3ab.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-mJ5S01fS2tqbnNRelVGZVctUmRiUWtwOUdFdwoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Toxic algae keeps Northwest’s Dungeness crab fleet on the docks",
+   "author": "",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVZnZ29zakJUa3pvaEpBLV9VMnFuYmx0TGJ4NlFDU1NRbjIzbDZtR2F2VVhPd1ZfOHNTQW5fTGZrT0puellOUjByZkpxbWk4dVZibDRRWFEwNF80OUZ5b21xMG9DUUsyNXJGcUJHWGtNdmI1WFl2TVI4SVdBQ3oxMndDU3RVbjBLRjdQSHBKUmJ5S01fS2tqbnNRelVGZVctUmRiUWtwOUdFdw?oc=5",
+   "paras": [
+    "Toxic algae keeps Northwest’s Dungeness crab fleet on the docks KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -583,231 +915,6 @@
     "Tamar Gutner does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
    ],
    "img": "https://images.theconversation.com/files/778049/original/file-20261211-62-20zohg.jpg?ixlib=rb-4.1.1&rect=0%2C269%2C5361%2C3574&q=45&auto=format&w=1050&h=700&fit=crop",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-dXQ08xUGp3UWVudnY1UV8zeVpMcTJlWUwyQkEoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "It takes an island: How Bainbridge helped film indie movie 'Detention'",
-   "author": "",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUN1VnBmb1prTmZHNkV6dHJpckZLZ2ZYRU56V1ZZeW05ZzZxaUJzR0FtTElrbVRJSUNVbXp4YnlIb0wza3lQTUZlUjJrdjJRQmNJeTgzdUFoU1NuZVZxWlF4S2J2Z3haOXdVUTJic0gxYVdFcGhmenZnLXVRUWl1ZDVQa3hVa05SWXdEdlVGczhhNDdXQ08xUGp3UWVudnY1UV8zeVpMcTJlWUwyQkE?oc=5",
-   "paras": [
-    "It takes an island: How Bainbridge helped film indie movie 'Detention' KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-mJ5S01fS2tqbnNRelVGZVctUmRiUWtwOUdFdwoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Toxic algae keeps Northwest’s Dungeness crab fleet on the docks",
-   "author": "",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVZnZ29zakJUa3pvaEpBLV9VMnFuYmx0TGJ4NlFDU1NRbjIzbDZtR2F2VVhPd1ZfOHNTQW5fTGZrT0puellOUjByZkpxbWk4dVZibDRRWFEwNF80OUZ5b21xMG9DUUsyNXJGcUJHWGtNdmI1WFl2TVI4SVdBQ3oxMndDU3RVbjBLRjdQSHBKUmJ5S01fS2tqbnNRelVGZVctUmRiUWtwOUdFdw?oc=5",
-   "paras": [
-    "Toxic algae keeps Northwest’s Dungeness crab fleet on the docks KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-pinsidebalisanaesthesiatattootourismboom",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
-   "author": "Samantha Lock with additional reporting by Mike Hohnen",
-   "date": "2026-12-12",
-   "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
-   "paras": [
-    "From beach clubs to operating theatres, some tattoo studios are pivoting to a whole new medical tourism frontier for those seeking to remake themselves",
-    "Surrounded by half a dozen men in surgical scrubs, Rob Capital lies unconscious on an operating table in Denpasar, Bali, unaware of the audible buzz of multiple needles penetrating his skin. He is not sick. Nor does he have an injury requiring surgical intervention.",
-    "Over five hours, six artists will work simultaneously on his body, covering his back, leg and ribs with ink. The 43-year-old British man from the Isle of Wight will wake up to a new body covered in tattoos and a $9,000 bill (£4,530), which includes the anaesthesia, hospital facilities and artists’ work."
-   ],
-   "img": "https://i.guim.co.uk/img/media/4e6ab50230e45988f7a09a870b2e1a6f5d245a04/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=c4d49ba37d6548fbc7b406b4babc75bd",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-justintimberlakedocumentarybritneyspears",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Will we ever really know what happened between Justin Timberlake and Britney Spears?",
-   "author": "Owen Myers",
-   "date": "2026-12-12",
-   "url": "https://www.theguardian.com/culture/2026/dec/12/justin-timberlake-documentary-britney-spears",
-   "paras": [
-    "In a new documentary, Timberlake disputes some troubling claims about the pop stars’ relationship from Spears’s 2023 memoir",
-    "I have often felt like the villainization of Justin Timberlake verged on extreme. Continuing to blame a 45-year-old man for breaking up with Britney Spears over two decades ago, exposing Janet Jackson’s nipple at the Super Bowl or greeting Ludacris in AAVE as a teenager seems awfully unforgiving. It’s admittedly fun to dunk on Timberlake because of his lack of self-awareness, a trait that was perfectly distilled in his response to an officer who pulled him over for drunk driving in 2024: “This is going to ruin the tour.” But I don’t believe that anyone should have to pay for decisions that they made – or had made for them – for an eternity.",
-    "So I tried to keep an open mind when I reviewed Timberlake’s most recent album in 2024. This was not easy: Everything I Thought It Was was mediocre, with rote electro-funk paired with creepy sex talk and tone-deaf pleas for listeners to feel sorry for this famous multimillionaire. As he put it in one song: “They say, ‘Just be great / Who cares if there’s too much on your plate?’”"
-   ],
-   "img": "https://i.guim.co.uk/img/media/2916f77f67fd9d176491f11bcb99cf00d60ae375/0_7_1111_889/master/1111.jpg?width=140&quality=85&auto=format&fit=max&s=dd07e323e8becad6bbb9168f69d1f139",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-omusnews2026dec12newyorksubwaycrimeliang",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Subway is focus of New Yorkers’ crime fears after killing that shocked a city",
-   "author": "Victoria Bekiempis in New York",
-   "date": "2026-12-12",
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/new-york-subway-crime-liang",
-   "paras": [
-    "Safety statistics do little to reassure riders particularly after incidents such as the death of chef Jacky Jie Cai Liang",
-    "The New York subway is a fundamental part of the city’s cultural psyche – immortalized in movies and countless TV shows – as well as being a vital piece of infrastructure that transports millions of New Yorkers about their bustling metropolis every day.",
-    "But two weeks after the fatal beating of the immigrant chef Jacky Jie Cai Liang on a subway platform, New York City residents are once again engaged in a passionate debate over safety and crime – with rightwingers decrying the network as a dangerous hotbed of violence and Donald Trump’s administration weighing in to call for troops to be put in stations."
-   ],
-   "img": "https://i.guim.co.uk/img/media/1067970a32940397dd933905f33a222ec1db3510/967_0_4845_3875/master/4845.jpg?width=140&quality=85&auto=format&fit=max&s=17961eb7bc3a86be23f7505aefd93cd0",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-htasapaperclipthatcanlift4timesitsweight",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight",
-   "author": "Todd Bishop",
-   "date": "2026-12-11",
-   "url": "https://www.geekwire.com/2026/uw-researchers-build-a-tiny-helicopter-as-light-as-a-paper-clip-that-can-lift-4-times-its-weight/",
-   "paras": [
-    "A University of Washington team has built a coin-sized helicopter with enough lift to eventually carry the battery and electronics it would need to fly on its own.",
-    "At about 1 gram, it’s as light as a paper clip, and it can lift more than four times its own weight. That extra lift matters because insect-size flying robots haven’t been able to carry both their own power source and flight controls, the researchers say, which keeps them tied to wires or other outside power.",
-    "Untethered robots at this size could be cheap enough to deploy in swarms, checking conditions across farm fields or inspecting hard-to-reach machinery in factories.",
-    "For now, it still flies on a leash. In tests, the team powered and controlled the helicopter through wires, and a tether kept it from climbing more than about 16 inches.",
-    "To make it work, the researchers shrank down a stabilizing part used on full-size helicopters, folding it from a flat sheet of carbon fiber.",
-    "Kyle Johnson , a UW postdoctoral researcher who led the paper with Vicente Arroyos, a doctoral student in UW’s Allen School of Computer Science & Engineering, said the team has started testing batteries and miniaturized flight electronics, with the goal of fully untethered flight within the next year.",
-    "The research was published today in Science Advances . Johnson’s Ph.D. advisors, UW mechanical engineering associate professor Sawyer Fuller and Allen School assistant professor Vikram Iyer , co-authored the paper.",
-    "Why a helicopter: The tiniest flying robots flap their wings like insects. That includes the laser-powered RoboFly , a joint project of Fuller’s lab and Shyam Gollakota’s lab in the Allen School.",
-    "The actuators that drive those wings need hundreds to thousands of volts, far more than a small battery supplies, and the circuits that boost the voltage add weight and waste power.",
-    "Shrinking a regular drone doesn’t solve the problem, either. Small motors lose efficiency as they shrink, so the four tiny motors on a quadcopter can weigh about as much as one bigger motor while delivering roughly half the efficiency, Johnson said.",
-    "That led the team to a single rotor driven by one motor. The catch: a helicopter with a single rotor is unstable on its own.",
-    "Keeping it upright: The solution is a flybar, a crossbar that spins with the rotor and automatically adjusts the angle of the blades to counter any tilt — an old trick from larger helicopters.",
-    "The ball joints used on bigger machines would add too much friction at this scale, so the team folded the flybar and rotor from a single flat sheet of carbon fiber composite, with flexible hinges doing the work. A tiny tail rotor keeps the body from spinning.",
-    "The team first showed in 2023 that a folded flybar could resist tilting on a test stand. The new paper shows it working in flight.",
-    "To test it, the researchers tilted the helicopter and released it toward an obstacle placed about a foot away. Without the flybar, it never stayed upright long enough to reach the top of the test area in 10 trials.",
-    "With the flybar, it stayed upright and climbed to the end of its tether in all 12 trials. In one run shown in the paper, it bumped into the obstacle, recovered and kept climbing.",
-    "What’s next: Coin-Copter can’t yet hold a set altitude or fly to a specific spot, which will take more sensors and controls. After accounting for the electronics it would need to fly, the researchers estimate the 1-gram version has enough lift left over to carry about 3 grams, enough for commercially available lithium batteries.",
-    "The work builds on a string of tiny-robot projects from the same group, including origami “microfliers” that change shape as they drift to the ground and MilliMobile , a penny-sized robot that drives itself on harvested light or radio waves.",
-    "Johnson is also a postdoctoral entrepreneurship fellow at CoMotion, UW’s innovation hub, where he’s working to turn the group’s research prototypes into practical robots."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Coin-Copter-palm-1200.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-carsand800geekspartyatseattlecelebration",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "GeekWire Gala recap: Nobel laureate, vintage cars and 800 geeks party at Seattle celebration",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-11",
-   "url": "https://www.geekwire.com/2026/geekwire-gala-recap-nobel-laureate-vintage-cars-and-800-geeks-party-at-seattle-celebration/",
-   "paras": [
-    "The holiday season revved up in style Thursday night at the annual GeekWire Gala , as 800 tech community members partied at The Shop in Seattle.",
-    "The geeky event — presented by title sponsor First Tech Federal Credit Union — took place at a vintage car club with 300 iconic and treasured vehicles on display. The night included karaoke, dancing, food and drink, networking and even a cigar lounge.",
-    "Early in the evening, GeekWire and Greater Seattle Partners honored the region’s “Uncommon Thinkers” for the fourth year running, celebrating innovators who are changing the way we work, live and play.",
-    "Honoree Mary Brunkow alluded to another “very nice event” where she was celebrated exactly one year earlier: the 2025 Nobel Prize ceremonies in Stockholm.",
-    "Receiving her Uncommon Thinkers scarf and trophy from GeekWire co-founder John Cook was perhaps a touch less thrilling than accepting a Nobel medal from Sweden’s King Carl XVI Gustaf for her groundbreaking work in immunology, but Brunkow was a gracious recipient.",
-    "Cook asked what advice she had for up-and-coming researchers. Like many Nobel laureates, Brunkow was honored for work done decades ago.",
-    "“Hopefully, your career is a series of interesting discoveries, and you’ll never know which ones will turn out to have the most impact,” she said. “So enjoy what you’re doing in the moment.”",
-    "Joining Brunkow as this year’s Uncommon Thinkers were Katherine Sizov , co-founder and CEO of Strella; Saf Rabah , founder of Govstream.AI; Alexis Harroun , co-founder and CEO of Juno Propulsion; and Andrew Redd , founder and CEO of Endurance Energy.",
-    "Other highlights of the evening included the Geeks Give Back Lounge, presented by Microsoft, where guests could unlock donations for six local organizations: FIRST Washington, Boys & Girls Clubs of King County, Big Brothers Big Sisters of Puget Sound, ArtsFund, The Vera Project and Rainier Beach Action Coalition.",
-    "See videos of each of the non-profit partners and their impact in the community here .",
-    "Plus there was a machine cranking out pocket-size prints, a car racing video game and towering pyramids of mini doughnuts.",
-    "Special thanks to our gold sponsors Microsoft , Greater Seattle Partners , Zoox , University of Washington and Accenture ; and silver sponsors ALLtech , Wilson Sonsini , Washington State University , Tito’s , Aon and Unify .",
-    "Thanks again to everyone for making our party your party. Happy holidays!",
-    "Keep scrolling for more photos from the 2026 GeekWire Gala , and see the action from the Zoox GIF photo booth here and the First Tech Cadillac photo booth here ."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/20261210_GeekWire_Gala_415-1260x788.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-mesonginexamazondesigners8bitdrivinggame",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Coffee is the fuel and every car gets a theme song in ex-Amazon designer’s 8-bit driving game",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-11",
-   "url": "https://www.geekwire.com/2026/coffee-is-the-fuel-and-every-car-gets-a-theme-song-in-ex-amazon-designers-8-bit-driving-game/",
-   "paras": [
-    "Jason Fields had a simple brief for his first video game: Frogger and Spy Hunter had a baby. Then he added coffee, bleepy theme songs and a pixelated version of a Land Rover Defender — the kind of truck he’s owned three of.",
-    "Fields, a Bellevue-based product designer whose 25-year career includes design leadership roles at Amazon, Audible and the BBC, started building “Cars & Coffee: An 8-bit Drive” in July. The free arcade driving game went live on Apple’s App Store in October.",
-    "Fields grew up on the Atari 2600 and the Commodore 64. At one point he and two friends had four Commodores between them, and when one broke, they’d open up another and swap in the working chip.",
-    "As his career moved him from hands-on designer to manager to executive running whole design teams, he said, he got “further and further away from the craft.”",
-    "“I like building things,” he told GeekWire.",
-    "Vibe coding, sort of: Fields didn’t just have AI churn the whole thing out, but he didn’t write every line by hand, either. He called it “somewhere in the middle.” His first prototype came from talking the idea through with ChatGPT and Claude, which produced a basic browser version: trees were triangles, and the car was a rectangle with a windshield. “It was literally like Atari 2600,” he said.",
-    "He rebuilt the game dozens of times after that. Friends who work in game design at Minecraft and Xbox suggested he write it in C++ or Rust. He fed that advice back to Claude and landed on a system: try out new features in a browser version of the game, then rebuild them and ship them to the iPhone app.",
-    "The real head start came from his last project. For the past two years, Fields has been a co-founder of Somnistics Research Labs , which makes Pausality, an app that uses the Apple Watch to help nurse anesthetists and other hospital staff manage stress. When the developers they hired didn’t deliver, Fields fired them and took over the code himself, shipping the iPhone and Apple Watch apps with what he calls “me and my robots.”",
-    "“I would have not been able to do it if I had not gone down the rabbit hole over the two years building the startup in the health tech space,” he said of the game.",
-    "AI tools make it fast to prototype an idea, Fields said. But vibe coding alone, in his view, won’t produce a commercial app with “the bulletproofness that it needs to have to sustain scale.”",
-    "Car guy: A Southern California native, Fields is a regular in the Seattle region’s car scene. He got hooked through Lake Washington Cars & Coffee , joined the Northwest chapter of the Porsche Club of America and has been a member of the Avants car club since it started in Seattle. At last month’s Seattle Auto Show, he parked his Defender at the Avants booth with a screen and an Xbox controller in the back so people could play the game.",
-    "Over the past six years he has owned a few Porsches, a Ferrari, three Land Rovers and two motorcycles. How many cars does he have now? “Two, because I only have parking for two,” he said.",
-    "The game came out of a joke with friends at a Cars & Coffee meet. Players start with three cars, a sport coupe, a 4×4 and a classic, and unlock three more by racking up distance. Paid add-on packs bring more, and about 100 other vehicles fill the road as traffic.",
-    "The cars are pixel-art takes on the kinds of machines Fields loves, and each has its own theme song, which he spent hours getting right. The Drift Coupe in the Mixed Grid add-on pack gets a Daft Punk-style track, while the theme for the Classic, a starter car inspired by the 1960s Ford GT, is meant to sound like it’s playing “if Michael Caine were driving the car.”",
-    "How it plays: The game is an endless three-lane road. Players tap to switch lanes and dodge traffic and obstacles, grab cups of coffee to stay fueled and swipe up to boost through tight gaps. Each level is 1,000 meters long, and a run ends after three crashes or when the coffee runs out. Arrows warn when a speeder is coming up from behind, a twist Fields borrowed from the spiders that drop down the screen in Centipede.",
-    "Along the way, the road runs through 24 destinations, each with its own surface and scenery, including a night level where the cars run with their headlights on, snowy stretches with falling flakes, a palm-lined Miami run inspired by Grand Theft Auto , and a temple road.",
-    "Players who make it far enough reach Tokyo’s Shinjuku district, which has Japanese road markings, and where Fields said “all the signs actually translate, too.” Reaching a new destination also earns a postcard that players can download and share.",
-    "Fuel costs: Downloading the game is free, but it shows a Google ad after every third run. Players can pay $2.99 to remove the ads or $3.99 apiece for two add-on packs with three cars each, or get everything for $8.99. A daily “Car Bingo” challenge unlocks new paint schemes for each car.",
-    "So far the game has just under 100 downloads, with no press or social media push. Fields tried a few paid ads on Instagram and TikTok. “You get great page views, but the conversion sucks,” he said.",
-    "What’s next: Fields is betting that new features will help. Players can already share a result card with a friend and send a challenge to beat it. A full challenge mode that lets them send multiple challenges is coming. “Hey, I got to Shinjuku. You should try and get there,” he said, describing how it would work. He also wants to let players send in a photo of their own car so he can turn it into a pixel-art version they can drive in the game.",
-    "An Android version is planned, and he already has two or three ideas for his next game.",
-    "For now, the most rewarding part is seeing the game live in the App Store and hearing from friends who say it’s fun.",
-    "“My whole success metric was, can I do it and get it shipped, and even if just like one person plays it, I’ll be happy,” Fields said."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/jasonfields.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-learnselectronicsassemblyfromasingledemo",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo",
-   "author": "Todd Bishop",
-   "date": "2026-12-11",
-   "url": "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/",
-   "paras": [
-    "Reflection Robotics , a Seattle startup led by former Nvidia robotics researchers, wants to teach factory robots a new job the way a supervisor might train a new hire: show them once, then let them take it from there.",
-    "The six-person company this week unveiled RM-1, an AI model it says can learn precise assembly tasks from a single human demonstration and run on the robot arms that factories already own. Examples include seating a memory module and driving a tiny screw.",
-    "Reflection this week also disclosed a $12 million seed round that closed in July, co-led by Cota Capital and Fusion Fund.",
-    "Much of the buzz in AI robotics has centered on humanoids and household chores such as folding laundry. Reflection is aiming at the other end of the spectrum: finicky electronics assembly, where being off by a millimeter means a part doesn’t fit or a screw doesn’t catch.",
-    "The company says setting up conventional automation for a single precise task can take up to 12 months and cost more than $1 million, and the work has to be redone when the product changes.",
-    "“The industry doesn’t need another robot AI model that only works well in a pristine environment, it needs reliable automation that can hold sub-millimeter tolerances on a cluttered assembly line over and over again,” said Arsalan Mousavian , Reflection’s co-founder and CEO, in a statement.",
-    "Other investors in the seed round include Flying Fish Ventures, Automotive Ventures, Digital Garage and BridgeX Ventures. The startup was also picked for Plug and Play’s third Seattle-area accelerator cohort in March, and pitched at AI House Demo Day in September.",
-    "Apart from that, Reflection has been mostly under the radar. Cota Capital founder Bobby Yazdani told TechCrunch , which first reported the RM-1 launch Wednesday, that he advised Mousavian to stay in stealth and get ahead of competitors before telling the company’s story.",
-    "Reflection is a small player in a well-funded field. Physical Intelligence and Skild AI, which are building general-purpose AI models for robots, have each raised more than $1 billion. Google’s Intrinsic formed a joint venture with Foxconn last year to bring AI-driven robots to electronics assembly.",
-    "Nvidia roots: Mousavian spent nearly seven years at Nvidia in Seattle, most recently as a robotics research manager leading a team focused on manipulation, after research internships at Google Brain and Zoox. Co-founder and CTO Clemens Eppner worked alongside him at Nvidia.",
-    "Co-founder Christopher Xie worked on 3D scene understanding at Meta Reality Labs and earned his Ph.D. at the University of Washington.",
-    "Mousavian and Eppner worked in Nvidia’s Seattle robotics lab under Dieter Fox, a UW professor who now leads robotics at the Allen Institute for AI (Ai2).",
-    "The company has five open roles in Seattle: founding positions for a robotics engineer, two software engineers and a business lead, plus a forward-deployed robotics engineer.",
-    "How it works: The startup doesn’t build robots. RM-1 is designed to work with the arms factories already use, along with the grippers and tools attached to them.",
-    "A factory worker starts by physically guiding the robot arm through the task once. The robot then spends less than 30 minutes collecting more data on its own, and the model gets additional training for that specific job.",
-    "That training takes “only a couple of hours,” Mousavian told GeekWire via email, putting the time from demonstration to deployment at about half a day. He said the company expects to shrink that over time as it automates more tasks in customers’ factories.",
-    "RM-1 uses a custom camera system that attaches to the robot arm, which the company says makes sub-millimeter precision possible. The model runs on a computer at the robot, with no internet connection required.",
-    "The company says its name comes from the idea that each robot is a reflection of the expert who showed it how to do the job.",
-    "Results so far: In tests the company published this week, RM-1 failed twice in 883 assembly steps across two jobs: fitting a circuit board into a case and screwing it shut, and installing a processor, memory and graphics card on a motherboard. It also inserted a memory module 100 times in a row without a miss, on a task with 0.2 millimeters of room for error.",
-    "The model checks its own work after each step and tries again when something goes wrong. Without that, the company says, its hour-long motherboard test would have ended with four more failures.",
-    "Reflection isn’t yet naming any of its customers. The company charges a flat monthly fee per robot, which customers can run around the clock, Mousavian said. The camera system and the computer that runs the model are included."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/reflection-robotics-founders.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -934,8 +1041,7 @@
    "date": "2026-12-11",
    "url": "https://www.capitolhillseattle.com/2026/12/art-mart-capitol-hills-newest-art-gallery-starts-at-25-cents-thanks-to-a-vending-machine/",
    "paras": [
-    "There is also a new business at 12th and Pike that will remind you of the neighborhood’s community beyond nightlife and partying. Below the new vape and nightlife convenience shop JD Mart, tiny but spirited Art Mart has opened along 12th Ave with “100% human-made art at accessible prices.” Prices start at 25 cents thanks to Capitol Hill’s only(?) original art vending machine. The new project from tattoo artist Tominda Adkins is part modest gallery, part studio, and part gathering space with room to buy, sell, and/or make art.",
-    "For Thursday night’s Capitol Hill Art Walk, the shop featured work from Jaimie Lyon, Bob Rules, Adkins, and Damon Conklin of Supergenius Tattoo where she does her body art work. Art Mart … Continue reading →"
+    "There is also a new business at 12th and Pike that will remind you of the neighborhood’s community beyond nightlife and partying. Below the ..."
    ],
    "img": "",
    "fetched": true,
@@ -951,8 +1057,7 @@
    "date": "2026-12-11",
    "url": "https://www.capitolhillseattle.com/2026/12/five-day-liquor-suspension-sidelines-capitol-hill-sports-bar-pitch-the-baby/",
    "paras": [
-    "Capitol Hill sports bar Pitch the Baby’s game was already struggling. Now the 19th Ave E venue must endure a costly penalty. The Washington State Liquor and Cannabis Board has temporarily suspended the liquor license for Pitch the Baby following a September violation for selling alcohol to a minor.",
-    "According to a suspension notice posted at the 600 19th Ave E bar, the five-day penalty began Thursday, December 10th and runs through Tuesday. Under state rules, alcohol cannot be sold, served, delivered, consumed, or removed from the premises during the suspension period. State enforcement records show WSLCB officers issued administrative violation notices to the holder of the license and an individual server under RCW 66.44.270 on September 18th."
+    "Capitol Hill sports bar Pitch the Baby’s game was already struggling. Now the 19th Ave E venue must endure a costly penalty. The Washington ..."
    ],
    "img": "",
    "fetched": true,
@@ -968,42 +1073,7 @@
    "date": "2026-12-11",
    "url": "https://www.capitolhillseattle.com/2026/12/with-2042-goals-public-comment-period-opens-for-ballard-link-light-rail-environmental-review/",
    "paras": [
-    "Sound Transit and the Federal Transit Administration published the Draft Environmental Impact Statement for the 7.7-mile Ballard Link Extension on Friday, opening a 60-day public comment period through February. The project plans to connect SoDo to Ballard via a new 3.3-mile downtown rail tunnel, with up to nine stations serving neighborhoods including the International District, Midtown, Westlake, Denny, South Lake Union, and Seattle Center. While service from SoDo to Seattle Center is funded and slated to open in 2042, construction funding from Seattle Center to Ballard remains unsecured as the agency works to reduce project costs.",
-    "To deliver the full extension to Ballard by 2042, Sound Transit says it must meet three key financial milestones including securing $1 billion in … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-ntwinetapclosesonemadisonaftereightyears",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Footprint Wine Tap closes on E Madison after eight years",
-   "author": "CHS Staff",
-   "date": "2026-12-11",
-   "url": "https://www.capitolhillseattle.com/2026/12/footprint-wine-tap-closes-on-e-madison-after-eight-years/",
-   "paras": [
-    "Capitol Hill’s Footprint Wine Tap has closed on E Madison after eight years serving the neighborhood. The shutdown came weeks ago but Footprint has still been busy with events including this week’s Capitol Hill Wine Walk on 15th Ave E. In an announcement to customers, Footprint said it decided to forego its lease renewal, citing industry challenges while thanking its staff and neighborhood community.",
-    "Founded by wine expert Ken Dillon with a mission to reduce carbon footprints through local keg wine, Footprint later expanded into crafting its own low-intervention wines. The E Madison tap bar debuted in 2018. It survived numerous challenges including the pandemic and intense construction along Madison from the RapidRide G bus rapid transit and infrastructure project. … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-encelebrates20yearsinthebusinessofbriefs",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "There is an underwear party Thursday night on Capitol Hill as UnderU4men celebrates 20 years in the business of briefs",
-   "author": "Justin Carder",
-   "date": "2026-12-11",
-   "url": "https://www.capitolhillseattle.com/2026/12/there-is-an-underwear-party-thursday-night-on-capitol-hill-as-underu4men-celebrates-20-years-in-the-business-of-briefs/",
-   "paras": [
-    ".Pacific Northwest men’s underwear and swimwear retailer UnderU4men is celebrating its 20th anniversary this week, marking two decades in business just over a year after completing a transition from founder-led shops to independent boutiques in Seattle and Portland. Founded in downtown Portland by Steven Lien in 2006, the company expanded north to Capitol Hill in 2008, opening its Seattle storefront inside the Loveless Building just off northern Broadway. Over the past 18 years, the shop has remained a neighborhood fixture, carrying international labels alongside swimwear, gym wear, and resort lines — and hosting sidewalk sales during Capitol Hill’s Pride celebrations.",
-    "As the company reaches its 20-year milestone — commemorated with a December 10th “Sip and Shop” anniversary event at the … Continue reading →"
+    "Sound Transit and the Federal Transit Administration published the Draft Environmental Impact Statement for the 7.7-mile Ballard Link Extension on Friday, opening a 60-day ..."
    ],
    "img": "",
    "fetched": true,
@@ -1141,6 +1211,23 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEV5TF9yTGZJYmdwM3hxakRrSjFQZUhaUTk2LUIwN2NzZmJKdnBlVFp3UnJ5S1lxVTBORVYwNmJKbHRfTlRZYTZ1TjFlV01hSmhZMW9JVFJlNVpZUjRhc1FUbG94cUk2MFBWOVRLYXVvR0tfdTFDSFVCOXg0VTlhR1l6MkRTZ2ZKT1BmTzkzb3Q?oc=5",
    "paras": [
     "The 4 big questions that will determine BAAJA’s climate impact Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-LdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "AI campaign ads test new laws in Washington, Oregon",
+   "author": "",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
+   "paras": [
+    "AI campaign ads test new laws in Washington, Oregon KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1353,23 +1440,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-LdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4oc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "AI campaign ads test new laws in Washington, Oregon",
-   "author": "",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
-   "paras": [
-    "AI campaign ads test new laws in Washington, Oregon KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-m20261210communitytransitridershipin2026",
    "srcKey": "stb",
    "cat": "transit",
@@ -1436,6 +1506,40 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRC1Yc05Gc3RlOFJDcHBmU0lNeEpoNWdSVkNOZTJiVkRVd2l1WnkxSGJnQTdTaXN2Y0swVmRXLXlSVUh3dGNoQ3ZvUVFKaTNMLVZxc1lSZnFMNXRseDJuWDAwYzlGbnNXUjJhZjV1bURwN0Q1c0pEelJqT2JVYVVfNmVQdHdFY1cz?oc=5",
    "paras": [
     "Hyperscaler: Our 2026 word of the year is all about data centers Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-FfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmcoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle freeze? New study heats up solutions for social connection",
+   "author": "",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXQ2RkFHUDhocHd1ejgzcHhEc0czQ0x5UG5uT3MyZWRnMjlDZy1tQTROUXVaX1Z2V3JraEVVaU1id3Vwbm1yU0kxZFZqWnl2Nl90ZnZNbDNqLU95Z05Qc2gwTnVkNkZjTG1tMk9hVE1Ua191Y1NOMHRxSFJwUXlUM1RESkhiRnJXQjZRZXQ1WGZVaGFfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmc?oc=5",
+   "paras": [
+    "Seattle freeze? New study heats up solutions for social connection KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWMoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle parents weigh in on the future of school mergers",
+   "author": "",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnBmcE5iZVZLclBscXBJZDg3VXJLb2M3cmFnX3RmR1RKa2JUZC0xRlV3bkpSNzhobzhoeGlyTFl4UXVObUU3cUNTWWl2TTdVSEVqZ0hLYmdRRG1aSElqcVRUbnpkU1hRQWFjLVA2OG5ZeFRGWDNkTFNFTnhVWVlBODk1Rk5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWM?oc=5",
+   "paras": [
+    "Seattle parents weigh in on the future of school mergers KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1516,40 +1620,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWMoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle parents weigh in on the future of school mergers",
-   "author": "",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnBmcE5iZVZLclBscXBJZDg3VXJLb2M3cmFnX3RmR1RKa2JUZC0xRlV3bkpSNzhobzhoeGlyTFl4UXVObUU3cUNTWWl2TTdVSEVqZ0hLYmdRRG1aSElqcVRUbnpkU1hRQWFjLVA2OG5ZeFRGWDNkTFNFTnhVWVlBODk1Rk5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWM?oc=5",
-   "paras": [
-    "Seattle parents weigh in on the future of school mergers KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-FfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmcoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle freeze? New study heats up solutions for social connection",
-   "author": "",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXQ2RkFHUDhocHd1ejgzcHhEc0czQ0x5UG5uT3MyZWRnMjlDZy1tQTROUXVaX1Z2V3JraEVVaU1id3Vwbm1yU0kxZFZqWnl2Nl90ZnZNbDNqLU95Z05Qc2gwTnVkNkZjTG1tMk9hVE1Ua191Y1NOMHRxSFJwUXlUM1RESkhiRnJXQjZRZXQ1WGZVaGFfUmRlQXhORFVLVzdiWTJyYS1BRE9MSnBGQmc?oc=5",
-   "paras": [
-    "Seattle freeze? New study heats up solutions for social connection KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-etransitblogcom20261209midweekroundup129",
    "srcKey": "stb",
    "cat": "transit",
@@ -1616,33 +1686,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-rgseattlecouncilgrantsorcaappealcarveout",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Seattle Council Grants 'Orca Appeal' Carve-Out",
-   "author": "Ryan Packer",
-   "date": "2026-12-09",
-   "url": "https://www.theurbanist.org/seattle-council-grants-orca-appeal-carve-out/",
-   "paras": [
-    "A unanimous Seattle City Council vote Tuesday will stave off the pending dismissal of a pair of legal appeals targeting the environmental review of the city's current growth plan, setting up a lengthy hearing next February. The carve-out , proposed by Land Use Committee Chair Eddie Lin, shields the appeals from a new law approved this summer that bars challenges to broad land use updates from being heard at the City's hearing examiner, directing appellants to a state growth board or to county superior court instead.",
-    "Both appeals have been bouncing around since last February , and assert that the City of Seattle cut corners when assembling the Final Environmental Impact Statement (FEIS) on former Mayor Bruce Harrell's proposed growth plan. That \"One Seattle\" Comprehensive Plan sets the stage for modest amounts of additional density along transit corridors and in new \"neighborhood centers\" in existing business districts, but its most substantive changes have been put on hold thanks to legal filings like these.",
-    "One of the two appeals, filed by musician Jennifer Godfrey and dubbed the \"orca appeal,\" focuses on the impact of increased stormwater runoff and decreased tree canopy on Puget Sound's population of Southern Resident killer whales. The other, from neighborhood group Friends of Ravenna-Cowen, focused on the impact of increased development on historic districts like the one in that neighborhood.",
-    "Many of Seattle's housing advocates have painted the orca appeal as a distraction, pointing to the fact that Seattle's development regulations already include robust requirements around on-site stormwater retention and that studies point to public parks as being where most tree canopy loss occurs in the city. A 2025 op-ed in The Urbanist by Jazmine Smith and Robert Cruickshank also made the argument that housing sprawl in Seattle's suburbs and tire dust on the city's roads are a bigger cause of additional pollutants heading into Puget Sound.",
-    "Lin describes this week's bill as a \"clean up\" after asserting an intent to grandfather existing appeals during the legislative process this summer. It's those remarks that supporters of these appeals have pointed to over the past few weeks in pushing back on a motion made by City Attorney Erika Evans' office to dismiss the appeals, with around a dozen commenters urging the council to approve the carve-out on Tuesday and no voices in opposition.",
-    "\"It was basically a political compromise to basically get the bill passed,\" Lin told The Urbanist in a sit-down interview last week ahead of the bill's introduction. \"We had people on a spectrum of: some people that were just always opposed to making any changes, to folks who were on the other side, and then there there were folks that were more on board to get rid of future appeals, but didn't feel comfortable with changing the rules for pending ones.\"",
-    "The environmental advocates attempting to stick up for marine wildlife habitat already had their day in court earlier this year. On July 23, the Washington Growth Management Hearings Board (GMHB) considered a parallel appeal filed by Godfrey that raised many of the same issues that had been brought up in this SEPA challenge, with all environmental complaints ultimately tossed out in a ruling issued this fall. That ruling has since been appealed to Thurston County Superior Court.",
-    "The GMHB did rule that the FEIS's scope wasn't broad enough, and that the City of Seattle should have studied the potential for \"maximum possible development\" under any zoning changes rather than the \"maximum likely development\" that has been considered in the past. Despite the fact that the plan itself isn't set to change at all in substance, that ruling is now prompting additional analysis that will likely keep a final vote on Phase 2 in limbo until late next year.",
-    "Lin's gambit is that by granting this political compromise, the City will come out ahead in the end by getting a hearing over with during that lull in activity, and is clearly counting on a ruling in the City's favor. The historical math is on his side, with 24 of 27 appeals filed in Seattle between 2016 and 2026 being either dismissed or withdrawn .",
-    "Last week, the City filed a motion to narrow the questions at issue in the February hearing, asking the hearing examiner to only consider impacts from Phase 2 of the One Seattle plan, which has not yet been adopted. That would mean consideration of neighborhood center and transit-oriented upzoning on \"Southern Resident Killer Whales, large trees, Elliott Bay water quality, and species listed under the Endangered Species Act,\" but not any of the broader issues with the plan including zoning regulations in Neighborhood Residential (NR) zones. If that motion is approved, it will likely cabin the appellants' arguments and bolster the City's case.",
-    "Lin emphasized that he's much more focused on the impact of this year's SEPA reforms on future appeals, including the next phase of the Comprehensive Plan, which Mayor Katie Wilson has termed \"Taller Denser Faster\" and remains in early stages .",
-    "\"Obviously the orca appeal has been a concern, but the bigger concern is that these [appeals] have been holding up our land use actions for many years,\" Lin said. \"I'm still very excited about the long-term impact of our bill, and if we had not passed the bill, then the orca appeal would have just moved forward anyway, right? So, it seemed like it was a fair compromise to make a very meaningful long-term change.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/srkw-puget-sound.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-208ballardlinkextensiondeisreleasedearly",
    "srcKey": "stb",
    "cat": "transit",
@@ -1663,23 +1706,6 @@
    "annos": null
   },
   {
-   "id": "f-invw-XEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZwoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Oregon Health & Science University to ask state for help with newborn ICU expansion",
-   "author": "",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWJkc1ZJejlockRvY19LYkdxNklZeG1lS3NMb0hkMmIyOGR3UEd6TUdqMVpyTC0zNlltXzlCQUFndlFLTzVMalg5UlE1MVRra0JqZXRORklYQVhFWFQ5a3YwdUdXM19rQ0xlQXEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZw?oc=5",
-   "paras": [
-    "Oregon Health & Science University to ask state for help with newborn ICU expansion InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-kuow-F9OWmFtRjY2S2I3UXRORFRITUt0Z0lhbzlxUgoc5",
    "srcKey": "kuow",
    "cat": "local",
@@ -1697,33 +1723,15 @@
    "annos": null
   },
   {
-   "id": "f-stb-nestroublesandthefutureofusrailexpansion",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Sunday Movie: Caltrain’s Example, Brightline’s Troubles, and the Future of US Rail Expansion",
-   "author": "Mike Orr",
-   "date": "2026-12-06",
-   "url": "https://seattletransitblog.com/2026/12/06/sunday-movie-caltrains-example-brightlines-troubles-and-the-future-of-us-rail-expansion/",
-   "paras": [
-    "How Caltrain solved the commuter rail problem. (Climate and Transit) The Sounder-BNSF saga is at 3:33.",
-    "Brightline is bankrupt. (Transit Tangents) The Brightline rail line in Florida is continuing under company reorganization. What does this mean for the potential for intercity passenger rail in the US? What would a viable rail expansion plan economic model in the US look like? What roles would the federal government and private rail companies play?",
-    "Musical interlude: All the Cats Join In (1946, from the Disney movie “Make Mine Music”). Catherine Russell (2010): All the Cats Join In (Catherine Russell version) , Inside This Heart of Mine , Just Because You Can ."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-pQWNtWGxOLVB1VEJ5aGpETmVydUs0MTJjZS1Noc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
+   "id": "f-invw-XEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZwoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "Oregon Health & Science University to ask state for help with newborn ICU expansion",
    "author": "",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS095bHRIS0ZVWWpKX3RjcTY0NU5hd3BMX0M0aGNQeHgxOHNsWTBKeVpOMUxJSjMxVVEzZjZpN3dFSnQwZDhuTm5FdWt0dlJyQzd6TjRlamxER3dRUy1hTWhybVU4eGFCQ0V3VjFBOHV4eS1jbUlva1N0NnRibmZYa0dCM1M3b3FOQ05RYWYzR2xjYmZpQWNtWGxOLVB1VEJ5aGpETmVydUs0MTJjZS1N?oc=5",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWJkc1ZJejlockRvY19LYkdxNklZeG1lS3NMb0hkMmIyOGR3UEd6TUdqMVpyTC0zNlltXzlCQUFndlFLTzVMalg5UlE1MVRra0JqZXRORklYQVhFWFQ5a3YwdUdXM19rQ0xlQXEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZw?oc=5",
    "paras": [
-    "100 experts wargamed the collapse of a vital Atlantic current. This is what happened. Grist"
+    "Oregon Health & Science University to ask state for help with newborn ICU expansion InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1746,24 +1754,6 @@
    "fetched": true,
    "fullText": false,
    "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-ridayroundtablemetroendsoffboardpayments",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Friday Roundtable: Metro Ends Off-Board Payments",
-   "author": "Michael Smith",
-   "date": "2026-12-04",
-   "url": "https://seattletransitblog.com/2026/12/04/friday-roundtable-metro-ends-off-board-payments/",
-   "paras": [
-    "After 16 years, King County Metro will end support for off-board payments in early 2027. Since the launch of the A Line in 2011 , many RapidRide bus stops and stops on 3rd Ave have featured ORCA readers. Passengers were permitted to tap their card while waiting to speed up boarding and reduce the bus’s dwell time at each stop. Earlier this year, Metro launched all-door boarding and Tap to Pay . These new boarding and payment options have improved boarding times at all stops and reduced the number of passengers who use the off-board ORCA readers to just 1.5% of passengers. “Current observations do not show any difference in dwell times for bus stops where off-board readers are located, ” Metro Spokesperson Jeff Switzer told Seattle Transit Blog.",
-    "To Metro, the costs of maintaining off-board ORCA readers now outweigh the benefits. In 2024 and 2025, Metro spent over $120,000 on repairs for damaged ORCA equipment. “These off-board ORCA readers are subject to recurring and costly vandalism, ” Switzer said in a Metro Matters post . “Inspecting, maintaining, repairing, and replacing off-board ORCA readers isn’t the best use of limited tax dollars, especially when a new, convenient alternative is now available on board every bus.” Repairing a single ORCA reader can cost Metro up to $860.",
-    "Starting on December 11, crews will remove remove 157 off-board ORCA readers from bus stops across King County. Metro expects to complete this work by the end of January."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/5197244941_2468d97ba7_o.jpg?resize=525%2C350&ssl=1",
-   "fetched": true,
-   "fullText": true,
    "annos": null
   },
   {
