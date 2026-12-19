@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-18T20:14:50.412Z",
- "builtFor": "2026-12-18",
- "builtHour": "12",
- "count": 89,
+ "builtAt": "2026-12-19T19:25:53.713Z",
+ "builtFor": "2026-12-19",
+ "builtHour": "11",
+ "count": 87,
  "sources": [
   {
    "source": "bbc",
@@ -31,7 +31,7 @@
   },
   {
    "source": "emerald",
-   "count": 2,
+   "count": 1,
    "via": "feed"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 4,
+   "count": 3,
    "via": "google-news"
   },
   {
@@ -86,6 +86,510 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-softheyearandthenitjoinedtheconversation",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "We asked Claude to pick our top 5 podcast moments of the year, and then it joined the conversation",
+   "author": "Todd Bishop",
+   "date": "2026-12-19",
+   "url": "https://www.geekwire.com/2026/we-asked-claude-to-pick-our-top-5-podcast-moments-of-the-year-and-then-it-joined-the-conversation/",
+   "paras": [
+    "This week on the GeekWire Podcast: We sat down to talk through the top stories of 2026, but first we put Claude to work. We asked it for our top five moments of the year, and it went through the transcripts of all 52 episodes, made its picks, and even pulled the audio clips.",
+    "Then we tried something else. Partway through, we decided on the spur of the moment to bring Claude into the show through its voice mode. It explained its choices, took our pushback, and basically held its own as a third co-host.",
+    "We’ve done variations of this in the past, including recently with the Amazon Bee wearable, but this was next-level. Claude knew the year’s shows better than we did, having just combed through all the transcripts. The voice mode has gotten so seamless — complete with a very wry sense of humor — that it felt at times like there was a third person in the room.",
+    "All in all, it felt like a very fitting way to recap this particular year.",
+    "Claude’s picks ranged from big interviews to live shows and road trips, including Bill Gates on why he’s worried about where AI is headed, the standoff between Meta and Amazon over agentic commerce, and what GeekWire’s trip to Cleveland taught us about Seattle’s future.",
+    "In the end, we realized that Claude’s picks, while highlighting some of the best moments on the show, didn’t quite capture the essence of the year in news. So we turned the AI off and recorded a second episode with our own takeaways. Stay tuned for that next week.",
+    "See related links below, and let us know what you think !",
+    "Subscribe to GeekWire in Apple Podcasts , Spotify , or wherever you listen.",
+    "Edited by Curt Milton. Music by Daniel L.K. Caldwell."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/year-end-podcast-claude-v21.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-ionalpaperswithpotentiallyconcerningdata",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "UW Nobel laureate David Baker identifies 3 additional papers with ‘potentially concerning’ data",
+   "author": "Lisa Stiffler",
+   "date": "2026-12-19",
+   "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/",
+   "paras": [
+    "After a startup that uses AI to scan scientific literature for errors flagged a paper from David Baker’s lab at the University of Washington, the Nobel laureate reviewed more than 200 publications and found potential problems in three more.",
+    "“As senior author I take full responsibility for these inaccuracies. I deeply regret the issues identified and am committed to analyzing each one thoroughly and taking appropriate action,” Baker said in a post on the website of the UW’s Institute for Protein Design (IPD), which he leads.",
+    "Blacklight Science screened more than a million papers and flagged 500 as problematic — including one from Baker’s lab. The startup was looking for data that appeared to come from random-number generators rather than real measurements. Two figures in a May 2026 paper published in Nature by Baker and 23 co-authors had suspect numbers.",
+    "Blacklight’s project suggests that automated screening could change how research is policed, exposing questionable numbers that readers and reviewers might never catch. But a flag is only a starting point: Someone still has to determine what went wrong in each case.",
+    "Blacklight shared its findings Dec. 10. Two days later, Baker responded online, expressing concern and pledging to investigate. In an update Dec. 14, Baker confirmed the error in one of the figures, posted a corrected image and shared all the underlying data.",
+    "“Inspired by the findings of Blacklight and others using AI methods to analyze the scientific literature, my lab and the Institute for Protein Design have initiated an internal AI agent-based review of our published work,” Baker wrote in a post Thursday.",
+    "That review confirmed the May 2026 error and three additional anomalies. The four publications are:",
+    "Baker has not explained how the flagged data came to be included in the publications, but said the analysis is ongoing and will be shared publicly. He also has not said whether or how the issues affect the papers’ conclusions.",
+    "The findings alone don’t establish whether the anomalies resulted from mistakes or fraud.",
+    "“It’s difficult to determine intent,” Blacklight founder Derik Kauffman told the New York Times in a story Tuesday.",
+    "Besides Baker, his lab has 165 members, including graduate students, postdoctoral fellows, undergraduates, staff, visitors and instructors. This year alone, the group has published 19 journal papers and collaborated on 18 others that also list Baker as an author.",
+    "Baker said the lab is using AI methods to find any other flawed data “so that we can correct the scientific record.”"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2022/06/UW_Institute_for_Protein_Design-building-1260x720.jpeg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-route220and271inwinter2026servicechanges",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Community Transit Boosts Route 220 and 271 in Winter 2026 Service Changes",
+   "author": "Stephen Fesler",
+   "date": "2026-12-19",
+   "url": "https://www.theurbanist.org/community-transit-boosts-route-220-and-271-in-winter-2026-service-changes/",
+   "paras": [
+    "Community Transit has implemented a minor winter service change , which started on Saturday, December 12. The bulk of the changes adjust trip times, but two bus routes are seeing increased frequencies.",
+    "Service on Route 220 between Smokey Point and central Arlington has improved from hourly frequencies on weekday afternoons to every 40 minutes from 1pm to 7pm. A total of six trips have been added to improve frequency on the route.",
+    "Located 10 miles north of Everett, Arlington has been a fast-growing suburb, quintupling its population from 1990, when it had just over 4,000 residents. That growth has happened through new greenfield subdivisions and through a handful of annexations, like Smokey Point in 1999. Throughout this rapid growth, transit hasn’t always kept pace, but the boost to Route 220 will go a small way toward improving that.",
+    "Community Transit’s planned Swift Gold Line bus rapid transit service intends to further boost Arlington’s options, with a 2031 opening tabbed. The planned route will feature a northern terminus at Smokey Point Transit Center, and the agency is considering a future northern extension.",
+    "Meanwhile, the longer-distance Route 271 between Gold Bar and Everett Station is benefiting from the addition of more weekend trips. Community Transit is investing in eastbound weekend trips from 6:30am and westbound weekend trips at 9:55pm on Saturdays and 9pm on Sundays. This will expand service hours on the route.",
+    "Traffic snarls on Highway 2 are notorious, and Route 271 provides an alternative for folks not wanting to be stuck behind the wheel in stop and go traffic, contributing to that congestion.",
+    "Both routes are seeing schedule adjustments to trip times by five to 15 minutes on weekends. Community Transit is also making schedule adjustments to trip times on a spate of routes, including on two Community Transit-operated Sound Transit express bus routes. The trip time adjustments affect Routes 109, 120, 209, 240, 280, 532, 535, and 901.",
+    "Looking ahead to 2027, Community Transit said it anticipates only minor service changes in March and September, indicating the possibility of service additions would likely wait until September to support the transition of contracted bus services operated by Transdev to in-house by the transit agency itself.",
+    "However, a bigger shift will be underway in Snohomish County as Everett Transit fully merges under the management and taxing authority of Community Transit on April 1, 2027. That will eventually provide more financial resources to increase bus service in and around Everett beginning in 2028. Public consultation for planning an integrated bus network and expanded service will commence in January.",
+    "Bigger changes and augment services are on the way, but for now Community Transit is largely in a holding pattern."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/data-src-image-7b54612c-b298-474b-b92b-bcfb5dad77d5-1-.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-ackyliangwithoutleaningintoantiblackness",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "The Roundup: Can We Mourn Jacky Liang Without Leaning Into Anti-Blackness?",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://southseattleemerald.org/newsletters/2026/12/19/the-roundup-can-we-mourn-jacky-liang-without-leaning-into-anti-blackness",
+   "paras": [
+    "The news dominating the week was the response to the murder of Jacky Liang in New York . The 42-year-old chef and Chinese immigrant was attacked by a group of teens on the subway, and he ultimately died as a result of the beating.",
+    "A lot has happened in the aftermath, and South End family, I'll do my best to unpack it.",
+    "Here in Seattle, and in communities across the country, rallies called for an end to anti-Asian hate. Our contributing reporter Connor Nash was at the rally in the Chinatown-International District .",
+    "Liang's murder was a tragedy. And his family, along with his community, deserve justice.",
+    "Here's where the response to this brutal killing gets murky.",
+    "I first learned of the killing through social media. The post also had a link to video footage and an article reporting that all three suspects had been arrested and charges were on the way.",
+    "So, to now see demands for \"justice\" leaves me confused. One could argue that Liang received swift justice, with his attackers immediately identified and apprehended.",
+    "Yet, I've watched for weeks as this killing has spawned a new wave of anti-Black rhetoric and calls for a teenager to receive the death penalty.",
+    "There has to be a difference between \"justice\" and \"vengeance.\" It's also possible to address anti-Asian hate without being anti-Black. And, despite what social media may tell you, just because these teenagers appear to be Black does not make Liang's killing a hate crime.",
+    "Gennette Cordova tackled this tough topic in her latest column. I wanted to dive a little deeper into these themes, so I reached out to Gennette to discuss the public's general misunderstanding of the Black Lives Matter movement, how people with political agendas hijack tragedies, and how race and location play a role in the public response.",
+    "This interview has been lightly edited for length and clarity.",
+    "MD: Talking about Jacky Liang with different people in my life, I keep coming back to one question: What is justice? And in the aftermath of this killing, with arrests made and charges filed, if the community is demanding justice, is what they're asking for even possible? And, somewhat connected: How did Black Lives Matter become a talking point?",
+    "GC: Once this news hit the national media, the kids were already locked up. So I think when you're saying things like \"No justice, no peace,\" or \"We stood with Black Lives Matter, they should be standing with us,\" there clearly is a fundamental disconnect between these slogans and what the demands are. These campaigns sprung forward because people were killing Black people, at times unarmed Black people, and the killers were not being held accountable for it. I'm not just talking about no convictions, but at times no charges, no arrests.",
+    "Again, the young people accused of killing Jacky Liang, they're already in custody. They're facing serious charges. Black Lives Matter emerged in response to a pattern of police violence against Black people, and a justice system that repeatedly failed to hold officers accountable. And conflating the two just clearly misses the point of the movement.",
+    "So, it's like, do people understand the intent, and are they committed to the goals of the movement? Because if they're not even understanding the slogans, which is the most surface-level part of the push for justice, how can they really be committed to the goals of the movement?",
+    "MD: You make an interesting point in your article about movements being hijacked. There are people who are, understandably, in mourning. But there are also a bunch of political hustlers looking for personal gain. How can the public spot the difference?",
+    "GC: In my mind, it should be obvious. And, like you said, me bringing up this point is not at all to diminish Jacky Liang's death. It's horrific, and his family deserves justice, and I think we are in the process of getting that right now.",
+    "But two things emerge here for me. One: Full-on right-wing provocateurs are joining the call for justice for Jacky Liang. These are people who otherwise are extremely bigoted towards Asian people. The same people who called COVID the \"Chinese virus.\" There are people I noted in the article, like Jake Lang, who's a pardoned Jan. 6 rioter, a total white supremacist fascist, who was just in Seattle harassing South Asians at a Diwali event, and he is showing up to protest with \"Black parents are failures\" signs.",
+    "In that way, it's clear. In the other way, it's people saying we need to stand against all hate. There is no evidence at all that this was a hate crime. But for me, even if you're going to misapply the Stop Asian Hate or \"this is a hate crime\" label to what happened to Jacky Liang, notably, people are not raising hell in the same way for Dawud Alston, and that should be a national flash point. He was murdered in an actual hate crime targeting a mosque. The response is completely different. We haven't seen anywhere near the same mobilization. And maybe some people are just not thinking about the language, but I think the constant connection between what happened to Jacky Liang and the Stop Asian Hate movement, in my mind, is being done in bad faith by a lot of people. This is not a hate crime.",
+    "MD: Hearing you say that, I'm pretty sure the Stop Asian Hate movement sparked after a white guy killed a bunch of people in an Asian spa.",
+    "GC: You know, that is when it started. But I have very clear memories of a few years ago when Black perpetrators and Asian victims became the framing of the Stop Asian Hate movement, and actually, a lot of Asian writers and Asian activists were coming out and saying, \"Okay, wait a minute, the media is framing the Stop Asian Hate movement as this Black-on-Asian crime epidemic, when really something like 75% of anti-Asian hate crimes are carried out by white people, white men specifically.\" So, I think this has unfortunately become a pattern.",
+    "MD: You make a similar point in your article to a point Marcus Harrison Green made after the shooting at the Bite, and to a point I've made this year, which is questioning who gets sympathy and who gets blame in the court of public opinion. And how race and location play a role. How does this framing strike you as you look at the recent killings of Liang and Alston?",
+    "GC: One of the biggest takeaways for me is that when I saw the Justice for Jacky Liang movement reaching its peak and the mosque mass shooting happened just days later, I thought this would be interesting to see side by side. And it's been illuminating. Because in one case, you have a crime, a brutal murder, that's being framed as a hate crime to push an anti-Black narrative. And on the other side, you have this actual hate crime that's essentially being swept under the rug, that has a Black victim. And, of course, we're not going to see the same mobilization for a Black victim as we would when there's a case with a Black suspect.",
+    "But anti-Blackness is pervasive, and it's something I talk about a lot. And I think even more to the point is that Islamophobia is swept completely under the rug. It's not a fringe problem. It's been normalized and amplified across the political spectrum. We have to make more noise about it, especially people who consider themselves progressive.",
+    "The killing of Jacky Liang has dominated headlines. Here's our columnist Genette Cordova's take on the national story.",
+    "A rally calling for an end to anti-Asian hate made its way to the Chinatown-International District. Connor Nash was on the scene; here's what he saw.",
+    "Are you on Apple Health? If so, here are some need-to-know coverage updates.",
+    "This White Center pop-up is serving authentic Yucatecan cuisine three ways. Grace Madigan has the mouthwatering details.",
+    "To celebrate the longest night of the year, former Emerald managing editor, local artist, and filmmaker Vee Hua curated an event that's taking over King Street Station. Here's how you can enjoy art all night long on the solstice.",
+    "This is an abbreviated version of The Roundup newsletter. To get the entire newsletter, including a weekly list of events to check out and my shout-out to South End Gems, subscribe here . See you next week!",
+    "Mike Davis is the newsletter editor and Voices editor at the South Seattle Emerald. Born and raised in Seattle's South End, Mike is a longtime journalist who's covered everything from arts and culture to sports to politics."
+   ],
+   "img": "https://media.assettype.com/southseattleemerald/2026-12-19/gctmrgw3/Can-We-Mourn-Jacky-Liang-Without-Leaning-Into-Anti-Blackness.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-ebreakthroughaprotesterblockadeinspokane",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "A Finalist for Seattle Police Chief Helped ICE Break Through a Protester Blockade in Spokane",
+   "author": "Hunter Pauli",
+   "date": "2026-12-19",
+   "url": "https://www.thestranger.com/news/a-finalist-for-seattle-police-chief-helped-ice-break-through-a-protester-blockade-in-spokane/",
+   "paras": [
+    "When, in the summer of 2025, Spokane police violently broke a blockade of protesters stopping Immigration and Customs Enforcement (ICE) officers from transporting detainees to Tacoma’s immigrant detention jail, a lot of people wondered how such action could possibly be legal under a state law barring Washington cops from working with federal immigration authorities. Police […]",
+    "The post A Finalist for Seattle Police Chief Helped ICE Break Through a Protester Blockade in Spokane appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Douglas-Rissing_Getty-Images-City-of-Spokane-kevin-hall-copy.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-bsorgshowwashingtonweekextrasclip2t8dyfv",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Putin's G20 appearance highlights Trump-Europe tensions",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-19",
+   "url": "https://www.cascadepbs.org/show/washington-week/extras/clip2-t8dyfv/",
+   "paras": [
+    "Putin's virtual G20 appearance highlights tensions between Europe and Trump"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/43b6c86f-fe0b-4823-b8a0-003b73d97a81.JPG",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ekwiththeatlanticfullepisode121826m591ls",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Washington Week with The Atlantic full episode, 12/18/26",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-19",
+   "url": "https://www.cascadepbs.org/show/washington-week/episode/washington-week-with-the-atlantic-full-episode-121826-m591ls/",
+   "paras": [
+    "Full Washington Week with the Atlantic broadcast from December 18, 2026."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/31dcb3f9-d762-46e0-8e96-aadfdb42ac78.JPG",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-wnewshourextrastherussiathreat1797621988",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Inside Poland's preparations for possible battle with Russia",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-19",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/the-russia-threat-1797621988/",
+   "paras": [
+    "Last month, three Russian cruise missiles crashed inside Poland, putting Polish forces on heightened alert. Warsaw is now pressing Washington for a permanent U.S. military base as Russia continues its campaign of aggression against a key NATO ally. Special correspondent and veteran military reporter David Ensor takes us to northeastern Poland, where a U.S. tank commander says his troops are ready."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/b7b0446e-7667-470d-9733-cae1970564f7.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-rgshownewshourextrasebolasurge1797632390",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Congo races to contain Ebola as outbreak grows",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-19",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/ebola-surge-1797632390/",
+   "paras": [
+    "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing crisis with Anne Rimoin, a professor of epidemiology at the UCLA Fielding School of Public Health who has spent more than two decades working in Congo."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/9c6e864f-8800-4702-a904-024cedad7ae5.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-gshownewshourextrasgamechanger1797632442",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "What's in the bill that could change college sports",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-19",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/game-changer-1797632442/",
+   "paras": [
+    "College football's playoffs are underway, but another battle is brewing off the field. As soon as this weekend, the Senate could vote on the Protect College Sports Act. This sweeping bill would give the NCAA greater power over the system and fundamentally change athlete compensation and eligibility. Amna Nawaz discussed the bill with Becky Sullivan of NPR."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/093090e1-ede6-421b-88f5-d8dc3c67008f.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-shownewshourextrasbestinmovies1797632499",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "The standout movies of 2026, selected by our film critics",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-19",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/best-in-movies-1797632499/",
+   "paras": [
+    "The holidays are a great time to catch up on the year’s best films, whether streaming at home or heading to the theater. To highlight some of the best movies of the year, Jeffrey Brown sat down with two film critics who shared their top picks: Justin Chang of The New Yorker and Bob Mondello of NPR. It’s part of our arts and culture series, CANVAS."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/3aff7b55-fe87-4118-b067-63931c99f336.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesck1wrwzzd1vxoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc60747znxpkroatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwj3k3xz4rjzoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\"."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescq98x89164weoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c341/live/42040430-fbc3-11f1-83aa-1be806eb3ef7.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-9ad3b4016b28881datmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/830ca1a0-fb4e-11f1-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescr62ppey5peeoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-weneedinthesetimeswhatyoutoldusaboutnaza",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘This film shows the courage we need in these times’: what you told us about NAZA",
+   "author": "",
+   "date": "2026-12-19",
+   "url": "https://www.theguardian.com/membership/2026/dec/19/this-film-shows-the-courage-we-need-in-these-times-what-you-told-us-about-naza",
+   "paras": [
+    "Last week, the Guardian released the award-winning documentary for free on our website. Here are some messages about how the film has been impacting our audience",
+    "The documentary film NAZA has so far been viewed more than 7m times since the Guardian launched it for free on our website last week. A further 1.6 million people saw it in cinemas in recent months. You can watch it here .",
+    "The Guardian was only able to produce the film – and the years of investigative reporting that led to it – thanks to the independence guaranteed by our audience-funded financial model."
+   ],
+   "img": "https://i.guim.co.uk/img/media/caa74cf521f4808e3e296588f49c22f1a7ff852d/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=22f63c618428f32d85a793fed3791293",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ec19liverpoolvtottenhampremierleaguelive",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Liverpool v Tottenham: Premier League – live",
+   "author": "Scott Murray",
+   "date": "2026-12-19",
+   "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+   "paras": [
+    "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott",
+    "Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be … [Fernandes, Sandro Tonali and James Maddison] is a good balance … they are good with the ball … off the ball also … in this stadium we need to play with the ball … Dominic Solanke is playing very well … unfortunately he didn’t score but he has to be focused on the performance … we are happy with his performance, especially in the last two games.”",
+    "Andoni Iraola speaks to Sky Sports. “[Virgil van Dijk] is close … he is improving … looking better … it was too early … let us see if we can have him for the next one against Hull … [Dominik Szoboszlai] has versatility … [Trey Nyoni] has had some good performances … [as well as] the goal he played really well [against Bournemouth] … he has more stamina … he can play more minutes.”"
+   ],
+   "img": "https://i.guim.co.uk/img/media/927a16b38f09587d57ac1cb3026e8a13ad490692/544_0_2456_1965/master/2456.jpg?width=140&quality=85&auto=format&fit=max&s=79918a191432d5aaa8b9ee48885f36bb",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ncomcommentisfree2026dec19wnbatedcruzdei",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
+   "author": "Arwa Mahdawi",
+   "date": "2026-12-19",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+   "paras": [
+    "The senator blocked a resolution that mentioned ‘the advancement of women’s sports’ and celebrated diverse fans",
+    "There’s nothing Republicans love more than guns, God, and women’s sports. They talk about the latter every single opportunity they can get.",
+    "When flights were grounded across the country last month, for example, JD Vance blamed the issue on Democrats and their “ridiculous obsession with men in women’s sports”. And when asked to define “socialism” in October, Vance said it was a “hard term to define” but involved “want[ing] boys to play in girls’ sports”."
+   ],
+   "img": "https://i.guim.co.uk/img/media/6652d1a0a19b87eb690b974b018dc05b9889d864/223_0_2223_1779/master/2223.jpg?width=140&quality=85&auto=format&fit=max&s=85a275fdd69d8183a0d8b89f0ee5397e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-nciesfearsfashionbrandsaigeneratedmodels",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "author": "Sarah Marsh and Miatta Mbriwa",
+   "date": "2026-12-19",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "paras": [
+    "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures",
+    "Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist.",
+    "A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people."
+   ],
+   "img": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-9kitharingtontvataleoftwocitiesinterview",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
+   "author": "Michael Hogan",
+   "date": "2026-12-19",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
+   "paras": [
+    "The star channelled Game of Thrones for his big Christmas Dickens revamp. He talks about playing an ashamed addict, doing sex scenes in petticoats – and shooting while his mother was dying",
+    "It wasn’t the best of times, it was the worst of times. Having his head chopped off was genuinely upsetting for Kit Harington. “Putting my head in a guillotine was horrible,” he says. “Kneeling down, putting your head in a stock and seeing a basket in front of you is chilling. You can’t help thinking about history. Thousands of people saw this as their last image, while the crowd bayed for blood. Your neck being locked in feels incredibly vulnerable. Even though I knew the blade was plastic and tied down, I was like: ‘Could someone quickly Google whether a plastic blade can still kill from a height? We’re sure, are we?’.”",
+    "The beheading looms large in Harington’s sweeping, stirring adaptation of Charles Dickens’s literary classic A Tale of Two Cities. “For anybody who doesn’t know the book, look away now. But it’s an iconic scene. That self-sacrifice is a beautiful thing to enact but despite the heroism, he’s still absolutely terrified.”"
+   ],
+   "img": "https://i.guim.co.uk/img/media/8c9abc5e8bf038ca131320a50d76398ba5c6c6e6/29_27_2842_2274/master/2842.jpg?width=140&quality=85&auto=format&fit=max&s=2df7f7c78be4676bd29a70fe01b0e22b",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-dec19canandyburnhamabolishukhouseoflords",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+   "author": "Aletha Adu Political correspondent",
+   "date": "2026-12-19",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+   "paras": [
+    "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdles",
+    "Can a British prime minister actually just abolish the 700-year-old House of Lords? Andy Burnham said he’s ready to “run through treacle” to make sure this happens.",
+    "But Burnham needs parliament to pass a law and his proposal has already sparked a rare and extraordinary intervention from King Charles, with Buckingham Palace publicly weighing in on it. The palace is asking how the changes would work and how the Lords’ expertise and scrutiny would be protected."
+   ],
+   "img": "https://i.guim.co.uk/img/media/87917c807d12ef322a6597e34f92f19ad6b9c6f0/310_0_7130_5704/master/7130.jpg?width=140&quality=85&auto=format&fit=max&s=1d41de324f69ef339d974696fcf63dff",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-rorg20261219gs1156274widowspropertykenya",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "As in-laws take their property, these widows have no time to mourn",
+   "author": "Sophie Neiman",
+   "date": "2026-12-19",
+   "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+   "paras": [
+    "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-xs16047805dieselfuelgascitybudgetscities",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "High fuel costs are eating into city budgets, which has a domino effect",
+   "author": "Natalie Weber",
+   "date": "2026-12-19",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+   "paras": [
+    "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2Ff3%2Fd48328d341429e8243e5b5017aa0%2Fap26104735491384.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-naianthropicprioritizedwinningoversafety",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "author": "Huo Jingnan",
+   "date": "2026-12-19",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "paras": [
+    "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+    "(Image credit: Courtesy of Mrinank Sharma and Jeff Wu. Screengrab from NPR's Machine Gods.)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-specialpridenightuniformsnolongerallowed",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+   "author": "The Associated Press",
+   "date": "2026-12-19",
+   "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+   "paras": [
+    "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
   {
    "id": "f-geekwire-icrosoftstruebelieversaretakingthebuyout",
    "srcKey": "geekwire",
@@ -230,53 +734,47 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-acturingforrocketsreactorsanddatacenters",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Former SpaceX welder raises $4.5M to automate fluid line manufacturing for rockets, reactors and data centers",
-   "author": "John Cook",
-   "date": "2026-12-18",
-   "url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/",
-   "paras": [
-    "Blake Mouser got his start in the commercial space industry as a welder at SpaceX.",
-    "Now, more than a decade later, he’s looking to automate the production of the same types of components he once welded.",
-    "His new startup, Autofac Industries , emerged from stealth Thursday with $4.5 million in pre-seed funding to manufacture fluid lines — the metal tubing that transports fuel, coolant and gases through everything from rocket engines to nuclear reactors to data centers.",
-    "The Kent, Wash.-based startup is using the funding to bring its first factory into operation next year, aiming to address supply chain bottlenecks across the aerospace, defense, energy and computing industries. In a press release, the company notes that fluid lines “are the veins of every reactor, launch vehicle, data center and power plant, and each one has to be meticulously built and verified.”",
-    "Root Ventures led the funding round, with participation from Discipulus Ventures, Acequia Capital, Mana Ventures and angel investors.",
-    "Mouser, who serves as CEO, previously held engineering roles at Tesla, Gravitics and Blue Origin. He started Autofac this past summer with co-founder and CTO Patrick Manser , a former software engineer at Seattle-based Carbon Robotics who describes his role on LinkedIn as “chief tube officer.” The company currently employs three people, with a plan to expand rapidly.",
-    "One of the primary challenges Autofac is targeting is the inspection process for fluid lines, which the company says can account for more than half of the production cycle.",
-    "“I spent more than a decade building flight-critical fluid systems, and every program halted while a line stalled in inspection,” Mouser said in a statement.",
-    "Autofac is combining automated quoting, production planning, fabrication and continuous inspection within a single facility. The company says its approach reduces manufacturing lead times by 60%.",
-    "The funding will support the continued buildout of its Kent factory and help the company obtain industry certifications, with the goal of producing thousands of assemblies each month. Autofac cited proximity to aerospace customers and the region’s skilled manufacturing workforce as advantages of its Kent location.",
-    "Mouser envisions tradespeople working alongside software and robotics engineers, incorporating their manufacturing expertise into automated systems.",
-    "“You can’t automate a workflow that’s never been run in the first place,” Mouser wrote in a blog post announcing the company’s launch .",
-    "“I think this is why so many startups that go straight to lights-out automation struggle. They’re automating the first draft of a process instead of the finished one. Hardware development can’t be treated like software. Software ships with the goal of doing a known set of objectives and processes. A factory has no standard platform, and a cell that takes as long to tool and program as the job itself isn’t saving anyone anything.”",
-    "Autofac’s launch comes amid a broader shift in the Seattle startup ecosystem toward physical AI, robotics, aerospace and advanced manufacturing.",
-    "Those companies include Overland AI , which earlier this month raised $360 million to expand production of autonomous military vehicles; Kent-based rocket maker Stoke Space ; and Neuramill , which is developing software to capture the expertise of skilled machinists.",
-    "Autofac takes its name from a 1955 short story by science fiction author Philip K. Dick about a network of autonomous factories that continues producing goods after civilization has collapsed.",
-    "“I believe a factory that can build on its own changes the world,” Mouser writes. “Dick’s survivors were left with machines whose craft died with those who built them. In manufacturing, the most important knowledge lives in the people who do the work, and that craft is where innovation actually scales from.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/autofac-dd6bf025-40e6-4f31-acd0-4519a48e8bd2-1260x839.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-ogcom20261218fridayroundtablemodeltrains",
-   "srcKey": "stb",
+   "id": "f-urbanist-gacceleratortemporaryfeebreakforbuilders",
+   "srcKey": "urbanist",
    "cat": "transit",
-   "title": "Friday Roundtable: Model Trains",
-   "author": "Michael Smith",
+   "title": "Seattle Council Advances 'Housing Accelerator' Temporary Fee Break for Builders",
+   "author": "Doug Trumm",
    "date": "2026-12-18",
-   "url": "https://seattletransitblog.com/2026/12/18/friday-roundtable-model-trains/",
+   "url": "https://www.theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders/",
    "paras": [
-    "The holiday season is a great time of year to enjoy detailed, hand-crafted model train displays. For the new few weeks, model train layouts will be on display in Tacoma, downtown Seattle, and north Seattle.",
-    "The 30th Annual Model Train Festival starts today at the Washington State History Museum in Tacoma. Open until January 1, the Model Train Festival hosts layouts from local model train clubs across four floors of the museum. The Washington State History Museum is also home to the largest public model railroad layout in Washington.",
-    "Eight model train clubs will have layouts on display through out the festival, including Puget Sound Model Railroad Engineers , The 4th Division of the Pacific Northwest Region , Boeing Employees Model Railroad Club , European Train Enthusiasts , Mount Rainier N-Scale , Evergreen Chapter, Morse Telegraph Club & Operation Life Saver , Pierce County Lionel Club , and Kitsap Live Steamers . Several other groups and individuals will have layouts on display on select dates. Click here to learn more about the Model Train Festival and purchase tickets ($17). The Washington State History Museum is conveniently located next to the Union Station stop on the T Line.",
-    "In Seattle, Sound Transit has partnered with the Downtown Seattle Association to create a model train display at 6th Ave and Pine St. Designed by Jason Puccinelli, the interactive display features a model Sounder train and the Seattle Center Monorail. The Holiday Train is running until January 3 and is located one block from Westlake station.",
-    "In north Seattle, Swansons Nursery has a holiday model train on display until January 3, 2027."
+    "Seattle Councilmember Dionne Foster's Housing Accelerator legislation cleared an important hurdle Thursday, advancing out of the Housing Committee in 3-0 vote, with two abstaining. The legislation heads to the full council on January 12.",
+    "The bill had strong backing from building trade unions and developers as a means to spur more construction amidst a nationwide downturn. However, the accelerator also inspired fiery opposition, including from a number of nonprofit leaders and advocates for racial justice and affordable housing.",
+    "If approved at full council, the Housing Accelerator would grant builders an 80% discount on Mandatory Housing Affordability (MHA) fees, potentially unfreezing dozens of multifamily projects that otherwise appear stalled out in the development pipeline. Developers would need to get their projects to \"substantial completion\" within two years, or be forced to pay back the full balance of the fee reduction. Only projects that are already in the pipeline and \"vested\" would qualify for that full discount, through new projects could also receive a 60% discount if they're located in certain neighborhoods and provide some family-sized units.",
+    "\"As chair of the Housing Arts and Civil Rights Committee, my belief is that the skyrocketing cost of housing is the primary driver of our affordability crisis,\" Foster said in her opening remarks. \"Put simply, I believe that we need more housing of more types everywhere in the city in order to bring housing costs down. I believe that the cost of failing to meet our housing goals will be more of our neighbors forced to leave because the place they call home is not a place that they can afford to live anymore.\"",
+    "The Housing Committee worked through 10 proposed amendments on Thursday. Among more dramatic changes, Amendments 6 from Councilmember Joy Hollingsworth would have blocked unvested projects still early in the pipeline from participating in the discount, which had already been lowered to 60% for those latecomers.",
+    "Hollingsworth's Amendment 10 would have capped the program at 4,000 vested units, furthering limiting its size.",
+    "Committee members rejected both those amendments, though Hollingsworth vowed to bring them back at full council, where all nine councilmembers will vote on them.",
+    "\"I understand where where she's coming from,\" Foster told The Urbanist ahead of the vote. \"I think what you see kind of across all these amendments is people trying to strike the right balance between incentivizing new production and balancing revenue coming in, and that's how I sort of read these. And you know, my take on the right balance was doing that 80%, 60% phased approach. So, I'll be sticking with that today.\"",
+    "The Housing committee's increasingly progressive tilt gave the bill an advantage, with all four members of Council's unabashed progressive wing on the committee: Foster, Alexis Mercedes Rinck, Eddie Lin, and newly seated Nilu Jenks , who won election in November. With more centrists at full council, the bill may face a bit more of a gauntlet, but it does appear to have momentum. Jenks joined Hollingsworth in abstaining in the final committee vote, saying she wanted more information and community input.",
+    "Lin proposed Amendment 7, capping participation in the program for non-vested units at 3,000, but his colleagues rejected that proposal, as builders warned it could add uncertainty and spook investors.",
+    "Amendment 8 from Foster passed, added four more neighborhoods – Georgetown, South Park, Hillman City, and Mid-Beacon Hill – to the program's displacement zone where non-vested projects wouldn't be able to get the discount. The additions put essentially all of Southeast Seattle in the zone, along with the Central District and Chinatown-International District. Vested projects could still qualify for the discount.",
+    "By approving Hollingsworth's amendment 9, the committee stripped a \"legacy homeowner\" provision that would have provided an exception to projects in those specific neighborhoods. Hollingsworth argued that the idea could end up ramping up pressure on homeowners of color to sell their homes at disadvantageous terms, if not thoughtfully designed. There was no opposition to removing it from the bill.",
+    "Getting to this point before the end of 2026 was far from assured. Foster salvaged the Housing Accelerator legislation from a similar package she had been working on jointly with Mayor Katie Wilson earlier this year, before the mayor opted to table legislation for more outreach . A coalition of builders called the Seattle Housing Roundtable has been promoting the idea for more than a year as their projects languished and the development pipeline sputtered.",
+    "Housing production is trending downward, with multifamily permit intake especially anemic, portending bigger trouble ahead. Seattle managed to generate $47 million in MHA payments in 2025 from projects advancing through the pipeline (down from a 2022 peak of $77.4 million), but 2026 has been much slower. Builders have made only $13.8 million in MHA payments through the third quarter of 2026.",
+    "A growing share of development activity in Seattle shifting to the city's neighborhood residential (NR) zones, which typically have no MHA payment requirements.",
+    "The downturn in development activity have left many in the building trades out of work, and it's led housing advocates to make the case for actions to spur homebuilding. Proponents argue the accelerator proposal is the biggest incentive that the city council can provide in the near-term, as macro-factors like interest rates and rising costs for construction materials are beyond their control.",
+    "Wilson has defended her idea of sending the MHA fee break proposal to the housing production taskforce she launched earlier this year . Under that scenario, the accelerator would have been a part of broader package of housing policies, potentially shielding it from as much direct criticism. The mayor appears neutral on Foster's proposal based on her measured statements so far, which have focused on a longer-term reform and forging a durable political compromise.",
+    "Part of the mayor's worry for pulling back on her proposal appeared to be that the effort would get politically messy. Thursday's rhetoric did get heated, with some racial justice advocates arguing the vote betrayed their community. Edwin Lindo, co-founder of the nonprofit Estelita’s Library and an aspiring nonprofit developer of affordable housing, said supporters would be haunted by their vote.",
+    "\"I'm sitting here wrestling with the fact that we have a council, a city that says it's progressive, and this is the least progressive policy I've seen in quite awhile,\" Lindo said. \"The last thing I'll say is I hope, I dream that this vote doesn't haunt you as terribly as it haunts the people who have been gentrified from their neighborhoods, because they will see this and remember that we need a city council that stands with the people.\"",
+    "Lindo, a former candidate for the San Francisco board of supervisors, unsuccessfully advocated for a full construction moratorium on market-rate housing projects in San Francisco's Mission District in 2015.",
+    "Howard Greenwich, Research Director of Puget Sound Sage , pointed to the tension that existed between the anti-accelerator alliance and construction workers looking for more work, but ultimately doubled down and urged passage of Amendment 10, capping the program at 4,000 vested units. (Foster previously work at Puget Sound Sage as a policy analyst.)",
+    "\"I really don't want to be here. I don't want to be defending a land justice policy that community fought for 10 years ago,\" Greenwich said. \"I don't want to be here in opposition to the building trades and union workers who Sage has stood across many campaigns with. But I have to be here because we see this policy as a bailout of developers clothed in housing policy. Because Black and brown community leaders who have been fighting for anti-displacement for decades are being sidelined, just as with the last council.\"",
+    "Andrea Ornelas, assistant political director with LiUNA Local 242, which represents 6,000 members in the building trades, spoke in favor of the accelerator proposal.",
+    "\"I'm here today to speak in support of the council's consideration of the MHA Housing Accelerator, Seattle needs more housing. Seattle needs good construction careers,\" Ornelas said. \"The MHA Accelerator is an important step toward getting stalled housing projects moving, creating more multifamily housing, and supporting construction careers. I want to emphasize that this is a temporary measure intended to respond to current measure market conditions and the challenges facing housing development. It is not a permanent shift away from the city's commitment to affordable housing.\"",
+    "Lin addressed allegations that the program was a developer giveaway even more squarely.",
+    "\"For me, this is not about support for market-rate developers,\" Lin said. \"This is about support for renters. This is support for folks who do families trying to buy a home. As we heard today, most of our city is renters. Many of them are struggling in market-rate housing, and for me, the primary driver of gentrification and displacement is not housing; it is the lack of housing. I don't think we're going to prevent displacement or gentrification by not building. That just only creates more competition for housing, and when there's more competition, we know who's going to lose out.\"",
+    "Seattle's Office of Planning and Community Development has estimated that just 19% of the city's housing stock is rent restricted in some fashion, with the remainder in the private market. The majority of tenants are rent-burdened, paying more than 30% of their income on rent. While statewide rent stabilization now limits annual increases, competition for units could help maintain even more stability or even potentially lower rents over the long term.",
+    "Billy Hetherington, political director with LiUNA Local 242, echoed support for a longer term recalibration, but underscored the fact that tradespeople are out of work and in need of help now.",
+    "\"This program needs a calibration, and again, Monty Anderson and I are on the housing task force and promise to work at crafting that recalibration in the future,\" Hetherington said. \"We are at the table. Our members are not working right now. We need a break and we need this accelerator to put our members to work.\"",
+    "On January 12, Council will have a chance to hit the accelerator with hopes of doing just that.",
+    "Ryan Packer contributed to this reporting."
    ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_2621.jpg?resize=525%2C350&ssl=1",
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Dionne-Foster-MHA-meeting-via-Seattle-Channel-2026-12-17.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -324,6 +822,43 @@
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Chelsea-Dimas-campaign-photo-with-solid-background.jpg",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-ogcom20261218fridayroundtablemodeltrains",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Friday Roundtable: Model Trains",
+   "author": "Michael Smith",
+   "date": "2026-12-18",
+   "url": "https://seattletransitblog.com/2026/12/18/friday-roundtable-model-trains/",
+   "paras": [
+    "The holiday season is a great time of year to enjoy detailed, hand-crafted model train displays. For the new few weeks, model train layouts will be on display in Tacoma, downtown Seattle, and north Seattle.",
+    "The 30th Annual Model Train Festival starts today at the Washington State History Museum in Tacoma. Open until January 1, the Model Train Festival hosts layouts from local model train clubs across four floors of the museum. The Washington State History Museum is also home to the largest public model railroad layout in Washington.",
+    "Eight model train clubs will have layouts on display through out the festival, including Puget Sound Model Railroad Engineers , The 4th Division of the Pacific Northwest Region , Boeing Employees Model Railroad Club , European Train Enthusiasts , Mount Rainier N-Scale , Evergreen Chapter, Morse Telegraph Club & Operation Life Saver , Pierce County Lionel Club , and Kitsap Live Steamers . Several other groups and individuals will have layouts on display on select dates. Click here to learn more about the Model Train Festival and purchase tickets ($17). The Washington State History Museum is conveniently located next to the Union Station stop on the T Line.",
+    "In Seattle, Sound Transit has partnered with the Downtown Seattle Association to create a model train display at 6th Ave and Pine St. Designed by Jason Puccinelli, the interactive display features a model Sounder train and the Seattle Center Monorail. The Holiday Train is running until January 3 and is located one block from Westlake station.",
+    "In north Seattle, Swansons Nursery has a holiday model train on display until January 3, 2027."
+   ],
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_2621.jpg?resize=525%2C350&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-releasedinfatalcapitolhillpoliceshooting",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Body cam video released in fatal Capitol Hill police shooting",
+   "author": "Justin Carder",
+   "date": "2026-12-18",
+   "url": "https://www.capitolhillseattle.com/2026/12/body-cam-video-released-in-fatal-capitol-hill-police-shooting/",
+   "paras": [
+    "The Seattle Police Department has released video clips from body-worn cameras from the two officers who opened fire and killed a warrant suspect as he rushed from a unit in a Capitol Hill apartment building Tuesday afternoon. The video clips show the man was armed with what appears to be a handgun as he rushed through the door after a brief stand-off. The 1-minute, 47-second release presents footage from two officers’ body-worn cameras positioned in an apartment hallway of the building in the 1700 block of Belmont where East Precinct patrol officers were sent to take a 50-year-old man into custody on a felony burglary warrant.",
+    "The video begins with a standoff at an apartment doorway. From the first officer’s … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
    "annos": null
   },
   {
@@ -377,6 +912,74 @@
    "annos": null
   },
   {
+   "id": "f-stranger-mnewssiffboycottwilllikelyextendinto2027",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "SIFF Boycott Will Likely Extend Into 2027",
+   "author": "Chase Hutchinson",
+   "date": "2026-12-18",
+   "url": "https://www.thestranger.com/news/siff-boycott-will-likely-extend-into-2027/",
+   "paras": [
+    "The SIFF Cinema Workers Union (SCWU) boycott of SIFF theaters isn’t ending any time soon and will probably extend into the new year. It’s looking like you’ll need to catch your Christmas Day Dunesday double feature somewhere else. But it’s not all bad. Both SCWU and SIFF indicated there’s been productive conversations at the bargaining […]",
+    "The post SIFF Boycott Will Likely Extend Into 2027 appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Mat-Hayward_Getty-Images-2215338278-copy-scaled.jpg?fit=1024%2C704&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-rcomtheaterpeterpangoeswrongisprettygood",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "‘Peter Pan Goes Wrong’ Is Pretty Good",
+   "author": "Nathalie Graham",
+   "date": "2026-12-18",
+   "url": "https://www.thestranger.com/theater/peter-pan-goes-wrong-is-pretty-good/",
+   "paras": [
+    "I’d heard a lot of buzz about Peter Pan Goes Wrong, the new Seattle Repertory Theater show about a theater company putting on a Peter Pan production cursed by Murphy’s Law. Written by Henry Lewis, Jonathan Sayer, and Henry Shields of the Mischief Theatre company, it’s a relentless comedy of errors. Seemingly every aspect of […]",
+    "The post ‘Peter Pan Goes Wrong’ Is Pretty Good appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Peter_Pan_Goes_Wrong-photo-by-Bronwen-Houck.jpg?fit=1024%2C704&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-ssuecoffeedrinksaregettingtoocomplicated",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Coffee Drinks Are Getting Too Complicated",
+   "author": "Audrey Vann",
+   "date": "2026-12-18",
+   "url": "https://www.thestranger.com/the-complaints-issue/coffee-drinks-are-getting-too-complicated/",
+   "paras": [
+    "All I want is a goddamn cappuccino (six ounces of equal parts espresso and foam). Is that too much to ask? Apparently it is, because it is becoming increasingly difficult to get a good one in this city. Each drink on a cafe menu is some kind of fucked-up combination of caffeine, froth, jellies, and […]",
+    "The post Coffee Drinks Are Getting Too Complicated appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/1.png?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-hestrangercomartsrolloutthesassyreindeer",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Roll Out the Sassy Reindeer",
+   "author": "Nico Swenson",
+   "date": "2026-12-18",
+   "url": "https://www.thestranger.com/arts/roll-out-the-sassy-reindeer/",
+   "paras": [
+    "Holiday tradition might mean something different to the average family than it does to Seattle nightlife goers. We’re blessed with numerous options of absurd shows that each do their part to make the yuletide GAY! One staple is Kitten N’ Lou’s Jingle All the Gay, with its wacky characters, stunningly festive costumes, and a buffet […]",
+    "The post Roll Out the Sassy Reindeer appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/IMG_2457-1-scaled.jpg?fit=1024%2C683&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
    "id": "f-stranger-marcorubiorealizedonaldtrumphateshisguts",
    "srcKey": "stranger",
    "cat": "arts",
@@ -394,251 +997,70 @@
    "annos": null
   },
   {
-   "id": "f-stranger-uckeventsinseattlethisweekenddec18202026",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "The Best Bang for Your Buck Events in Seattle This Weekend: Dec 18–20, 2026",
-   "author": "EverOut Staff",
-   "date": "2026-12-18",
-   "url": "https://www.thestranger.com/everout/the-best-bang-for-your-buck-events-in-seattle-this-weekend-dec-18-20-2026/",
-   "paras": [
-    "We’re down to the last weekend to wrap up your Christmas shopping, so whether you’re in panic mode or cool as a cucumber and looking for fun stuff to do, we’ve got you covered. Hustle over to weekend events from KISW Presents: The 3rd Annual Anti X-Mas Party to Seattle Strike Free Toy & Sharing […]",
-    "The post The Best Bang for Your Buck Events in Seattle This Weekend: Dec 18–20, 2026 appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/kingyoungblood.jpg?fit=1024%2C683&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-aseofthemysteriouslydisappearingmillions",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "The Case of the Mysteriously Disappearing Millions",
-   "author": "Amanda Manitach",
-   "date": "2026-12-18",
-   "url": "https://www.thestranger.com/arts/the-case-of-the-mysteriously-disappearing-millions/",
-   "paras": [
-    "As I wrote last week, Seattle’s art community has something to celebrate: an extra $3 million in one-time funding from the city’s general fund for the Office of Arts and Culture (OAC), earmarked for city-funded arts projects. That money was secured in no small part through the dogged advocacy of artists and arts organizations. But […]",
-    "The post The Case of the Mysteriously Disappearing Millions appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Natalya-Kosarevich_Getty-Images-2204464216-copy-scaled.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-ntsissueislandsoulscurrygoatisperfection",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Island Soul’s Curry Goat Is Perfection",
-   "author": "Charles Mudede",
-   "date": "2026-12-18",
-   "url": "https://www.thestranger.com/the-compliments-issue/island-souls-curry-goat-is-perfection/",
-   "paras": [
-    "It all began on a farm near Ocean City, Maryland. It’s me, my father, and a farmer. The man who brought me into this world wants to make a man of me by making me, an 11-year-old boy, kill a goat. The sun is near its zenith, the thick farmer’s face is red, the fat […]",
-    "The post Island Soul’s Curry Goat Is Perfection appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Curry-Goat-Courtesy-Island-Soul.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-trumpthinkshecankeepvetoingavetooverride",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Slog AM: Snow Might Be in the Seattle Forecast, Rhein Haus to Close, Trump Thinks He Can Keep Vetoing a Veto Override",
-   "author": "Nathalie Graham",
-   "date": "2026-12-18",
-   "url": "https://www.thestranger.com/slog-am/slog-am-snow-might-be-in-the-seattle-forecast-rein-haus-to-close-trump-thinks-he-can-keep-vetoing-a-veto-override/",
-   "paras": [
-    "The Washington State Police chief is dead: John Batiste, who has been chief since 2005, died of cancer on Thursday. He was 72. Batiste, the first Black chief of the WSP, was appointed by Gov. Christine Gregoire and then reappointed by Gov. Jay Inslee and Gov. Bob Ferguson. The MHA fee reduction bill moves to […]",
-    "The post Slog AM: Snow Might Be in the Seattle Forecast, Rhein Haus to Close, Trump Thinks He Can Keep Vetoing a Veto Override appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/IMG_0562-scaled.jpg?fit=1024%2C576&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-ingireadthisyearfairiescanonlysaygoodbye",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "The Most Amazing Thing I Read This Year: Fairies Can Only Say Goodbye",
-   "author": "Charles Mudede",
-   "date": "2026-12-18",
-   "url": "https://www.thestranger.com/books/the-most-amazing-thing-i-read-this-year-fairies-can-only-say-goodbye/",
-   "paras": [
-    "The most startling thing I read this year is found in a 2017 book, The Myth of Disenchantment, by social scientist Jason Ā. Josephson-Storm. The section that materialized in my mind a fantastic door to a world I could never have imagined is found in the fifth chapter, “The Decline of Magic.” Though mostly devoted […]",
-    "The post The Most Amazing Thing I Read This Year: Fairies Can Only Say Goodbye appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Fine-Art-Images_Heritage-Images_Getty-Images-903375634-scaled.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-turnawintersolsticecelebrationintoaparty",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "At King Street Station, the 'Longest Night' Will Turn a Winter Solstice Celebration Into a Party",
+   "id": "f-invw-OS09KMGJVdHh3eTI0RW9YLWV4NHlha3M5ZS1noc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "Investigative Reporter: Homelessness and Public Accountability",
    "author": "",
    "date": "2026-12-18",
-   "url": "https://southseattleemerald.org/arts-culture/2026/12/18/at-king-street-station-the-longest-night-will-turn-a-winter-solstice-celebration-into-a-party",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZEtSb04yWEhURUZUSE9IX3hQdHJGamM4ZXhTa2xDNlBsa05SSUFBc3pjSk14ZTliSDNwMk5NQUdHV3dUYnVhRXdTa3UtMUNUYWVlU2ppMmZhX0hEZ3lhSUNBX3hWemQtT1cxbEZNTTk2WmJndGJQaE1ubExLOFlOS09KMGJVdHh3eTI0RW9YLWV4NHlha3M5ZS1n?oc=5",
    "paras": [
-    "Looking for a way to escape the Big Dark? Consider LONGEST NIGHT, a winter solstice celebration that encourages attendees to choose their own adventure.",
-    "Curated by Vee Hua 華婷婷, Seattle writer and filmmaker, the Dec. 21 event will transform King Street Station into an open space for art, community, and reflection as a way to honor the solstice. Hua says they want attendees to be able to create their own experience.",
-    "\"I feel like often in Seattle, there just isn't that much opportunity to be surprised or run into something totally novel,\" Hua said. [ Editor's Note: Vee Hua has worked at the Emerald as an editor and contributing writer. ]",
-    "The free event contains numerous scheduled events: a divination and storytelling ritual with Afrodelixx; curated tours of current art exhibitions at King Street Station; a live music performance by Buwaya; and a sound bath-qigong-yoga fusion experience led by Alisa Galper. There will also be ongoing drop-in activities, like henna art with randomSolace ; local kabutar, grief masks, and letter writing with A Resting Place ; weaving with Relationships ; and a self-guided tea ritual with ilaria ghattas .",
-    "In curating the event, Hua wanted visitors to \"feel held.\" Toward the end of the year, they wanted to create a communal space where visitors can feel comfortable and enjoy good conversation and free food.",
-    "\"We need to make sure people are having a good time to wrap up the year and that it feels cathartic for them,\" they explained. \"It feels like people need something nice to look forward to at the end of what might be a rough year, for maybe different reasons than previous years.\"",
-    "Ashanti Davis, lead weaver for Remembrance's Kuumba Gathering (Kuumba means \"creativity\" in Swahili) and participant last year, says her favorite part was seeing people excited by sharing an experience. \"Just because it's dark outside doesn't mean you can't connect and be in community with other people,\" Davis said.",
-    "Galper says the sound bath echoes how in Chinese culture, winter is a \"time for nourishment, it's a time to go deeper into 'How can you help yourself in this moment?'\" For her, the solstice is a great time to \"slow down, go inward, and allow yourself to heal from the inside out\" to bring a sense of fullness to the holidays before things \"get crazy.\" And the sound bath, she notes, matches the winter season.",
-    "Her program involves intentional movement and breathing designed to shake out the year and then settle into an hour of sound healing. She fills the space with singing and sounds from a combination of crystal bowls, hand-held bowls, and rain sticks. Past attendees have said it's like \"getting your brain flossed.\"",
-    "\"Some people fall asleep in a sound bath,\" Galper said. \"Some people astral-project. Some people feel like their grandma is talking to them.\"",
-    "Meanwhile, the Kuumba weaving portion sews together themes of community and sustainability. Davis also invites readers to bring their own projects: \"Our work is at the intersection of arts, sciences, and philosophy,\" she said. \"So we really wanna encourage people to do whatever it is that they're working on.\"",
-    "LONGEST NIGHT began at Northwest Film Forum in 2019 as a staff-created audiovisual event that incorporated music, spiritual wellness, and reflection. Its goal was to create something rooted in art that involved setting intentions and letting go off the previous year's worries. Hua says the event was one of the staff's favorites. After a hiatus when LONGEST NIGHT sought a new venue, it began operating under the City of Seattle, which fully funds the event and conducts outreach.",
-    "Hua encouraged those who attend to bring an open mind and be ready for a new experience. Because of the artistic and generative experiences, they note the event is a great opportunity to make friends.",
-    "And Hua says there's another reason for people to attend: because it's \"free, free, free.\"",
-    "2026 LONGEST NIGHT Monday, Dec. 21, 6–10 p.m. King Street Station, 303 S. Jackson St., Top Floor Free, free, free"
+    "Investigative Reporter: Homelessness and Public Accountability InvestigateWest"
    ],
-   "img": "https://media.assettype.com/southseattleemerald/2026-12-18/0qnulzm2/2025-Longest-Night-by-Chloe-Collyer-DSC05193.jpg",
+   "img": "",
    "fetched": true,
-   "fullText": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-emerald-hereswhattheoutrageoverjackyliangreveals",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "COLUMN | Two Murders, Two Responses. Here's What the Outrage Over Jacky Liang Reveals",
+   "id": "f-kuow-zeHI0OWVWdXlGdGx6ckE4a2ZfazdDQzdSRURRoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle’s plan to increase housing construction clears key hurdle",
    "author": "",
    "date": "2026-12-18",
-   "url": "https://southseattleemerald.org/voices/2026/12/18/column-two-murders-two-responses-heres-what-the-outrage-over-jacky-liang-reveals",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNanF0MDdPYk5aejdrcGV3QWhTS3ZRMVpobWUtLVlkamF5bjdpLXA3bEh2WTJRS2FiVi1zS3BfaV9TY3dnZFdfTkthMU4taWxYSnBJRTBxeXNQdWp6dUxCSGp1Wloyd0RQOEV6QkFsN0NINHViSThNbHl0RmQxcllNZlVhOFBqYU1WSExOQmFGRVIzUDJyUG5zeHI0OWVWdXlGdGx6ckE4a2ZfazdDQzdSRURR?oc=5",
    "paras": [
-    "The brutal killing of Jacky Liang has horrified people across the country. A 42-year-old Chinese immigrant and chef, Liang was beaten by teenagers on a New York City subway platform in an attack that ultimately cost him his life. The young people accused of killing him are in custody, facing serious charges. They must be held accountable.",
-    "But it's impossible to ignore how Liang's death inspired such an enormous public response, while the killing of Dawud \"David\" Alston , a Black Muslim man murdered just a week ago in a hate crime by a white supremacist targeting a mosque, has not ignited a similar national response. This disparity deserves more than a passing mention.",
-    "In the wake of Liang's death, demonstrations have erupted nationwide . Locally, a massive protest for National Jacky Liang Day drew crowds of nearly 10,000, with around 100 local organizations participating. \"We came out for Black Lives Matter, we marched with our brothers and sisters, and we hope they can march with us today because racism affects all of us and we all need to stand together against it,\" one participant told FOX 13 .",
-    "But that quote reveals a fundamental misunderstanding of what Black Lives Matter was about, which was a response to the persistent lack of accountability for police violence, particularly when Black people are the victims. The teenagers accused of killing Liang are already in custody. For many of us in Seattle and the surrounding areas, the endless peppering of Black Lives Matter signs throughout our neighborhoods has long felt more performative than substantive. This disconnect is a reflection of precisely that performativeness.",
-    "Lawmakers and media commentators have repeatedly connected Liang's killing to the Stop Asian Hate movement, despite no publicly established evidence that the attack was racially motivated. His family's attorney has acknowledged the absence of evidence to support a hate crime charge , even while describing the broader fear the killing has instilled in Asian communities.",
-    "Anti-Asian violence and the trauma of the pandemic-era attacks are real. None of that requires us to misrepresent what investigators have established about this particular killing.",
-    "On the other hand, Alston was murdered by a white supremacist targeting a mosque — a mosque that locals say specifically serves Black Muslims. And yet, we're not seeing a fraction of the nationwide demonstrations that Liang's death has prompted. We aren't seeing the sweeping demands for accountability or the political declarations that this murder represented a crisis of culture and community.",
-    "Alston's killer committed an actual hate crime. His violence was not simply an individual act disconnected from ideology. It was rooted in white supremacy and Islamophobia, forces that have been stoked by politicians across party lines and normalized in our public discourse. Islamophobia has been especially dangerous in recent years, yet lawmakers and major media outlets have too often failed to confront it with the urgency and consistency it demands. We have watched anti-Muslim rhetoric become a political instrument, including from the highest office in the land, the White House , with little sustained examination of the cultural consequences.",
-    "As most of us have come to expect, the public conversation following Alston's murder did not become a referendum on white parenting or the conditions that produce violent extremism. His killer was not made to stand in for every young white guy. The New York Times even described the white perpetrator through the familiar humanizing frame of a \" quiet wrestler .\"",
-    "Black children accused of violence, however, are routinely transformed into evidence of a collective cultural failure. Their parents immediately become targets. Their actions are treated as proof of something supposedly lacking within the Black community as a whole.",
-    "We are seeing that dynamic play out in the response to Liang's death. Calls for the death penalty for the 12-year-old accused of killing him and demands that their parents be criminally charged are extreme. The only comparable public push for the criminal prosecution of suspects' parents that comes to mind is in mass shootings, particularly when parents have supplied their children with weapons.",
-    "These are children who must face consequences for their actions. But they are also children who were likely failed by systems and institutions long before they ever encountered Liang. We can acknowledge the brutality of their actions without pretending punishment alone is a solution to youth violence.",
-    "It is also important to distinguish the people sincerely grieving Liang from those exploiting his death. The protesters mourning a life lost and advocating for safer transit are not responsible for the racist opportunists who have attached themselves to this tragedy.",
-    "Pardoned Jan. 6 rioter Jake Lang, a far-right provocateur, has appeared at Liang protests carrying signs disparaging Black communities, particularly Black parenting. He also recently appeared at a Diwali celebration at Seattle Center , harassing South Asian attendees, including children, with signs declaring \"Deport all dot heads.\" His presence does not define Liang's supporters. It does, however, illustrate how genuine grief can be manipulated to advance racist political goals.",
-    "Many of these same right-wing voices have engaged in anti-Asian bigotry, particularly during the COVID-19 pandemic. Their sudden concern for Asian safety is selective. They have little to say when white supremacists target Muslims or when South Asians are harassed. Their outrage becomes loudest when they can use a tragedy to indict Black people collectively.",
-    "Meanwhile, New York Gov. Kathy Hochul has announced another $350 million for subway fare gates in the wake of Liang's death. Fare evasion is not a proxy for violent crime, and expanding enforcement does little to address the social conditions that contribute to youth violence. Once again, a horrific tragedy is being used to justify policies that further criminalize already overpoliced communities.",
-    "Will the people who are crying out for justice and an end to the violence also push for investments in the young people that society seems so eager to try as adults and lock away?",
-    "Well-funded schools, after-school programs, summer youth employment, and paid internships are tested, effective public safety strategies. They offer young people stability and meaningful alternatives to engaging in risky behavior. But our political leaders remain more inclined to expand punishment than to invest in prevention.",
-    "We should be able to mourn Liang without turning his death into an indictment of Black communities and a campaign for increased carceral strategies that have not been proven to reduce crime. We should be able to confront anti-Asian racism while demanding the same seriousness in addressing Islamophobia and white supremacist violence.",
-    "The question is not whether Liang deserves justice. He does. The question that should be examined by everyone engaging in this discourse is why public outrage so often changes direction depending on who commits the violence and who suffers from it.",
-    "Gennette Cordova is an award-winning writer and communications strategist focused on advancing racial equity and community-driven change. Rooted in amplifying underrepresented voices, she seeks to challenge dominant narratives and connect issues to broader movements for justice."
+    "Seattle’s plan to increase housing construction clears key hurdle KUOW"
    ],
-   "img": "https://media.assettype.com/southseattleemerald/2026-12-18/bl00j51d/2026.12.12-Jacky-Liang-Day-Rally-in-CID-by-Susan-Fried-009.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-ofaceawesttexasfoodbankdocumentary5m55pm",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Hunger Has No Face: A West Texas Food Bank Documentary",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-18",
-   "url": "https://www.cascadepbs.org/show/made-in-texas/episode/hunger-has-no-face-a-west-texas-food-bank-documentary-5m55pm/",
-   "paras": [
-    "Food insecurity touches every corner of Texas, and Hunger Has No Face takes viewers inside the organizations working to address it. The film traces the history of hunger relief efforts, examines how those on the front lines serve their communities today, and looks ahead at where this work is going — a story about the people behind the effort and the communities they serve."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/107570b8-25c4-4918-b827-a44696c6adfb.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-sorgeventsoutbackseason5previewscreening",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Out & Back: Season 5 Preview Screening",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-18",
-   "url": "https://www.cascadepbs.org/events/out-back-season-5-preview-screening/",
-   "paras": [
-    "Join Cascade PBS for an exclusive sneak preview of Season 5 of Out & Back with Alison Mariella Désir , along with a screening of a special edition of the show. The evening will feature a panel discussion and conversation with Alison and special guests.",
-    "Celebrate the return of Out & Back and enjoy a behind-the-scenes look at how the series is made, plus an insider preview of the stories, adventures, and perspectives you can expect in the new season. Then join us after the show for a mixer with Alison and our outdoorsy community."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/OAB_Website_2000x1333--1-.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-residentsresistproposedicefacility7cqdhd",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "A small town, a big fight: Colorado residents resist proposed ICE facility",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-18",
-   "url": "https://www.cascadepbs.org/show/rmpbs-news/episode/a-small-town-a-big-fight-colorado-residents-resist-proposed-ice-facility-7cqdhd/",
-   "paras": [
-    "People are speaking out against a proposed 1,200-bed ICE detention center in Hudson, Colorado."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/68f0096f-e2a3-48c0-a854-ef1982657ebf.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-cascade-rightandwrongaboutfascisminamericaaepbgc",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Jason Stanley on What He Got Right — and Wrong — About Fascism in America",
-   "author": "Cascade PBS Staff",
+   "id": "f-kuow-6Z0lrMFF3M2R5ZG9qYUlYX0FreE10RmhwZF9Foc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Gov. Ferguson announces $1.1 billion for affordable housing",
+   "author": "",
    "date": "2026-12-18",
-   "url": "https://www.cascadepbs.org/show/amanpour-co/extras/jason-stanley-on-what-he-got-right-and-wrong-about-fascism-in-america-aepbgc/",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak9pLXR3QzJBeXpvN3p4ZWZmWmNqejJKMDBlU29JeUtDdEV5d1FfdzVGcjl2Zl9HY2N3RmtDdmxGemo1SldvVVVjUWxFRUhOblpyd0l1VU14MUdNbFJaTjgwM1JrSGtQZklWWXMxdUNvZWVSRmZmS09GNnpCNC1oLUo3OUt6Z0lrMFF3M2R5ZG9qYUlYX0FreE10RmhwZF9F?oc=5",
    "paras": [
-    "A U.S. Border Patrol agent has been charged with the murder of Alex Pretti in Minneapolis, whose death sparked widespread protests and bipartisan backlash. Professor Jason Stanley joins Hari Sreenivasan to discuss the toll of President Trump's hardline immigration policies, the global rise in authoritarianism and why he finds hope in grassroots activism."
+    "Gov. Ferguson announces $1.1 billion for affordable housing KUOW"
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/a2116ef4-249f-47d4-bab6-b1f8940d7d18.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-howamanpourcoepisodedecember172026xpkm29",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "December 17, 2026",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-18",
-   "url": "https://www.cascadepbs.org/show/amanpour-co/episode/december-17-2026-xpkm29/",
-   "paras": [
-    "Elbridge Colby, U.S. Under Secretary of Defense for Policy, discusses America's military interventions and foreign policy. George Piro, author of “The Interrogation of Saddam Hussein,” reflects on his experience interrogating the Iraqi dictator. Jason Stanley, Professor of American Studies and Philosophy at the University of Toronto, examines the rise of authoritarianism and grassroots resistance."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/10b693f7-b866-4d03-bd17-d12118dda181.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-xtrasinthehotseatdiscussionno21797536915",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Sen. Kim: Lutnick delayed Nvidia probes for financial gain",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-18",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/in-the-hot-seat-discussion-no-2-1797536915/",
-   "paras": [
-    "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/160187be-d74c-48ae-9588-2808de4ff046.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-85720corymillsinvestigationdojethicscash",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+   "author": "Matthew Brown",
+   "date": "2026-12-18",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+   "paras": [
+    "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg",
+   "fetched": true,
+   "fullText": true,
    "annos": null
   },
   {
@@ -655,306 +1077,6 @@
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-5823849e15cheapergasolineethanolfarmbill",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "author": "Camila Domonoske",
-   "date": "2026-12-18",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "paras": [
-    "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-homasmassieepsteinfilestrumpvetooverride",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-   "author": "Barbara Sprunt",
-   "date": "2026-12-18",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-   "paras": [
-    "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-8nxs16082261faawhistlebloweraisafetyrisk",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-   "author": "Joel Rose",
-   "date": "2026-12-18",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-   "paras": [
-    "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-1218nxs16078300artificialreviewaichatgpt",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-   "author": "Justin Chang",
-   "date": "2026-12-18",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-   "paras": [
-    "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2F75%2Fd4500bc14afebfc353deb5bf5f8b%2Fandrew-garfield-as-sam-altman-and-yura-borisov-as-ilya-sutskever-in-artificial-courtesy-of-neon.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-eringartistwriterandfilmmakerfrankmiller",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Remembering artist, writer and filmmaker Frank Miller",
-   "author": "Terry Gross",
-   "date": "2026-12-18",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-   "paras": [
-    "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil ."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083906",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc9rkggkp74lpoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\"."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqn0d03ywprroatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescr4gngq496nyoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90b5/live/5fbc0b80-fb0a-11f1-b462-6bbda1ac84cb.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescw3dgde9kxrxoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6f2/live/6ed482c0-fb12-11f1-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6jd7d52y3v5oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Government publishes data on foreign national convictions after legal challenge",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b5f/live/dcae8210-fafd-11f1-ab45-c5c33df3b5a5.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesck4gnn13rr6moatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/137a/live/2892bb80-fb01-11f1-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-hVLU9BcVNGTWZTM3JJM242YlQ1S1hMN1hiT1Eoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough.",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LYUNmNlp4UkxVOGVBdjNxMkZweGhaUXlIYWVIMmszU2NrbTVzQVpWUWxSNnVPWjMtZEZ1NDlXREpndDhJNmNzb01GeWs4OFdqYUV0ZDFWakNiSWhVLU9BcVNGTWZTM3JJM242YlQ1S1hMN1hiT1E?oc=5",
-   "paras": [
-    "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough. ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ncomtechnology2026dec18doctorstrainingai",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Doctors fear AI could hurt patients, but they’re still training it",
-   "author": "Varsha Bansal with photographs by Carolyn Fong",
-   "date": "2026-12-18",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-   "paras": [
-    "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease",
-    "For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist.",
-    "Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said."
-   ],
-   "img": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-c18sportstvviralcoupleskisscamfanprivacy",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "You went to a game with your partner. Now your relationship is a reality TV show",
-   "author": "Andrew Lawrence",
-   "date": "2026-12-18",
-   "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
-   "paras": [
-    "In the wake of the Coldplay kiss-cam scandal, sports broadcasters have discovered a rich new source of entertainment in the private lives of fans",
-    "Here’s some free dating advice: avoid sporting events. Don’t serve yourself up to TV producers who appear to have grown so bored with the action in front of them that they’re now making a game of speculating on whatever may be going on in your relationship.",
-    "Heed the case of Tallulah Wall and Braden Flournoy, Georgia Tech students who became the focus of ESPN cameras when the school hosted Wake Forest in Atlanta last month. With the game effectively decided as the home team trailed by 28 in the fourth quarter, announcer Joe Tessitore ceded the floor to Jesse Palmer – the standout former college quarterback turned analyst and, crucially, the square-jawed host of ABC’s Bachelor franchise – to break down the images on screen, a loves’ spat in his view. “They are in each other’s personal space, not happy with whatever she told him,” Palmer joked before moving on to the second-down play."
-   ],
-   "img": "https://i.guim.co.uk/img/media/591dd9b8b5a56d1d5af0fc57c61e94942f247703/391_27_1380_1106/master/1380.jpg?width=140&quality=85&auto=format&fit=max&s=851f7f0c78240cc6c5c2baf2422f9ca7",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-free2026dec18whythefirstamendmentwasborn",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Why the first amendment was born | Charles M Blow",
-   "author": "Charles M Blow",
-   "date": "2026-12-18",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/18/why-the-first-amendment-was-born",
-   "paras": [
-    "For two years, beginning when I was still a columnist at the New York Times, I worked with the MacArthur Foundation and Press Forward, a national coalition of foundations putting more than half a billion dollars into saving local news, addressing the proliferation of news deserts and reimagining what local news could look like.",
-    "I travelled the country, from big cities to small towns, talking to local news consumers and news entrepreneurs. I got an on-the-ground, first-hand look at how devastating it was to the fabric of community – the shared knowledge and understanding that undergird it – when a news source failed."
-   ],
-   "img": "https://i.guim.co.uk/img/media/b78dd091ae236771cf66a9b5c5823d5f30528a1d/699_0_5913_4732/master/5913.jpg?width=140&quality=85&auto=format&fit=max&s=df77e8a7c0da6de2df6ff6f88857d662",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-6dec18bestmoviesof2026intheusno1minotaur",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Best movies of 2026 in the US: No 1 – Minotaur",
-   "author": "Peter Bradshaw",
-   "date": "2026-12-18",
-   "url": "https://www.theguardian.com/film/2026/dec/18/best-movies-of-2026-in-the-us-no-1-minotaur",
-   "paras": [
-    "The ever-remarkable Andrey Zvyagintsev cuts deep with a superlative drama about a provincial, white-collar Russian couple whose lives have absorbed the grim violence and bad faith of the war effort",
-    "Russia’s war on Ukraine is now into its fifth year, with no end in sight: a military adventure resulting so far in around 460,000 Russian fatalities , a secret mass catastrophe whose effect on the nation’s soul might take decades to acknowledge.",
-    "But Minotaur is a superlative film offering a diagnosis or a postmortem of the special military operation right now, in the form of a brilliant theme-variation on Chabrol’s 1969 noir drama La Femme Infidèle , with hints of Gogol’s Dead Souls and the sacrifices to the Minotaur. It’s a film that hints at what it all means for white-collar provincial Russians, grimly doing their part for the war effort and subsuming its violence and bad faith into their own lives, far from the Kremlin’s summitry and display."
-   ],
-   "img": "https://i.guim.co.uk/img/media/4e2de9fd752ce023c6ae5c9c8f6cb05cfab3bf3a/1692_0_3937_3150/master/3937.jpg?width=140&quality=85&auto=format&fit=max&s=f1a6591ac1f535ba59ff31c2676fc9ab",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-dec18linakhanbluewaveconsumerprotections",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "author": "Heather Timmons",
-   "date": "2026-12-18",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "paras": [
-    "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US",
-    "Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.",
-    "Her tenure as chair of the Federal Trade Commission (FTC) during the Biden administration honed Khan’s reputation as a dogged corporate and antitrust regulator. CEOs called her a “bully” (and much worse) as the agency pursued companies like Meta and Epic Games, blocked a huge merger between the grocers Krogers and Albertsons and banned junk fees."
-   ],
-   "img": "https://i.guim.co.uk/img/media/8b056e0da6d89cd780ac9ca0e63a3191ef09a005/100_508_2667_2132/master/2667.jpg?width=140&quality=85&auto=format&fit=max&s=e5f8604162393f6269968d8b2d2ff8ca",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-snews2026dec18newyorktenantsnychahousing",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "New York City is demolishing this public housing development. The tenants are fighting back",
-   "author": "Story and photographs by Coco McPherson in New York",
-   "date": "2026-12-18",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing",
-   "paras": [
-    "A showdown over a Manhattan public housing demolition pits a DSA-aligned tenants group against Zohran Mamdani",
-    "Jacqueline Lara moved into her three-bedroom apartment in Manhattan 24 years ago. It’s where she raised her five children, and where she still shares dinners with her family, including her 10 grandchildren. “When I walked in there, I knew I was going to be there forever,” she said.",
-    "Now she is trying to keep her apartment from being demolished. “I never thought I’d be an organizer, but I’m proud to be one to save our homes,” Lara said."
-   ],
-   "img": "https://i.guim.co.uk/img/media/65638193f50bac5e984d9d65051ca3a3db9a1650/0_152_2079_1663/master/2079.jpg?width=140&quality=85&auto=format&fit=max&s=7a22dc58333a03338d8f185543cd3934",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -1211,54 +1333,20 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-eintersectionssavingdrivers86khoursayear",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Google’s AI traffic light project now covers 44 Seattle intersections, saving drivers 86K hours a year",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-17",
-   "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
+   "id": "f-propublica-hVLU9BcVNGTWZTM3JJM242YlQ1S1hMN1hiT1Eoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough.",
+   "author": "",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LYUNmNlp4UkxVOGVBdjNxMkZweGhaUXlIYWVIMmszU2NrbTVzQVpWUWxSNnVPWjMtZEZ1NDlXREpndDhJNmNzb01GeWs4OFdqYUV0ZDFWakNiSWhVLU9BcVNGTWZTM3JJM242YlQ1S1hMN1hiT1E?oc=5",
    "paras": [
-    "An AI-powered tweak to Seattle traffic signals is cutting stops at 44 intersections by 10% and saving drivers an estimated 86,000 hours a year, according to new data from the city and Google’s Project Green Light .",
-    "Seattle started working with Google in late 2022 as one of the program’s earliest pilot cities. When GeekWire first reported on the effort in 2023, the program had adjusted signal timing by 10 seconds at two intersections on 15th Avenue Northwest in Ballard.",
-    "City traffic engineers have since expanded the program to neighborhoods including SoDo and the University District, at intersections that handle about 104 million vehicle trips a year.",
-    "Fewer stops also mean less idling. The city and Google estimate the changes save about 43,000 gallons of fuel a year and keep 474 metric tons of carbon emissions out of the air, which the city says supports its goals for lower transportation emissions and better neighborhood air quality.",
-    "Seattle doesn’t have much room to add roads. The city is wedged between Puget Sound and Lake Washington, and its steep hills and bridges limit where new streets can go. That puts more pressure on getting the most out of the roads it already has.",
-    "Before Green Light, cities tuned traffic signals with expensive sensors or slow manual vehicle counts. SDOT told GeekWire in 2023 that it usually started with community complaints about a problem intersection or corridor, then sent engineers to investigate using traffic data, field observations and modeling software.",
-    "Green Light pairs AI with anonymized, aggregated driving data from Google Maps to find signals that could be timed better. Its suggestions can include shortening red lights when traffic is light, or coordinating a string of signals so drivers hit consecutive greens, which Google calls a “green wave.” City engineers get the recommendations through a dashboard and choose which ones to adopt. The changes run on existing signal hardware and can be made in as little as five minutes, according to Google.",
-    "“Retiming our signals is a continual and an iterative process,” said Laura Wojcicki, a transportation engineer with the Seattle Department of Transportation. “We are always looking for ways to make our existing transportation system work better. Green Light helps us identify where adjustments to traffic signal timing can make a difference in people’s daily trips.”",
-    "Google credits SDOT engineers with shaping the program. “Their firsthand experience has helped us understand what works on real streets, where challenges remain, and what cities need most from a tool like Green Light,” said Sonal Somaiya, Project Green Light operations lead at Google.",
-    "The program has grown well beyond Seattle. In 2023, Google was working with 13 cities. Green Light now runs in more than 100 cities, including Boston, Rio de Janeiro, Bangkok and Vilnius, at intersections crossed by up to 57 million vehicles a day. Google says optimized intersections have seen up to 30% fewer stops and up to 10% lower emissions.",
-    "SDOT and Google Research are still tracking traffic across Seattle to find more intersections that could be retimed. Down the road, Google wants to give engineers a way to forecast how a timing change will play out before they make it, Shai Ferster, a software engineer at Google Research, said in a blog post Thursday."
+    "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough. ProPublica"
    ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/googlelights.png",
+   "img": "",
    "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-nsitblogcom20261217germanrailimpressions",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "German Rail Impressions",
-   "author": "Martin Pagel",
-   "date": "2026-12-17",
-   "url": "https://seattletransitblog.com/2026/12/17/german-rail-impressions/",
-   "paras": [
-    "I recently traveled across Germany and thought I could share some impressions about Deutsche Bahn (DB) and local transit operators which I made along the way. It might provide some ideas to improve transit in the U. S.",
-    "Some of the things that stood out for me were: the Deutschland-Ticket, DB Navigator app, and how national, regional and local transit services interact.",
-    "Rail infrastructure in Germany is provided by an entity controlled by the transport ministry whereas operations is provided by many independent operators. Unlike in France and Japan, Germany shares its passenger high speed rail infrastructure with freight trains. In addition to DB, other operators such as FlixTrain (owned by Flixbus) offer national intercity services. Regional services are subsidized by the local state, who contract with various operators to provide the service. Germany is covered by a network of InterCity Express (ICE) lines connecting all major cities hourly, typically running at 150mph. Medium cities may only get served every two hours, some by InterCity (IC) trains. Intercity trains will not stop in smaller cities: those are served by Regional Express (RE), or smaller towns by Regional Bahn (RB) trains.",
-    "Depending on ridership, some rural lines are served by a single rail car on a single track. If not electrified, diesel and battery units and a few hydrogen units are used. In major metropolitan areas, such regional services are provided by the S-Bahn, typically every 15 or 20 minutes, or separate U-Bahn or tram lines.",
-    "Historically, many German transit systems offered a monthly ticket. The ticket would only be valid in the system’s coverage area. Some regions even charged by sub regions. If you wanted to travel outside of such region, you had to learn about the local fare and payment system and pay full price or at least a surcharge. A few years ago, the federal government introduced the Deutschland-Ticket to reduce carbon usage. For a low monthly subscription (about $70), you can hop on any local or regional public bus or rail service in the whole country. You still have pay separately for Intercity/Express (IC or ICE) trips. That means if you want to book a fast train for one of the longer journeys you have to book it separately, but from there on you just hop on any bus, tram, U-Bahn, S-Bahn or regional line at your leisure. That makes travel a lot easier.",
-    "For example, I arrived in Chemnitz, took the tram to the Weihnachtsmarkt (Christmas market), went back to the Bahnhof from another tram station, and continued with an RE train into the mountains to see another Weihnachtsmarkt.",
-    "The DB Navigator app makes it easy to plan and purchase different transit options (bus, tram, subway, train, bike/scooter). It shows a variety of travel and pricing options, taking into consideration whether you purchased a Deutschland-Ticket or other rail passes, whether you want to allow for flexibility to take an earlier or later train, and make seat reservations. Any of these options change the price for a trip. The app also tracks your e-tickets with necessary transfers and seat assignments, and notifies you of delays if you have a reservation.",
-    "After many years of neglecting maintenance, Germany is upgrading its rail network. That is causing delays and cancelations. Once enroute, the app updates the arrival and departure time and platform info and provides other service announcements.",
-    "Recently DB added the option to check in via the app once you are at your seat. Then the conductor won’t need to check your ticket anymore. If you didn’t get a seat reservation, you just enter your car and seat information. A display on your seat then shows it is occupied until your destination.",
-    "Together with buses, you can reach pretty much any place via the public transit network, often faster and more reliable than by car. I did encounter delays and cancelations and once missed the announcement that a train was about to be split to serve another city. But I was always able to switch to an alternative connection with little delay."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/ICE-Network.png?resize=365%2C450&ssl=1",
-   "fetched": true,
-   "fullText": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1334,6 +1422,31 @@
    "annos": null
   },
   {
+   "id": "f-stb-nsitblogcom20261217germanrailimpressions",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "German Rail Impressions",
+   "author": "Martin Pagel",
+   "date": "2026-12-17",
+   "url": "https://seattletransitblog.com/2026/12/17/german-rail-impressions/",
+   "paras": [
+    "I recently traveled across Germany and thought I could share some impressions about Deutsche Bahn (DB) and local transit operators which I made along the way. It might provide some ideas to improve transit in the U. S.",
+    "Some of the things that stood out for me were: the Deutschland-Ticket, DB Navigator app, and how national, regional and local transit services interact.",
+    "Rail infrastructure in Germany is provided by an entity controlled by the transport ministry whereas operations is provided by many independent operators. Unlike in France and Japan, Germany shares its passenger high speed rail infrastructure with freight trains. In addition to DB, other operators such as FlixTrain (owned by Flixbus) offer national intercity services. Regional services are subsidized by the local state, who contract with various operators to provide the service. Germany is covered by a network of InterCity Express (ICE) lines connecting all major cities hourly, typically running at 150mph. Medium cities may only get served every two hours, some by InterCity (IC) trains. Intercity trains will not stop in smaller cities: those are served by Regional Express (RE), or smaller towns by Regional Bahn (RB) trains.",
+    "Depending on ridership, some rural lines are served by a single rail car on a single track. If not electrified, diesel and battery units and a few hydrogen units are used. In major metropolitan areas, such regional services are provided by the S-Bahn, typically every 15 or 20 minutes, or separate U-Bahn or tram lines.",
+    "Historically, many German transit systems offered a monthly ticket. The ticket would only be valid in the system’s coverage area. Some regions even charged by sub regions. If you wanted to travel outside of such region, you had to learn about the local fare and payment system and pay full price or at least a surcharge. A few years ago, the federal government introduced the Deutschland-Ticket to reduce carbon usage. For a low monthly subscription (about $70), you can hop on any local or regional public bus or rail service in the whole country. You still have pay separately for Intercity/Express (IC or ICE) trips. That means if you want to book a fast train for one of the longer journeys you have to book it separately, but from there on you just hop on any bus, tram, U-Bahn, S-Bahn or regional line at your leisure. That makes travel a lot easier.",
+    "For example, I arrived in Chemnitz, took the tram to the Weihnachtsmarkt (Christmas market), went back to the Bahnhof from another tram station, and continued with an RE train into the mountains to see another Weihnachtsmarkt.",
+    "The DB Navigator app makes it easy to plan and purchase different transit options (bus, tram, subway, train, bike/scooter). It shows a variety of travel and pricing options, taking into consideration whether you purchased a Deutschland-Ticket or other rail passes, whether you want to allow for flexibility to take an earlier or later train, and make seat reservations. Any of these options change the price for a trip. The app also tracks your e-tickets with necessary transfers and seat assignments, and notifies you of delays if you have a reservation.",
+    "After many years of neglecting maintenance, Germany is upgrading its rail network. That is causing delays and cancelations. Once enroute, the app updates the arrival and departure time and platform info and provides other service announcements.",
+    "Recently DB added the option to check in via the app once you are at your seat. Then the conductor won’t need to check your ticket anymore. If you didn’t get a seat reservation, you just enter your car and seat information. A display on your seat then shows it is occupied until your destination.",
+    "Together with buses, you can reach pretty much any place via the public transit network, often faster and more reliable than by car. I did encounter delays and cancelations and once missed the announcement that a train was about to be split to serve another city. But I was always able to switch to an alternative connection with little delay."
+   ],
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/ICE-Network.png?resize=365%2C450&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
    "id": "f-chs-endsmergingstevenselementaryintomontlake",
    "srcKey": "chs",
    "cat": "local",
@@ -1344,23 +1457,6 @@
    "paras": [
     "Seattle Public Schools Superintendent Ben Shuldiner has recommended closing Capitol Hill’s Stevens Elementary and merging its student body into Montlake Elementary beginning in the 2027-28 school year and beyond. Shuldiner presented his proposal and analysis to the school board Wednesday night. The Stevens school building and 2.4 acre campus has served the neighborhood since 1906.",
     "The recommendations keep Stevens on a list of nine schools targeted for closure and consolidation across the district as Shuldiner repeated his message that the mergers are not primarily for short-term cost savings and that his goals are to eliminate split-grade classes and singleton grades, and expand access to full-time specialist teachers and special education services while leaving the district better positioned to manage recurring … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-arrantstwinreportedlyshotdeadbyspdin2018",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Man killed in Capitol Hill police shooting had felony burglary warrants — Twin reportedly shot dead by SPD in 2018",
-   "author": "Justin Carder",
-   "date": "2026-12-17",
-   "url": "https://www.capitolhillseattle.com/2026/12/man-killed-in-capitol-hill-police-shooting-had-felony-burglary-warrants-twin-reportedly-shot-dead-by-spd-in-2018/",
-   "paras": [
-    "A man fatally shot in a Capitol Hill apartment building by Seattle Police Department officers as they attempted to make an arrest on a felony residential burglary warrant has been identified as Justin Seavers, 50. An investigation is underway into the incident and two involved SPD officers are on paid administrative leave following the Tuesday afternoon deadly shooting inside the Aspen Terrace building on Belmont Ave. Investigators say the suspect suddenly burst from a unit inside the building with a weapon and police opened fire.",
-    "Court records filed in King County Superior Court in July 2026 show Seavers faced two counts of residential burglary and one count of first-degree trafficking in stolen property stemming from a string of West Seattle … Continue reading →"
    ],
    "img": "",
    "fetched": true,
@@ -1385,49 +1481,15 @@
    "annos": null
   },
   {
-   "id": "f-propublica-1UeDFraGZVMHIwajh0UkZBb20tUk5qSnA0WkEoc5",
-   "srcKey": "propublica",
+   "id": "f-invw-NZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9noc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+   "title": "An Oregon law limiting restraints on incarcerated pregnant women left out county jails. A new bill could change that",
    "author": "",
    "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFVGZWxIVkM5VlBDdHlaM0NqdkU4MWNiSkZRY2IxaWRMTjdaY2JkRk95cUNUTVIzcUppbmhxbW5CT1hRdUdtRzhIZHltMEEwM2VCVzJRbzhlaVZWVkx3Mnh4aHNZZHhQMnBaYzZwYmdXcTNDQTJ3M0NBNk1UeDFraGZVMHIwajh0UkZBb20tUk5qSnA0WkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEhzSmRaclRjSU16TEs3MnN1Yi1nSjRnb1dvcHZMcENxc1czNTlFSTM5RHpTQy1QWmVPb3k4Z0tNSXh3QjJfNTRyQWhNX1dvS1YzSlRuU1lPdXdFcWQ3OVZDaDlVd3RHeHRvY1BzeExwSC1mZnNaSUo1dHpvVDZVV1FhSnByTlJQNFJNZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9n?oc=5",
    "paras": [
-    "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-xLVJOTVF0Y0lNTlVOSVdnUFBSYzVJU2dBT2R3oc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "9 Seattle schools to close under updated merger plan",
-   "author": "",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUhUMWNWZDh6NjFfY2ZsV2dvcDEtdkJmQ2djZFlqWWxNQm16VnZRUUlNQ2RMQTVhcUR1UUdRN3RkZi1CZEM1RUlSRC1TaFRpTVZuc3R2Mm9yZElJOExkZGRBaFRlclJoUVRIeWtLTzRlSGRTSHc2dy1yb1JONzYxLVJOTVF0Y0lNTlVOSVdnUFBSYzVJU2dBT2R3?oc=5",
-   "paras": [
-    "9 Seattle schools to close under updated merger plan KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-h5cUhySVp6Q1ppWjU4dndWLVVxajdvQXZZdDUoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "NBA’s return to Seattle inches closer, but still isn’t final",
-   "author": "",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnpDRlV2NzZFSnotdDBhVUxuRlhUZnkzeG9vamQ4emM3LVVVbXZqOEdvYjFQMDJId29yNC0wN3FIRVVpejhoMmdYOVFXZEM4b3BfOE5kbW4xZ0s4MHJwTk9wMTNMOVlLRGx3YWUzMEsyMVZvemhLR3Z0akhyQUR4OHh5cUhySVp6Q1ppWjU4dndWLVVxajdvQXZZdDU?oc=5",
-   "paras": [
-    "NBA’s return to Seattle inches closer, but still isn’t final KUOW"
+    "An Oregon law limiting restraints on incarcerated pregnant women left out county jails. A new bill could change that InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1470,19 +1532,37 @@
    "annos": null
   },
   {
-   "id": "f-stb-216midweekroundupdailypedestrianpriority",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Midweek Roundup: daily pedestrian priority",
-   "author": "Nathan Dickey",
-   "date": "2026-12-16",
-   "url": "https://seattletransitblog.com/2026/12/16/midweek-roundup-daily-pedestrian-priority/",
+   "id": "f-kuow-4NkdnaENoalZXUm5CRkwzT2Z3RlBISFhfOUw4oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Want to buy a retired Washington state ferry? Serious bidders only, says ferry system",
+   "author": "",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORl8zc21wU1NsTERvZ2RMWjNucGRVN3ZQeW9TN2hmLUJ4VmVKdUJDRFlNaEZmOU9qLVAxMTBtRjJadkNFcENGT29ZSHl5YkcweFZiUFVUT0ZPUVhjRGZibWpxNHpBQTRERnM4RFhNMExEcEExa2JDZExyWFoxel9XNHE0RGJmNEV1ZnFRWUFGUTNvOFgtaEZiZy1rc19tOVBJTXBWekRhTkFNbG04NkdnaENoalZXUm5CRkwzT2Z3RlBISFhfOUw4?oc=5",
    "paras": [
-    "News and commentary from the past week or so."
+    "Want to buy a retired Washington state ferry? Serious bidders only, says ferry system KUOW"
    ],
    "img": "",
    "fetched": true,
-   "fullText": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-propublica-1UeDFraGZVMHIwajh0UkZBb20tUk5qSnA0WkEoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+   "author": "",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFVGZWxIVkM5VlBDdHlaM0NqdkU4MWNiSkZRY2IxaWRMTjdaY2JkRk95cUNUTVIzcUppbmhxbW5CT1hRdUdtRzhIZHltMEEwM2VCVzJRbzhlaVZWVkx3Mnh4aHNZZHhQMnBaYzZwYmdXcTNDQTJ3M0NBNk1UeDFraGZVMHIwajh0UkZBb20tUk5qSnA0WkE?oc=5",
+   "paras": [
+    "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme ProPublica"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1512,6 +1592,22 @@
     "With the amendment rejected, Evans Wakefield will not be able to return to request a revote for another three years. Unless a revamp of the Bridle Trails Neighborhood Plan is somehow able to provide an earlier path to allowing housing on the site, development in Bellevue will largely stay confined south of SR 520, no matter how close to light rail or regional trail amenities. And the Bridle Trails neighborhood will remain ensconced, as the rest of the Eastside continues to urbanize."
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/20170526_052.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-216midweekroundupdailypedestrianpriority",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Midweek Roundup: daily pedestrian priority",
+   "author": "Nathan Dickey",
+   "date": "2026-12-16",
+   "url": "https://seattletransitblog.com/2026/12/16/midweek-roundup-daily-pedestrian-priority/",
+   "paras": [
+    "News and commentary from the past week or so."
+   ],
+   "img": "",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1620,53 +1716,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-eparesforrankedchoicevotingin2027primary",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Seattle Prepares for Ranked Choice Voting in 2027 Primary",
-   "author": "Amy Sundberg",
-   "date": "2026-12-15",
-   "url": "https://www.theurbanist.org/seattle-prepares-for-ranked-choice-voting-in-2027-primary/",
-   "paras": [
-    "Ranked choice voting will be rolling out in Seattle municipal primaries next year, a voting system that will allow voters to have more choices.",
-    "The new voting system will only apply to primary elections – like next year, on August 3rd – and only to municipal primaries, which covers the positions of city councilmembers (including citywide and district positions), the Mayor, and the City Attorney. Next year, voters will get to try the system for the first time while voting for their district councilmembers, for which there will be seven races, one per council district.",
-    "The type of ranked choice voting system being used in Seattle is unique, and next year will be the first time it is used. This is because very few states have Washington State’s “top two” primary system, which allows all voters to vote in a single primary and the two top vote-getters to advance to the general election, regardless of their party affiliation. Seattle is the first jurisdiction in Washington to undertake a ranked choice election since Tacoma’s brief foray into the practice 20 years ago .",
-    "However, the actual voter experience of using ranked choice voting in Seattle will feel the same as in other places in the U.S., including Alaska, Maine, San Francisco, Minneapolis, and the widely covered 2025 mayoral primary in New York City which ultimately resulted in Zohran Mamdani’s election.",
-    "Ranked choice voting has become a tried and tested means of implementing a voting system over time. It was first adopted in the U.S. in 1915 in Ohio, spreading across the country before it fell out of vogue in the 1940s and 50s. However, various versions of the system have experienced a resurgence in the last two decades.",
-    "Voters will have the opportunity to rank up to five choices for the councilmember position in their district, although they are not required to rank all five. In general, experts recommend voters rank all candidates who they generally support, and avoid ranking any candidates who they actively oppose seeing in office. A voter’s lower ranked votes will never hurt their first-place candidate, and will only be counted if that favorite candidate is eliminated.",
-    "Vote tallying is done in rounds; whichever candidate gets the fewest first-choice votes is eliminated, and their votes are reassigned to a voter’s next highest choice. These rounds continue until only two candidates remain, both of whom will progress to the general election in November.",
-    "Proponents of ranked choice voting underline its importance in strengthening democracy.",
-    "\"Seattle has long been a laboratory of democracy, for democracy,” Elise Orlick, the executive director of FairVote Washington, told The Urbanist . “Seattle created the ethics and elections commission, implemented districted elections, and pioneered the Democracy Voucher program, all in service of a civic process that includes and represents voters. Ranked choice voting will continue this proud tradition, and we expect voters will love the impact it has on our democracy.\"",
-    "Voters chose to renew the Democracy Voucher program last year, which has been shown to increase unique donors, overall election contributions, and participating candidates in Seattle’s local elections.",
-    "While public financing, such as the Democracy Voucher program, impacts who can run, ranked choice voting potentially impacts who can win, because voters no longer have to strategically vote for the most viable candidate in their preferred lane, but can instead vote for their favorite candidate and then rank the “status quo” choice lower in order to hedge their bets.",
-    "New research has found that as a result of reducing strategic voting with ranked choice, women, racial minorities, and LGBTQ+ candidates gained 2 to 7 percentage points of vote share. Represent Women has found that women candidates fare better in jurisdictions that utilize ranked choice voting.",
-    "Cinthia Illan Vazquez, the executive director at The Washington Bus, served on King County’s Ranked Choice Voting Advisory Committee.",
-    "\"A healthy democracy gives people a real say and a reason to show up,” Vazquez told The Urbanist . “Ranked-choice voting lets Seattleites back the person they believe in and still weigh in on others. That encourages candidates to reach beyond their base, which is a great way to expand democracy. When the Washington Bus campaigned for this measure, hundreds of young voters told us they were excited. They're tired of politics as usual, and this gives them a new way to buy in.\"",
-    "A recent study found that people living in jurisdictions using ranked choice voting are 17% more likely to vote and also more likely to be contacted directly by campaigns, whether through in-person canvassing, print mail, or e-mail.",
-    "Ranked choice voting allows more people to voice their support for candidates who might not be their top choice but end up advancing to the general, meaning they are more involved in choosing their representation. The system encourages candidates to keep this in mind and try to appeal to a broader base.",
-    "“I think the most important thing that ranked choice voting does, it encourages more people to run,” said Stephen Paolini, a campaign consultant at Bottled Lightning Collective, who has worked for a wide range of candidates from progressive firebrand Hannah Sabio-Howell to centrist U.S. Representative Marie Gluesenkamp Perez.",
-    "Candidates will no longer have to worry about the logistics of too many candidates with similar views potentially “spoiling” a race. For example, if there were two moderate candidates running in a city council race along with seven or eight progressive candidates, voters could vote for their favorite progressive without having to worry about the progressive vote being split so that both moderate candidates make it through to the general election.",
-    "Paolini also raised the possibility that having more candidates run due to ranked choice voting could lead to a financial strain on the Democracy Vouchers program, though the City could opt to increase funding down the road.",
-    "Of course, if the candidate pool grows, voters will have to grapple with that higher volume of candidates, which could make becoming and staying informed about the race feel more onerous.",
-    "One interesting dynamic that could come into play that might help inform voters is the concept of candidates either cross-endorsing one another or running as a slate. Ranked choice voting tends to favor less negative campaigning and more cooperation between candidates as they vie for voters’ rankings.",
-    "Candidates can also unite under a message not to rank one candidate who they consider less desirable. This strategy was made famous in the 2025 New York City mayoral primary when two progressive candidates, Zohran Mamdani and Brad Landers, banded together and asked voters to rank them first and second while not ranking their chief opponent Andrew Cuomo at all.",
-    "We saw a related strategy play out in 2023 in Seattle’s Council District 1 race. Rob Saka and Marin Costa won their way to the General Election, and all the other primary candidates united to endorse Costa . This strategy was unsuccessful, as Saka eventually prevailed in the race, but it could play out differently with a “No Ranking” message before the primary that might prevent a candidate from making it to the General Election altogether.",
-    "Incumbents can expect slate strategies to come into play along with more candidates being willing to run against them. Aside from these changes, ranked choice voting isn’t likely to meaningfully erode the main advantages of being an incumbent in these local races: name recognition and existing relationships with the political stakeholders who can later endorse and contribute money to their campaigns. Ranked choice is also unlikely to mitigate stakeholder reluctance to withhold their support from incumbents who are seen as having a good chance of winning.",
-    "Typically, The Seattle Times endorsement solidifies the frontrunner in the centrist lane, while The Stranger endorsement does the same for the progressive lane. Recent history shows that candidates in Seattle rarely survive the primary without getting at least one of these two main endorsements.",
-    "While ranked choice voting by itself is unlikely to erase the electoral significance of The Seattle Times and The Stranger endorsements in either the primaries or the general election, it could begin to erode at least a piece of this influence if Seattle voters decide to use it to its fullest. Ranked choice by its nature erases the starkness of choice in the primary and allows for there to be more nuance in voting. There will also be a certain pressure for endorsing organizations and publications to provide an ordered ranked endorsement of candidates instead of ranking a single candidate only.",
-    "An example of a voting guide from the recent election in Portland, Oregon shows a recommendation of seven city councilmember candidates to rank and five not to rank, along with one “wild card” that the publication recommended ranking last if at all.",
-    "While certain critics like The Seattle Times like to present ranked choice voting as confusing and unpopular , exit polling in New York City tells a different story : 96% of New York City voters said it was simple to fill out their ballots using ranked choice voting and 76% wanting to keep ranked choice voting in place. 82% of voters said they ranked at least two choices on their ballots.",
-    "That being said, voter education is going to be critical in 2027 as Seattle voters become familiar with the new system.",
-    "\"At the Washington Bus, we want young people to walk into the August 2027 primary knowing how ranking works and feeling confident using it,” Vasquez said. “That means meeting them where they are and making space for their questions. When young voters understand their ballot, they have more power to shape our city.\"",
-    "While Paolini said he doesn’t recommend voters rank candidates they don’t support, he does recommend full engagement with the new system.",
-    "“Here's the call to action to Seattle voters. We're an incredibly highly educated, engaged, informed city. We can show ranked choice voting at its best, and that means if you are a voter, rank your entire ballot,” Paolini said. “Take advantage of the system because the more that you actually participate in ranked choice voting and use it to its fullest by voting for as many people as possible, actually the higher impact your vote has.”"
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Voting-envelope-with-ballot-box---Trumm-PXL_20241023.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-eater-commapsbestpizzaplacesseattlerestaurants",
    "srcKey": "eater",
    "cat": "food",
@@ -1754,36 +1803,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-ndtransitleadsusagenciesgrowingridership",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Sound Transit Leads U.S. Agencies, Growing Ridership 23% in One Year",
-   "author": "Doug Trumm",
-   "date": "2026-12-14",
-   "url": "https://www.theurbanist.org/sound-transit-leads-u-s-agencies-growing-ridership/",
-   "paras": [
-    "Seattle's light rail network continues to pull in accolades. Case in point: Sound Transit led all large American agencies in ridership growth from 2025 to 2026, with an impressive 23% jump, based on data compiled and recently released by the American Public Transit Association (APTA).",
-    "Sound Transit CEO Dow Constantine celebrated the news at the agency's System Expansion Committee meeting on Thursday.",
-    "\"I'll close with some exciting news from the American Public Transit Association on national ridership trends for 2026,\" Constantine said. \"So, they last week released data on ridership growth between August of '25 and September of this year, and our Link system topped the list of transit agencies of 50 million or more annual trips, with a 23.3% increase in ridership.\"",
-    "Constantine credited the higher train frequencies created by the extension of the 2 Line across Lake Washington with driving the ridership surge. Even before the official start of crosslake service on March 28, riders were able to take advantage of simulated 2 Line service between downtown Seattle and Lynnwood for months, a fact that certainly contributed to growing ridership.",
-    "\"That [ridership growth] was better than seen at MARTA in Atlanta, BART in San Francisco, MBTA in Boston, RTD in Denver,\" Constantine said. \"This is on top of what I already mentioned, which is our success in becoming the most patronized light rail system in the country. It's gratifying to be recognized for something that many of us experience regularly: full trains providing frequent and reliable service. Service that folks can count on means just showing up at the platform and knowing that the next train is just a minute away.\"",
-    "Ridership has been riding high in the wake of the expansion of the 2 Line across Lake Washington on March 28 . The 1 Line now stretches from Federal Way to Lynnwood, with the 2 Line effectively doubling service from the Chinatown-International District to Lynnwood – a section where demand clearly is high.",
-    "Driven by a ridership spike while Seattle hosted six World Cup matches this summer, Link posted a highwater mark of 178,264 daily boardings in June. That propelled Sound Transit to the most ridden light rail network in the United States. Several U.S. heavy rail metros do have significantly higher ridership, with New York City in a class all its own, but Seattle certainly appears to have cracked the code to unlocking light rail's potential.",
-    "Harper Nalley, a Transit Riders Union member who serves on the group's governing council , wasn't surprised by the news, and pointed to the livability and environmental benefits that stem from the growing popularity of mass transit. Seattle Mayor Katie Wilson long led the Transit Riders Union, before she stepped aside to run for mayor, unseating an entrenched incumbent with fewer transit credentials – a sign of the cachet that transit has in Seattle.",
-    "\"Sound Transit's nation-leading ridership growth is exciting yet unsurprising,\" Nalley told The Urbanist . \"The people of this region have shown a commitment to transit rarely seen in this country both in the ballot box and in the world outside. The ridership growth that has been driven by Link represents cars taken off the road, pollution not emitted into the air and ground, dollars not extracted from people's pockets, and a region made more livable.\"",
-    "Advocates also see light rail's success in attracting riders as a signal to persevere despite financial headwinds facing the agency's expansion plans.",
-    "\"As we look to the future, 2026 has shown that we cannot give up on Link or transit expansion in general,\" Nalley said. \"We need to make this wonderful region more affordable to help our current neighbors remain, accept new neighbors looking for a better life, responsibly spend our tax dollars, support our local businesses, and reduce our climate impact. Transit is the silver bullet that helps us achieve these goals.\"",
-    "Ambitious goals for expansion and ridership growth will test an agency that opened its first light rail line in 2009, and just wrapped a period of project openings funded by the 2008 Sound Transit 2 ballot measure that extended the system to 62 miles. The larger the system gets, the more complicated it gets to operate, with the agency pledging a push to improve reliability and beef up preventative maintenance.",
-    "The next batch of light rail expansions, funded via the 2016 ST3 ballot measure, are farther out in the horizon, with light rail extensions to West Seattle and to the Tacoma Dome expected to open in 2035 – and the northward extension to Southwest Everett a few years behind.",
-    "In the nearer term, Sound Transit is pivoting to roll out its Stride bus rapid transit network in 2028 and 2029. The Stride system will not benefit from the same frequencies as light rail, with 15-minute frequencies planned off-peak. The agency's pre-pandemic projections predicted the Stride system would carry 19,200 to 25,800 daily boardings on the I-405 corridor, and about 9,000 more on SR 522 .",
-    "\"Folks are voting with their feet; they're getting on board,\" Constantine said. \"And as we welcome more riders, we remain steadfastly committed to providing that experience not just every four minutes during peak periods, but experience that is safe, that is clean, that is welcoming for all.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Judkins-Park-Station-with-opening-day-crowd---PXL_20260328.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-eater-attleeatercommapsbestnewhappyhourseattle",
    "srcKey": "eater",
    "cat": "food",
@@ -1857,23 +1876,6 @@
    "annos": null
   },
   {
-   "id": "f-grist-FDSFVCOXg0VTlhR1l6MkRTZ2ZKT1BmTzkzb3Qoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "The 4 big questions that will determine BAAJA’s climate impact",
-   "author": "",
-   "date": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEV5TF9yTGZJYmdwM3hxakRrSjFQZUhaUTk2LUIwN2NzZmJKdnBlVFp3UnJ5S1lxVTBORVYwNmJKbHRfTlRZYTZ1TjFlV01hSmhZMW9JVFJlNVpZUjRhc1FUbG94cUk2MFBWOVRLYXVvR0tfdTFDSFVCOXg0VTlhR1l6MkRTZ2ZKT1BmTzkzb3Q?oc=5",
-   "paras": [
-    "The 4 big questions that will determine BAAJA’s climate impact Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-invw-DItaXU3eTRVZnQ4Skx6dXhSaWlpeG1UMlNudwoc5",
    "srcKey": "invw",
    "cat": "local",
@@ -1891,32 +1893,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-XgzTGVQdk93MFd5U3NTY1NpMG1nNHpNZHdIZwoc5",
+   "id": "f-kuow-5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWMoc5",
    "srcKey": "kuow",
    "cat": "local",
-   "title": "Seattle restaurant owners on what they want from the city to keep their businesses thriving",
+   "title": "Seattle parents weigh in on the future of school mergers",
    "author": "",
-   "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSEZRZW9WYzJINS1xRTBQUEVkZXVRM0xlSTNwMEpSWVFzWFJvT3ZhX25zOVFRY0UxOWZrLTFwY0QtZXcyem16dHpfWVo2Rm5ncDRYTHZSYzhPSHhlb2E2V2pHN2pZdjI2cy1wUFVUM0NDbzJzeVM3WFdRV0NJOHhRWHVUU2Etc1RvejVia2V1VFNBYjk3VEVoY2ZIdjBad1NNRUZzaElJTTBrZTMzVUY1RWVheFdIYVJheXFsbXgzTGVQdk93MFd5U3NTY1NpMG1nNHpNZHdIZw?oc=5",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnBmcE5iZVZLclBscXBJZDg3VXJLb2M3cmFnX3RmR1RKa2JUZC0xRlV3bkpSNzhobzhoeGlyTFl4UXVObUU3cUNTWWl2TTdVSEVqZ0hLYmdRRG1aSElqcVRUbnpkU1hRQWFjLVA2OG5ZeFRGWDNkTFNFTnhVWVlBODk1Rk5zRVA3bkFtZGkyM09PYVFIVnhNS0JQTUx4SWM?oc=5",
    "paras": [
-    "Seattle restaurant owners on what they want from the city to keep their businesses thriving KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-XEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZwoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Oregon Health & Science University to ask state for help with newborn ICU expansion",
-   "author": "",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWJkc1ZJejlockRvY19LYkdxNklZeG1lS3NMb0hkMmIyOGR3UEd6TUdqMVpyTC0zNlltXzlCQUFndlFLTzVMalg5UlE1MVRra0JqZXRORklYQVhFWFQ5a3YwdUdXM19rQ0xlQXEycjV6RkN5eW95ai0xZ3hHV0ZsOWh0QkpwZw?oc=5",
-   "paras": [
-    "Oregon Health & Science University to ask state for help with newborn ICU expansion InvestigateWest"
+    "Seattle parents weigh in on the future of school mergers KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1975,40 +1960,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1gtTWNiYjdCZS1JTEE4TWZ2WVVQTEczWFB0Q0JybTNGeEJqWlkwOFVWWXJjNkJWdUJEQ0g1Yl9sZ3hJcEhhV19lRGdYR0RkZ1JLWFlnUENaamdfUFJwcFVRc3dlb3d0WGJRWTFHMFlDTXJBZGc1Q0Z3a0VuNGdIXzZfYW1NanFVQzJOaGlMTVVZTmVMWmRITEdUR2tWSm1DSUhVdk1yV3VkbnlESk5VSGU3Nnh1VzA?oc=5",
    "paras": [
     "How a Washington gun law turned an armed robbery conviction into a 95-year sentence InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-0wRUhhbGNyZlFiaWp5SDJPbTZ6M1lCTEhfbEkoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Judge halts I-638, allowing trans athletes in girls’ school sports — for now",
-   "author": "",
-   "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUJ6WmtsT21IU3FydFJmbGo4S0hSYlNVY0ZKckY5blh5UGNwTHo2X1E2TkNSdnZ3ODYzYVJyX0pDNFl5NXpWd3AteXoxRTRFU3o5NVYtV3hNZzRMZzEwM2x2N0JEMUlrcGpWSGozQkc4bmhRRWZMMTJFbGM4R25Yal9OWS0wRUhhbGNyZlFiaWp5SDJPbTZ6M1lCTEhfbEk?oc=5",
-   "paras": [
-    "Judge halts I-638, allowing trans athletes in girls’ school sports — for now KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-xWERFX0Q5QzYtS0lJcnBFVzVFVGEzV05PQ2VZoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Idaho parole reforms barely eased prison growth. Twelve years later, lawmakers seek new solutions",
-   "author": "",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3REY1JwcllOZEF5NVdwa19vR0J3YkVudVFNZmVHUFZUcUZFcGtyUzZ5SXBLQkpId2Rmbi1XRml3YTVjYllvWHpWeF9hc19aQ3E5NUtvS2ZaU3hSTDJ3cm1fQTNuS3oycjkxOEJzaGFFODN1UTZMQUhqaWhZSkk2V3llbUlMVkxiRDVTaElSeE5GWHhHNE1xNXctQTY1U2lIUWVheXdXc2ZzdGcxWERFX0Q5QzYtS0lJcnBFVzVFVGEzV05PQ2VZ?oc=5",
-   "paras": [
-    "Idaho parole reforms barely eased prison growth. Twelve years later, lawmakers seek new solutions InvestigateWest"
    ],
    "img": "",
    "fetched": true,
