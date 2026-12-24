@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-23T20:58:35.923Z",
- "builtFor": "2026-12-23",
+ "builtAt": "2026-12-24T20:57:10.615Z",
+ "builtFor": "2026-12-24",
  "builtHour": "12",
- "count": 87,
+ "count": 88,
  "sources": [
   {
    "source": "bbc",
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 4,
+   "count": 5,
    "via": "google-news"
   },
   {
@@ -86,6 +86,773 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-couldhelprepairbonesandmakecomputerchips",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Nobel-winning UW lab designs proteins that could help repair bones and make computer chips",
+   "author": "Lisa Stiffler",
+   "date": "2026-12-24",
+   "url": "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips/",
+   "paras": [
+    "Nature uses proteins to build hard materials such as bones and shells. Now researchers at the University of Washington’s Institute for Protein Design (IPD) have used AI to create never-before-seen proteins that guide mineral growth, both for the crystals found in bone and for metal-based materials with potential uses in electronics.",
+    "Bone shows why this is tricky. A ropy protein called collagen provides a scaffold, while calcium and phosphate form tiny crystals that add strength. Scientists can make those crystals in the lab, but struggle to control where they grow and how big they get.",
+    "Collagen itself is huge and hard to reliably reproduce in the lab, said Tracy Yu , a postdoctoral scholar at IPD who led the bone-related study. The new proteins are easier to make and work with.",
+    "In a companion study, researchers designed proteins that help form metal oxides, minerals made of metal and oxygen that can have semiconducting properties. Some proteins sparked zinc oxide growth. Others steered iron and oxygen into forming hematite rather than the usual mineral, magnetite.",
+    "Both teams used computer tools, including AI models built at IPD, to create their proteins, then tested them in the lab. The bone-related proteins were built to form rings, tubes and flat sheets. Minerals grew in the intended cavities, offering control over crystal location and size. The tubes became about three times stiffer once minerals formed inside them.",
+    "So far, the structures are tiny, measured in nanometers. Building at the much larger scale needed for practical uses such as repairing bone remains a challenge, Yu said.",
+    "One day, the bone-mineralizing proteins could help with tissue and bone regeneration, while the metal oxides could be used in manufacturing computer chips, sensors and catalysts.",
+    "“These studies open the door to scalable, protein-guided manufacturing of existing materials and ones that nature never created,” David Baker, director of the IPD, said in a statement.",
+    "The results are being published today in Science.",
+    "Breakthroughs in mineralization: Researchers with IPD, Google’s DeepMind and elsewhere have spent years developing proteins that interact with other proteins and biological molecules. Baker shared the 2024 Nobel Prize in chemistry for his work in computational protein design.",
+    "Designing proteins that work with inorganic materials to create minerals is still relatively new territory, Yu said. The work could also help explain how bone forms, a process that’s hard to untangle in the real thing because its structure is so complex.",
+    "The study provides “mechanistic understanding” of how molecules interact with charged particles, or ions, to grow minerals within a protein framework, she said.",
+    "Yu said it took about 1 1/2 years to design the proteins that interact with calcium and phosphate, making a crystal called hydroxyapatite, then a couple of months to fine-tune them. Lab work included adjusting temperature, pH and the ratio of ingredients to see how each affected crystal growth.",
+    "The researchers also tested the proteins on lab-grown human dental tissue. Minerals built up in the spot where enamel would normally form, though it’s not yet clear how closely they resemble real enamel.",
+    "The IPD scientists are also collaborating with others who study tissue regeneration in mice to explore the ability of the proteins to help with bone growth. “We do have some really promising results” from that work, Yu said, but more research is needed before it can be submitted for publication.",
+    "Means for making metallic crystals: The study on metal oxide crystals was led by Harley Pyles , an IPD research scientist, and Amijai Saragovi , a former IPD postdoc who is now an assistant professor at Sweden’s Lund University.",
+    "Saragovi said in a statement that the advance could allow key electronic parts to be grown “in bacterial factories, at a fraction of today’s manufacturing costs and with a dramatically reduced environmental footprint.”",
+    "Scientists at Pacific Northwest National Laboratory, a U.S. Department of Energy facility, helped analyze the new materials."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/image-1.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-customertrustdefensebeforeantitrusttrial",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial",
+   "author": "Todd Bishop",
+   "date": "2026-12-24",
+   "url": "https://www.geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial/",
+   "paras": [
+    "The Federal Trade Commission, in a new court filing in Seattle, is asking a judge to reject Amazon’s justification for denying featured placement to sellers whose products cost less on rival e-commerce sites — a key issue in the upcoming antitrust trial against the company.",
+    "Amazon says shoppers would lose trust in the company if it promoted products they could buy for less somewhere else. The FTC says the company is unfairly using its market power to discourage sellers from charging less on other sites than they do on Amazon.com.",
+    "At issue is which seller gets the sale when a shopper clicks “Add to Cart” or “Buy Now” on an Amazon product page. Amazon features one seller’s offer there. Offering a better deal on another site can cost a seller that spot, the agency says, and the potentially significant sales that come with it.",
+    "The decision by U.S. District Judge John H. Chun in Seattle — whether to let Amazon make its “customer trust” defense at trial — could shape the course of the landmark case over the company’s power in online shopping.",
+    "The lawsuit made national headlines when it was filed in September 2023 , during the Biden administration. The trial is set to start March 29, a little more than three months from now.",
+    "The new filing: The FTC, 18 states and Puerto Rico made their final written argument on the issue in a filing Wednesday , disputing the idea that the policy makes Amazon better for shoppers.",
+    "“A policy that punishes or prevents off-Amazon discounts to build ‘trust’ does not improve the quality of Amazon’s offers; it simply conceals their weakness,” the filing says.",
+    "Amazon has said it doesn’t want to recommend a product when it knows shoppers can get a better price elsewhere. “Amazon would rather lose that sale than lose that customer’s trust,” the company said in a November brief , explaining why it sometimes doesn’t feature any seller’s offer. We’ve contacted Amazon for comment on the FTC’s latest filing.",
+    "When several sellers offer the same product on Amazon, the company picks one for that featured spot, known as the Buy Box. But if Amazon finds the product for less at another major retailer, it can take that spot away from the seller. The offer is still on the site, but shoppers have to go looking for it.",
+    "A seller can lose the Buy Box if the price is as little as a penny lower elsewhere, according to the FTC. So even when it costs less to sell on another site, the agency says, many sellers don’t offer lower prices there.",
+    "That makes it hard for rival sites to win over shoppers by being cheaper, the agency says, and it takes pressure off Amazon to lower its own fees and prices.",
+    "Amazon’s defense: The company says the Buy Box saves shoppers from sorting through dozens or even hundreds of offers for the same product, but only if they can trust its pick.",
+    "Putting an offer there, Amazon says, tells shoppers that the company has vetted it and thinks they’ll be happy with it. The company’s November brief quotes Amazon founder Jeff Bezos saying in a deposition last year that the featured offer “has our stamp of approval.”",
+    "Amazon says customers blame the company, not the seller, when they overpay. Its brief cites a complaint about a children’s puzzle that cost $4 elsewhere and $273 on Amazon.",
+    "Amazon says it doesn’t prohibit sellers from offering lower prices on other sites, and those who lose the spot can win it back by lowering their price on Amazon.",
+    "It says the government is attacking an argument Amazon never made: that shoppers are better off if they don’t have to look anywhere else. In fact, the company argues that its policy makes it easier to shop around: People can quickly see the best offer on Amazon, then compare it with prices on other sites.",
+    "The FTC’s response: The agency and states say the policy protects Amazon, not shoppers. If Amazon wants to have the lowest prices, they argue, it should charge sellers lower fees, improving the economics and giving them room to lower their prices on its site.",
+    "“It cannot punish sellers for offering lower prices elsewhere,” the filing says.",
+    "As for that $273 puzzle, the FTC says examples of “egregiously high pricing” are irrelevant to the policy the plaintiffs are challenging.",
+    "What’s at stake: A win for the FTC, excluding Amazon’s customer trust defense, wouldn’t decide the case. The agency would still need to prove at trial that Amazon’s practices harmed competition. But Amazon would lose one of its main explanations for them.",
+    "Chun, who will decide the case without a jury, could also leave the question for trial. That’s what Amazon wants, arguing that its reasons are legally valid and that the underlying facts are in dispute. Much of the evidence is blacked out in the public filings.",
+    "Amazon is trying to narrow the government’s case, too. In its own filing Wednesday , the company made its final written argument for throwing out government claims that it effectively requires sellers to use its fulfillment service to qualify for Prime. It’s also seeking to throw out claims over Project Nessie, a pricing algorithm it says it hasn’t used since 2019.",
+    "Other pending cases: In addition to the FTC lawsuit, Amazon faces at least two other trials over its pricing practices in the first half of 2027.",
+    "Amazon denies the allegations in all of the cases."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-accelerate-2026.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-dusesaitoconnecthisseniorlivingcommunity",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Bill and Fred’s excellent app adventure: 77-year-old uses AI to connect his senior living community",
+   "author": "Kurt Schlosser",
+   "date": "2026-12-24",
+   "url": "https://www.geekwire.com/2026/bill-and-freds-excellent-app-adventure-77-year-old-uses-ai-to-connect-his-senior-living-community/",
+   "paras": [
+    "When Bill Wrenn wanted to weigh in on the food at his new senior living community in Bellevue, Wash., the process was to write a comment on a piece of paper, shove it in a box and probably never hear back. So the 77-year-old built an app.",
+    "It’s called Fred, short for “friendly resident e-desk,” and it now does a lot more than pass along dinner reviews. More than 110 residents at The Watermark at Bellevue use the AI-built web app to check restaurant menus, look up neighbors, see what’s on the activity calendar and play a “Who’s Who” game that helps them learn each other’s names.",
+    "Wrenn isn’t new to software. He earned an electrical engineering degree at Washington State University, drifted into IT and founded AppWorx, a Bellevue company he ran for 17 years before retiring in 2007. After that, he said, he mostly dabbled in personal projects, such as home security and getting his sprinklers to work.",
+    "“With AI, I ended up with a lot more ability to produce things that I couldn’t produce before,” Wrenn told GeekWire.",
+    "Wrenn’s first AI project at The Watermark was modest. He and his wife, Carol, moved in two years ago after 35 years in Redmond, and the resident directory could only be sorted by first name. The photos were also hard to enlarge, so he used ChatGPT to turn it into a spreadsheet he could sort by apartment number. He was surprised by how easy it was, even though it took him about a week to figure out the right instructions.",
+    "Next came the menus. The Watermark sent out its weekly specials as a PDF that was hard to read on a phone, so Wrenn had ChatGPT turn it into a web page. Then he added a way for residents to send comments straight to the kitchen, solving his comment box problem.",
+    "The project “just kept growing and growing,” he said, and The Watermark now emails him the menus for its three restaurants so he can keep Fred current. These days he relies primarily on Claude for the programming and uses ChatGPT for graphics.",
+    "“He saw an opportunity to improve how we communicate within the community and took it upon himself to build Fred from the ground up,” said Shawn Jervis, campus executive director at The Watermark at Bellevue. “What has been fun to watch is how it continues to evolve based on what our residents want and need.”",
+    "Fred has since picked up plenty of other jobs. A community exchange lets residents lend out jumper cables or give away extra Costco paper towels, and there’s an archive of committee meeting minutes. A recent addition is Fred TV, a running slideshow of menus, activities and announcements that plays on screens in the dining area and on channels residents can watch in their rooms.",
+    "Fred even has his own profile in the resident directory, complete with a cartoon avatar in glasses and a fleece vest. “At about 15 months old, I’m the youngest member of the community,” it reads, “and I spend every day getting to know my neighbors.”",
+    "Getting everyone on board takes some patience. Wrenn adds two or three new users a week and hosts a weekly class, mostly to help newcomers get set up. Three fellow residents pitch in with installations, which helps because Wrenn is out of town about half the year. He said he hasn’t met a neighbor who doesn’t own a device, but that doesn’t mean they all want another app.",
+    "“The last 20 or 30 folks are app resistant, so it’s more you have to show them how it can be of use,” Wrenn said.",
+    "Being known as the building’s tech guy is “a plus and a minus,” he said. Neighbors seem to think he can fix printers, too, and he’s had to set limits on what he’ll take on. The Watermark has an actual IT person who comes by about once a week, but there’s a key difference.",
+    "“He charges for his time,” Wrenn said. “I should charge for mine.”",
+    "Fred is “a labor of love,” said Wrenn, who isn’t paid by The Watermark. But he formed a venture called WrennCo around the app, according to his LinkedIn profile, and he sees potential for other senior living communities to adopt something like it. He said there’s already been interest, particularly in the restaurant feedback feature.",
+    "“But right now, I’m not anxious to run a new company,” Wrenn said. “This is really a resident-driven project, by a resident and for my fellow residents.”",
+    "Jervis said that in all his years in hospitality and senior living, he hasn’t often seen a resident take technology as far as Wrenn has. But he also thinks the industry can sell its residents short.",
+    "“We have individuals living here who spent their careers building companies, developing technology and doing some pretty remarkable things,” he said. “Why would we expect that to stop simply because they moved into a senior living community?”",
+    "Wrenn’s enthusiasm may be catching on. Residents are starting a group to study AI and how to use it, and he plans to contribute. He said the technology was “really a pain in the beginning” but has improved a lot in the last year.",
+    "“I don’t know if it’s matured or my instructions have matured,” he said.",
+    "What hasn’t gotten easier is keeping the names straight. Wrenn and his wife like to give their tech simple ones, so for the record: Bill built Fred with help from Claude. Bill also created Bob, a personal assistant that manages the couple’s calendar and organizes his grocery list by aisle.",
+    "And around The Watermark, even Bill isn’t always Bill.",
+    "“There’s a significant number that call me Fred,” he said. “They know I’m Bill, but they still call me Fred.”"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Bill-and-Fred-combo.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-ashingtonagovertoxicmetalsinkidsproducts",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Amazon reaches $3.25M settlement with Washington AG over toxic metals in kids’ products",
+   "author": "Todd Bishop",
+   "date": "2026-12-24",
+   "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
+   "paras": [
+    "Amazon will pay $3.25 million to Washington state after investigators found illegal levels of lead and cadmium in children’s products sold on its site, a problem the company had promised to address in a 2019 agreement .",
+    "The settlement, announced Wednesday by Attorney General Nick Brown, stems from products listed by third-party sellers, which the state bought in 2019 and 2021 to monitor compliance with the prior deal. Amazon removed the listings and refunded customers after the state alerted the company to the findings.",
+    "The attorney general’s office says Amazon violated the earlier deal and the state’s consumer protection law. Amazon disputes that, and the settlement includes no admission of wrongdoing.",
+    "As part of the 2019 deal, Amazon agreed to keep requiring lab tests from sellers of children’s school supplies and jewelry, showing that their products met legal limits for lead and cadmium.",
+    "But Amazon’s screening missed most of the products that later failed the state’s tests, according to the new agreement , filed in King County Superior Court. Amazon has since revised the system, and agreed in the settlement to audit it to make sure it’s working.",
+    "Some of the products had lead and cadmium levels as much as 50 times the legal limit, the attorney general’s office said. Lead can cause neurological problems in children, and cadmium can cause cancer.",
+    "“When parents buy a toy or school supplies for their children, they should not have to worry that those products may put their health at risk,” Brown said in a news release .",
+    "Amazon says it requires third-party lab testing for these products before they’re listed on its site, and that the agreement formalizes changes it has already made.",
+    "“Customer safety is a top priority, and we require selling partners to comply with applicable laws and regulations,” an Amazon spokesperson said in a statement, adding that the company has proactive controls in place and continuously monitors its store for unsafe products.",
+    "“When alerted to these products, we acted quickly to remove them, notify customers and enhance our proactive controls,” the spokesperson said.",
+    "The attorney general’s office says a new program would require third-party sellers to use labs Amazon has vetted, either to test their products or to verify existing test results. The agreement anticipates a launch this quarter for children’s jewelry and in the fourth quarter of 2027 for school supplies. It would apply to new listings and to products newly identified as covered.",
+    "Amazon can change or drop the program later, as long as the change is designed to keep its safeguards at least as effective. It will also report to the state each year for three years.",
+    "In return, the attorney general’s office agreed not to sue based solely on individual products that fail a test, provided that Amazon keeps its safeguards in place and meets the other terms.",
+    "Amazon paid $700,000 under the 2019 agreement . The new settlement carries a larger payment but gives the company more time to take products off its site: 10 business days after Amazon receives written notice from the state, up from two."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-wayprojectstobalancetransportationbudget",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Ferguson Proposes Delaying Highway Projects to Balance Transportation Budget",
+   "author": "Ryan Packer",
+   "date": "2026-12-24",
+   "url": "https://www.theurbanist.org/ferguson-proposes-delaying-highway-projects-to-balance-transportation-budget/",
+   "paras": [
+    "Governor Bob Ferguson has a recommendation for the state legislature when it comes to getting a handle on transportation spending: hit the brakes on some highway expansion projects.",
+    "In response to a projected shortfall in the state transportation budget, Ferguson's proposed 2027-2029 budget would defer a number of previously planned highway capacity projects, most of which have been in the works for a long time. On the list: the widening of I-90 west of Easton and along SR 18 between Issaquah and Snoqualmie, and a new highway bypass for freight traffic along SR 3 near Belfair in Kitsap County. Work on the planned replacement for the westbound US 2 trestle would be halted as well.",
+    "All told, $360 million in projects would be pushed to future years, sending them into limbo.",
+    "\"Projects were selected for deferral based on contractual commitments, readiness for construction, and potential impacts on federal and local commitments,\" the Governor's budget summary notes. \"These projects remain part of the state’s long-term transportation investment plan and may be considered for advancement as additional funding becomes available. The Department of Transportation will be directed to develop a ranked list of deferred projects based on their alignment with statewide transportation priorities to inform future investment decisions.\"",
+    "Ferguson rolled out his transportation budget last week alongside the $83 billion proposed operating budget , which makes up the bulk of state spending. Laden with cuts, including reductions to the working families tax credit and reductions in early learning and public health, unveiling the operating budget ahead of a holiday break overshadowed the smaller $16 billion transportation proposal.",
+    "Lawmakers will return to Olympia next month with $1.1 billion less on hand to spend on transportation over the next decade than they thought they'd have when they wrapped their work earlier this year. That's partly due to declining sources of transportation revenue, including vehicle sales taxes and license and registration fees, but also due to recent changes to the way that proceeds from the Climate Commitment Act – the state's landmark 2021 cap-and-invest law – get distributed in across the state budget.",
+    "\"The largest area of decrease is associated with the Climate Commitment Act, which is primarily a function of House Bill 2251, which reduced the allocation from the statutory amount of $359 million dollars to 73% of those revenues,\" fiscal analyst Byron Moore told members of the Senate transportation committee last month. \"It is also a function of the fact that the Climate Commitment Act revenues are going to be a declining revenue source regardless. That's a revenue source that is tapped into by both the transportation budget, the omnibus operating budget, and the capital budget.\"",
+    "Which isn't to say that transportation revenue is declining – it just isn't growing as fast as had been expected. Total transportation revenue in 2035, including funds from the Climate Commitment Act, is expected to total $5.21 billion, 30% more than in 2025.",
+    "Without any additional revenue in the near-term, some projects will have to go to keep the budget in balance. Ferguson is turning to capacity projects rather than making cuts to highway preservation and maintenance – something that legislators had been leaving underfunded for decades as they've been focused on new projects. Ferguson's budget would preserve a $400 million increase in preservation spending that had been planned in the next biennium, aided by new bonds that the legislature approved last session.",
+    "That includes a $100 million dedicated fund to pay for preservation work on state highways that are badly in need of safety upgrades, with pedestrian and bicycle infrastructure a required consideration thanks to a Complete Streets mandate approved in 2022.",
+    "At current funding levels, the Washington State Department of Transportation (WSDOT) is only able to repave around 700 miles of highway lanes annually, out of nearly 18,500 total statewide. However, another 1,400 miles come due for maintenance every year, putting WSDOT way behind the curve and heading toward a \"systemwide deterioration of condition,\" per a recent presentation to the state Senate's transportation committee. 42 state-owned bridges are in need of immediate replacement, and another 96 are expected to need to be replaced over the next decade.",
+    "\"Last year I talked about how decades of underspending had left us with significant challenges in our core transportation infrastructure,\" Ferguson told reporters. \"Keeping our roads and bridges in good condition saves money, helps working families, and keeps our economy moving, and failing to take care of what we have, the infrastructure we have, ends up costing us more in the long run.\"",
+    "Ferguson's budget certainly isn't a full 180 when it comes to highway projects, keeping the biggest expansions on track including the North Spokane Corridor, the Puget Sound Gateway, and Clark County's Interstate Bridge Replacement . Setting aside court-mandated fish passage projects, the highway \"improvement\" budget in 2027-2029 will still total $3.4 billion, more than a third of WSDOT's overall budget.",
+    "But even a modest retreat on highway projects is likely to elicit pushback from legislators. Last year, Ferguson's proposed supplemental budget for WSDOT had also proposed pushing back the SR 3 freight corridor – commonly known as the Belfair Bypass. The new seven-mile corridor would allow vehicles to avoid traveling directly through Belfair, and has been a priority for elected officials on the Kitsap Peninsula going all the way back to the 1960s.",
+    "The reaction to the proposed cut was strong, with legislators citing the planned expansion of the Puget Sound Naval Shipyard in Bremerton as an impetus to ensure that the project moves forward. And the budget approved this spring ultimately did restore funding for the project on its original timeline, with legislators taking a victory lap .",
+    "\"I do believe the governor's office didn't fully understand all the work that the Navy had proposed, so that's why I sat down and met with governor's staff on that, just said, hey, I just need you to know we can't delay this thing,\" Rep. Dan Griffey (R-35th LD, Shelton) told the Kitsap Sun earlier this year. \"We're going to build this thing. Stay confident. We'll get it done.\"",
+    "House transportation committee Jake Fey (D-27th LD, Tacoma) has already issued a statement raising concerns about Ferguson's proposal, calling it just a \"starting point\" for the legislature.",
+    "\"I’m concerned about the potential delay of transportation projects that are ready to move forward. There is a real cost to waiting. Construction costs continue to rise, and when we delay critical safety improvements, we leave communities facing the very risks those projects were designed to address,\" Fey said. “We face significant financial challenges in upcoming bienniums, and difficult decisions are ahead. But we need to be careful that the decisions we make today don’t create even greater costs tomorrow.\"",
+    "Fey has signaled an interest in exploring a potential Highway User Fee to pay for additional transportation projects, as revenue from the state gas tax continues to decline. That fee, which would ratchet up higher on more fuel-efficient cars, wouldn't be able to match the amount of revenue that the gas tax brings in, but could potentially salvage some of these projects.",
+    "Even as Ferguson proposes to defer work on the replacement of the westbound US 2 trestle between Everett and Lake Stevens, several legislators are keen on speeding up work on that project. In fact, WSDOT has already added the trestle to its portfolio of \"megaprograms\" – a group of infrastructure investments that dominate the state transportation budget and often take a decade or more to complete. Already on the list is the SR 520 bridge replacement, and the widening of I-405 underway now in coordination with Sound Transit.",
+    "The current westbound US 2 trestle dates to the late 1960s, with congestion heading into Everett toward I-5 an everyday complaint in north Snohomish County. Earlier this fall, WSDOT released a draft recommended alternative that would expand the trestle to three lanes along with a shoulder, designating one of those lanes for high-occupancy vehicles only. The design would also include bicycle and pedestrian infrastructure, totally absent from the current trestle. The price tag? Around $3 billion.",
+    "State Senate transportation committee chair Marko Liias (D-21st LD, Edmonds) has teamed up with Representative Sam Low (R-39th LD, Snohomish) with a bill teeing up future work on the trestle. It specifically authorizes a new countywide sales tax up to 0.3% just for the project, expected to generate a $500 million contribution. But if that tax gets authorized, either by the Snohomish County Council directly approving it or asking the county's voters to do so, any tolling on the trestle would be barred, regardless of the benefits that roadway pricing may have in reducing congestion.",
+    "\"Obviously, a lot of people depend on this piece of infrastructure. People outside of Snohomish County depend on this for access to critical goods, but in order to come up with an adequate amount of funding, the proposal we have would be a county-wide sales tax or tolls on the corridor to come up with that local contribution,\" Liias said at a December 15 meeting where the proposal was rolled out. \"It would be the county council that would be making the decision on whether to move forward with the sales tax option. If the local partners do nothing, then the tolls become authorized on a date certain, so that the project can move forward. We have a choice about how to pay for it. We don't have a choice about replacing the trestle.\"",
+    "Even with that $500 million contribution, the state will likely be picking up the majority of the tab on the trestle, unless Representative Rick Larsen – the incoming chair of the transportation committee in the U.S. House who represents Snohomish County – comes through in a big way with federal dollars.",
+    "There are other highway projects on legislators' wish list, as well, including a planned widening of I-5 through the Nisqually Delta near Olympia and expansion of SR 3 near Gorst. But for now, at least, Ferguson appears more interested in maintaining the infrastructure that already exists. The legislature may have other ideas."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/55672035184_cec1c97773_k.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-ingklshannonlegendofgrassrootsorganizing",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "Remembering KL Shannon, Legend of Grassroots Organizing",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://southseattleemerald.org/community/2026/12/24/remembering-kl-shannon-legend-of-grassroots-organizing",
+   "paras": [
+    "The Emerald is on winter break from Dec. 21 to Jan. 3. During that time, we'll continue to publish articles, including remembrances of people we've lost in 2026.",
+    "KL Shannon, a well-respected and revered grassroots organizer, passed away on Sept. 9 at age 59 after a battle with cancer. With over 20 years of experience advocating against systemic issues, like economic injustice, overpolicing and police brutality, lack of housing, inequitable transportation, and a broken immigration system, Shannon fought a fierce fight for most of her life.",
+    "Shannon's moniker \"KL\" stands for Katera Lynn. Lauren Tozzi, a friend of Shannon's for over 25 years, recalls the first time she ever met her at a protest, stating that Shannon always went by KL. \"I asked her what 'KL' stood for, and I think she said something like, 'It's none of your business,'\" said Tozzi before admitting that she's always been a \"pusher.\" So, Tozzi pushed for an answer.",
+    "\"I said, 'C'mon, you can tell me,' and she said it was Katera,\" said Tozzi. \"I told her, 'If my name was Katera, I wouldn't stop saying it. I would tell everybody that was my name!'\"",
+    "Tozzi made Shannon laugh, and the two became fast friends. That same day, they were arrested. Tozzi and Shannon were part of the Seattle 31, a group of organizers protesting against the GOP's plan to privatize Medicaid, Medicare, and Social Security. Shannon was working at Jobs with Justice at the time, where Tozzi also worked.",
+    "Shannon started working at Jobs with Justice following the murder of Antonio Jackson, a Black man who was choked to death by Safeway employees in Federal Way in 1993 after allegedly stealing a pack of cigarettes. Shannon also began organizing with Mothers for Police Accountability. Criminal charges were never filed against Don Carrick and Scott Elston, the men who choked Jackson.",
+    "\"She had such strong organizing skills. She never beat around the bush when she wasn't pleased with something. She let us know, and she was always civil about it. She was funny,\" said Tozzi. \"She was involved in so many causes, and if she wasn't organizing them, she showed up for people.\"",
+    "Shannon and Tozzi continued to organize together, becoming part of a group of Seattle-based activists who worked with Indigenous activists to advocate for the release of Leonard Peltier. Peltier, who was a member of the American Indian Movement, spent over 49 years in federal prison after being convicted of murdering two FBI agents in 1975. Peltier was not released until 2025, when then-President Joe Biden commuted his sentence to house arrest.",
+    "\"We met Dennis Banks. We met John Trudell. I think that they knew that Seattle had a really vibrant and active group. We [were] well-known within the ranks of some of the Indigenous leaders, so that was pretty cool,\" Tozzi said.",
+    "The two also worked voter registration, advocating for voting rights. \"We registered a lot of people to vote, especially in the Central District area. We would go and talk to churches, and we would set up voter registration [tables], we'd knock on doors,\" said Tozzi.",
+    "Shannon co-founded Whose Streets? Our Streets!, a nonprofit organization working toward creating a safer Seattle by providing a platform for Black and Brown folks and communities of color to participate in the drafting, reviewing, and implementation of safety laws and policies in Seattle neighborhoods.",
+    "Shannon also worked with Seattle Streets Alliance (formerly Seattle Neighborhood Greenways), Puget Sound Sage, the Seattle MLK Jr. Organizing Coalition, The Defender Association's Racial Disparity Project, the NAACP, the MLK Transportation Justice Team, Wa Na Wari, Clean Dreams, and CAMP (now Byrd Barr Place). She was incredibly active and respected in the community.",
+    "\"She just understood intersectionality,\" said Tozzi. \"It's all connected, [and] KL understood those connections. Whether you're talking about economic rights, racial justice rights, environmental justice rights, social justice: She understood it was a puzzle, and they were all connected, and she inspired a lot of people. She inspired me.\""
+   ],
+   "img": "https://media.assettype.com/southseattleemerald/2026-12-17/wqsh6nqg/2026-KL-Shannon-Remembrance-by-Susan-Fried-006.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-letransitblogcom20261224onebusawayupdate",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "OneBusAway Update",
+   "author": "Guest Contributor",
+   "date": "2026-12-24",
+   "url": "https://seattletransitblog.com/2026/12/24/onebusaway-update/",
+   "paras": [
+    "Three years ago, OneBusAway co-creator Dr. Kari Watkins wrote a guest post here on Seattle Transit Blog . She asked for your help to keep OneBusAway (OBA) running. Back then, it was a “meagerly funded non-profit.” Her goal was to help this Seattle-born app —created at the University of Washington—grow as a weird, wonderful, free, and open-source project outside the usual venture capital system.",
+    "Our non-profit, Open Transit Software Foundation, runs on a very tight budget. Last year, our entire annual budget was about one-third the cost of backup solar lighting for a single Seattle light rail station. But we can only stretch a dollar so far. We need your help again. For much of 2026, we have spent more on engineers and servers than we have brought in from donations.",
+    "We have big plans for 2027. We are building a new app that lets small, rural transit agencies give riders real-time data for the first time. We are also adding a new feature to OBA that will bring it to hundreds of new areas across the country. Those same tools will let Puget Sound riders crowdsource better arrival and departure times for buses and trains. Plus, we plan to launch a nationwide version of our web app, Wayfinder .",
+    "Through all of this, we will stay true to our roots. Our commitment to our 250,000 riders across Puget Sound and nearly 4 million worldwide is simple. The app will stay completely free and ad-free. We never collect or sell your data, and we do not take money from venture capital backers.",
+    "We think OBA should answer to the people who use it and fund it. Still, transit agencies have a role to play, too. We built OBACloud to make it easier for agencies to use OBA and chip in for its future. Early feedback has been great. However, public agency contracts move slowly, so it will take time before OBACloud covers all our costs.",
+    "That is where you come in again. We are updating OneBusAway so it can compete with apps that are built by huge teams, backed by venture capital, and seek to monetize your use. As we work toward steady funding, we need your help to bridge the gap.",
+    "Your gift today helps us plan for 2027. If you start a monthly gift, a generous donor will match your first month—up to $5,000 across all new monthly gifts. Please consider supporting us one more time today .",
+    "Thank you for backing this homegrown project over the years, and for stepping up one more time.",
+    "Sincerely, Aaron Brethorst Executive Director, Open Transit Software Foundation"
+   ],
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/image-14.png?resize=525%2C1167&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-tobedoneaboutthecrowsatrainierplayground",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Something Needs to Be Done About the Crows at Rainier Playground",
+   "author": "Charles Mudede",
+   "date": "2026-12-24",
+   "url": "https://www.thestranger.com/the-complaints-issue/something-needs-to-be-done-about-the-crows-at-rainier-playground/",
+   "paras": [
+    "I understand crows are very smart; I understand they have a culturally rich life; I understand they have every right to see pigeons as a little slow. I get it. I’m with it. But the crows at Rainier Playfield in Columbia City are on some serious gangster shit. They treat the area as if it […]",
+    "The post Something Needs to Be Done About the Crows at Rainier Playground appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/4.png?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-uildingonbroadwaycouldbeanything80503664",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "The Old Rite Aid Building on Broadway Could Be Anything",
+   "author": "Emily Nokes",
+   "date": "2026-12-24",
+   "url": "https://www.thestranger.com/city/the-old-rite-aid-building-on-broadway-could-be-anything-80503664/",
+   "paras": [
+    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. On December 6, 1911, the Seattle Times announced: “The new Society Theatre, a photo playhouse, opens at Broadway and John next Friday night, with four […]",
+    "The post The Old Rite Aid Building on Broadway Could Be Anything appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Rite-Aid-Joe-Mabel-1.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-mentsissuecpcoffeeisacozycappuccinohaven",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "C & P Coffee Is a Cozy Cappuccino Haven",
+   "author": "Audrey Vann",
+   "date": "2026-12-24",
+   "url": "https://www.thestranger.com/the-compliments-issue/c-p-coffee-is-a-cozy-cappuccino-haven/",
+   "paras": [
+    "West Seattle has the best old-school coffee shops that prioritize coziness and community—Hotwire, Freshy’s, and my second home, C & P. Located in an old Craftsman house, C & P is a reprieve from the minimalist (or, let’s be honest, brutalist) interiors of new-build coffee shops with their cement floors, blank white walls, and lack […]",
+    "The post C & P Coffee Is a Cozy Cappuccino Haven appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/cp-coffee-1-photo-by-Billie-Winter-1-copy-scaled.jpg?fit=1024%2C704&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-rcomfreewillastrologyfreewillastrology29",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Free Will Astrology",
+   "author": "Rob Brezsny",
+   "date": "2026-12-24",
+   "url": "https://www.thestranger.com/free-will-astrology/free-will-astrology-29/",
+   "paras": [
+    "ARIES (March 21-April 19): In the months ahead, you’ll be called on to undertake tasks that demand heroic resourcefulness. To meet them well, you’ll need a rare blend of inspired inventiveness and steady self-command. Can you venture wayyyy beyond conventional thinking while remaining connected to people who feel safer within familiar limits? Can you champion […]",
+    "The post Free Will Astrology appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/06/free-will-astro-scaled.jpg?fit=1024%2C683&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-pswwwthestrangercomianonymousianonymous8",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "I, Anonymous",
+   "author": "Anonymous",
+   "date": "2026-12-24",
+   "url": "https://www.thestranger.com/i-anonymous/i-anonymous-8/",
+   "paras": [
+    "Dear you at 22, I wish I could explain the sound of heaven. It’s a toddler squealing in delight in the room nearby while you’re in the kitchen. And you decide the pile of dishes in the sink is a joke as you quietly race to the nursery. I know you’re convinced you will never […]",
+    "The post I, Anonymous appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/ANON_121926-01.jpg?fit=1024%2C1024&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-feedguestsreflecton2026andlooktoward2027",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Newsfeed guests reflect on 2026 and look toward 2027",
+   "author": "Ryan Famuliner",
+   "date": "2026-12-24",
+   "url": "https://www.cascadepbs.org/the-newsfeed-2/2026/12/newsfeed-guests-reflect-on-2026-and-look-toward-2027/",
+   "paras": [
+    "“I want to get out more. I want to go to a bunch of the state and national parks like the Ho Rainforest. Want to do some tidal pool searches for those big purple starfish. A lot of things like that,” said Nick Birdwell, who we met at Seattle Center.",
+    "“I mean, definitely still hanging out with my friends and family... I cherish a lot of the times that I spend with my loved ones and my friends. So I think I'm excited to get some new memories and and enjoy that time with them, ” Allissa Valdez said.",
+    "“Hopefully Spider-Verse. The Spider-Verse movie. And... my 16th birthday. Sweet 16. And, hanging out more with my family and my friends, definitely. And I'm a writer, I'm a big writer. So I hope to finish a story that I'm working on and have been working on for the past year and a half,” said Francesca Garcia-McCarter, who we met at Seattle Center.",
+    "“Well, I wrote a musical and it's having a regional tour at the end of January. Opening at Port Angeles, at the beautiful new Field Hall and closing in Bremerton. And it's called Wild Man of the Wynoochee. Look it up,” said Linda Dodwell.",
+    "“Yeah, I'll be directing that musical, so it'll be fun,” said Brendan Chambers, who was being interviewed with Dowdell.",
+    "“I'm looking forward to any changes that happen (after) the most recent elections that happened. That's mostly why I'm looking forward to what's coming. I feel like things are changing in the right direction. I think things are getting more hopeful. I want to see money spent in ways that actually help people. I'm hoping that this ‘change of the guard,’ I guess, would will do that,” said Irvine Gnatek.",
+    "“So in 2026, I'm really hoping to leave despair behind to. To have lots of amazing things happen, a lot of amazing possibilities for the future. And to continue fighting for what we all need,” Jerome Hagen said.",
+    "“I would like to leave behind grumpiness,” said local composer, arranger, musical director and pianist Linda Dowdell.",
+    "“I’m looking forward to leaving behind most of the stress. It's hard to go anywhere without seeing what's going on in the world, and it's important to know what's going on in the world. But at a certain point, it just feels like... we're so full of, like, doomscrolling and and doom saying, I'm looking forward to leaving that behind. Specifically, the sensationalist fear mongering, of it all,” said Irvine Gnatek.",
+    "“The grayness. I love Seattle, but it gets so gray and I want it to be sunny all the time. So I'm probably just going to do more things that I find fulfilling and fun for myself so I can, you know, feel that brightness and feel that warmth, you know?,” said student Simon Tacina, who we met at Seattle Center.",
+    "“I am just trying to leave behind... relationship patterns that don't serve me. And to not maybe invest my emotions so much into people and just find more inner peace and inner love. My daughter’s taught me that a lot, you know, about things that actually matter,” said Olivia Johnson, who is also a new mom.",
+    "The affordability crisis is affecting Americans deeply. According to a study from the Urban Institute, about half of Americans cannot afford the true cost of living.",
+    "We asked some recent Newsfeed guests and people we met at the Seattle Center about how the cost of living is affecting them this holiday season.",
+    "“It's funny you ask that because, this whole week, this whole past week, I've been thinking, what am I going to do for Christmas gifts? I have to make them or something. Thrift them. I need to get artsy or something because... I don't think I'm going to be able to afford all the things I want to afford,” said Olivia Johnson, Executive Assistant with Duwamish Tribal Services..",
+    "“I mean, especially now, you know, I'm still pretty young, about 22. So, you know, getting out of my parents’ house now, living on my own, it's definitely a lot of money. Like rent, groceries, all that stuff definitely affects the holidays, for sure,” said Allissa Valdez, who we met at Seattle Center.",
+    "“I'm actually visiting from Los Angeles, and the prices there are just so astronomically high. I think a one bedroom I was looking at a one bedroom apartment, is $2,200. And I'm not even downtown. I'm actually visiting to see if there's anything better out here that I can find. Just so that I can make enough money to make rent. So, yeah, I'd say it's definitely affecting, what I can afford for the holidays, for sure,” said Irvine Gnatek, who we met at Seattle Center.",
+    "“It's had an ongoing effect. I think my family and I, that we pulled back on a lot of spending over the last several years. And this will be a continuation of that. But, we really try to focus on the ability to have time together and to celebrate and appreciate each other, which we're going to do regardless of what other costs are,” said Jerome Hagen, a volunteer with Duwamish Solidarity Group.",
+    "“Yeah, I guess the the economy and hoping that things go in a better direction,” Brendan Chambers said.",
+    "“I mean, the economy for sure,” said Linda Dowdell, agreeing with Chambers as they were interviewed together. “And also behind that, just general civility and rule of law, maybe?”",
+    "“I think what we're all dealing with these days. It's a crazy political time in the country, and we're just trying to figure out how to come together and move into a better future as residents of Seattle and as the citizens of this great planet Earth,” Nick Bridwell said.",
+    "“I mean probably stress. It was a pretty stressful year. There was a lot of ups and downs with work, and friends and family as well. So, I'm hoping that, you know, a little less stressful year,” Allissa Valdez said.",
+    "“Just what happens, and hopefully there's nothing bad that happens to the world. And the country and just everything. And I just hope it goes really well for everyone,” said student MacKenzie Jamieson, who we met at Seattle Center.",
+    "“I'm concerned about the fear mongering continuing. I'm concerned about all this hope that I've built up not amounting to anything. I hope that doesn't happen. I hope things do improve as they seem to be. But, I am concerned about what happens if they don't,” Irvine Gnatek said.",
+    "“You know, there's something crazy happening every day. Nothing shocks me anymore. I am addicted to, like, the headlines, the next big story that comes up. So, Yeah, I'm prepared for it all,” Olivia Johnson said."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/20261215_rolling_PT5.00_03_35_17.Still001.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-stmeal202612theleftoverswithdebbiegibson",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "The Leftovers with Debbie Gibson",
+   "author": "Rachel Belle",
+   "date": "2026-12-24",
+   "url": "https://www.cascadepbs.org/podcasts/your-last-meal/2026/12/the-leftovers-with-debbie-gibson/",
+   "paras": [
+    "This week on \"The Leftovers ,\" never-before-heard audio from singer, songwriter and pop icon Debbie Gibson!"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/leftovers_debbie.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-sorgshownewshourextrassettlein1798065433",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Russ Levenson, Sam Waterston join Amna Nawaz on ‘Settle In’",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-24",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/settle-in-1798065433/",
+   "paras": [
+    "Russ Levenson and Sam Waterston join Amna Nawaz on ‘Settle In’"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/9516c9db-15b7-4832-baa9-a55b6a00c2e3.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ourextrasclinteastwood193020261798064900",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Remembering Clint Eastwood and his legacy in American cinema",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-24",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/clint-eastwood-1930-2026-1798064900/",
+   "paras": [
+    "Remembering Clint Eastwood and his legacy in American cinema"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/d55c1dd4-f0c8-4555-bf73-0b78478c6657.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-er232026pbsnewshourfullepisode1798002001",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "December 23, 2026 - PBS News Hour full episode",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-24",
+   "url": "https://www.cascadepbs.org/show/newshour/episode/december-23-2026-pbs-news-hour-full-episode-1798002001/",
+   "paras": [
+    "December 23, 2026 - PBS News Hour full episode"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/c0c39b73-9b90-44df-a905-e8e7e3ecd95d.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-wnewshourextrasglobalelections1798064841",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "How 2026 elections around the globe brought shifts in power",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-24",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/global-elections-1798064841/",
+   "paras": [
+    "How elections around the globe in 2026 brought shifts in power"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/64bef55c-d11c-4af5-bb4c-d539d6e3bc86.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-yorkrecoverfasterfromheavyrainsandfloods",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+   "author": "Steve Kastenbaum",
+   "date": "2026-12-24",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+   "paras": [
+    "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4001+0+0/resize/6000x4001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1f%2F99%2F1abb0d6b4da0bef952a13fabef8e%2Fap23272584872161.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-seeachotherofviolatingchristmasceasefire",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "author": "The Associated Press",
+   "date": "2026-12-24",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "paras": [
+    "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-isruptionseconomyukrainerussiaceasefires",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "author": "Brittney Melton",
+   "date": "2026-12-24",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "paras": [
+    "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-g20261224gs1161031suicidebombingpakistan",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "author": "The Associated Press",
+   "date": "2026-12-24",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "paras": [
+    "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-xs16079809astronomynightskyaidatacenters",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+   "author": "Scott Neuman",
+   "date": "2026-12-24",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "paras": [
+    "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3601x3601+0+0/resize/3601x3601!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F20%2F8a%2Ff6200155418c9a51a8fe67941afd%2Frcywumxptj2gnqlot3dt-cover-nature.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-ntpodcastchallengefourthgradewinners2026",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Listen to NPR's favorite student podcasts from fourth graders",
+   "author": "Janet W. Lee",
+   "date": "2026-12-24",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+   "paras": [
+    "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F1b%2F24%2Fb3233462461eba7fea309653ab3a%2Fmalota-student-podcast-challenge-02.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-sN2xwU0t5Unk3aVVvTEJTTm9jR3RBNnBwdXB3oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "New round of king tides coming to Washington coast",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUg1R0J1QW0xYmpaNTIxNVNTLWI3UnZfc2s2c2ZTU3VuXzZ2RlBDM1F4ak1BT01JMU54a05JY2NqVDNBWDRyWXktcDRlMnVqUWJuTXhfd0FGQlFHUU90SWlXSGdHVW9sczdlU21jQWl1T2xWRGU5em1uamRTNlpsN2xwU0t5Unk3aVVvTEJTTm9jR3RBNnBwdXB3?oc=5",
+   "paras": [
+    "New round of king tides coming to Washington coast KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-24trumpwallfloodusmexicoborderskieslight",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+   "author": "Benjamin Swift in Boquillas del Carmen, Mexico",
+   "date": "2026-12-24",
+   "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+   "paras": [
+    "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume",
+    "The darkness of night is the only reprieve from the infernal Chihuahuan desert summers in Boquillas del Carmen, a village of colourful stucco buildings with two restaurants, one bar and a medical clinic in northern Coahuila, Mexico .",
+    "Lifelong resident and restaurant owner Ventura Falcón says many of the town’s 250 or so inhabitants sleep outside to escape the heat, putting mattresses on porches and in flatbed trucks."
+   ],
+   "img": "https://i.guim.co.uk/img/media/e9893b9a27b81f1f875f886496fbcec6cbf2deca/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=d51b0a2079ee938b66823d075d830ed5",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-dradio2026dec24emilyinparisreviewnetflix",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Emily in Paris final season review – watching this is an absolute chore",
+   "author": "Hannah J Davies",
+   "date": "2026-12-24",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+   "paras": [
+    "This should have been a victory lap for the campy, whimsical show. But its lead character has become humourless, the plot paper-thin and even ChatGPT would veto some of Emily’s client pitches",
+    "Earlier in December, Vanity Fair published the kind of headline that felt like 30 Rock come to life: “JD Vance Crashed an Emily in Paris Event at the French Ambassador’s Manse” . Yes, the US veep was the surprise guest at an event held to mark the sixth and final season of the hit series about an American in Paris, delivering a 15-minute address on a show he has previously held up as a “masterpiece”.",
+    "It wasn’t Emily’s first brush with the political elite. Brigitte Macron appeared in the Netflix show in 2024; creator Darren Star (previously of Sex and the City) has a Légion d’honneur, France’s highest honour; while Emmanuel Macron petitioned to keep the show in France after its sejour to Rome ( “Emily in Paris in Rome doesn’t make sense” , the French president said)."
+   ],
+   "img": "https://i.guim.co.uk/img/media/1e1d47e50ac3c93d72af6977cbaed73ded9736c6/115_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=ba3b0d19da687b1b6884102bae56765c",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-diancomfilm2026dec24bestmoviemoments2026",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+   "author": "Adrian Horton, Radheyan Simonpillai, Jesse Hassenger, Veronica Esposito, Benjamin Lee, Andrew Lawrence, Andrew Pulver, Owen Myers, Tammy Tarng and Catherine Shoard",
+   "date": "2026-12-24",
+   "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+   "paras": [
+    "From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most",
+    "At this point, there’s little to say about You Can See Everything that has not already been said. But trust me when I say that no cinematic moment this year left me as gobsmacked or disbelieving as the last supper no one saw coming: wine and cameras around the dinner table with Nathan Fielder, Billy Evans and Amanda Seyfried. The meeting – which immediately follows the equally unbelievable moment when Seyfried, who won an Emmy for portraying Elizabeth Holmes on TV, speaks with her on the phone from prison – is the voyeuristic high point of the film’s superior second half, where the remaining players assume their distinct roles: Evans as the villain who boasts of posting as Holmes on X and supporting Charlie Kirk; Seyfried as the audience surrogate, eyes narrowing from shock to venomous contempt; Fielder as dispassionate interlocutor. Setting aside the fanfic-esque experience of witnessing Seyfried in Holmes’s home, defending Holmes’s autonomy to Holmes’s partner, the devolving dinner scene is a crucial touchpoint for the YCSE project; it grounds the previous 90 minutes of Holmes’s “never told a lie” reality distortion field in our real timeline of sinister Maga politics and tech bro chicanery. Of course you can’t see everything, but that moment sure sharpened the focus. Adrian Horton"
+   ],
+   "img": "https://i.guim.co.uk/img/media/891ce15f7b70f394ffe59fb0127009e92311ca8c/258_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=ceb3f764ad0fd86c89bdb34a68dd8cbb",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ws2026dec24cajunnightbeforechristmasbook",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Christmas on the bayou: the book that puts a Cajun twist on a festive classic",
+   "author": "Adria R Walker",
+   "date": "2026-12-24",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/cajun-night-before-christmas-book",
+   "paras": [
+    "A children’s book full of examples of Cajun culture, language and foodways, is a ‘staple across every household in south Louisiana’",
+    "Five decades ago, Trosclair, a pen name for the writer JB Kling Jr, asked the bold question: what if the famous poem A Visit from St Nicholas were set not in a New York home, but rather in the Louisiana bayou? The answer to that question came in the form of Cajun Night Before Christmas, a New Orleans car dealership’s 1967 radio commercial that became one of Louisiana’s most beloved Christmas symbols. In 1973, Milburn Calhoun, head of Pelican Publishing, heard the ad while driving around New Orleans. He hired illustrator James Rice to bring the advertisement to life, publishing it as the children’s book Cajun Night Before Christmas.",
+    "Five decades later, the book has sold more than a million copies, and has become the official state children’s Christmas book of Louisiana. Earlier this month, the Acadiana Symphony Orchestra dazzled audiences with the world premiere of a work inspired by the classic story."
+   ],
+   "img": "https://i.guim.co.uk/img/media/97d05c1fccb5c46cc6eb5a882468c7dbebf259f0/0_32_1410_1128/master/1410.jpg?width=140&quality=85&auto=format&fit=max&s=f8a21de2f32bf2c0aa5211bc896f5890",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-rrypotterhbojkrowlingworldgenderpolitics",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
+   "author": "Jason Okundaye",
+   "date": "2026-12-24",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+   "paras": [
+    "JK Rowling’s creation is now a cultural empire – but as HBO unveils its reboot, the author’s politics and the story’s liberal idealism cast a long shadow",
+    "One of the creative liberties HBO’s new Harry Potter series will take is in the reimagining of real-life global pop icons as secretly being witches and wizards. Among them – with the permission of their estates – Dolly Parton, David Bowie and the staunch Jehovah’s Witness Prince. Producing director Mark Mylod and showrunner Francesca Gardiner see this as part of their “ shared vision ” of grounding Harry Potter 2.0 in the real world, pitching it as a period piece with VHS tapes, Nirvana tour posters and Uncle Vernon reading the Daily Mail.",
+    "In a way, that was always the appeal of Harry Potter. JK Rowling’s books seemed to challenge what the sociologist Max Weber described as the disenchantment of the world: a decline in religion and belief in the supernatural sweeping away a sense of marvel, of mystery from our lives, in favour of grey, secularised rational thinking."
+   ],
+   "img": "https://i.guim.co.uk/img/media/1a476211c9d383a6cf57ec6fe49746a602275f9b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ae71cc440b50fa44d070706015f906bf",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-utenjoyedamoviesomuchyourbestfilmsof2026",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+   "author": "Guardian readers",
+   "date": "2026-12-24",
+   "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+   "paras": [
+    "From cult horror Obsession to You Can See Everything, NAZA to Once Upon a Time in Harlem, this year’s favourites spanned drama, documentaries and comedy • The 50 best films of 2026 in the UK • The 50 best films of 2026 in the US • Peter Bradshaw’s film picks of the year • The best culture of 2026",
+    "I was a little nervous about this adaptation, as a huge fan of Andy Weir’s book. But from Ryan Gosling’s brilliant performance to Rocky’s beautifully odd design, this film is a delight from start to finish. Hilarious, touching and a nice lesson in finding common ground at a time in history where there’s so much focus on what makes us different. John Regan, 49, Dublin, Ireland"
+   ],
+   "img": "https://i.guim.co.uk/img/media/69012995725c3fae3ea468784b807d8d528b487d/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab2ef7cfe5dcfbee6726f893748a09",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmvggevxrdznoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eosc8e33y26x5ezoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc6lyy0lzdee0oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm1j6e1w00pkoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Who died in 2026? Notable deaths of the year",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc3j44v14x8wzoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eoscm799zrlxxx2oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-propublica-4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQwoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "The Most Read ProPublica Stories of 2026",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vNHV1WnlfTkM1azJZVlhEY2Z2dU9vNTNtaUNVRzRyQTFMdTFRaE9VZHNENHh0M3VZbDBmNVdoRDhsdncwUmJ3Nk0zQUJ6SldMdm9BcmQxXzNWMkQ4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQw?oc=5",
+   "paras": [
+    "The Most Read ProPublica Stories of 2026 ProPublica"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
   {
    "id": "f-geekwire-ses81maheadofkeybreastcancertrialresults",
    "srcKey": "geekwire",
@@ -153,39 +920,6 @@
     "How we put this story together: Claude searched newspaper archives through the Seattle Public Library’s online databases and newspapers.com, found the original 2013 coverage in the Wall Street Journal, New York Times and other papers, and gathered current details from GeekWire’s reporting and the web. Todd Bishop assembled, edited and fact-checked the story."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-christmas-2013-headlines-illustration.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-awantstraveltoprotecttheplacesittakesyou",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Expedia sustainability leader Aditi Mohapatra wants travel to protect the places it takes you",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-23",
-   "url": "https://www.geekwire.com/2026/expedia-sustainability-leader-aditi-mohapatra-wants-travel-to-protect-the-places-it-takes-you/",
-   "paras": [
-    "Travel can get a bad rap on the sustainability front, with worries about crowds loving places to death or concerns about the climate impacts of jet fuel. Aditi Mohapatra , vice president of global social impact and sustainability at Expedia Group , argues not so much for the road less traveled, but for the one that’s traveled wisely.",
-    "Seattle-based Expedia is taking steps to help protect the places its customers visit. Its Expedia Trails Fund is supporting restoration work, and a project near the company’s headquarters is linking parks and pathways along the city’s waterfront.",
-    "On the climate side, Expedia has partnered with The Travel Foundation on a free program that trains tourism marketing and management organizations to understand climate risks and develop local action plans. The program had reached 136 organizations across five geographies by 2025.",
-    "“We want to help people enjoy the outdoors responsibly while protecting the places themselves and supporting nearby communities,” Mohapatra said.",
-    "Quotes have been edited for clarity and length.",
-    "What was the moment you realized you had to work in sustainability?",
-    "My love of nature and animals started young. I have always enjoyed the beauty and the wonder in the natural world. While I was in graduate school, I sat in on a panel discussion that linked capital markets with environmental outcomes, and I learned I could connect my finance degree with opportunities to improve environmental sustainability, and my head with my heart.",
-    "I’m privileged to have never looked back. I have now spent 20 years working across a variety of roles in corporate responsibility and sustainability.",
-    "What’s one habit you’ve changed personally because of environmental concerns?",
-    "When recently renovating our home, we took a number of steps to go off fossil fuels entirely. We switched from a gas stove to induction and removed the oil tank that had been used to heat the house. These were one-time changes that pay off every day, and the house is now fully electric.",
-    "What’s an underrated solution that deserves more attention?",
-    "Travel. When it is done well, the travel industry is a powerful driver of a nature-based economy. When tourism is tied to visiting natural areas, it helps fund the protection of those places and supports the local livelihoods and small businesses around them.",
-    "That matters as more people seek nature-based travel. Our research found that 86% of Gen Z and Millennial travelers took at least one national park or nature trip in the past year, while many of these places are experiencing pressure on trails, habitats and access. These places are not just visitor attractions; they are part of local communities and economies.",
-    "Our Expedia Trails Fund is one practical contribution. We launched this in May as a multiyear commitment to restore and future-proof the trails, parks and coastlines that inspire millions of trips. The first 14 projects received more than $5 million in grants to improve safety and access.",
-    "The scope of the climate challenge is daunting – how do you approach this work?",
-    "We focus on practical progress and work with others. Travel connects people and places, and responsibility sits across the whole travel ecosystem. We learn from and collaborate with sustainability and social-impact organizations, as well as partners across travel and hospitality.",
-    "What impact do you hope your work has in 20 years?",
-    "I hope that in 20 years, the sustainable choice is just the easy one, and no one thinks of it as a separate category of travel. Mostly, I hope my kids and their kids can still be amazed and explore the same natural world that amazed me growing up."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Aditi-Mohapatra-traveling-1260x945.jpg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -280,22 +1014,6 @@
    "annos": null
   },
   {
-   "id": "f-stb-blogcom20261223midweekroundupsolidground",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Midweek Roundup: solid ground",
-   "author": "Nathan Dickey",
-   "date": "2026-12-23",
-   "url": "https://seattletransitblog.com/2026/12/23/midweek-roundup-solid-ground/",
-   "paras": [
-    "News and commentary headlines from the past week or so."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-chs-iontestdrivesnewbenchesonitsbusyplatform",
    "srcKey": "chs",
    "cat": "local",
@@ -317,7 +1035,7 @@
    "id": "f-chs-ingsnearswedishfirsthillconstructionsite",
    "srcKey": "chs",
    "cat": "local",
-   "title": "Seattle Fire responds to natural gas leak near Swedish First Hill construction site",
+   "title": "Seattle Fire responds to natural gas leak near Swedish First Hill construction site — UPDATE",
    "author": "Justin Carder",
    "date": "2026-12-23",
    "url": "https://www.capitolhillseattle.com/2026/12/seattle-fire-natural-gas-leak-clears-buildings-near-swedish-first-hill-construction-site/",
@@ -349,217 +1067,70 @@
    "annos": null
   },
   {
-   "id": "f-stranger-angercomvisualartthreegravesingeorgetown",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Three Graves in Georgetown",
-   "author": "Amanda Manitach",
+   "id": "f-stb-blogcom20261223midweekroundupsolidground",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Midweek Roundup: solid ground",
+   "author": "Nathan Dickey",
    "date": "2026-12-23",
-   "url": "https://www.thestranger.com/visual-art/three-graves-in-georgetown/",
+   "url": "https://seattletransitblog.com/2026/12/23/midweek-roundup-solid-ground/",
    "paras": [
-    "In each of the Once Removed takeovers, a unique theme has emerged, shaped partly by curatorial selection, but also as an organic response to the sites themselves and the aura and history clinging to each building. The first, a bungalow in Greenwood encountered on a cold, already-dark February night, was tinged with specters, sex, and […]",
-    "The post Three Graves in Georgetown appeared first on The Stranger ."
+    "News and commentary headlines from the past week or so."
    ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/OR3-2-scaled.jpg?fit=1024%2C768&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-rcomculturemysocalledludditelife80507166",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "My So-Called Luddite Life",
-   "author": "Julianne Bell",
-   "date": "2026-12-23",
-   "url": "https://www.thestranger.com/culture/my-so-called-luddite-life-80507166/",
-   "paras": [
-    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. For the last few years, I’ve carried around a primitive mobile device called the Light Phone II, otherwise known as a “dumbphone.” It’s a tiny […]",
-    "The post My So-Called Luddite Life appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Dumb-Phone.jpg?fit=1024%2C670&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-ortationimstraightupsoldondriverlesscabs",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "I’m Straight-Up Sold on Driverless Cabs",
-   "author": "Charles Mudede",
-   "date": "2026-12-23",
-   "url": "https://www.thestranger.com/transportation/im-straight-up-sold-on-driverless-cabs/",
-   "paras": [
-    "Not too long ago, I entered for the first time in my life a driverless cab. Waymo owned it. The trip was from a hotel in San Francisco’s Japantown to a small section of the Mission District that had somehow survived gentrification. The estimated time of arrival was actually longer than I expected: 30 minutes. […]",
-    "The post I’m Straight-Up Sold on Driverless Cabs appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Jason-Doiy_Getty-Images-1608040732-copy.jpg?fit=1024%2C666&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-hestrangercomdecember2026thegreatwheelis",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "The Great Wheel Is…",
-   "author": "Audrey Vann",
-   "date": "2026-12-23",
-   "url": "https://www.thestranger.com/december-2026/the-great-wheel-is/",
-   "paras": [
-    "…Awful! Ah, the Great Wheel. Or, as I like to call it, the vape pen of the Seattle skyline, since it has zero history, mystique, or visual merit. When it was first unveiled in 2012, I saw it as my enemy. The Wheel is an emblem of Seattle’s rebrand as a tech city—stripping away the […]",
-    "The post The Great Wheel Is… appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Wheel-final-copy.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-yearanniversaryofsolangesaseatatthetable",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Pop Loser: Forget Christmas—I’m Celebrating the 10-Year Anniversary of Solange’s ‘A Seat at the Table’",
-   "author": "Audrey Vann",
-   "date": "2026-12-23",
-   "url": "https://www.thestranger.com/pop-loser/pop-loser-forget-christmas-im-celebrating-the-10-year-anniversary-of-solanges-a-seat-at-the-table/",
-   "paras": [
-    "Welcome back to Pop Loser! This week, Solange gifted us a treasure trove of videos and photos from A Seat at the Table. Part three of TIMBERLAKE dropped, and I have mixed feelings. Plus, a giant playlist of holiday tracks that won’t bug the shit out of you. This Week in Music: This week in […]",
-    "The post Pop Loser: Forget Christmas—I’m Celebrating the 10-Year Anniversary of Solange’s ‘A Seat at the Table’ appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/GettyImages-861231790-scaled.jpg?fit=1024%2C683&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-hdonaldtrumpbuysredcrossbuildingforasong",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Slog AM: Clint Eastwood Is Dead, Inflation Is Still High, Donald Trump Buys Red Cross Building for a Song",
-   "author": "Charles Mudede",
-   "date": "2026-12-23",
-   "url": "https://www.thestranger.com/slog-am/slog-am-clint-eastwood-is-dead-inflation-is-still-high-donald-trump-buys-red-cross-building-for-a-song/",
-   "paras": [
-    "Clint Eastwood is dead. He entered eternity after spending 96 years in this, our only world. The Hollywood icon will be remembered and for the Spaghetti Western films, Dirty Harry, Unforgiven and much, much more. But what I will never forget is the speech he delivered at the 2012 Republican National Convention. Eastwood, who endorsed […]",
-    "The post Slog AM: Clint Eastwood Is Dead, Inflation Is Still High, Donald Trump Buys Red Cross Building for a Song appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/IMG_0658-scaled.jpg?fit=1024%2C576&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-howindependentlenstrailersthelaketrailer",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "The Lake | Trailer",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-23",
-   "url": "https://www.cascadepbs.org/show/independent-lens/trailers/the-lake-trailer/",
-   "paras": [
-    "Two scientists and a political insider fight to save Utah's dying Great Salt Lake."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/21ee394e-99e1-4253-a73c-3b159cf23f84.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-wcascadepbsorgshowflicksepisodeink03oena",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Ink",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-23",
-   "url": "https://www.cascadepbs.org/show/flicks/episode/ink-03oena/",
-   "paras": [
-    "Guy Pearce & Director Danny Boyle talk about how the real life story of young Rupert Murdoch."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/ad4d1ad2-b9e2-4680-801d-80e338a32648.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-feedguestsreflecton2026andlooktoward2027",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Newsfeed guests reflect on 2026 and look toward 2027",
-   "author": "Ryan Famuliner",
-   "date": "2026-12-23",
-   "url": "https://www.cascadepbs.org/the-newsfeed-2/2026/12/newsfeed-guests-reflect-on-2026-and-look-toward-2027/",
-   "paras": [
-    "“I want to get out more. I want to go to a bunch of the state and national parks like the Ho Rainforest. Want to do some tidal pool searches for those big purple starfish. A lot of things like that,” said Nick Birdwell, who we met at Seattle Center.",
-    "“I mean, definitely still hanging out with my friends and family... I cherish a lot of the times that I spend with my loved ones and my friends. So I think I'm excited to get some new memories and and enjoy that time with them, ” Allissa Valdez said.",
-    "“Hopefully Spider-Verse. The Spider-Verse movie. And... my 16th birthday. Sweet 16. And, hanging out more with my family and my friends, definitely. And I'm a writer, I'm a big writer. So I hope to finish a story that I'm working on and have been working on for the past year and a half,” said Francesca Garcia-McCarter, who we met at Seattle Center.",
-    "“Well, I wrote a musical and it's having a regional tour at the end of January. Opening at Port Angeles, at the beautiful new Field Hall and closing in Bremerton. And it's called Wild Man of the Wynoochee. Look it up,” said Linda Dodwell.",
-    "“Yeah, I'll be directing that musical, so it'll be fun,” said Brendan Chambers, who was being interviewed with Dowdell.",
-    "“I'm looking forward to any changes that happen (after) the most recent elections that happened. That's mostly why I'm looking forward to what's coming. I feel like things are changing in the right direction. I think things are getting more hopeful. I want to see money spent in ways that actually help people. I'm hoping that this ‘change of the guard,’ I guess, would will do that,” said Irvine Gnatek.",
-    "“So in 2026, I'm really hoping to leave despair behind to. To have lots of amazing things happen, a lot of amazing possibilities for the future. And to continue fighting for what we all need,” Jerome Hagen said.",
-    "“I would like to leave behind grumpiness,” said local composer, arranger, musical director and pianist Linda Dowdell.",
-    "“I’m looking forward to leaving behind most of the stress. It's hard to go anywhere without seeing what's going on in the world, and it's important to know what's going on in the world. But at a certain point, it just feels like... we're so full of, like, doomscrolling and and doom saying, I'm looking forward to leaving that behind. Specifically, the sensationalist fear mongering, of it all,” said Irvine Gnatek.",
-    "“The grayness. I love Seattle, but it gets so gray and I want it to be sunny all the time. So I'm probably just going to do more things that I find fulfilling and fun for myself so I can, you know, feel that brightness and feel that warmth, you know?,” said student Simon Tacina, who we met at Seattle Center.",
-    "“I am just trying to leave behind... relationship patterns that don't serve me. And to not maybe invest my emotions so much into people and just find more inner peace and inner love. My daughter’s taught me that a lot, you know, about things that actually matter,” said Olivia Johnson, who is also a new mom.",
-    "The affordability crisis is affecting Americans deeply. According to a study from the Urban Institute, about half of Americans cannot afford the true cost of living.",
-    "We asked some recent Newsfeed guests and people we met at the Seattle Center about how the cost of living is affecting them this holiday season.",
-    "“It's funny you ask that because, this whole week, this whole past week, I've been thinking, what am I going to do for Christmas gifts? I have to make them or something. Thrift them. I need to get artsy or something because... I don't think I'm going to be able to afford all the things I want to afford,” said Olivia Johnson, Executive Assistant with Duwamish Tribal Services..",
-    "“I mean, especially now, you know, I'm still pretty young, about 22. So, you know, getting out of my parents’ house now, living on my own, it's definitely a lot of money. Like rent, groceries, all that stuff definitely affects the holidays, for sure,” said Allissa Valdez, who we met at Seattle Center.",
-    "“I'm actually visiting from Los Angeles, and the prices there are just so astronomically high. I think a one bedroom I was looking at a one bedroom apartment, is $2,200. And I'm not even downtown. I'm actually visiting to see if there's anything better out here that I can find. Just so that I can make enough money to make rent. So, yeah, I'd say it's definitely affecting, what I can afford for the holidays, for sure,” said Irvine Gnatek, who we met at Seattle Center.",
-    "“It's had an ongoing effect. I think my family and I, that we pulled back on a lot of spending over the last several years. And this will be a continuation of that. But, we really try to focus on the ability to have time together and to celebrate and appreciate each other, which we're going to do regardless of what other costs are,” said Jerome Hagen, a volunteer with Duwamish Solidarity Group."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/20261223_Wednesday-hero-02--1-.jpg",
+   "img": "",
    "fetched": true,
    "fullText": true,
    "annos": null
   },
   {
-   "id": "f-cascade-gshownewshourextrasnativeroots1797978396",
-   "srcKey": "cascade",
+   "id": "f-stranger-dontletwashingtonspaidleaveprogramrundry",
+   "srcKey": "stranger",
    "cat": "arts",
-   "title": "Indigenous voices work to tell Route 66's overlooked stories",
-   "author": "Cascade PBS Staff",
+   "title": "Don’t Let Washington’s Paid Leave Program Run Dry",
+   "author": "By Ellie Klein",
    "date": "2026-12-23",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/native-roots-1797978396/",
+   "url": "https://www.thestranger.com/guest-editorial/dont-let-washingtons-paid-leave-program-run-dry/",
    "paras": [
-    "Indigenous voices work to tell Route 66's overlooked stories"
+    "In the week leading up to the birth of my first daughter and the weeks after her birth during the COVID-19 pandemic, I found myself in the position no woman wants to be in—interviewing for jobs. While I was in a temporary role with a set end date, my employer promised me a permanent position. […]",
+    "The post Don’t Let Washington’s Paid Leave Program Run Dry appeared first on The Stranger ."
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/24e2900b-de74-452e-9036-2afcd5dfb33f.jpg",
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Halfpoint-Images_Getty-Images-2257959590-copy.jpg?fit=1024%2C666&ssl=1",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-cascade-ewshourextrascontroversialsale1797969584",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Trump's plan to sell Red Cross HQ draws scrutiny",
-   "author": "Cascade PBS Staff",
+   "id": "f-grist-RVE84VExmOFRuczFuTUhUYk5ISG5aQTE4Ri1roc5",
+   "srcKey": "grist",
+   "cat": "climate",
+   "title": "How this monster El Niño is scrambling the animal kingdom",
+   "author": "",
    "date": "2026-12-23",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/controversial-sale-1797969584/",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdVBxaUo1bmJQdTA5ajNaRnVzZmFYeHoyNW9WSlR1QktJLXZOVVlEZFNob2tua2RXZElJZDF0cXFkekloYVNia0loWXh6M2NkTjdyZXR0WWMtcVNnZWVYZmJoQzlYUjlrY1YzOVNaVnFDUDhVbElfck5SLWhRVE84VExmOFRuczFuTUhUYk5ISG5aQTE4Ri1r?oc=5",
    "paras": [
-    "The Trump administration is looking to expand the White House grounds through the controversial sale of the historic American Red Cross headquarters. The building is being sold to the president's library foundation for just $25 million, a fraction of its assessed value of $111 million. Amna Nawaz discussed more with Jonathan O’Connell, who broke the story for The Washington Post."
+    "How this monster El Niño is scrambling the animal kingdom Grist"
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/3ed5966b-1901-4253-9982-c87c7bfb5f09.jpg",
+   "img": "",
    "fetched": true,
-   "fullText": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-cascade-orgshownewshourextrasautodraft1797968869",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "What a new bill to restrict AI chip exports would do",
-   "author": "Cascade PBS Staff",
+   "id": "f-grist-XZHX3NkM1lsRDB6QjZzamdkVFNMZmNtN2ZaQQoc5",
+   "srcKey": "grist",
+   "cat": "climate",
+   "title": "California Governor Gavin Newsom’s complicated climate legacy",
+   "author": "",
    "date": "2026-12-23",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/auto-draft-1797968869/",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzZoempBVHd4ejdrdjdQWHBiNTFFQVY2WXJvbGJrdFVsVEZvaE82NDFFWnFfUE9QcjdDdlp6QUZpU1JKTmw1VEVxazZ5U09nYWs3SlBETTh1dkNwa2xzVlJJLS1jaENjRTNZSVJFNnZJQnR4aDFJVXZHX3NkM1lsRDB6QjZzamdkVFNMZmNtN2ZaQQ?oc=5",
    "paras": [
-    "What a new bill to restrict AI chip exports means for the U.S. and China"
+    "California Governor Gavin Newsom’s complicated climate legacy Grist"
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/865020d1-0b5d-429d-957d-f848be63aafd.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -580,397 +1151,20 @@
    "annos": null
   },
   {
-   "id": "f-guardian-026dec23conspiracytheorieslistyearreview",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "What conspiracy theorists think happened in 2026",
-   "author": "Derek Beres",
-   "date": "2026-12-23",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/conspiracy-theories-list-year-review",
-   "paras": [
-    "As Americans’ trust in the government dropped to an all-time low this year, conspiracies have run rampant",
-    "In 2026, trust in government dropped to an all-time low. A mere 27% of Americans trust the federal government, down six points from the previous year. Faith in the media isn’t much higher. A 2026 Gallup poll found that a third of Americans trust mainstream media, up five points from the previous year. The right direction, yet not exactly a sparkling endorsement. Misinformation has been supercharged by AI-generated content, which can fool even the most media literate, accelerating skepticism of credible sources.",
-    "That means as we’re looking back on the events that defined the past 12 months, we have to remember for many people, a completely different reality has taken place. Here’s some of things that happened in the past year in the mind of conspiracy theorists."
-   ],
-   "img": "https://i.guim.co.uk/img/media/4b7eb0f6106cfb7d85b36c1770ebe9f52b40e06b/0_0_4500_3600/master/4500.jpg?width=140&quality=85&auto=format&fit=max&s=bd0ad0d62eba24d4c4e434eb486b1c2a",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-6dec23elonmuskusaidcutsdeathsaccountable",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The impact of Elon Musk’s aid cuts is beginning to emerge. And the bodycount is rising | Justice Malala",
-   "author": "Justice Malala",
-   "date": "2026-12-23",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
-   "paras": [
-    "The billionaire businessman was warned that his decimation of USAID would lead to unnecessary deaths. He must be held accountable",
-    "Elon Musk can’t seem to stop obsessively scratching at the scab of his reckless decimation of the United States Agency for International Development (USAID). We shouldn’t stop scratching at it, either: he must account for one of the most cruel and cynical acts of Donald Trump’s second administration.",
-    "For the past few weeks, the world’s richest man has gone out of his way to denigrate the shuttered overseas aid agency as a scam . Earlier this month, Musk posted on X that USAID – which he shut down in July 2025 – was a “ crime scene ” and that its former leaders were “ hiding shady activities ”. On 6 December, he said USAID “was a Bill Gates slush fund ”. The previous week he claimed it had “ caused a lot of death ”."
-   ],
-   "img": "https://i.guim.co.uk/img/media/efefb62aadbbb8e1fe93bd5c6ca665538c73877c/320_0_6693_5354/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=18171b7cf400c1291e8c6beb5f071052",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-omfilm2026dec23clinteastwood10bestmovies",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Clint Eastwood’s 10 best movies, from Dirty Harry to Unforgiven",
-   "author": "Jesse Hassenger",
-   "date": "2026-12-23",
-   "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-10-best-movies",
-   "paras": [
-    "The late Hollywood icon acted in and directed memorable action films, westerns and heartfelt dramas",
-    "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-    "‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood",
-    "‘Overnight stardom can be harmful to your mental health’: Clint Eastwood – a life in quotes",
-    "Not many people make it all the way to 96 years old, but it still somehow felt strange to learn that Clint Eastwood had died. He didn’t ease us into his absence with a retirement period; though he had slowed the film-a-year pace he maintained as a director (and still sometimes actor) for the first 20 years of the 21st century, his most recent project came out just two years ago. This also means that he’s left behind an enormous body of work, having directed 40 feature films and starring in another two dozen or so. There were certain genres he favored – the western, obviously, but also the cop thriller and, as a director, the historical drama – but his work seemed no more limited than an American landscape. There’s no reason to limit his work to just 10 of those movies, but this short list, featuring at least one title from each of the past six decades, can serve as a quick primer to his career as both an actor and a director."
-   ],
-   "img": "https://i.guim.co.uk/img/media/cc25643f57a3c6773cc0b70a90fffae72b59eed7/448_0_2122_1698/master/2122.jpg?width=140&quality=85&auto=format&fit=max&s=b227fd33530a618e5c51603ad5ec8932",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-3trumpshrinkingpopulationimmigrationjobs",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-   "author": "Eduardo Porter",
-   "date": "2026-12-23",
-   "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "paras": [
-    "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit",
-    "In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an interesting prediction : were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million.",
-    "Trump missed the target, failing to deliver on his promise to cut the immigrant population. He is now, however, set to prove Chamie right."
-   ],
-   "img": "https://i.guim.co.uk/img/media/91f36547f296b269fd33d104c0bd27ef66827b23/697_0_3748_2999/master/3748.jpg?width=140&quality=85&auto=format&fit=max&s=3099dfb7b1477b6b6a230fd5d4fe0566",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-comfilm2026dec23samaltmanartificialmovie",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-   "author": "David Smith in Washington",
-   "date": "2026-12-23",
-   "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
-   "paras": [
-    "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’",
-    "It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else.",
-    "The spooky experiment unfolded inside OpenAI, one of the world’s most valuable and disruptive companies. Its rise is chronicled in a new biopic, Artificial , which tells how co-founder Sam Altman (Andrew Garfield) was fired and rehired in a 2023 boardroom coup and remains a leader of the multitrillion-dollar AI revolution."
-   ],
-   "img": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/251_477_2820_2256/master/2820.jpg?width=140&quality=85&auto=format&fit=max&s=17f48811578de49dd0c2fcfa721f4dcc",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-26dec23christmasshoppingincomeinequality",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-   "author": "Gaya Gupta and Michael Sainato in New York City",
-   "date": "2026-12-23",
-   "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-   "paras": [
-    "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last?",
-    "If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Avenue in New York City, even the shopping bags glitter. Lipsticked women walk down Manhattan’s famous retail corridor bundled in long fur coats or luxuriously thick down jackets, toting their holiday purchases on one arm. Behind designer storefronts, handbags and heels are on display as if in their own galleries. The line for Ralph’s Coffee, an upscale cafe launched by Ralph Lauren that serves $10 lattes, is long despite the zero-degree weather.",
-    "Luxury is paying dividends. The vacancy rate on Madison Avenue – home to flagship stores from a galaxy of designer names including Chanel, Prada and Ralph Lauren – hit a 20-year low this year as brands doubled down on affluent neighborhoods."
-   ],
-   "img": "https://i.guim.co.uk/img/media/33320ae351503101cffd503a65124a2ee75d56e2/6_0_1168_934/master/1168.jpg?width=140&quality=85&auto=format&fit=max&s=18aa3435c3d18b44740fc84bb238f1b9",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqgkk722013zoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "id": "f-kuow-N1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1Uoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village",
    "author": "",
    "date": "2026-12-23",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjVkcVp6ZlNLb3lBSlNkbDMzcU45XzU3R3FuRDAtQUpGZGwwR0JtMUZsMXN4QXk4SFJHYnN2NEtGTHlOSEZ6cDBUaWNLWDY3VWNidXl4VjU4WksyUmlkT2h5WHhNRU9xeVdERUhETFU2SFQxWnRyOHVhRnF6ME5UVXdXRWhTcE1xX1cySF9vaWk2WFFqd09oN1lwTGFMY3cwMmlmQURzVFN1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1U?oc=5",
    "paras": [
-    "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eoscwlyylmzlme2oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescmeww1742pv7oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eosc8e33z3yg1d4oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b15/live/16323850-fee2-11f1-83aa-1be806eb3ef7.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescv5yy3y80l40oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Lord offers £50k for ex-minister's stolen medals",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc9gkk7lg03e4oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Man jailed after abuse victim signalled stranger",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-nsaremakingamessofchristmasholidaytravel",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-   "author": "The Associated Press",
-   "date": "2026-12-23",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-   "paras": [
-    "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8381x5587+0+0/resize/8381x5587!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F5a%2Ffcabaefc475b8eb6ecebf52a4b75%2Fap26357482051614.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-43juliekbrownjeffreyepsteininvestigation",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-   "author": "Dave Davies",
-   "date": "2026-12-23",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "paras": [
-    "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088943",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-prorg20261223511471769williamkennedydead",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-   "author": "Tom Vitale",
-   "date": "2026-12-23",
-   "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-   "paras": [
-    "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=511471769",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-adieisenkotamericanredcrossholidaytravel",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "author": "Brittney Melton",
-   "date": "2026-12-23",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "paras": [
-    "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades."
+    "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village KUOW"
    ],
    "img": "",
    "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-mocratscanstoptrumpsplantosellredcrosshq",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-   "author": "Leila Fadel",
-   "date": "2026-12-23",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "paras": [
-    "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088890",
-   "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-placesawfewersignupsduringopenenrollment",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-   "author": "Selena Simmons-Duffin",
-   "date": "2026-12-23",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-   "paras": [
-    "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088927",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-2mformodelsthatmanagestockandcryptomoves",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Seattle startup raises $2M for models that manage stock and crypto moves",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-22",
-   "url": "https://www.geekwire.com/2026/seattle-startup-raises-2m-for-models-that-manage-stock-and-crypto-moves/",
-   "paras": [
-    "Neev Finance , a Seattle-based startup, announced $2 million in funding to expand its investment platform.",
-    "The five-person team has developed a model that sets rules for moving money among stocks, Treasury bills and digital assets such as stablecoins and other cryptocurrencies as market conditions and risk signals change.",
-    "“How much you invest across markets and when you reduce exposure are two decisions that benefit from having rules in place ahead of time,” Nirav Kamdar , Neev’s founder and CEO, said in a statement. He also works as a senior lead decision scientist at Salesforce.",
-    "According to its website, Neev has served investors since 2021. Its products are open only to accredited investors, who meet certain income, net-worth or professional criteria and can access riskier investments. The site also says the company is in a beta phase and is not registered with the Securities and Exchange Commission.",
-    "In October, the startup signed a deal to license its models to TradeX Markets, a past Y Combinator participant that shut down its real-money prediction app in India in 2025 and is now pivoting to a new fintech product, according to Kamdar.",
-    "He said he is also exploring other licensing agreements to broaden Neev’s reach.",
-    "Backers in the seed round include Juston Berg, through Skale Ventures; a Hawaii-based family office; and several individuals. Among them are a former Citi Investment Management executive; an ex-leader at Wells Fargo; and some Neev customers."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Nirav-Kamdar.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-ymugsgotflaggedasaiandthetrailledtoadobe",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Good grief: A real Starbucks photo of Snoopy mugs got flagged as AI and the trail led to Adobe",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-22",
-   "url": "https://www.geekwire.com/2026/good-grief-a-real-starbucks-photo-of-snoopy-mugs-got-flagged-as-ai-and-the-trail-led-to-adobe/",
-   "paras": [
-    "Snoopy has survived more than 70 years of Charlie Brown’s bad luck and dogfights with the Red Baron. Then AI caught up with him.",
-    "In early September, Starbucks sent news organizations a photo promoting its fall Peanuts merch collection : a few Snoopy mugs and plush toys arranged on a table.",
-    "It was the kind of handout image brands send out all the time for news outlets to run. But this one was getting flagged as AI-generated, and some outlets were rejecting it.",
-    "Joshua Trujillo knew it wasn’t fake. He was there.",
-    "Trujillo, a senior visual storyteller at Starbucks and a former Seattle Post-Intelligencer photojournalist, helped a teammate with the shoot. When former colleagues and friends in the news business reached out with questions, he sent them the raw file from the Sony A1 camera. It showed that nothing in the scene had been changed.",
-    "“It has to be real,” Trujillo wrote in a post recounting the episode, describing the ethics he still holds himself to.",
-    "So why was a real photo setting off AI alarms?",
-    "Word of the Snoopy problem spread through the photojournalism community and eventually reached the visual team at The New York Times, according to Trujillo’s post.",
-    "It turned out Snoopy wasn’t alone. Photos edited with Adobe software were getting flagged as AI-generated by authentication tools and social media platforms, Trujillo wrote, including some from photojournalists who follow strict rules about their images and workflow.",
-    "Editors realized that tools that had been standard in Photoshop and Lightroom for decades were now powered by AI.",
-    "Lightroom’s denoise tool, for example, now has an AI-powered version that cleans up images by generating new pixels. That information wasn’t captured by the camera, Trujillo wrote, and it trips AI detectors.",
-    "The Snoopy photo was real, but it did have some AI-generated information added to its pixels.",
-    "“Now is it changing the content or the meaning of the image?” Trujillo wrote. “I’m sure you all will debate that.”",
-    "The Times told its contributing photographers to switch back to earlier versions of the software, and other newsrooms followed suit, according to Trujillo. Inc. reported that the Times told contributors in November not to use the latest major version of Photoshop.",
-    "Last Wednesday, Adobe announced a setting that turns off all generative AI features in Photoshop and Lightroom. The control comes to Illustrator and InDesign in January and to Premiere, After Effects and other Creative Cloud apps in spring 2027, Fast Company reported .",
-    "The move follows Australian rival Canva, which added its own AI “kill switch” in November.",
-    "Deepa Subramaniam, Adobe’s vice president of product marketing for creative professionals, told Fast Company that creatives want to be “intentional about their use of generative AI.” She named photojournalists working within their newsrooms’ editorial standards among the customers Adobe heard from.",
-    "Trujillo doesn’t claim credit for any of it. He calls himself a “wide-eyed bystander” who noticed something unusual and worked his connections. But he calls the new toggle “an important step in maintaining authenticity in an increasingly artificial world.”",
-    "As for the mugs, Trujillo said he may ask Starbucks’ merchandise team for one to keep in a place of honor in his team’s workspace at the Starbucks Support Center in Seattle."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/peanutsmerchfall2026-01587.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-tricworkworldwhatsnextformicrosoftoffice",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "In an AI-centric work world, what’s next for Microsoft Office?",
-   "author": "Mary Jo Foley",
-   "date": "2026-12-22",
-   "url": "https://www.geekwire.com/2026/in-an-ai-centric-work-world-whats-next-for-microsoft-office/",
-   "paras": [
-    "Now that OpenAI, Anthropic and AWS seemingly have decided that building spreadsheets, presentation decks and word-processing software isn’t an insurmountable hurdle, what is Microsoft’s plan for Office?",
-    "I’ve seen more than a few pundits claiming that Anthropic’s Claude Sheets or OpenAI’s ChatGPT Pages spell the end of Microsoft Office’s productivity software dominance. The Office moat is no more, they say. Microsoft may as well lift the bridge and move on.",
-    "To no Microsoft watcher’s surprise, the Redmondians have no plan to raise the white flag. Instead, Microsoft is betting on a two-pronged approach: Adding AI to Office and adding Office to its AI platform, Copilot.",
-    "Choices and challenges : Not requiring users to choose between using applications vs. AI assistants and agents is a unique competitive position for Microsoft, but not one without strategic challenges.",
-    "OpenAI, Anthropic and AWS — which recently announced its own AI-native tools : Quick Docs, Quick Sheets and Quick Slides — are able to build new productivity offerings without having to worry about decades of legacy documents and formats. From the get-go, they can build these tools with not just humans, but also agents, as customer targets. They also are dependent on the respective language models on which they’re grounded, which is a plus for some users and a minus for others.",
-    "Microsoft, meanwhile, is seeking to reinvigorate Office but also preserve the applications, file formats and enterprise workflows that have made its productivity suite a must-have for enterprises.",
-    "“The competition is trying to bring work into AI and we are singularly focused on bringing AI into work,” said Sumit Chauhan , Microsoft executive vice president of the Office Product Group, in an interview with GeekWire.",
-    "Chauhan called the new contingent of AI-native productivity tools “toys.” She said Microsoft believes its advantage isn’t simply AI model choice. It’s the entire Office ecosystem, including file formats, enterprise data, permissions, compliance and established workflows. That’s one reason Microsoft didn’t simply go the “headless” route and remove the UI from Office so that agents could tap into the back-end Word, Excel, PowerPoint functionality.",
-    "Instead, Microsoft is bringing the web-app versions of Word, Excel and PowerPoint into the Copilot “super app” for those who prefer to work inside their AI assistant. (Microsoft just announced it is adding the ability to work with Word, Excel and PowerPoint files directly in the GitHub Copilot app using an Office plug-in, as well.)",
-    "The same way Microsoft tailored Office for the Mac and mobile devices to those specific platforms, it’s doing the same for Copilot as a platform, Chauhan said. Documents retain their native Office formats when used inside Copilot, and users can move between Copilot and standalone Office applications without conversion or formatting loss.",
-    "For those who want to continue to use the traditional Word, Excel, PowerPoint and other Microsoft Office apps, they can continue to do so and make use of Copilot and Cowork AI functionality inside the apps they know.",
-    "I asked Chauhan if Microsoft is planning to phase out the traditional Office apps at some point. She said no.",
-    "“Office apps don’t go anywhere, in my opinion,” she said.",
-    "Agent collaborators join the party : It’s not just the productivity-tool newcomers that envision agents as a key user contingent. Microsoft does, as well.",
-    "Whether users prefer to work in Copilot or in the traditional Office apps, they can expect agents to become their collaborators, Chauhan said. Microsoft renamed its Copilot Notebooks feature to “Workspaces” and is positioning it similarly to AWS’ Quick platform as a single place for humans and agents to collaborate. Workspaces is going to be part of the Copilot app, as well as a likely future feature in Teams channels, she said.",
-    "Even though Microsoft isn’t forcing knowledge workers to change the way they work, it is introducing some new options, such as its Today feature.",
-    "Announced at the Microsoft Ignite conference in November, Today is a new “command center” that works across mail, calendar, Teams threads, meetings and tasks that will be part of the Home tab in the Copilot app and also available in Outlook. It’s now in private preview. Today doesn’t just display mail messages and chats; it also is meant to help users prioritize work and complete tasks directly inside the Today experience.",
-    "This isn’t Microsoft’s Focused Inbox (one of my most hated Outlook features) revisited, Chauhan contended. Because large-language-model (LLM) technology has advanced significantly, this kind of prioritization capability really does learn and adapt over time, she said.",
-    "Microsoft also plans to bring more industry-specific plug-ins and connectors into Copilot in both Office and the Copilot app to customize the experience for groups of users. It’s already done this with Copilot for Legal and Copilot for Finance . Sales and human resources are in the works, too, Chauhan said.",
-    "In the end, Microsoft’s challenge is to extend the Office ecosystem model into the agent era rather than allow new AI platforms to become the primary destination for enterprise work. It is relying on both new approaches and customers’ familiarity with the old to try to accomplish this.",
-    "“What I’m focused on is the end-to-end outcome at the end of the day. What are you trying to achieve?” Chauhan said. “What is your workflow? How do we help you in that workflow in the most trusted, in the most secure way where your data is yours and you continue to reason over the trust, compliance, and governance that you expect from Microsoft.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/chauhan-office-1200.jpg",
-   "fetched": true,
-   "fullText": true,
+   "gnews": true,
    "annos": null
   },
   {
@@ -998,28 +1192,6 @@
     "\"You were able to lead the board this year in overcoming an unprecedented financial challenge, and you set us up on a sustainable course for the future,\" Constantine said. \"Overcoming such a challenge would really be nearly impossible for many organizations. They would not have the strength, the character, the vision to be able to see through But you kept this board and the region moving forward, and for that we will be forever grateful.\""
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/IMG_6072.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-logcom20261222metrobusreliabilitybyroute",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Metro Bus Reliability by Route",
-   "author": "Ross Bleakney",
-   "date": "2026-12-22",
-   "url": "https://seattletransitblog.com/2026/12/22/metro-bus-reliability-by-route/",
-   "paras": [
-    "This is the first of several essays examining information gathered by Aaron Gu. He calculated the on-time performance and reliability of every single KCM bus route using Metro’s live GTFS realtime feed. There is an extensive amount of data that you can view on the spreadsheets he created . This includes granular information such as the delay between two bus stops. In contrast, this essay just focuses on the overall route performance.",
-    "There are a number of different ways of evaluating lateness. The charts listed here are based on the percent of the time a bus is five minutes late. While the information on the spreadsheets is updated periodically the charts on this page are based on the date range between November 2nd and 21st.",
-    "Not all of the routes are listed here. The school buses are on the spreadsheets but they aren’t found on these charts. We took the remaining routes and broke them into three categories.",
-    "The first category is a bit unusual. These are routes that are mostly fixed, but can vary if an appointment is made. The high lateness with these routes may reflect those appointments. Ideally riders would know about an expected delay before waiting for a bus.",
-    "The second category is peak-only routes. As expected, these routes are late a high percentage of the time as they only run during rush hour.",
-    "The last category represents the bulk of our system; the fixed route, all-day buses (and the streetcars). There are plenty of routes so the first chart is listed by route name. The second chart has the routes listed in order (with the least reliable first).",
-    "I find some of these numbers surprising but this is just one way of looking at the reliability issues with Metro routes. In the future we will focus on street segments which will provide a unique and very valuable look at this issue."
-   ],
-   "img": "",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1059,79 +1231,37 @@
    "annos": null
   },
   {
-   "id": "f-emerald-eavilaaforceofnatureinthefightforjustice",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Remembering Magdaleno 'Leno' Rose-Avila, a Force of Nature in the Fight for Justice",
-   "author": "",
+   "id": "f-stb-logcom20261222metrobusreliabilitybyroute",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Metro Bus Reliability by Route",
+   "author": "Ross Bleakney",
    "date": "2026-12-22",
-   "url": "https://southseattleemerald.org/community/2026/12/22/remembering-magdaleno-leno-rose-avila-a-force-of-nature-in-the-fight-for-justice",
+   "url": "https://seattletransitblog.com/2026/12/22/metro-bus-reliability-by-route/",
    "paras": [
-    "Magdaleno Rose-Avila, also known as Leno, was a force of nature. Driven by a deep desire to create social change, he championed a wide range of causes, often inspiring others along the way.",
-    "He was described by many as humble, often wearing the cheapest pants he could find, which were frequently too big and tended to slip off. He always carried a jalapeño in his pocket to add to the food he was eating. He had strong opinions about the best recipe for refried beans and drove an old gray van across the country to meet with people.",
-    "But the most distinctive thing about Rose-Avila was his passion for justice.",
-    "After the death of the Rev. Martin Luther King Jr., Rose-Avila's classmates asked him to speak at a rally. In the decades that followed, he organized for farmworkers' rights, immigrants' rights, the abolition of the death penalty, environmental justice, and voter registration — he did it all.",
-    "\"We used to get together a lot and eat food, and we were always talking about social justice,\" said michele storms, executive director of the ACLU of Washington, who was friends with Rose-Avila for more than 20 years.",
-    "\"His beating heart was justice for all the people … and that friendship was just so rich and exciting because it was always like, 'How are we going to make this world a better place?'\"",
-    "In Seattle, he served as the first director of Seattle's Office of Immigrant and Refugee Affairs (OIRA) under Mayor Mike McGinn and as executive director of the Northwest Immigrant Rights Project. He was honored by the city with the Distinguished Citizen Award for Human Rights.",
-    "During his time as director of OIRA, he worked to build a bridge between community members and different city agencies. He brought together organizations, nonprofits, and leaders to ensure they had a voice in the city's decision-making and worked to make city programs more inclusive.",
-    "\"He saw the possibility in everybody and the opportunities that existed,\" McGinn said, adding that as director, Rose-Avila frequently connected with people and found ways to work together. \"I really don't know that I've ever met anyone as prolific as him in that regard.\"",
-    "Rose-Avila was born and raised in a small, rural Colorado town called Las Animas. But throughout his life, he traveled extensively. In the U.S., he worked in California, Georgia, and Florida. He also worked abroad in Mexico, Guatemala, El Salvador, Micronesia, and more.",
-    "\"He was involved with so many movements that he ended up doing what he would always call his 'drive-bys,' where he would stop in, visit for 10 minutes, and leave because he didn't have time,\" said his wife, Carolyn Rose-Avila. But to him, it was important to show up and be present, even if it was for a small amount of time.",
-    "He organized farmworkers in Colorado, and it was there he joined the United Farm Workers (UFW) and worked alongside Cesar Chavez and Dolores Huerta. He led a 120-mile march to Colorado's state Capitol to raise awareness about migrant farmworkers. I spoke with Rose-Avila in March, after sexual abuse allegations against Chavez became public. We discussed his reaction to the allegations, the farmworkers' movement, and his experience working at the UFW.",
-    "Public speaking was something that came naturally to Rose-Avila. During his speeches, he knew how to rouse a crowd. He loved to use call-and-response, and the goal of his speeches was to inspire people to act.",
-    "\"A lot of his personality came out in public speaking, and the bigger the audience, the better. He was never nervous about being in front of a big group of people,\" said Carolyn Rose-Avila. \"He knew that he could hold an audience, and then he loved it — he fed off of that.\"",
-    "But as much as he loved speaking, he was also a great listener, said storms. He enjoyed getting to know people, asking them questions about their lives, and making them feel welcome.",
-    "Rose-Avila was also good at recognizing, nurturing, and inspiring leadership. He and Alex Sanchez, a former gang member, cofounded Homies Unidos in Los Angeles. The nonprofit focuses on violence prevention and youth intervention.",
-    "\"He didn't judge me. He looked at us as human beings, and he recognized leadership in his own ways,\" Sanchez said. \"I felt that he looked at me in a way that I haven't seen before, and he motivated me.\"",
-    "One time, Rose-Avila invited Sanchez to a fundraising event in Beverly Hills. Sanchez said he immediately felt uncomfortable. He walked into a large house with a backyard the size of a park.",
-    "\"I'm putting my hands in my pocket because I don't want something coming out or missing, and then blame me because I'm the only one that's out of place over here,\" Sanchez said. Then he was introduced to the owner of the house.",
-    "\"Magdaleno goes over to her, and he introduces me, and he introduces me with my gang name and my gang affiliation, and I'm like, 'What the fuck?'\" he said. \"And then the lady turned around and looked at me and says, 'Mucho gusto.'\"",
-    "At another fundraising event, Rose-Avila was a guest speaker and ended up inviting Sanchez to speak.",
-    "\"It was all white people, right, so that made me feel uncomfortable,\" Sanchez said. \"He just calls me up, and he puts me in front of the people and asks me, 'Tell us about yourself.' And I'm like, 'What the fuck?' I've never spoken in public before, let alone talked about me to a bunch of white people that are going to be prejudiced against me.\"",
-    "But he said he started talking out of both obligation and respect for the work Rose-Avila was doing for the \"homies.\" They would frequently visit the families of children involved with gangs to talk about intervention work. Sanchez would use his own experience to relate to the young people and encourage them to leave the gangs. He found that work to be fulfilling and rewarding, and he continues to do it today.",
-    "Rose-Avila was also a close mentor to Rebecca Saldaña, a former state senator for the 37th Legislative District. Saldaña now represents District 2, which includes parts of South Seattle, on the King County Council. They met when she was a union organizer with Justice for Janitors.",
-    "\"I've worked with a lot of Chicanos, and as a young organizer who dealt with a lot of machismo, sexism, and paternalism, I didn't ever experience that with him,\" Saldaña said. \"He was really willing to share power, and that was really refreshing.\"",
-    "Rose-Avila always made people laugh with his self-deprecating humor and deadpan delivery. His favorite football team was the Denver Broncos. And he did not use profanity. Instead, he would frequently say, \"What the fudge.\"",
-    "He was also a writer and a poet who published Looking for My Wings , a collection of short stories and poems. He was an ordained minister who officiated weddings for Saldaña, Sanchez, and many members of Sanchez's family.",
-    "Although he suffered from various health problems, he didn't stop organizing and rallying people.",
-    "\"Even when he wasn't doing well, he was still making sure that somebody who was hungry had something to eat or had some soap, so they could be clean, and that's just him,\" storms said. \"In his last few days, he could barely talk at all, but he just kept saying, 'We will win, the people will win, and we'll have freedom for the people,' and that really encapsulates him.\"",
-    "His last speaking engagement was with Youth Eastside Services. Following his death in May, a memorial was scheduled in Los Angeles, but people who knew him at different points in his life planned memorials for him in other parts of the country and in Mexico. Carolyn Rose-Avila and their children ended up driving in that old gray van to attend seven memorials.",
-    "\"If there's anything you can take away from Leno, it's just get out there, talk to people, get engaged,\" McGinn said. \"He made a whole life out of it, and there's no more meaningful life than that.\"",
-    "Editor's Note: This article was updated on Dec. 23 to correct the color of Magdaleno Rose-Avila's van."
+    "This is the first of several essays examining information gathered by Aaron Gu. He calculated the on-time performance and reliability of every single KCM bus route using Metro’s live GTFS realtime feed. There is an extensive amount of data that you can view on the spreadsheets he created . This includes granular information such as the delay between two bus stops. In contrast, this essay just focuses on the overall route performance.",
+    "There are a number of different ways of evaluating lateness. The charts listed here are based on the percent of the time a bus is five minutes late. While the information on the spreadsheets is updated periodically the charts on this page are based on the date range between November 2nd and 21st.",
+    "Not all of the routes are listed here. The school buses are on the spreadsheets but they aren’t found on these charts. We took the remaining routes and broke them into three categories.",
+    "The first category is a bit unusual. These are routes that are mostly fixed, but can vary if an appointment is made. The high lateness with these routes may reflect those appointments. Ideally riders would know about an expected delay before waiting for a bus.",
+    "The second category is peak-only routes. As expected, these routes are late a high percentage of the time as they only run during rush hour.",
+    "The last category represents the bulk of our system; the fixed route, all-day buses (and the streetcars). There are plenty of routes so the first chart is listed by route name. The second chart has the routes listed in order (with the least reliable first).",
+    "I find some of these numbers surprising but this is just one way of looking at the reliability issues with Metro routes. In the future we will focus on street segments which will provide a unique and very valuable look at this issue."
    ],
-   "img": "https://media.assettype.com/southseattleemerald/2026-12-16/n82ig364/2021.12.12-Magadaleno-Rose-Avila-court-Carolyn-Rose-Avila-7067-1920x1080.jpeg",
+   "img": "",
    "fetched": true,
    "fullText": true,
    "annos": null
   },
   {
-   "id": "f-kuow-XAwdFFfdi1uS3NlY1FzU0xIYUFSSDRKMUhKUQoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Washington AG Nick Brown takes on rising utility rates, DOJ lawsuit",
+   "id": "f-grist-twTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFEoc5",
+   "srcKey": "grist",
+   "cat": "climate",
+   "title": "António Guterres, the Shakespeare of climate language, is exiting the stage",
    "author": "",
    "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjA2bXlTdlppZlR3U3MxcXVhTzFJcmU0NXVlZ3lneDJIbVRoc0VkVFhHRWxVWDNqT2RxblIzY280RlZPVUQ3VDlOWTlXZElSa3VzdzAzb1RZaXp2RndWNDE0ZlJJSWljQTJTdWRMbkRKWGVyZmJuTWVxTFhDQkJIbFhWU19zUWVuQnU0OFp0UXZYSE1ldl9zbnA5LXAwdFFfdi1uS3NlY1FzU0xIYUFSSDRKMUhKUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHM2ZVBDRjlmQmg1eGZiYWI1T1JCQmRFNmUtcXNudlpnOW43ZHRYMzZzejR3Sks3NWtraFhvQm01Tm9KMDlqbTlIVnVKUW16eWd1SnphZW5FTnhKTGZuZ1huY0x2MnVaSVYwUkRuVWtwTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFE?oc=5",
    "paras": [
-    "Washington AG Nick Brown takes on rising utility rates, DOJ lawsuit KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-xVDlkY0ptemNhYUtnbkdmMGZBV0RCRDlQNnh3oc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Money for Washington's badly needed ferries is hard to come by",
-   "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDFGVjcyR3d4aFdPT00telFtZjVqODExbjlxcTZKbXZacDZsc1QwY2xCZ3hBZWh6VTEtamVDY19TZHBFb3BkcnpTeWRreW9IclREVVBTcGFGNzNPdm9ZcThZM19RcE41WHY1UVhTcUN2cjdMU0oyUTdENlBEZ2Z3b09FeDVHR2VhVFRxVDlkY0ptemNhYUtnbkdmMGZBV0RCRDlQNnh3?oc=5",
-   "paras": [
-    "Money for Washington's badly needed ferries is hard to come by KUOW"
+    "António Guterres, the Shakespeare of climate language, is exiting the stage Grist"
    ],
    "img": "",
    "fetched": true,
@@ -1191,15 +1321,15 @@
    "annos": null
   },
   {
-   "id": "f-grist-twTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFEoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "António Guterres, the Shakespeare of climate language, is exiting the stage",
+   "id": "f-kuow-2cHdTaFJlVi1xdnVfQ0xUN3JoTEhvcU9EY0F2oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Judge orders release of woman arrested by ICE at Sea-Tac airport",
    "author": "",
    "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHM2ZVBDRjlmQmg1eGZiYWI1T1JCQmRFNmUtcXNudlpnOW43ZHRYMzZzejR3Sks3NWtraFhvQm01Tm9KMDlqbTlIVnVKUW16eWd1SnphZW5FTnhKTGZuZ1huY0x2MnVaSVYwUkRuVWtwTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbVczVzkyNTJMZHpXRVpCa0VWT2g0c2dOYXRTd3dWVUlmaW9ISHVYWEttLUlEVzhlVW9NSEFrQTFUNDh4ZVMxLXlzd19YcUZGaHZFb1pqMTB2NTBYMy0zekFjbk0tVXBTRXNzZkdPTjBvelRPVVNrdGVHamt2V1lQWGVvQUw5RmwzYkZoZGc2Z3g2cHdTaFJlVi1xdnVfQ0xUN3JoTEhvcU9EY0F2?oc=5",
    "paras": [
-    "António Guterres, the Shakespeare of climate language, is exiting the stage Grist"
+    "Judge orders release of woman arrested by ICE at Sea-Tac airport KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1301,8 +1431,8 @@
    "date": "2026-12-22",
    "url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
    "paras": [
-    "Having failed to agree a permanent secretary-general to replace outgoing chief António Guterres, the United Nations Security Council has been forced into recommending a caretaker leader.",
-    "Pending approval from UN’s General Assembly, Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027.",
+    "Having failed to agree a permanent secretary-general to replace outgoing chief António Guterres, the United Nations has been forced into appointing a caretaker leader.",
+    "Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027, after being recommended by the UN Security Council and appointed by the General Assembly.",
     "The to-do list awaiting both Pollard and whoever eventually takes on the permanent role is daunting. The UN is strapped for cash and hampered with an organizational structure that many see as outdated and prone to stifling action on some of the world’s most pressing matters. The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues.",
     "To assess the many challenges facing the UN and its next leader, The Conversation turned to leading experts across five continents and asked them a deceptively straightforward quesion: what needs to be fixed and how should one go about that?",
     "Anjali Dayal has previously received research funding from the US Institute of Peace.",
@@ -1325,6 +1455,23 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNzJfdXJaeEdhTXN2U19KeG43NUlIbFQwMzBDLUZab2lQU00tNFZPQm1va3ZDSGFFdzR0TTFVa0lULVJtRlV2XzJpTnRMZmM3clA2ZW9zdTh5S3YtYURoN0R6ejZuZUNUZTBaeWttY2RXZDlGU0QxSGdvTDAzbkV1cU1VeUU0UmtGOUhJekpB?oc=5",
    "paras": [
     "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. ProPublica"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-propublica-3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaAoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
+   "author": "",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
+   "paras": [
+    "How Trump’s Crypto Company Funneled $366M to Him and His Sons ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1412,23 +1559,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
-   "author": "",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHNkOFdPM3BsWHJWdTdPOGMtSDB0OUEycTNKTHJsVXNyZ1czcmUyWm42ZkFkZ1F3RFl1c0NndldDdEtlQS1EQ1FoX25pd29YLXpQYWFrcEd1NldMRzVmS2FqSHVraXdSMFRSYU80b1R0WjFlaG1VSVExa190VklIVGY4UWhySWt4OUYyYXJ0enY2QzVIdWNFOVBIc2w3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZ?oc=5",
-   "paras": [
-    "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-grist-TEzeC1uNXJwSVFYSHlZNVQ0VEdOblNLaUZfNAoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1438,6 +1568,23 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PaHZkZDlWUDQ4UllrYUNVWWl4a25TWmVBV2NYdGlGd2cyYUNXcUpaRDFRR2VRbDNsVVpYc05YSGVKVjJtbXVMNFoxVGZEOFZseWZqRk9EQlhMSVlPTTEzeC1uNXJwSVFYSHlZNVQ0VEdOblNLaUZfNA?oc=5",
    "paras": [
     "You had BAAJA questions. Experts didn’t agree on the answers. Grist"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
+   "author": "",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHNkOFdPM3BsWHJWdTdPOGMtSDB0OUEycTNKTHJsVXNyZ1czcmUyWm42ZkFkZ1F3RFl1c0NndldDdEtlQS1EQ1FoX25pd29YLXpQYWFrcEd1NldMRzVmS2FqSHVraXdSMFRSYU80b1R0WjFlaG1VSVExa190VklIVGY4UWhySWt4OUYyYXJ0enY2QzVIdWNFOVBIc2w3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZ?oc=5",
+   "paras": [
+    "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1615,31 +1762,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-route220and271inwinter2026servicechanges",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Community Transit Boosts Route 220 and 271 in Winter 2026 Service Changes",
-   "author": "Stephen Fesler",
-   "date": "2026-12-19",
-   "url": "https://www.theurbanist.org/community-transit-boosts-route-220-and-271-in-winter-2026-service-changes/",
-   "paras": [
-    "Community Transit has implemented a minor winter service change , which started on Saturday, December 12. The bulk of the changes adjust trip times, but two bus routes are seeing increased frequencies.",
-    "Service on Route 220 between Smokey Point and central Arlington has improved from hourly frequencies on weekday afternoons to every 40 minutes from 1pm to 7pm. A total of six trips have been added to improve frequency on the route.",
-    "Located 10 miles north of Everett, Arlington has been a fast-growing suburb, quintupling its population from 1990, when it had just over 4,000 residents. That growth has happened through new greenfield subdivisions and through a handful of annexations, like Smokey Point in 1999. Throughout this rapid growth, transit hasn’t always kept pace, but the boost to Route 220 will go a small way toward improving that.",
-    "Community Transit’s planned Swift Gold Line bus rapid transit service intends to further boost Arlington’s options, with a 2031 opening tabbed. The planned route will feature a northern terminus at Smokey Point Transit Center, and the agency is considering a future northern extension.",
-    "Meanwhile, the longer-distance Route 271 between Gold Bar and Everett Station is benefiting from the addition of more weekend trips. Community Transit is investing in eastbound weekend trips from 6:30am and westbound weekend trips at 9:55pm on Saturdays and 9pm on Sundays. This will expand service hours on the route.",
-    "Traffic snarls on Highway 2 are notorious, and Route 271 provides an alternative for folks not wanting to be stuck behind the wheel in stop and go traffic, contributing to that congestion.",
-    "Both routes are seeing schedule adjustments to trip times by five to 15 minutes on weekends. Community Transit is also making schedule adjustments to trip times on a spate of routes, including on two Community Transit-operated Sound Transit express bus routes. The trip time adjustments affect Routes 109, 120, 209, 240, 280, 532, 535, and 901.",
-    "Looking ahead to 2027, Community Transit said it anticipates only minor service changes in March and September, indicating the possibility of service additions would likely wait until September to support the transition of contracted bus services operated by Transdev to in-house by the transit agency itself.",
-    "However, a bigger shift will be underway in Snohomish County as Everett Transit fully merges under the management and taxing authority of Community Transit on April 1, 2027. That will eventually provide more financial resources to increase bus service in and around Everett beginning in 2028. Public consultation for planning an integrated bus network and expanded service will commence in January.",
-    "Bigger changes and augment services are on the way, but for now Community Transit is largely in a holding pattern."
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/data-src-image-7b54612c-b298-474b-b92b-bcfb5dad77d5-1-.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-kuow-Y5UkZyeEtfeVlWOFBqS1R6NWlWZ3hDY2JzdkUoc5",
    "srcKey": "kuow",
    "cat": "local",
@@ -1649,60 +1771,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnMyd3ptVVl6d0FVNTktQ09yRGZuTEtkWldJR216aGE5Vm5iWlJBd3FLZVRMV0RTdWZQMm9rWVJ0d0ZXeWptUUZqWEF0ZldCTURvMmJpekVOR3ZEaEJ0TTJ5X0VDUlhwTWdJbWJMSjc1bWV4VGhTZzVhR1hCamtrSHNHQVY5UkZyeEtfeVlWOFBqS1R6NWlWZ3hDY2JzdkU?oc=5",
    "paras": [
     "Volunteers step up to help Northwest’s wayward pelicans KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-ogcom20261218fridayroundtablemodeltrains",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Friday Roundtable: Model Trains",
-   "author": "Michael Smith",
-   "date": "2026-12-18",
-   "url": "https://seattletransitblog.com/2026/12/18/friday-roundtable-model-trains/",
-   "paras": [
-    "The holiday season is a great time of year to enjoy detailed, hand-crafted model train displays. For the new few weeks, model train layouts will be on display in Tacoma, downtown Seattle, and north Seattle.",
-    "The 30th Annual Model Train Festival starts today at the Washington State History Museum in Tacoma. Open until January 1, the Model Train Festival hosts layouts from local model train clubs across four floors of the museum. The Washington State History Museum is also home to the largest public model railroad layout in Washington.",
-    "Eight model train clubs will have layouts on display through out the festival, including Puget Sound Model Railroad Engineers , The 4th Division of the Pacific Northwest Region , Boeing Employees Model Railroad Club , European Train Enthusiasts , Mount Rainier N-Scale , Evergreen Chapter, Morse Telegraph Club & Operation Life Saver , Pierce County Lionel Club , and Kitsap Live Steamers . Several other groups and individuals will have layouts on display on select dates. Click here to learn more about the Model Train Festival and purchase tickets ($17). The Washington State History Museum is conveniently located next to the Union Station stop on the T Line.",
-    "In Seattle, Sound Transit has partnered with the Downtown Seattle Association to create a model train display at 6th Ave and Pine St. Designed by Jason Puccinelli, the interactive display features a model Sounder train and the Seattle Center Monorail. The Holiday Train is running until January 3 and is located one block from Westlake station.",
-    "In north Seattle, Swansons Nursery has a holiday model train on display until January 3, 2027."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_2621.jpg?resize=525%2C350&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-zeHI0OWVWdXlGdGx6ckE4a2ZfazdDQzdSRURRoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle’s plan to increase housing construction clears key hurdle",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNanF0MDdPYk5aejdrcGV3QWhTS3ZRMVpobWUtLVlkamF5bjdpLXA3bEh2WTJRS2FiVi1zS3BfaV9TY3dnZFdfTkthMU4taWxYSnBJRTBxeXNQdWp6dUxCSGp1Wloyd0RQOEV6QkFsN0NINHViSThNbHl0RmQxcllNZlVhOFBqYU1WSExOQmFGRVIzUDJyUG5zeHI0OWVWdXlGdGx6ckE4a2ZfazdDQzdSRURR?oc=5",
-   "paras": [
-    "Seattle’s plan to increase housing construction clears key hurdle KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-BCN2w4QnhYLTBxa1dOTDAtS0QyWHZMWnBLRGkoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Edmonds district gave contract to principal after reporting him to state",
-   "author": "",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGY5ZWh6VGo2RFd2c0NHYUtJalh3WDhfZnJDcF9tRjhKOUtVR1JXa1dDbUptYUlNZi1SaEhzc3JDUlZ2SW5fMHdkbktGbm5XMUNwV3NYbDRjOUtDcFVrUkIwbGVyUmdpZFhuXzcwZEdaNG9Zb2M0TFJpcndOX1NUbkMzc1ozTEVYY0FKWlBCN2w4QnhYLTBxa1dOTDAtS0QyWHZMWnBLRGk?oc=5",
-   "paras": [
-    "Edmonds district gave contract to principal after reporting him to state InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1728,15 +1796,15 @@
    "annos": null
   },
   {
-   "id": "f-propublica-1UeDFraGZVMHIwajh0UkZBb20tUk5qSnA0WkEoc5",
-   "srcKey": "propublica",
+   "id": "f-invw-NZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9noc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+   "title": "An Oregon law limiting restraints on incarcerated pregnant women left out county jails. A new bill could change that",
    "author": "",
    "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFVGZWxIVkM5VlBDdHlaM0NqdkU4MWNiSkZRY2IxaWRMTjdaY2JkRk95cUNUTVIzcUppbmhxbW5CT1hRdUdtRzhIZHltMEEwM2VCVzJRbzhlaVZWVkx3Mnh4aHNZZHhQMnBaYzZwYmdXcTNDQTJ3M0NBNk1UeDFraGZVMHIwajh0UkZBb20tUk5qSnA0WkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEhzSmRaclRjSU16TEs3MnN1Yi1nSjRnb1dvcHZMcENxc1czNTlFSTM5RHpTQy1QWmVPb3k4Z0tNSXh3QjJfNTRyQWhNX1dvS1YzSlRuU1lPdXdFcWQ3OVZDaDlVd3RHeHRvY1BzeExwSC1mZnNaSUo1dHpvVDZVV1FhSnByTlJQNFJNZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9n?oc=5",
    "paras": [
-    "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme ProPublica"
+    "An Oregon law limiting restraints on incarcerated pregnant women left out county jails. A new bill could change that InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1773,23 +1841,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByMFR6eE5lQjlRWWI4Smw3Q0dIVUNtQmFQNkFvOGFfa2hOYUo3UjJTbmNWVEo5UG9ZeFpyZm15aFVaS09TSW1SSUsxdmJpUWlzS2U0WF9QaHFSVU1VMXdhTzlfSXFUN25rTG5fOTdNNGg4ZkhwVUhacGlySTM?oc=5",
    "paras": [
     "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy. ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-VSbzJRNFVqQ2ZQNUxLWlRaelZXNURsaUdwLW8oc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "An Ex-CEO Told the FBI He Illegally Bankrolled Top Democrat Brian Schatz’s First Senate Election",
-   "author": "",
-   "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcC1UaUtqaXFuR0p0SDQ5cUdaSlVoWmJGOW1IYjdUYlRvVGl0QXRWWGo1YVFWMUhtUXJ0LWx4Z0kxSC1zVWFQTGNvazBZc3FodzVObi10T19UVnhneXI1cDZqQ1pPNjdmS09tSGV2SHY0aVh6eE80OHVSbzJRNFVqQ2ZQNUxLWlRaelZXNURsaUdwLW8?oc=5",
-   "paras": [
-    "An Ex-CEO Told the FBI He Illegally Bankrolled Top Democrat Brian Schatz’s First Senate Election ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1927,23 +1978,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/032825_driftwood5409.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-lMEk3YmstNkw5c1dZMTN0Y1JBNHhYTF9ULTlnoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "Voters are fed up with for-profit utilities, but they keep rejecting ‘public power’",
-   "author": "",
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUThHNXRYMm45N2xTcEV3WGZ2LXF5cXhhZUhJYVkyWGM3MXJHU0Ftd2FZcjdBcmx3dTlyNkh3MXJUSkxaMDZXSmRJbUpKNW5ONkVpZTljbVlXTTZ2dlJoMW5DRUtFb2k3bHVNS1M2RUtST2pUbDRBRUpjaUplMEk3YmstNkw5c1dZMTN0Y1JBNHhYTF9ULTln?oc=5",
-   "paras": [
-    "Voters are fed up with for-profit utilities, but they keep rejecting ‘public power’ Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
