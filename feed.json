@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-25T21:00:22.178Z",
- "builtFor": "2026-12-25",
- "builtHour": "13",
- "count": 92,
+ "builtAt": "2026-12-26T19:48:44.530Z",
+ "builtFor": "2026-12-26",
+ "builtHour": "11",
+ "count": 87,
  "sources": [
   {
    "source": "bbc",
@@ -31,8 +31,8 @@
   },
   {
    "source": "emerald",
-   "count": 5,
-   "via": "google-news"
+   "count": 1,
+   "via": "feed"
   },
   {
    "source": "geekwire",
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 5,
+   "count": 4,
    "via": "google-news"
   },
   {
@@ -86,6 +86,492 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-ttlesthirdactandmoreoftheyearstopstories",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Microsoft’s buyouts, Zuck’s superyacht, Seattle’s ‘third act,’ and more of the year’s top stories",
+   "author": "Todd Bishop",
+   "date": "2026-12-26",
+   "url": "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/",
+   "paras": [
+    "After letting Claude join last week’s year-end show , we reconvene without the AI to discuss GeekWire’s top stories of 2026. We start with Microsoft’s voluntary exit offer and why many of the employees taking it are actually on board with AI. Then we revisit Zuckerberg’s superyacht arriving in Seattle on the same day Meta disclosed 1,400 local job cuts.",
+    "We also discuss the defense tech boom in the region, led by companies including Shield AI , Anduril and Overland AI. It ties into the idea that Seattle has entered a “third act” of intelligent machines that builds on its history in aerospace and software.",
+    "Other topics include Washington’s new millionaires tax, the founders and tech leaders leaving for other cities , and the shift to forward-deployed engineers, as some startups start to look more like consulting firms than product companies.",
+    "Plus, a brief cameo from a familiar voice.",
+    "Here’s the full list of stories discussed on the show, in order of appearance.",
+    "Subscribe to GeekWire in Apple Podcasts , Spotify , or wherever you listen."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2023/03/GeekWirePodcast.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-hiftingld29pledgingactiononaffordability",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Progressives Sweep a Shifting LD29, Pledging Action on Affordability",
+   "author": "Carolyn Bick",
+   "date": "2026-12-26",
+   "url": "https://www.theurbanist.org/progressives-sweep-a-shifting-ld29-pledging-action-on-affordability/",
+   "paras": [
+    "The Blue Wave that swept the nation also swept the state of Washington, where Democrats successfully flipped 10 seats for a supermajority in the state House.",
+    "But in some areas of the state, there was another wave within the Blue Wave, as more progressive candidates took seats held previously by more moderate Democrats in both the House and the Senate.",
+    "The 29th Legislative District , which encompasses most of Tacoma and small pockets of other areas, such as Lakewood, Fife, and the Puyallup Tribe of Indians’ reservation, was one such area. Even though all three general election races were between Democrats, it was the more progressive candidates who won out — even if the more moderate Democrat was the incumbent, as was the case in the race for Position 1.",
+    "Outgoing Rep. Sharlett Mena successfully won her bid against fellow Democrat David Anderson for the district’s Senate seat that longtime Sen. Steve Conway has held for 34 years. Voters elected legislative newbies Krista Perez (Pos. 1) and Patrick Stickney (Pos. 2), choosing them over six-year incumbent Rep. Melanie Morgan and Tacoma Deputy Mayor Joe Bushnell respectively. The Urbanist endorsed all three candidates over their opponents.",
+    "All three candidates had distinctly more progressive platforms and solutions to critical issues, such as the affordability crisis, than their general election competitors. At the same time, these promises weren’t just idealistic pies in the sky: each candidate expressed a desire to hit the ground running once in office.",
+    "Stickney, Perez, and Mena each told The Urbanist that they felt it was a blend of their platforms and concrete policy ideas that propelled them to office.",
+    "They also said that, from the outside, and based on the election results alone, the district might suddenly look more progressive. But in reality, each candidate felt that the election results spoke to a more gradual, global shift, as the district became more diverse and as families — all families — became more cost-burdened, and as the federal administration shifted towards more and more extreme immigration policies and actions.",
+    "Mena said that she is excited to step into Conway’s seat. She said that she respects the outgoing senator’s hard work for workers’ rights and for unions, but also sees that it is “time for a change,” especially with the worsening climate crises and the advent of massive data center buildout , and the backlash to their associated environmental and societal costs.",
+    "“This is a really, really difficult time, and we're going to face a really difficult budget that's coming up,” Mena said. “We want things to change, and we want to have a budget that sustains and that isn't overburdening working people. We're going to have to change it one bill at a time, one year at a time, over a long period of time.”",
+    "Mena sees “a willingness for me and from other new members that are coming in to change fundamentally the way that we do budgeting and change fundamentally the way that we do things that are more equitable, inclusive, forward-looking. I'm looking to bring some fresh energy and fresh perspective.”",
+    "Both Perez and Stickney feel similarly. They see their progressive policies as assets that secured their seats in races against known politicians.",
+    "Perez even weathered a post-primary surprise that could have shaken up the race, after she crashed her pickup truck into parked cars, refused a breathalyzer, and was arrested on suspicion of driving under the influence in August. Perez pleaded not guilty to the DUI charges. She continues to decline to discuss the case until the verdict is determined, alluding to advice from her attorney. Statements from her attorney drew flak, after he characterized the DUI arrest as a minor infraction and no big deal.",
+    "“I do wish it wasn't taking so long and I would love to be able to have the opportunity to speak on it as soon as I'm able to,” Perez told The Urbanist . “It's really, really important to me to be transparent and just communicate on the issue whenever I can.”",
+    "Despite garnering fewer votes than Bushnell in the primary, Stickney said that he feels the reason he won the election against the sitting deputy mayor with a demonstrated legislative track record was in part because the primary was chock-full of Democrats. Voters just needed to see who would make it to the general, and make policy-based decisions from there.",
+    "Perez’s campaign raised the fact that Morgan was one of the only Democrats to vote against the millionaires tax this spring, which may have contributed to voters’ openness to cast their ballots against the incumbent. But even more fundamentally, she said, voters seemed surprised to see someone on their doorsteps at all.",
+    "“Quite frankly, it wasn't necessarily what I campaigned on, but that I showed up at the doors to speak with constituents,” Perez said. “I can't tell you how many people said, ‘Oh my goodness, it's so good to see you here!’ Or, ‘Wow, I've never seen somebody on my doorstep.’ So that was really, really interesting as well, and really impacted me a lot, because I heard that so much.”",
+    "Stickney estimated that he personally knocked on 12,000 doors, while volunteers and short-term campaign staff knocked on another 4,000. The main issue at each of those doors?",
+    "“It was affordability, 100%. [The] rising, rising costs of groceries, insurance, utilities, gas — you name it,” he said. “People were worried about how they were going to make ends meet, making sure that there were good job opportunities, making sure they could stay in their home. Those were the things that people were really concerned about that I heard from them.”",
+    "Both Perez and Mena heard the same during their own campaign outreach efforts. Mena said that the affordability crisis facing many of the folks she spoke with on the campaign trail was one of the main reasons they said they would consider voting for her over another candidate. Perez noted that, in her conversations with voters, the issue surfaced again and again, whether they were talking about housing, childcare, or access to workforce opportunities.",
+    "When it comes to affordability issues, Perez said, she approaches them from a workforce and economic development perspective. She hails from a working class family, and is herself an entrepreneur.",
+    "To that end, once in office, she said, she plans to support legislation focusing on wage theft and wage protection alongside the carpenters union, and introduce legislation to create a business inspection bill of rights.",
+    "Legislation around the former issue, HB 2191, failed to pass earlier this year. Introduced by Reps. Julio Cortes (D-Everett, 38th LD) and Edwin Obras (D-SeaTac, 33rd LD), the bill concerns accountability for construction workers’ wages and benefits.",
+    "“I'm making it a priority to pass it this year,” Perez said. “Something unique about the 29th is we are a working-class district and we're heavy and dense with union members, [so] anything that is supportive of working class folks, like being able to earn money and be protected … is not just right up my alley, but it's really in the best interest of the constituents of the 29th.”",
+    "She said that the second piece of legislation, an inspection bill of rights for businesses, is less defined but still important. The legislation would streamline the inspections process for businesses, and lay out a clearly communicated set of regulatory requirements they have to meet. Perez said that she believes this would particularly help small businesses, which are often composed of just one person, a few family members, or a couple people struggling to navigate different state requirements.",
+    "Stickney comes from a low-income family himself, and said that he understands how decisions in Olympia can harm or help families like his. To that end, he said, he is interested in tackling surveillance pricing , which has an impact on the affordability of nearly every consumer item, including groceries.",
+    "Surveillance pricing is the practice of using a person’s personal data and internet behavior to figure out how much they are willing to pay, and adjust prices accordingly. This can lead to higher prices for some customers versus others, as well as driving up prices across the board. Companies including Target, Walmart, JetBlue, and Instacart have faced scrutiny, backlash, and even litigation over alleged surveillance pricing on their online platforms.",
+    "In October, Seattle became the first city in the U.S. to ban the practice . On December 16, New York City became the second.",
+    "Stickney said that Rep. Mary Fosse introduced a bill to ban surveillance pricing and surge pricing on goods throughout the state last session. While that bill died in the Appropriations Committee, Stickney said that he knows it will come up again in the future. When it does, “I really want to do whatever I can to really support [Fosse’s bill], and make sure that we're able to get that over the finish line,” Stickney said.",
+    "Mena is also focused on affordable food access, but she plans to focus on where the food starts: in agricultural spaces. She will be chairing the Senate Agriculture and Natural Resources Committee. She will also be the vice chair of the Labor and Commerce Committee, and will be on the Ways and Means Committee.",
+    "“I can use those tools to really support the agenda of the people of the 29th and bring that really comprehensive perspective, especially in the [agriculture] space, as we grapple with food insecurity in our district and across Western Washington and the state,” Mena said.",
+    "Likewise, she is considering the needs of the workers. Last session, Mena co-sponsored the Collective Bargaining Pathways for Farm Workers, which would grant collective bargaining rights to farmworkers. The National Labor Relations Act excludes agricultural workers from collective bargaining.",
+    "“As the daughter of farmworkers, that's really, really important to me,” Mena said. “I've spent a lot of time meeting with growers, meeting with farm workers, and I think the momentum is there.”",
+    "She does anticipate the bill to have some costs associated with it — “that will be our biggest challenge” — but sees giving agricultural workers bargaining power a non-negotiable in the current political climate.",
+    "Perez noted that her platform seemed to resonate with lifelong Republicans, too.",
+    "“The conversation at the doors was interesting,” Perez said. “Under the current federal administration, [these voters] felt they […] were no longer in alignment with the Republican Party.”",
+    "This seemed to be in large part due to the federal government’s actions, especially those surrounding Immigrations and Customs Enforcement (ICE).",
+    "“In our district, we do have a lot of ICE activity. And our immigrant community has been hit particularly hard in the 29th, because we do have a large immigrant community,” Perez said. “I think that experiences like that also really brought to the surface what's important and the things that we can no longer be silent about. And, as we know, with the current administration, that activity has only increased. So I think there's contributors like that. […] What I heard often and what was part of my conversations was that folks were ready for a change.”",
+    "Stickney wants to be a direct part of that change. Another piece of legislation he is interested in bringing forward has to do with immigration, specifically limits on contracting with private detention companies like The GEO Group.",
+    "Until it sold the facility to the federal government in November, GEO Group ran the Northwest Ice Processing Center in Tacoma. The private detention company faced numerous scandals , ranging from inhumane conditions to wage theft.",
+    "In November, the Trump administration purchased the Tacoma detention center for $453 million , seven times GEO Group’s own valuation. Against the backdrop of repeated state efforts to inspect the facility spanning multiple years, using federal power to shield the facility from state regulators appears a possible motivation for the purchase and exorbitant price."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/LD29-2026-three-candidate-campaign-photos.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-earinreviewstandoutvoicescolumnsfrom2026",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "The Year in Review: Standout Voices Columns from 2026",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://southseattleemerald.org/voices/2026/12/26/the-year-in-review-standout-voices-columns-from-2026",
+   "paras": [
+    "2026 was another big year for the Voices section : Our newsletter, The Roundup , was humming and I enjoyed being in your inboxes all year long with the latest news and happenings in the South End. And, as always, our columns and opinion pieces showcased the different voices around our community and allowed so many folks to be heard in the collective conversations regarding our community.",
+    "This year, it feels like the overarching theme of the section revolves around the central questions: who gets heard? Who's overlooked? And ultimately, who makes the decisions that impact South End residents?",
+    "Before I get to highlighting a selection of articles that lean into those themes, I want to say, Thank you. To everyone who read an article, shared an article, submitted an article, made a donation — all of you are what keeps this thing going and I want everyone to know how much I appreciate the support and participation.",
+    "Having our founder, Marcus Harrison Green, spend time as a columnist was truly a highlight of my year. I got to edit my mentor, which was special. Working with Marcus on these stories also allowed for so many deep conversations on tough topics, which bolstered my own understanding, and hopefully that translated to readers as well.",
+    "This story, which came in the days after the tragic shooting at the Bite of Seattle, was a standout this year. It exemplifies a core value that we have at the Emerald , which is providing a South End based perspective on the major events in our city. Here, Marcus examines the disparity of how our city responds to gun violence depending on where it happens. This is the type of story you will only read in the Emerald . This is what makes us special.",
+    "Unsolicited op-eds, written by people who live in our neighborhoods, have always been a staple of the Voices section. And, I’d argue, another thing that makes the Emerald unique. Any of our readers that have a concern, or an issue impacting themselves and their neighbors, can send a pitch.",
+    "In this article, Rainier Beach resident Sara McNally holds Starbucks accountable for the major corporations' short-lived time in her neighborhood. And she doesn’t stop at criticism — she also offers the coffee giant a few suggestions on what they can do moving forward to rectify the situation. This is a great example of a community member using our collective platform to advocate for an issue they have a personal stake in.",
+    "Over the years, Emerald columnist Gennette Cordova has become one of my favorite writers to read. Not only does she have a strong and authoritative voice, and a general fearlessness when tackling tough topics, but she works well in gray areas and parsing the nuance of complex topics.",
+    "I picked these two articles from Gennette because they both approach situations that are deeper than a simple “right” or “wrong.” In the aftermath of the Seattle Center Shooting, when then police chief Shon Barnes announced his resignation, there was an influx of Black leaders calling for him to keep his job. Gennette’s article balanced the understanding of why Black folks feel the responsibility to protect Black people in power, while also acknowledging that a Black police chief is not the fix to anti-Blackness in policing.",
+    "In her reflection on I-638, she acknowledged that voters passed the legislation, which they have the right to do. But our morals don’t exclusively live at the ballot box, and just because a law is passed doesn’t make it humane.",
+    "These articles challenge what we think about representation and the ways we show up for each other. Whether you agree or disagree, they are both thoughtful pieces that are worth revisiting.",
+    "I love this article by Adonis Duckworth. A lot of y’all will know him from running for City Council, or his work in city government (he’s currently a strategic advisor for SDOT), but outside of all of that, he’s just a guy from the South End. Not every article in the Voices section is about criticizing politicians or demanding justice. We also celebrate the beauty of our neighborhood and cheer when our neighborhoods win. Here, Adonis reminisces on his childhood trying to find a place to skateboard and how much it means for the current generation of skaters to have this brand new skatepark in their backyard."
+   ],
+   "img": "https://media.assettype.com/southseattleemerald/2026-11-03/e0j2mh5i/2026.08.25-Rainier-Beach-Skatepark-by-Messiah-Fagerholm-002.jpeg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-coptersneededtolandsickkidsatthehospital",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Laurelhurst Community Council Isn’t Sure Helicopters Need to Land Sick Kids at the Hospital",
+   "author": "Nathalie Graham",
+   "date": "2026-12-26",
+   "url": "https://www.thestranger.com/news/laurelhurst-community-council-isnt-sure-helicopters-needed-to-land-sick-kids-at-the-hospital/",
+   "paras": [
+    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. Last week, the Seattle subreddit dredged up a long-time drama between the Laurelhurst neighborhood and Seattle Children’s Hospital about its helicopters. Seattle Children’s is the […]",
+    "The post Laurelhurst Community Council Isn’t Sure Helicopters Need to Land Sick Kids at the Hospital appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Laurel-Hurst-Childrens-Hospital.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-sorgshownewshourextrasnewswrap1798238032",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "News Wrap: Finland says it shot down likely Russian missile",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-26",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1798238032/",
+   "paras": [
+    "In our news wrap Friday, Finland says a projectile shot down over its airspace earlier this week appears to have been a Russian cruise missile, days of flooding in the Democratic Republic of the Congo have killed at least 115 people and Pope Leo invoked the suffering of children in war zones, including Gaza, in his Christmas message from the Vatican."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/0e2a6222-3ec5-4241-a76a-fe86ca40c5e6.JPG",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ewshourextrastreeswithapurpose1798227713",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Christmas tree sale connects firefighters with community",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-26",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/trees-with-a-purpose-1798227713/",
+   "paras": [
+    "How a Christmas tree sale connects firefighters with their community"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/aec706b5-b57b-45de-99d3-f0fbd5b92681.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-newshourextraschristmasclassic1798234639",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Why \"It's a Wonderful Life\" still resonates after 80 years",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-26",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/christmas-classic-1798234639/",
+   "paras": [
+    "Why \"It's a Wonderful Life\" still resonates after 80 years"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/e838d517-382b-41b3-b7e5-f9ddb6369931.jpeg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-er252026pbsnewshourfullepisode1798174801",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "December 25, 2026 - PBS News Hour full episode",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-26",
+   "url": "https://www.cascadepbs.org/show/newshour/episode/december-25-2026-pbs-news-hour-full-episode-1798174801/",
+   "paras": [
+    "December 25, 2026 - PBS News Hour full episode"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/9c749a34-a4dd-4a15-a56a-24b1cdbb121b.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-satleast4peopleingazaandothermideastnews",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "author": "The Associated Press",
+   "date": "2026-12-26",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "paras": [
+    "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-s1158451photosphotographyglobalebolanuns",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+   "author": "Marc Silver",
+   "date": "2026-12-26",
+   "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+   "paras": [
+    "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+    "(Image credit: Top from left: Tommy Trenchard for NPR; Viraj Nayar for NPR. Bottom from left: Stuart Tibaweswa for NPR and Tommy Trenchard for NPR.)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-yearanotherchatwiththemaninthebigredsuit",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Perspective: Another year, another chat with the man in the big red suit",
+   "author": "Scott Simon",
+   "date": "2026-12-26",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+   "paras": [
+    "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/640x481+0+0/resize/640x481!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fc0%2Fe5caf691407ebb8294d232a91f88%2Fss-xmas-essay.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-oharamattackkillsdozensofchadiansoldiers",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Boko Haram attack kills dozens of Chadian soldiers",
+   "author": "The Associated Press",
+   "date": "2026-12-26",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "paras": [
+    "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-s15860973virginiarainwatercaptureclimate",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "How one family went from auto shop owners to environmental campaigners",
+   "author": "Katherine Hafner",
+   "date": "2026-12-26",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "paras": [
+    "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-090358aheadof2028vancenavigatesthevptrap",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Ahead of 2028, Vance navigates the VP trap",
+   "author": "Danielle Kurtzleben",
+   "date": "2026-12-26",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "paras": [
+    "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-aythewomengroomedbytheirfemaletherapists",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘She said, your eyes just took my breath away’: the women ‘groomed’ by their female therapists",
+   "author": "Charlotte Lytton",
+   "date": "2026-12-26",
+   "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
+   "paras": [
+    "Record numbers of people are using their services. But with anyone able to call themselves a counsellor, and little oversight, lines are often crossed – with devastating consequences",
+    "All of Carla’s therapy sessions ended the same way: a hug, and the words “this is what safe feels like” whispered in her ear. These small acts would mark the beginning of a relationship in which the professional and personal would become dangerously blurred. Within six months, Carla’s therapist had convinced the then 28-year-old to cut off her own family and call her “Mum” before moving into her home, where Carla (not her real name) began abusing alcohol and drugs, and ultimately attempted to take her own life. Reliving the events of last year now is excruciating, Carla says. “It feels like I’ve left a cult.”",
+    "Record numbers of people are using therapists, with 37% of Britons having sought professional help in their lifetime, according to the British Association for Counselling and Psychotherapy (BACP). Yet, despite being on the frontline of people’s mental distress, practitioners do not have to adhere to any professional standard. Anyone can call themselves a psychotherapist or counsellor – whether they have any qualifications or not. For many, therapy can be a vital resource that helps them to cope with life. But for those who end up being “treated” by dangerous and fraudulent people, it can derail them. Clients report becoming victims of sexual or financial exploitation; having happy marriages broken apart by therapists’ interventions; and being left with lasting psychological damage. For women groomed by female therapists, there can be further confusion, they say, as apparent friendship and maternal “warmth” can disguise the manipulation to come."
+   ],
+   "img": "https://i.guim.co.uk/img/media/31fe0b52efdda88ce81d009e6b4831bfe339f374/797_0_6457_5165/master/6457.jpg?width=140&quality=85&auto=format&fit=max&s=6105324dd46516d188572b03cf9fad5d",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-c26aicrashelninothreatsglobaleconomy2027",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "author": "Heather Stewart Economics editor",
+   "date": "2026-12-26",
+   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "paras": [
+    "The world showed more resilience than expected in 2026, but a range of forces could upset its stability",
+    "The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year."
+   ],
+   "img": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2339eb3c98a3c9050f34e633cd9e39bc",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-omfood2026dec27christmasfestiveleftovers",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘Tastes like a celebration’: our favorite leftover recipes, from extra cheesy enchiladas to zippy cranberry scones",
+   "author": "Pati Jinich, Alexis deBoschnek, Joe Sasto, Ben Mims",
+   "date": "2026-12-26",
+   "url": "https://www.theguardian.com/food/2026/dec/27/christmas-festive-leftovers",
+   "paras": [
+    "Wondering what to do with all that turkey, cranberry sauce and roast veg? Five delicious ways to use them",
+    "Download the Guardian’s Feast app , featuring more than 8,000 recipes by dozens of global chefs",
+    "Who doesn’t love those lazy days between Christmas and new year, when the days feel long and the leftovers abound? If you want to do something more than just heat up last night’s turkey, we’ve got ideas for you. From Mexican legend Pati Jinich’s colorful enchiladas to Alexis deBoschnek’s cranberry scones, these recipes from the Feast archives offer unfussy ways to reimagine festive flavors."
+   ],
+   "img": "https://i.guim.co.uk/img/media/40eda38764c4a03031861bfa82dfc325c3986335/0_2841_10652_8522/master/10652.jpg?width=140&quality=85&auto=format&fit=max&s=7701b50b67961052562d42f5fa4bce90",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-26marriage20yearsdivorceadvicereasonswhy",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help | Philippa Perry",
+   "author": "Philippa Perry",
+   "date": "2026-12-26",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+   "paras": [
+    "Data shows more divorces are happening at the two-decade mark. Here are some reasons why – and how to tackle them",
+    "According to figures from the Office for National Statistics, the seven-year itch that many marriages face has been overtaken by the 20-year glitch . The data shows that more than a quarter of divorces between opposite-sex couples in England and Wales happen after two decades or more together. The seven-year itch hasn’t disappeared; after that amount of time, it becomes difficult to maintain the charming version of ourselves that we presented during courtship. That may be the first test of a marriage. The 20-year hurdle is less about itches and more about what one partner can sustain. And the question may have shifted from whether you can live with the person you married to whether you can keep living with the marriage you’ve created together.",
+    "Women in heterosexual relationships write to me on my Substack about partners who do their share of housework when asked, but can’t tell you which dentist the children see, when their next appointment is due or whether their school shoes need replacing. Too often, the woman carries the responsibility for remembering, planning, organising and anticipating. Her partner may believe they share the work because he does what she asks. If she complains about the mental load, he tells her to give him a list, adding another responsibility for her. Men write to me because they want to know how to persuade their wives to have sex with them.",
+    "Philippa Perry is on Substack , and her latest book, Shrink Solves Murder, is out now",
+    "Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here ."
+   ],
+   "img": "https://i.guim.co.uk/img/media/55f266126ee38eb3984dcdbe9176784c63e01e67/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=91ee5fd8cda4927c61c686a864a8de6e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-nepleaseshowerethanhawkewithalltheawards",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+   "author": "Stuart Heritage",
+   "date": "2026-12-26",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+   "paras": [
+    "Mushroom trips! Foot fetishes! Season two of this remarkable detective show is full of oddball characters and moments of tender beauty. It deserves to be huge",
+    "There is a very solid argument for calling Sterlin Harjo the most underappreciated showrunner working today. Here is the man who brought us the unbeatable Reservation Dogs , a tender, beautifully observed comedy that critics loved with all their hearts, even though this failed to translate into meaningful viewership or appropriate awards recognition.",
+    "You could also argue that The Lowdown is Harjo’s reaction to all this. Unlike Reservation Dogs, which was specifically about the experiences of young Native Americans living in current-day Oklahoma, this is far more mainstream. More specifically, some of the actors happen to be very famous indeed."
+   ],
+   "img": "https://i.guim.co.uk/img/media/55a1d4189ec85eef845519dacde4a8ab28abe005/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=3f4e603628f23493d5ec63ac6f92384b",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-neheist30000bottlescrimemarchesiantinori",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+   "author": "Angela Giuffrida in Bargino",
+   "date": "2026-12-26",
+   "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+   "paras": [
+    "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art",
+    "In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing. The setting is serene, much like an art gallery. But Renzo Cotarella, the chief executive of Marchesi Antinori, a family-owned business founded in the late 1300s and best known for its prestigious Tignanello and Solaia reds, is feeling anything but.",
+    "More than two months have passed since Antinori was targeted in the biggest wine heist in Italy’s recent history . The theft followed two smaller ones at high-end Italian wineries this summer and underscored that thieves were becoming more daring in their quest to get their hands on a product whose growing value has made it as appealing to criminals as artworks."
+   ],
+   "img": "https://i.guim.co.uk/img/media/db5cf5b9ba32e85cd4611fe5168ebdea9aa4fb7d/222_0_6563_5250/master/6563.jpg?width=140&quality=85&auto=format&fit=max&s=cb63c1be619c5f774a878379c99ef5bb",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescj4ggx43ek5poatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmq55l7xl5qpoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm3ee3xqj5l3oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqlyyvv34eydoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc5wyyxdxrv12oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a482/live/9bf43430-012f-11f2-b23c-992667df8a33.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescrz99gl7dpdzoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "author": "",
+   "date": "2026-12-26",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
   {
    "id": "f-stb-ridayroundtableseattletransitlanesin2026",
    "srcKey": "stb",
@@ -144,113 +630,33 @@
    "annos": null
   },
   {
-   "id": "f-cascade-feedguestsreflecton2026andlooktoward2027",
+   "id": "f-cascade-urextraschristmasinthewestbank1798234573",
    "srcKey": "cascade",
    "cat": "arts",
-   "title": "Newsfeed guests reflect on 2026 and look toward 2027",
-   "author": "Ryan Famuliner",
-   "date": "2026-12-25",
-   "url": "https://www.cascadepbs.org/the-newsfeed-2/2026/12/newsfeed-guests-reflect-on-2026-and-look-toward-2027/",
-   "paras": [
-    "The affordability crisis is affecting Americans deeply. According to a study from the Urban Institute, about half of Americans cannot afford the true cost of living.",
-    "We asked some recent Newsfeed guests and people we met at the Seattle Center about how the cost of living is affecting them this holiday season.",
-    "“It's funny you ask that because, this whole week, this whole past week, I've been thinking, what am I going to do for Christmas gifts? I have to make them or something. Thrift them. I need to get artsy or something because... I don't think I'm going to be able to afford all the things I want to afford,” said Olivia Johnson, Executive Assistant with Duwamish Tribal Services..",
-    "“I mean, especially now, you know, I'm still pretty young, about 22. So, you know, getting out of my parents’ house now, living on my own, it's definitely a lot of money. Like rent, groceries, all that stuff definitely affects the holidays, for sure,” said Allissa Valdez, who we met at Seattle Center.",
-    "“I'm actually visiting from Los Angeles, and the prices there are just so astronomically high. I think a one bedroom I was looking at a one bedroom apartment, is $2,200. And I'm not even downtown. I'm actually visiting to see if there's anything better out here that I can find. Just so that I can make enough money to make rent. So, yeah, I'd say it's definitely affecting, what I can afford for the holidays, for sure,” said Irvine Gnatek, who we met at Seattle Center.",
-    "“It's had an ongoing effect. I think my family and I, that we pulled back on a lot of spending over the last several years. And this will be a continuation of that. But, we really try to focus on the ability to have time together and to celebrate and appreciate each other, which we're going to do regardless of what other costs are,” said Jerome Hagen, a volunteer with Duwamish Solidarity Group.",
-    "“So in 2026, I'm really hoping to leave despair behind to. To have lots of amazing things happen, a lot of amazing possibilities for the future. And to continue fighting for what we all need,” Jerome Hagen said.",
-    "“I would like to leave behind grumpiness,” said local composer, arranger, musical director and pianist Linda Dowdell.",
-    "“I’m looking forward to leaving behind most of the stress. It's hard to go anywhere without seeing what's going on in the world, and it's important to know what's going on in the world. But at a certain point, it just feels like... we're so full of, like, doomscrolling and and doom saying, I'm looking forward to leaving that behind. Specifically, the sensationalist fear mongering, of it all,” said Irvine Gnatek.",
-    "“The grayness. I love Seattle, but it gets so gray and I want it to be sunny all the time. So I'm probably just going to do more things that I find fulfilling and fun for myself so I can, you know, feel that brightness and feel that warmth, you know?,” said student Simon Tacina, who we met at Seattle Center.",
-    "“I am just trying to leave behind... relationship patterns that don't serve me. And to not maybe invest my emotions so much into people and just find more inner peace and inner love. My daughter’s taught me that a lot, you know, about things that actually matter,” said Olivia Johnson, who is also a new mom.",
-    "“I want to get out more. I want to go to a bunch of the state and national parks like the Ho Rainforest. Want to do some tidal pool searches for those big purple starfish. A lot of things like that,” said Nick Birdwell, who we met at Seattle Center.",
-    "“I mean, definitely still hanging out with my friends and family... I cherish a lot of the times that I spend with my loved ones and my friends. So I think I'm excited to get some new memories and and enjoy that time with them, ” Allissa Valdez said.",
-    "“Hopefully Spider-Verse. The Spider-Verse movie. And... my 16th birthday. Sweet 16. And, hanging out more with my family and my friends, definitely. And I'm a writer, I'm a big writer. So I hope to finish a story that I'm working on and have been working on for the past year and a half,” said Francesca Garcia-McCarter, who we met at Seattle Center.",
-    "“Well, I wrote a musical and it's having a regional tour at the end of January. Opening at Port Angeles, at the beautiful new Field Hall and closing in Bremerton. And it's called Wild Man of the Wynoochee. Look it up,” said Linda Dodwell.",
-    "“Yeah, I'll be directing that musical, so it'll be fun,” said Brendan Chambers, who was being interviewed with Dowdell.",
-    "“I'm looking forward to any changes that happen (after) the most recent elections that happened. That's mostly why I'm looking forward to what's coming. I feel like things are changing in the right direction. I think things are getting more hopeful. I want to see money spent in ways that actually help people. I'm hoping that this ‘change of the guard,’ I guess, would will do that,” said Irvine Gnatek.",
-    "“Yeah, I guess the the economy and hoping that things go in a better direction,” Brendan Chambers said.",
-    "“I mean, the economy for sure,” said Linda Dowdell, agreeing with Chambers as they were interviewed together. “And also behind that, just general civility and rule of law, maybe?”",
-    "“I think what we're all dealing with these days. It's a crazy political time in the country, and we're just trying to figure out how to come together and move into a better future as residents of Seattle and as the citizens of this great planet Earth,” Nick Bridwell said.",
-    "“I mean probably stress. It was a pretty stressful year. There was a lot of ups and downs with work, and friends and family as well. So, I'm hoping that, you know, a little less stressful year,” Allissa Valdez said.",
-    "“Just what happens, and hopefully there's nothing bad that happens to the world. And the country and just everything. And I just hope it goes really well for everyone,” said student MacKenzie Jamieson, who we met at Seattle Center.",
-    "“I'm concerned about the fear mongering continuing. I'm concerned about all this hope that I've built up not amounting to anything. I hope that doesn't happen. I hope things do improve as they seem to be. But, I am concerned about what happens if they don't,” Irvine Gnatek said.",
-    "“You know, there's something crazy happening every day. Nothing shocks me anymore. I am addicted to, like, the headlines, the next big story that comes up. So, Yeah, I'm prepared for it all,” Olivia Johnson said.",
-    "“Okay, so 2026 has been a big year. My wife and I just moved to Seattle seven months ago from Texas. So I got a job up here, and we relocated just in time for one of the most beautiful summers that we've ever had. And it's just been a really great time being able to get into a new city and do a lot of exploring,” Nick Bridwell said.",
-    "“Things got more chaotic as the year went on. Towards the end of the year, got a lot of stuff at work. And, also expecting a baby girl a week from now, so got a list of things I gotta do in a week,” said Brendan Chambers.",
-    "“I think different aspects of it got better and different aspects got worse. Well, my grandma died this summer, which sucked. But, I got to see her one last time, so that was pretty great,” said Francesca Garcia-McCarter.",
-    "“I would say like, kind of more of the same as last year. I would say the biggest thing right now is just like a lot of the... laws are that are being put on... queer people... It has not impacted me nearly as much. But some of my friends are kind of scared, and I'm also kind of scared because having this kind of sets a precedent of things that could happen,” said student Oscar Thorberg, who we met at Seattle Center.",
-    "“I definitely think it got better. I mean, the year started off a little rough with, like, a new job, stressful. Stressful, times with, like, you know, worrying about money, all that stuff. But, you know, we got a promotion. We got some new friends in life. So, I definitely think it got a little better as the year went on,” Allissa Valdez said.",
-    "“I would say that things have been up and down in 2026. I think there's some things that've gotten harder. My health care costs are way up. But also, there's a lot to be excited about and a lot of positive things to see in terms of, people for fighting for justice and creating more possibility for the future, which will be something that benefits both me and my communities that I'm part of,” Jerome Hagen said.",
-    "“Personally, much better. I'm a mom now.... I'm almost coming up on a full year of being a mom, so it's amazing. My life has changed for the better. As far as, like, the climate of the world, I try to ignore it now instead of getting too invested like I used to. So I've come to terms with, you know, just the state of the world and, finding my own inner peace,” Olivia Johnson said.",
-    "“Things got awesome this year. The start of the year... the days were such a drag. I was just like, oh, and then I have the next year and the year after that. But I was excited still. And it's just gotten so much funner,” Simon Tacina said.",
-    "“I don't know. I think I got more hopeful. I definitely think that, things haven't gotten better, but I can see it getting better in the future. I'm looking forward to what's coming,” Irvine Gnatek said."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/20261215_rolling_PT5.00_03_35_17.Still001.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-hownewshourextrasstickysubject1798146570",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Spotted lanternfly honey stirs up strong reactions",
+   "title": "West Bank Christians celebrate Christmas amid attacks",
    "author": "Cascade PBS Staff",
    "date": "2026-12-25",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/sticky-subject-1798146570/",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/christmas-in-the-west-bank-1798234573/",
    "paras": [
-    "Spotted lanternfly honey stirs up strong reactions"
+    "West Bank Christians celebrate Christmas amid attacks on homes and churches"
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/c8cf878f-fca4-4d2e-aa65-53c14fb60e7c.jpg",
+   "img": "https://www.cascadepbs.org/content/images/2026/12/9a2d8a84-c81d-49e9-a344-cfa94273b83a.jpg",
    "fetched": true,
    "fullText": false,
    "annos": null
   },
   {
-   "id": "f-cascade-er242026pbsnewshourfullepisode1798088402",
+   "id": "f-cascade-ownewshourextrasbrookscapehart1798237777",
    "srcKey": "cascade",
    "cat": "arts",
-   "title": "December 24, 2026 - PBS News Hour full episode",
+   "title": "Brooks and Capehart on what to expect in 2027",
    "author": "Cascade PBS Staff",
    "date": "2026-12-25",
-   "url": "https://www.cascadepbs.org/show/newshour/episode/december-24-2026-pbs-news-hour-full-episode-1798088402/",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/brooks-capehart-1798237777/",
    "paras": [
-    "December 24, 2026 - PBS News Hour full episode"
+    "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027"
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/0dea9e29-6b30-4033-a8c6-37cd6f1514ca.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-bsorgshownewshourextrashempban1798146467",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Federal hemp THC ban puts popular products at risk",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-25",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/hemp-ban-1798146467/",
-   "paras": [
-    "Federal hemp THC ban puts popular products and businesses at risk"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/d11b9e92-47ec-4dff-b76d-15747f8bcb04.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-ourextrasjoyisariskworthtaking1798146502",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "New book explores why 'Joy Is a Risk Worth Taking'",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-25",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/joy-is-a-risk-worth-taking-1798146502/",
-   "paras": [
-    "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/2b879025-f68c-4992-82ce-802d85561f7b.jpg",
+   "img": "https://www.cascadepbs.org/content/images/2026/12/35e6cc04-c866-4452-8500-cfc5e9689e57.jpg",
    "fetched": true,
    "fullText": false,
    "annos": null
@@ -270,305 +676,6 @@
    "fetched": true,
    "fullText": false,
    "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-heholidaysprovidenobreakfromwintersgrasp",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-   "author": "The Associated Press",
-   "date": "2026-12-25",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-   "paras": [
-    "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-ernflyswastedisposalsystemneedsacatapult",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-   "author": "Jonathan Lambert",
-   "date": "2026-12-25",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "paras": [
-    "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F51%2F2f54115e43aab8f43fe2407bedfa%2Fgettyimages-1334543280.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-20261225gs1161114popeleochristmasmessage",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-   "author": "The Associated Press",
-   "date": "2026-12-25",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-   "paras": [
-    "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1346+0+0/resize/2019x1346!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-waicompaniescanavoidpayingtheirfairshare",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "How AI companies can avoid paying their fair share",
-   "author": "Cooper Katz McKim",
-   "date": "2026-12-25",
-   "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-   "paras": [
-    "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-61225gs1161111trumpuschinacomputingchips",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "author": "The Associated Press",
-   "date": "2026-12-25",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "paras": [
-    "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-vethyneighborbecameapoliticalrallyingcry",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "How 'love thy neighbor' became a political rallying cry",
-   "author": "Jack Jenkins",
-   "date": "2026-12-25",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-   "paras": [
-    "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F04%2F744254944f35af29179ea3a5e3a7%2Fap26023858892576.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-openetanyahutrumpviktororbanbrazilserbia",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
-   "author": "Jonathan Freedland",
-   "date": "2026-12-25",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
-   "paras": [
-    "Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins",
-    "When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivities currently under way, to the eating and drinking and gift-giving from which, as you read this, you may be taking a brief and doubtless well-earned pause. I am thinking mainly of what has become a seasonal custom of my own: devoting the column that appears at Christmastime to reasons to be hopeful.",
-    "For the last several years, amid so much darkness, that has been a tall order. If it’s not been wars in the Middle East, what the UN calls the world’s largest and most devastating humanitarian crisis in Sudan or the return of Donald Trump, it’s been fresh confirmation of a boiling planet. We live with those menaces still, along with some newer ones, including AI, a technology apparently galloping out of human control and bent on wrecking the systems on which we’ve come to rely. And yet, as 2026 draws to a close, we can look back on a year when a few things went right – and which allowed us to feel a sensation that many had almost forgotten, like the twinge of a phantom limb: hope."
-   ],
-   "img": "https://i.guim.co.uk/img/media/53a1e2cf4519c642b97417f889cdb8ba75f31f30/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3a6e2086980dddc4cd85acecc6e55b0f",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-experienceiturnedmyselfintoahumanchatbot",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Experience: I turned myself into a human chatbot",
-   "author": "Tucker J Bryant",
-   "date": "2026-12-25",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-   "paras": [
-    "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour",
-    "In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my very average intelligence.",
-    "ChatTJB – my “AI” service, named after my initials – started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions."
-   ],
-   "img": "https://i.guim.co.uk/img/media/55640d5a004d1eb1fc088e4e805250b93ab41b5c/658_0_6670_5336/master/6670.jpg?width=140&quality=85&auto=format&fit=max&s=e1636828c4400f89491cfb9bd9d9b9da",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-c25wecanbeheroesinspiringpeopleworld2026",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "We can be heroes: the inspiring people we met around the world in 2026",
-   "author": "Guardian reporters",
-   "date": "2026-12-25",
-   "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
-   "paras": [
-    "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out",
-    "Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan countryside home for the capital city to join a seminary. But in Nairobi he found a new calling."
-   ],
-   "img": "https://i.guim.co.uk/img/media/beeb1a74a0bc5e0bb57bf06b6bf3a78069b38cdd/0_1223_6186_4949/master/6186.jpg?width=140&quality=85&auto=format&fit=max&s=ad70d66694f4a105e1ffe2e163fa9099",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-026dec25dominikdiamondgamingreviewof2026",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-   "author": "Dominik Diamond",
-   "date": "2026-12-25",
-   "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
-   "paras": [
-    "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse",
-    "It’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions hadn’t ruined already. I can foresee the emergence of two-tier gaming, split between those dedicated to supporting human creativity in the world’s most popular art and entertainment medium, and witless sheep bleating at online posts along the lines of: “I CrEaTed tHis CoPy oF the GTA6 pIg ScEne in 3 sEconDzz using GPt-WangME7 x OpenAITrouser x CaMeO 10.8.” These people are tracing the Mona Lisa and calling themselves Leonardo.",
-    "People are already using generative AI to flood online game stores with derivative rubbish that nobody asked for and nobody will ever truly love. Perhaps games will become like food, where some people buy free-range chicken and others a watery processed breast that’s been pissed and shit on, and kept in a tiny cage."
-   ],
-   "img": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ottomatchristmasrelegationdatastatistics",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-   "author": "Andrew Beasley",
-   "date": "2026-12-25",
-   "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-   "paras": [
-    "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope",
-    "Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest football clubs in the world.",
-    "Manchester United are bottom of the top flight at Christmas . It has been a stunning decline after finishing third last season. The last 10 teams to occupy 20th place on 25 December were either promoted or finished no higher than ninth in the previous campaign. Teams rarely tumble so far, so fast."
-   ],
-   "img": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&quality=85&auto=format&fit=max&s=1e871ad8102961c62741975f9d9a7298",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-otterandphilosophersstonehboseriesreview",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-   "author": "Michael Hogan",
-   "date": "2026-12-25",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-   "paras": [
-    "​Bigger, better and far more fun than the films, the starry (and goosebump-inducing) new series about The Boy Who Lived casts a spectacular spell indeed",
-    "It’s been six years and 40,000 auditions in the making. It cost a reported £20m an episode. Trailers called it “the most eagerly awaited series in TV history”. No pressure, then, Harry Potter and the Philosopher’s Stone. Thankfully, this is truly spectacular television that casts a captivating spell. Confident, thrilling and, yes, magical. Blimey, Harry, they’ve only gone and pulled it off.",
-    "Any doubts, controversies or casting complaints are forgotten by the first frame. Harry Potter has a fandom that knows every line of every novel, but this will surely exceed their wildest expectations. More faithful to JK Rowling’s beloved books and more fun than the films, this nostalgic box of delights feels like coming home."
-   ],
-   "img": "https://i.guim.co.uk/img/media/c4190205dcd39d9b7c25794161d5d39762ade706/386_0_1351_1081/master/1351.jpg?width=140&quality=85&auto=format&fit=max&s=0247e5dfb16fcd3479596c53022492cd",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc9m2201g30l7oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eoscmjrr240nz4woatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Watch: The King's Christmas message in full",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d20/live/903105e0-008c-11f2-b462-6bbda1ac84cb.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqn4ekpk9kk1oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Strictly Come Dancing crowns its Christmas champions",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6eww2r589vzoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqy778zkn448oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The festive classic tops the chart on the 10th anniversary of singer George Michael's death."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc9x22ny8pjpnoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "China warns of global economic chaos over US chip law",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -735,23 +842,6 @@
    "annos": null
   },
   {
-   "id": "f-chs-om202612capitolhillhappyholidayscard2026",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Capitol Hill Happy Holidays Card 2026",
-   "author": "Justin Carder",
-   "date": "2026-12-24",
-   "url": "https://www.capitolhillseattle.com/2026/12/capitol-hill-happy-holidays-card-2026/",
-   "paras": [
-    "We’re taking a breather from the neighborhood news cycle to wish you a safe, warm, and restful holiday season here on Capitol Hill. This year’s card comes to you from E Pike where the painted windows are wishing the neighborhood season’s greetings ahead of a very Capitol Hill new year. Furesh, the furry-focused retail shop and fursuit studio, is slated to open its doors in January just in time for Anthro Northwest.",
-    "It’s a fitting snapshot of the creative mix of people who keep this neighborhood interesting heading into 2027. Thank you for reading, sharing tips, debating local issues in the comments, and supporting independent neighborhood journalism throughout 2026. We’ll be running a lighter publishing schedule over the next few … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-urbanist-wayprojectstobalancetransportationbudget",
    "srcKey": "urbanist",
    "cat": "transit",
@@ -789,6 +879,23 @@
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/55672035184_cec1c97773_k.jpg",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-om202612capitolhillhappyholidayscard2026",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Capitol Hill Happy Holidays Card 2026",
+   "author": "Justin Carder",
+   "date": "2026-12-24",
+   "url": "https://www.capitolhillseattle.com/2026/12/capitol-hill-happy-holidays-card-2026/",
+   "paras": [
+    "We’re taking a breather from the neighborhood news cycle to wish you a safe, warm, and restful holiday season here on Capitol Hill. This year’s card comes to you from E Pike where the painted windows are wishing the neighborhood season’s greetings ahead of a very Capitol Hill new year. Furesh, the furry-focused retail shop and fursuit studio, is slated to open its doors in January just in time for Anthro Northwest.",
+    "It’s a fitting snapshot of the creative mix of people who keep this neighborhood interesting heading into 2027. Thank you for reading, sharing tips, debating local issues in the comments, and supporting independent neighborhood journalism throughout 2026. We’ll be running a lighter publishing schedule over the next few … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
    "annos": null
   },
   {
@@ -860,48 +967,15 @@
    "annos": null
   },
   {
-   "id": "f-stranger-pswwwthestrangercomianonymousianonymous8",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "I, Anonymous",
-   "author": "Anonymous",
-   "date": "2026-12-24",
-   "url": "https://www.thestranger.com/i-anonymous/i-anonymous-8/",
-   "paras": [
-    "Dear you at 22, I wish I could explain the sound of heaven. It’s a toddler squealing in delight in the room nearby while you’re in the kitchen. And you decide the pile of dishes in the sink is a joke as you quietly race to the nursery. I know you’re convinced you will never […]",
-    "The post I, Anonymous appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/ANON_121926-01.jpg?fit=1024%2C1024&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-wnewshourextrasrussianinvasion1798146431",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Where the Ukraine war stands as Christmas ceasefire holds",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-24",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/russian-invasion-1798146431/",
-   "paras": [
-    "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/fa3571f4-5209-43a6-a619-d75b31673acd.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-haYmZnMkw1a1RIMUNRUXpEOGthNE0yYklzai0oc5",
-   "srcKey": "kuow",
+   "id": "f-propublica-4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQwoc5",
+   "srcKey": "propublica",
    "cat": "local",
-   "title": "'We apologize.' Port of Seattle addresses recent snowstorm delays",
+   "title": "The Most Read ProPublica Stories of 2026",
    "author": "",
    "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUjNhTFFnYnVQWWx4Sy1pN2ZoUUJTRmR0NnIwRnp0c19jM1c5NVBDUW1BNndZLThxTnNzS0hSM05MRFhVaUh6dklfa21rVlBHWTU3NEdSOFNPX3M0X1d6VURVNm9QRXNqazBhSnUyUWRwQXdlTjJkR21xZGFnVDhGZjh6TTBlMzRGNF83UHhaYmZnMkw1a1RIMUNRUXpEOGthNE0yYklzai0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vNHV1WnlfTkM1azJZVlhEY2Z2dU9vNTNtaUNVRzRyQTFMdTFRaE9VZHNENHh0M3VZbDBmNVdoRDhsdncwUmJ3Nk0zQUJ6SldMdm9BcmQxXzNWMkQ4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQw?oc=5",
    "paras": [
-    "'We apologize.' Port of Seattle addresses recent snowstorm delays KUOW"
+    "The Most Read ProPublica Stories of 2026 ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -927,15 +1001,15 @@
    "annos": null
   },
   {
-   "id": "f-propublica-4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQwoc5",
-   "srcKey": "propublica",
+   "id": "f-kuow-GNZdmVVVlR4anR1UW9kZ3ItdDJ5dS1MYW1Sbwoc5",
+   "srcKey": "kuow",
    "cat": "local",
-   "title": "The Most Read ProPublica Stories of 2026",
+   "title": "Remembering the ‘cardinal sin’ that pushed Amazon into DIY shipping",
    "author": "",
    "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vNHV1WnlfTkM1azJZVlhEY2Z2dU9vNTNtaUNVRzRyQTFMdTFRaE9VZHNENHh0M3VZbDBmNVdoRDhsdncwUmJ3Nk0zQUJ6SldMdm9BcmQxXzNWMkQ4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUHc0RklfZlBVNXhER2VPcndFNkt4UWMzbDY2eG9WRkVXdGlZVV9vU0l4dW5xSXAyR2xuQ1VDREJRU3FpUGM1UWgwMmU2RlMzZ0s2cmtrdUZNNzBOQnlndDVUekUteExLZVdUSmEwRXV0OHV3T2JFMW9xQUItaElEeUVsLUZsTmV3VThvNFpGQnYzQUpldGdLOGNZdmVVVlR4anR1UW9kZ3ItdDJ5dS1MYW1Sbw?oc=5",
    "paras": [
-    "The Most Read ProPublica Stories of 2026 ProPublica"
+    "Remembering the ‘cardinal sin’ that pushed Amazon into DIY shipping KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -972,49 +1046,6 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-pushedamazontobuilditsowndeliverynetwork",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "The holiday shipping fiasco that pushed Amazon to build its own delivery network",
-   "author": "Todd Bishop",
-   "date": "2026-12-23",
-   "url": "https://www.geekwire.com/2026/the-holiday-shipping-fiasco-that-pushed-amazon-to-build-its-own-delivery-network/",
-   "paras": [
-    "Editor’s note: This mini-series revisits forgotten moments from tech history in Seattle and beyond, and explores their connections to current industry trends. Feedback or ideas for future installments? Email todd@geekwire.com . See sources and notes below.",
-    "What happened: Thirteen years ago this week, at the worst possible moment, UPS ran short of cargo planes — and neither Amazon nor the package delivery business would ever be the same.",
-    "On Christmas Eve 2013, a flood of last-minute online orders swamped UPS’s main air hub in Louisville, Ky. The company said ice storms and a holiday season shortened by a late Thanksgiving had already strained its network.",
-    "Sorters there were “already deep into a 100-hour week,” the Wall Street Journal reported , while loaders stood idle because there weren’t enough planes to fly the packages out. By sundown, UPS was telling customers that some of their gifts wouldn’t arrive by Christmas.",
-    "Many of the stranded gifts came from Amazon, which had promised Prime members on-time delivery for orders placed as late as Sunday, Dec. 22.",
-    "On Christmas Eve, Brandon Scott of Ann Arbor, Mich., was still waiting for a TV and a watch he had ordered from Amazon the Saturday before. “I’m frustrated because these items could have easily been purchased at various retailers in my area, something I would have gladly done had Amazon not ‘guaranteed’ their arrival before Christmas,” he told the Wall Street Journal .",
-    "Amazon gave affected customers $20 gift cards and refunded their shipping charges. It said it had “processed and tendered customer orders to delivery carriers on time for holiday delivery” and was “reviewing the performance of the delivery carriers.”",
-    "UPS said the volume of air packages in its system “exceeded the capacity of our network immediately preceding Christmas.”",
-    "FedEx had trouble, too. Customers reported missing FedEx deliveries, and some were told they could pick up their packages at FedEx Express centers on Christmas Day, the Associated Press reported . Still, a spokeswoman told the Journal that the company had “experienced no major service disruptions in the week before Christmas, despite heavy volume.”",
-    "Why it mattered: Online shopping was outgrowing the delivery system. Web sales over the last weekend before Christmas jumped 37% from a year earlier, according to IBM data cited by the Journal. Retailers had pushed their order cutoffs later and shifted packages to air shipping to make the deadline.",
-    "Amazon relied on UPS, FedEx and the Postal Service to get its packages to customers. UPS alone delivered about 45% of U.S. packages.",
-    "The timing was awkward. The same day it announced the gift cards, Amazon said it had its best holiday season ever , with more than 1 million people signing up for Prime in the third week of December. Weeks earlier, Jeff Bezos had shown off delivery drones on 60 Minutes.",
-    "GeekWire wrote at the time that the incident “could push the company further into the delivery business.”",
-    "What happened next: We were right. The day after the meltdown, Amazon operations chief Dave Clark called Mike Indresano, a former FedEx executive, and asked how many sortation centers Amazon could open before the next holiday peak, according to Brad Stone’s 2021 book “Amazon Unbound.” Indresano said they could open 16.",
-    "“Build ’em all!” Clark replied, according to the book.",
-    "The new sortation centers grouped packages by ZIP code and handed them straight to post offices. That also helped Amazon expand the Sunday delivery deal it had struck with the Postal Service weeks before the meltdown.",
-    "A year later, UPS again limited Amazon’s air cargo, this time on flights into Seattle. Clark told Indresano to “just get an airplane.” Amazon chartered two Boeing 727s to fly stranded orders from California to Sea-Tac. Stone called it “the unofficial birth” of Amazon Air .",
-    "Prime-branded truck trailers followed in 2015. In 2016, Amazon agreed to lease 40 Boeing 767 freighters , the start of an air cargo network that now uses about 100 planes.",
-    "In 2018, Amazon launched its Delivery Service Partner program , with contractor-run fleets of Amazon-branded vans.",
-    "The relationship with FedEx soured, too. The two companies cut ties in 2019 , and that December, Amazon barred its third-party sellers from shipping Prime orders through FedEx’s ground network for the rest of the holiday season.",
-    "In hindsight: UPS took the blame and later acknowledged “internal execution issues,” the Atlanta Journal-Constitution reported .",
-    "But Stone wrote in his book that the “Christmas fiasco,” as Amazon employees called it, “was not entirely the shipping company’s fault.” Amazon’s warehouses ran seven days a week, while UPS and FedEx didn’t deliver on Sundays and capped how much Amazon cargo they would fly over the holidays.",
-    "Either way, Amazon decided it couldn’t count on someone else for the last step of its business. “Amazon executives had had enough,” Stone wrote.",
-    "Relevance today: Amazon delivered 6.7 billion U.S. parcels last year, passing the Postal Service as the country’s largest carrier by volume, according to ShipMatrix . UPS, which handled 4.4 billion, finished cutting its Amazon volume in half in June.",
-    "Amazon projects that it will deliver more than 86% of its own U.S. packages next year, with UPS handling 1.8%, according to a preliminary internal forecast reported by Business Insider . (Amazon says its internal projections are subject to significant revision and don’t represent finalized plans.) FedEx, which Amazon started working with again last year, handles about 0.4%.",
-    "In May, Amazon opened its entire logistics network to outside businesses . UPS and FedEx shares each fell about 10% that day.",
-    "This year, Amazon was the one setting the Christmas deadline. Its shipping service recommended that business customers schedule holiday packages for pickup by Dec. 17.",
-    "How we put this story together: Claude searched newspaper archives through the Seattle Public Library’s online databases and newspapers.com, found the original 2013 coverage in the Wall Street Journal, New York Times and other papers, and gathered current details from GeekWire’s reporting and the web. Todd Bishop assembled, edited and fact-checked the story."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-christmas-2013-headlines-illustration.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-blogcom20261223midweekroundupsolidground",
    "srcKey": "stb",
    "cat": "transit",
@@ -1028,59 +1059,6 @@
    "img": "",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-iontestdrivesnewbenchesonitsbusyplatform",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Capitol Hill Station test drives new benches on its busy platform",
-   "author": "Justin Carder",
-   "date": "2026-12-23",
-   "url": "https://www.capitolhillseattle.com/2026/12/capitol-hill-station-test-drives-new-benches-on-its-busy-platform/",
-   "paras": [
-    "At a transit hub built to keep thousands of people moving, Sound Transit has added a place to stop. New benches now sit on the platform at Capitol Hill Station. They are part of a pilot project for a new bench design at one of the busiest transit stations on the West Coast.",
-    "A Sound Transit spokesperson said the agency will install a total of 10 benches throughout the alignment during the pilot phase. Crews will place them at SeaTac/Airport, Mt. Baker, Rainier Beach, Capitol Hill, and UW Station by the end of February.",
-    "Officials plan to observe how the benches perform for approximately six months to a year. The timeline helps them understand how the seating holds up and … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-ingsnearswedishfirsthillconstructionsite",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Seattle Fire responds to natural gas leak near Swedish First Hill construction site — UPDATE",
-   "author": "Justin Carder",
-   "date": "2026-12-23",
-   "url": "https://www.capitolhillseattle.com/2026/12/seattle-fire-natural-gas-leak-clears-buildings-near-swedish-first-hill-construction-site/",
-   "paras": [
-    "See something others should know about? Email CHS or call/txt (206) 399-5959. You can view recent CHS 911 coverage here. Hear sirens and wondering what’s going on?",
-    "Check out reports from @jseattle or join and check in with neighbors in the CHS Facebook Group. Seattle Fire said it was evacuating builidngs “except the hospital” in the area of a natural gas leak response Wednesday morning at Marion and Minor. The area is near the construction site for the Hughes Tower project part of Swedish’s extended First Hill campus.",
-    "UPDATE 10:25 AM: Update from SFD — “firefighters are directing occupants of buildings within the impacted area to shelter in place, not evacuate at this time.” UPDATE 10:40 AM: SFD says Puget Sound Energy is at the scene to evaluate … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-tsetsjanuaryauctionfor520infocenterhouse",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Seattle passes on more affordable housing in Montlake — WSDOT sets January auction for 520 info center house",
-   "author": "CHS Staff",
-   "date": "2026-12-23",
-   "url": "https://www.capitolhillseattle.com/2026/12/seattle-passes-on-more-affordable-housing-in-montlake-wsdot-sets-january-auction-for-520-info-center-house/",
-   "paras": [
-    "The old house along Lake Washington Blvd E that served as the state’s drop-in information center during the SR 520 Montlake Project is heading to public auction next month without an affordable housing component. While Washington’s Surplus Real Property Program allows WSDOT to transfer leftover highway land to government agencies or nonprofits for below-market housing, the City of Seattle ultimately decided not to pursue 2209 Lake Washington Blvd E. WSDOT said the city passed on the roughly 7,671-square-foot lot because of its size, zoning, and high cost per unit.",
-    "Instead, sealed bids for the home will be opened at 11 AM January 27th. Bidding starts at $1.15 million, roughly $750,000 below the $1.9 million WSDOT originally paid for the propert, … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -1173,37 +1151,56 @@
    "annos": null
   },
   {
-   "id": "f-kuow-N1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1Uoc5",
-   "srcKey": "kuow",
+   "id": "f-chs-iontestdrivesnewbenchesonitsbusyplatform",
+   "srcKey": "chs",
    "cat": "local",
-   "title": "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village",
-   "author": "",
+   "title": "Capitol Hill Station test drives new benches on its busy platform",
+   "author": "Justin Carder",
    "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjVkcVp6ZlNLb3lBSlNkbDMzcU45XzU3R3FuRDAtQUpGZGwwR0JtMUZsMXN4QXk4SFJHYnN2NEtGTHlOSEZ6cDBUaWNLWDY3VWNidXl4VjU4WksyUmlkT2h5WHhNRU9xeVdERUhETFU2SFQxWnRyOHVhRnF6ME5UVXdXRWhTcE1xX1cySF9vaWk2WFFqd09oN1lwTGFMY3cwMmlmQURzVFN1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1U?oc=5",
+   "url": "https://www.capitolhillseattle.com/2026/12/capitol-hill-station-test-drives-new-benches-on-its-busy-platform/",
    "paras": [
-    "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village KUOW"
+    "At a transit hub built to keep thousands of people moving, Sound Transit has added a place to stop. New benches now sit on the platform at Capitol Hill Station. They are part of a pilot project for a new bench design at one of the busiest transit stations on the West Coast.",
+    "A Sound Transit spokesperson said the agency will install a total of 10 benches throughout the alignment during the pilot phase. Crews will place them at SeaTac/Airport, Mt. Baker, Rainier Beach, Capitol Hill, and UW Station by the end of February.",
+    "Officials plan to observe how the benches perform for approximately six months to a year. The timeline helps them understand how the seating holds up and … Continue reading →"
    ],
    "img": "",
    "fetched": true,
    "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-kuow-RDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1Eoc5",
-   "srcKey": "kuow",
+   "id": "f-chs-ingsnearswedishfirsthillconstructionsite",
+   "srcKey": "chs",
    "cat": "local",
-   "title": "Travelers struggle to find luggage, flights home days after Seattle snowstorm",
-   "author": "",
+   "title": "Seattle Fire responds to natural gas leak near Swedish First Hill construction site — UPDATE",
+   "author": "Justin Carder",
    "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG9vZjczd0NYS0pjU3BtdGRqNFAxaExrRWZkUGJXYjRtNUpOYURzcHdDT3B3SWRvQk1nUVRUd1FfSG5DdGR6bE14SVZiWUtTWFJleXhBdWx2em9NQjZTdHBRaVFIbjU4XzYxcW0yZjNjZ01pd1BWRWt3cDFCeHZIaUFLSmJxM1hnNGVRYTlyYXlDX0FkX1A5U0x0UzZQNW9JTXFpVVRDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1E?oc=5",
+   "url": "https://www.capitolhillseattle.com/2026/12/seattle-fire-natural-gas-leak-clears-buildings-near-swedish-first-hill-construction-site/",
    "paras": [
-    "Travelers struggle to find luggage, flights home days after Seattle snowstorm KUOW"
+    "See something others should know about? Email CHS or call/txt (206) 399-5959. You can view recent CHS 911 coverage here. Hear sirens and wondering what’s going on?",
+    "Check out reports from @jseattle or join and check in with neighbors in the CHS Facebook Group. Seattle Fire said it was evacuating builidngs “except the hospital” in the area of a natural gas leak response Wednesday morning at Marion and Minor. The area is near the construction site for the Hughes Tower project part of Swedish’s extended First Hill campus.",
+    "UPDATE 10:25 AM: Update from SFD — “firefighters are directing occupants of buildings within the impacted area to shelter in place, not evacuate at this time.” UPDATE 10:40 AM: SFD says Puget Sound Energy is at the scene to evaluate … Continue reading →"
    ],
    "img": "",
    "fetched": true,
    "fullText": false,
-   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-tsetsjanuaryauctionfor520infocenterhouse",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Seattle passes on more affordable housing in Montlake — WSDOT sets January auction for 520 info center house",
+   "author": "CHS Staff",
+   "date": "2026-12-23",
+   "url": "https://www.capitolhillseattle.com/2026/12/seattle-passes-on-more-affordable-housing-in-montlake-wsdot-sets-january-auction-for-520-info-center-house/",
+   "paras": [
+    "The old house along Lake Washington Blvd E that served as the state’s drop-in information center during the SR 520 Montlake Project is heading to public auction next month without an affordable housing component. While Washington’s Surplus Real Property Program allows WSDOT to transfer leftover highway land to government agencies or nonprofits for below-market housing, the City of Seattle ultimately decided not to pursue 2209 Lake Washington Blvd E. WSDOT said the city passed on the roughly 7,671-square-foot lot because of its size, zoning, and high cost per unit.",
+    "Instead, sealed bids for the home will be opened at 11 AM January 27th. Bidding starts at $1.15 million, roughly $750,000 below the $1.9 million WSDOT originally paid for the propert, … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
    "annos": null
   },
   {
@@ -1241,6 +1238,40 @@
    "annos": null
   },
   {
+   "id": "f-kuow-N1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1Uoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village",
+   "author": "",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjVkcVp6ZlNLb3lBSlNkbDMzcU45XzU3R3FuRDAtQUpGZGwwR0JtMUZsMXN4QXk4SFJHYnN2NEtGTHlOSEZ6cDBUaWNLWDY3VWNidXl4VjU4WksyUmlkT2h5WHhNRU9xeVdERUhETFU2SFQxWnRyOHVhRnF6ME5UVXdXRWhTcE1xX1cySF9vaWk2WFFqd09oN1lwTGFMY3cwMmlmQURzVFN1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1U?oc=5",
+   "paras": [
+    "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-RDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1Eoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Travelers struggle to find luggage, flights home days after Seattle snowstorm",
+   "author": "",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG9vZjczd0NYS0pjU3BtdGRqNFAxaExrRWZkUGJXYjRtNUpOYURzcHdDT3B3SWRvQk1nUVRUd1FfSG5DdGR6bE14SVZiWUtTWFJleXhBdWx2em9NQjZTdHBRaVFIbjU4XzYxcW0yZjNjZ01pd1BWRWt3cDFCeHZIaUFLSmJxM1hnNGVRYTlyYXlDX0FkX1A5U0x0UzZQNW9JTXFpVVRDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1E?oc=5",
+   "paras": [
+    "Travelers struggle to find luggage, flights home days after Seattle snowstorm KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-stb-logcom20261222metrobusreliabilitybyroute",
    "srcKey": "stb",
    "cat": "transit",
@@ -1260,23 +1291,6 @@
    "img": "",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-landersonsweepasadvocatesdisputeoutreach",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Mayor’s office reports shelter referrals from Cal Anderson sweep as advocates dispute outreach",
-   "author": "Justin Carder",
-   "date": "2026-12-22",
-   "url": "https://www.capitolhillseattle.com/2026/12/mayors-office-reports-shelter-referrals-from-cal-anderson-sweep-as-advocates-dispute-outreach/",
-   "paras": [
-    "Officials say last week’s pre-holiday resumption of sweeps of homeless encampments from Capitol Hill’s Cal Anderson helped connect 24 people camping in the park to shelter. The resumption of the sweeps ended a brief pause over concerns about ongoing displacement of unhoused LGBTQ+ youth and young adults, some of whom, advocates say, are coming to Seattle over repression and anti-transgender policies in other states. Mayor Katie Wilson’s office is reporting that out of the 30 people city outreach workers originally identified as living at the park, 24 accepted referrals to temporary housing or shelter.",
-    "The city’s Human Services Department reportedly arranged 19 of those placements — most of them at Cloverleaf Tiny House Village. The other five were referred to … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -1306,6 +1320,23 @@
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/IMG_6072.jpeg",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-landersonsweepasadvocatesdisputeoutreach",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Mayor’s office reports shelter referrals from Cal Anderson sweep as advocates dispute outreach",
+   "author": "Justin Carder",
+   "date": "2026-12-22",
+   "url": "https://www.capitolhillseattle.com/2026/12/mayors-office-reports-shelter-referrals-from-cal-anderson-sweep-as-advocates-dispute-outreach/",
+   "paras": [
+    "Officials say last week’s pre-holiday resumption of sweeps of homeless encampments from Capitol Hill’s Cal Anderson helped connect 24 people camping in the park to shelter. The resumption of the sweeps ended a brief pause over concerns about ongoing displacement of unhoused LGBTQ+ youth and young adults, some of whom, advocates say, are coming to Seattle over repression and anti-transgender policies in other states. Mayor Katie Wilson’s office is reporting that out of the 30 people city outreach workers originally identified as living at the park, 24 accepted referrals to temporary housing or shelter.",
+    "The city’s Human Services Department reportedly arranged 19 of those placements — most of them at Cloverleaf Tiny House Village. The other five were referred to … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
    "annos": null
   },
   {
@@ -1557,64 +1588,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-showfullextentofballardlinklightrailline",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "New Renderings Show Full Extent of Ballard Link Light Rail Line",
-   "author": "Ryan Packer",
-   "date": "2026-12-21",
-   "url": "https://www.theurbanist.org/new-renderings-show-full-extent-of-ballard-link-light-rail-line/",
-   "paras": [
-    "Brand new visuals teased by Sound Transit this week give the clearest picture to date of the extent of the Ballard Link light rail extension, including the planned second rail tunnel through downtown Seattle. Presented to the Seattle Design Commission last week ahead of a formal release, the flyover video will definitely help Seattle residents to get their heads around the project, as the comment period to weigh in on the project's draft environmental documentation continues through early February.",
-    "Voters approved moving forward with the 7.7-mile light rail project in 2016 as part of the Sound Transit 3 ballot measure. The project was originally slated for 2035, but years of debate over which station locations to study did not help Ballard Link stay on schedule. A 2023 vote to study and pursue brand new options ultimately caused the project to have to restart the federal environmental review process.",
-    "Previously, Ballard Link had been moving forward fully in sync with the West Seattle Link project, which now has federal approval and is getting ready to move into pre-construction.",
-    "With some exceptions, the images only depict the Ballard Link's current \"preferred alternative\" alignment. There's far from a consensus on whether that alignment truly is the best choice for future transit riders, with the board likely facing pressure in the coming months to consider different options, particularly around the Chinatown-International District (CID).",
-    "Next spring, after the comment period on the Draft Environmental Impact Statement (DEIS) concludes, the board will be tasked with choosing whether to stick with these preferred station options or to change course. After that vote, Sound Transit will be able to finalize the environmental review, with the federal government hopefully signing off on the document by 2028 so that the agency can prepare for construction.",
-    "Though the renderings include the entire Ballard Link line from SoDo all the way to Market Street, Sound Transit does remain significantly short on funding to complete the full line, with stations in Interbay and Ballard only funded through design currently. The hope is that additional cost-saving measures – and potentially new financial tools – will be able to get the entire project on track for a 2042 opening . Since the downtown tunnel segment is the more complicated and time-consuming construction task, the agency could potentially start work on the northern stretch a few years later and still make that deadline.",
-    "The current preferred route through the CID includes a station south of S Dearborn Street near the Uwajimaya supermarket, adjacent to the Inscape Arts complex. Entrances would straddle either side of Seattle Boulevard, with the closest to the existing CID light rail station two blocks away, making the transfer environment challenging. A future pedestrian bridge could potentially make connections to the stadium easier, a major benefit given the fact that 1 Line riders would no longer have direct access to Stadium Station in the new alignment .",
-    "As part of a package deal, the Dearborn Street option in the CID would be paired with a station near Pioneer Square that Sound Transit continues to call \"Midtown.\" Nowhere near the middle of downtown, this stop would forgo the opportunity to provide direct connections to the RapidRide G Line up to First Hill that come with the other Midtown station options still under consideration.",
-    "The biggest parcel that would be redeveloped for this Midtown station is currently home to the King County Administration Building, vacated in 2021 but repopulated in recent months as Girmay Zahilay's administration advances its return-to-work initiative. Several human service providers on the next block would also be displaced, including a work reentry center operated by the Department of Corrections.",
-    "With an underground passage connecting to the existing Pioneer Square Station, Midtown would become the transfer point for any riders coming from points south wanting to switch trains to get to the Eastside, or for Eastside riders wanting to get to the airport.",
-    "If this option moves forward, the Ballard Link line would have no additional stops downtown until Westlake, with the video depicting a train zipping past the Seattle Central Library on its way north.",
-    "Ballard Link's centerpiece station downtown is certain to be Westlake, given the high number of riders already using the busiest station in the entire Sound Transit system. A transfer spot for riders heading between Northeast Seattle/Capitol Hill and Seattle Center/SLU/Ballard, the station would be sited immediately adjacent to the existing Westlake Station, but much deeper due to the need to avoid building foundations.",
-    "A bird's eye view shows the half-block adjacent to Westlake Park that will be demolished to make way for a second Westlake Station, with the entirety of the west side of 5th Avenue between Pike and Pine – currently home to Sephora and Urban Outfitters, among other businesses – in the crosshairs.",
-    "A special treat in the video is a peek at the future transfer environment for riders switching lines at Westlake, with a rendering showing transfers happening both on the existing Westlake station's mezzanine and on its platform, which will help riders coming either from Ballard or South Seattle/Tacoma reach northbound trains to Capitol Hill and points beyond more quickly. Doing that trip in reverse, however, would involve going up and over then back down.",
-    "After Westlake, the Ballard Link line stops running parallel with the existing downtown tunnel and heads toward South Lake Union, with Denny station planned near Westlake Avenue and Denny Way.",
-    "The current preferred alignment would be built directly underneath Westlake Avenue, but that option appears on borrowed time. Instead, the board is likely to pivot to a new alternative that consolidates the Denny station with one that had been planned near Harrison Street and 7th Avenue N, named South Lake Union Station.",
-    "A visualization provided to the Design Commission shows the impact of choosing that path, with the footprint of Denny station shifted away from Westlake Avenue – avoiding traffic impacts – and a station entrance added closer to 9th Avenue N and John Street. Ultimately, that image does show how close the two stations were planned to each other, but the neighborhood is only getting more dense and could definitely use all of the transit it can get.",
-    "Crucially, the consolidated station would still include an entrance on the south side of Denny Way allowing it to serve a similar walkshed.",
-    "The preferred station on the west side of Seattle Center responds to concerns from organizations on that campus by steering clear of any public land, with two station entrances planned on either side of Queen Anne Avenue N just north of Republican Street. This will provide fairly direct access to Climate Pledge Arena",
-    "These new renderings even include a visualization of the \"trapezoidal\" station box that is saving Sound Transit nearly a half-billion dollars . Not something that many would likely even notice, but the tapered station box design allows the agency to avoid nearby building foundations and build a shallower tunnel, leading to those major savings.",
-    "Exiting a tunnel at a portal near 4th Ave W and W Republican Street, Ballard-bound trains would climb up while crossing Elliott Avenue W only to cross back to the east side of the street. Staying out of the right-of-way to avoid impacts on traffic, the elevated portion of the line will mean significant property acquisition up and down Elliott Avenue/15th Avenue W.",
-    "Incredibly, the design for Smith Cove Station straddles a flyover ramp for vehicles, with station entrances located on either side and the platform above. This epitomizes the degree to which Sound Transit is working around the car-centric infrastructure of Interbay rather than setting up the neighborhood for its next act.",
-    "The final station before riders arrive in Ballard will be Interbay, straddling Dravus Street as the only at-grade station on the alignment. Situated near a fairly dense cluster of housing but also the sprawling Interbay Golf Course and athletic facility, this station will be the easiest to access for much of Magnolia, and its design would make for very easy bus-to-rail transfers.",
-    "While some options still on the table do include a light rail bridge over Salmon Bay on the way to Ballard, the video depicts the preferred tunnel option, with the train making its way underneath the relatively shallow Lake Washington Ship Canal close to the Ballard Bridge.",
-    "Ballard Station itself would straddle 15th Avenue NW just south of NW Market Street, with the images making clear just how much property Sound Transit would acquire in the area to build this terminal station. Portions of four blocks along the east side of 15th would ultimately be fully redeveloped after construction concludes, a big opportunity for transit-oriented development – albeit on one of the neighborhood's busiest and least pleasant roadways.",
-    "With the comment period on the DEIS open until February 9, Sound Transit is holding public hearings throughout January , including January 6 at Union Station, January 12 at the National Nordic Museum, and January 19 at 415 Westlake in South Lake Union. There's also a virtual hearing on January 26."
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Screenshot-2026-12-17-11.04.45-AM.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
-   "author": "",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHNkOFdPM3BsWHJWdTdPOGMtSDB0OUEycTNKTHJsVXNyZ1czcmUyWm42ZkFkZ1F3RFl1c0NndldDdEtlQS1EQ1FoX25pd29YLXpQYWFrcEd1NldMRzVmS2FqSHVraXdSMFRSYU80b1R0WjFlaG1VSVExa190VklIVGY4UWhySWt4OUYyYXJ0enY2QzVIdWNFOVBIc2w3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZ?oc=5",
-   "paras": [
-    "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-grist-TEzeC1uNXJwSVFYSHlZNVQ0VEdOblNLaUZfNAoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1748,66 +1721,15 @@
    "annos": null
   },
   {
-   "id": "f-emerald-0xampMZFRnSTN4OVNBMTFBQ1ZDSDhsWGNVRmcoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "DOOM LOOP: Wellness Check",
-   "author": "",
-   "date": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hUm1hbGx0Vkw2cnBJQlY3OHl4SlBHMUtHQTRPWS15RWpDQURiNGxHYWZDNXg5NlJzMnBTQU02bWhJVlFFWi1CYmtHcE9xRlU1aWxoWWt1MnVld3kyMVJPYlNURUFzc1BZc1BGNmdISGZhR3BXdXRFa1RySHJZZkXSAYwBQVVfeXFMT1F1MnVhcVV3YWlkN2d3NlB4R1NHbnlmYU45UTZhZ0lTN0dSb3ZaU2Vqc0tfdVEzYUwydE9mcHZTMlVhRE9GZm5zYW1SamNtOVlIOTNHUnhONWJJX0xTcFNYUHB3VklQT0t1U0RSRXA0cG0xampMZFRnSTN4OVNBMTFBQ1ZDSDhsWGNVRmc?oc=5",
-   "paras": [
-    "DOOM LOOP: Wellness Check South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-xFUnJTMGE1RTF6Q2VpYVZ2MGwxTXRBVFRad3coc5",
-   "srcKey": "invw",
+   "id": "f-kuow-3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZoc5",
+   "srcKey": "kuow",
    "cat": "local",
-   "title": "Carol Smith",
+   "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
    "author": "",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EdDRmV3Y3QzFGd1c4YWFFVl8zNExCMjZfUk14dUY0ZDNMaExHd2htRVFCM1ZuN0p3WE5LaWk4TzFCdkhiQ3J1T3lkS1NyLUxFUnJTMGE1RTF6Q2VpYVZ2MGwxTXRBVFRad3c?oc=5",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHNkOFdPM3BsWHJWdTdPOGMtSDB0OUEycTNKTHJsVXNyZ1czcmUyWm42ZkFkZ1F3RFl1c0NndldDdEtlQS1EQ1FoX25pd29YLXpQYWFrcEd1NldMRzVmS2FqSHVraXdSMFRSYU80b1R0WjFlaG1VSVExa190VklIVGY4UWhySWt4OUYyYXJ0enY2QzVIdWNFOVBIc2w3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZ?oc=5",
    "paras": [
-    "Carol Smith InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-NNUphbTVYU09TcEpqNzNVWERqZVhZUURCSk9Voc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "COLUMN | Two Murders, Two Responses. Here's What the Outrage Over Jacky Liang Reveals",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdmU5Xzl6Z0lWb3kxd3o2YUtoOXNoOVFVS1pIYlg0LVpQbFVOTk9ocWNXWUo1V3F4TmFGRlllcHFYbmFsamZKclNGRXp1LS1jbTVCcmJtQWZxM1BqTHNsOXB4aE1XQ1VtZHdNOXRZcjZ4cE5ZYWkwVlhwR08xci1qdjgwclN5Vnp3QkVtamw0T012NHp1VXdZZjZsUTVLUUZNTHJGejdpTGpIZXdOMEVBYnB3X05MWlFuYUpRdU5DRzNpZWpzRi1MRmFB0gHXAUFVX3lxTE9iUzRRODZFdmJkWDlxTTd2bEs2RzNRanFxRk5qamV3Zm40V29xZkhLWDExMFBtTk9JZC1tdGxxdTczQ19GekhrT3BHTFpRNWpSXy0yQl84aEtqQ0hxOE1wSWdqV2pSaGFWcWtDNTJDa0dGTnlaOHRta3dKbVhpWWxxb0RUTVZZSUpXWF9ybkdRNkdFZXdkd1FpS3VWM0wtMXk4d2VEck12U2h4NGd4bFJodnJPZENQaGFOZWlNNUphbTVYU09TcEpqNzNVWERqZVhZUURCSk9V?oc=5",
-   "paras": [
-    "COLUMN | Two Murders, Two Responses. Here's What the Outrage Over Jacky Liang Reveals South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-Ftd2M2NjRncGVwR2hwRXlFX3M1cnRjRGp6Wjcoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "Trump wanted FEMA gone by now. Here’s how it survived.",
-   "author": "",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ZfSVJhRmV0U0RYZWZpZkE1ODNjZnhwS1BIVWZGOTc1TUt6MllFYjFDMFVhbmgzQk9QWTM3QklhSEM1akpYWmxfV0lYNXI1WnNKYVJXOHFZZnY5UjhXeHpHcTNSdUE3NUFtd2M2NjRncGVwR2hwRXlFX3M1cnRjRGp6Wjc?oc=5",
-   "paras": [
-    "Trump wanted FEMA gone by now. Here’s how it survived. Grist"
+    "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1888,6 +1810,23 @@
    "annos": null
   },
   {
+   "id": "f-invw-HJIMVUySHJ6d0pqaldDMHc3SWpINVQyMEJBMAoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "Advocates: Oregon must step up farm housing enforcement",
+   "author": "",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFF5eGg4WDBiT2RFQ0o0UXB1OEdzcThZNERScmdDR3hVZHEyVzQ4ZU1qZng2VVhMS0Vjdm9HVWpCNmpvM3Nyazl1RE81RG5xcHRsLUNpTC1oa2RmX0tPQTdQR0hETTRLZ001clhZS19SMnpqZUZseUY3Rmk3aHJIMVUySHJ6d0pqaldDMHc3SWpINVQyMEJBMA?oc=5",
+   "paras": [
+    "Advocates: Oregon must step up farm housing enforcement InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-eater-attleeatercommapsbestnewhappyhourseattle",
    "srcKey": "eater",
    "cat": "food",
@@ -1904,23 +1843,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2025/02/Donnas2023_Web_85_Seattle.webp?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-WtGcEFoWnBLeVB1amlFc0xfMUVKUzBOMlR0bwoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "Hundreds Rally in Seattle's CID to Honor Jacky Liang, Call for an End to Anti-Asian Hate",
-   "author": "",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVNteXRjR1p4b3p6YTE5NTNocWRvcXpINGp4N3JubXNiTnV0bzZCT0w1M0J1ZTFTZDBzYmtoT19BNUtYMGRVc0IxUXJGbDJHY3hTS25PT3NtVE5JajJXSHdPODFrZHlhdGdzY2lqa1MxVGJXdWkxWE00VGFpNGdwd1N6TDZsZUxWVTlsWFlhdkVqZDV1VHZ3emNaYVVxRFpqd2c0SllWZzVXYTd2Tnh6MjhoaHpQZ2N2aDdMVWtReU5oMkQ2VUh5N09XUko3YVnSAdwBQVVfeXFMT3dIZEl0TjVsZXAyY29zVDhTZXlCTVJwVFg2RlhST1ZXaG1TZThqUGl3ZnZUT3ZJNWhxT1ZnLWQtTjU1LUNDdDdSbWI3bS16LVcySFVmTTdMcnpEdXhuZVdBNWkzTGdrQ2txWllqMHhzUzlYZmw3UUowendYTFljSlN2aUlDbTUxa0JBcTVYZ2wtRjFmYzdZdXVnSmhvRzFOQnIzQTAtOXFBc3d0djA2REdrUjVxX0JkTDZyUVZKOHZhNWtGcEFoWnBLeVB1amlFc0xfMUVKUzBOMlR0bw?oc=5",
-   "paras": [
-    "Hundreds Rally in Seattle's CID to Honor Jacky Liang, Call for an End to Anti-Asian Hate South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1952,23 +1874,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1RCVDVZaktXZU1KX2VzZ2FyR1pVeUpFTjBIOU9jZWxqNmhRMlJROWJqTTMxYXdrX0gzdjgxekZLaFc3TzJBUGN0Q0c4NTFLOXJMb0xIa2haUDRuX0R0c2F1eFZPU0RCZkZPbHAtemRRWGFucE9mWmNUWWo1Qk9jM0FyeG1Rc2NsR25rOUhxdDItaXU3eTRVZnQ4Skx6dXhSaWlpeG1UMlNudw?oc=5",
    "paras": [
     "In Washington custody cases, evaluators face little oversight InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-nTGlxaE9uc2tlRVk5aTMzWWFQRlpfb3hmSk1Roc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "DOOM LOOP: New Public Radio Lineup",
-   "author": "",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc25HaF8yOFRhSkVXd2Fna3h6OEFsZklPbHlfbXJXbEJrTUU1ZkNGeDJzcklXcl9VMzduM1M2cHJ6Z3VDOHdjamlmTGtSNEhJQ01TY2o0MmtWaU5sU3dvVHhtM3FKSXdqeGt3X3BZc2Qwb0JfWWl1amVZN2JXOUtORkpYaUhqcVdVcXNV0gGYAUFVX3lxTFBpVktBZVU5ajZtN0VGT3ZjYlRRbG9SQ1ozbmE2emtDOFRKX1NYdjBvd1p6QlBpQmM5cXZkdlQ5Sk9qSFZ2b3RCRTVLQVA0RHNDMm5MSWg2dEhjdDBsci05T2dFUlFjZHBrMlJjODBLY0Utb3JEMDdwZVc1d3JnTGlxaE9uc2tlRVk5aTMzWWFQRlpfb3hmSk1R?oc=5",
-   "paras": [
-    "DOOM LOOP: New Public Radio Lineup South Seattle Emerald"
    ],
    "img": "",
    "fetched": true,
@@ -2015,23 +1920,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/032825_driftwood5409.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-ZjdFNic24tRkc1VkpFYjNXb0pCeURfSFM3ZUEoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "What's Next for Columbia City Small Businesses as Some Storefronts Sit Empty?",
-   "author": "",
-   "date": "2026-12-01",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNST0lhOVZVLXBNNjVyV2xPYWZrNzNXNzUyWnFCb28wTmlRUkNmdXdOaG9qUW5pbFo3eDVtc1FMcXUwbEtzUWtJR3VtVWVBTTRGUUt3YmZtWjB5UktRSnItOGlZc1h1R0F1NE5ybDFtMmVDNU40clkyaHlwTldrc2xOTVVsdlFaQU95YnZ2VW1ZSml5di02UGxRdUU4YVBTeDBST1dMRGNpa1B6RjEyX3Rpbi1WMjhMSkhSLVBEUXrSAc4BQVVfeXFMT1JYdmpuOVMyOVhKOWRsd0VIT2N3UG1mcjY1ZlJSUWtZaVBSajVMNWNHeG5xRTh6d1U0QWxreDU0SWxWNXRYLWlLQXhFdlUxM1dFUjJaMVVTUllxQ1J0LVJpeVYyelkzSUhkMXM0U1ZwT29lSkktaTR6WDRMZlZTTTVEMkdYZVV2LWJ0MU54OXE2SWRKVnhNdmkwZHpZa0IxUTRtVEJZY0JfeklJcTU5dExvX2ZjdFNic24tRkc1VkpFYjNXb0pCeURfSFM3ZUE?oc=5",
-   "paras": [
-    "What's Next for Columbia City Small Businesses as Some Storefronts Sit Empty? South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
