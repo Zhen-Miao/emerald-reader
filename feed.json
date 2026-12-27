@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-26T19:48:44.530Z",
- "builtFor": "2026-12-26",
- "builtHour": "11",
- "count": 87,
+ "builtAt": "2026-12-27T20:16:11.254Z",
+ "builtFor": "2026-12-27",
+ "builtHour": "12",
+ "count": 82,
  "sources": [
   {
    "source": "bbc",
@@ -51,8 +51,8 @@
   },
   {
    "source": "invw",
-   "count": 6,
-   "via": "google-news"
+   "count": 0,
+   "via": "none"
   },
   {
    "source": "kuow",
@@ -66,7 +66,7 @@
   },
   {
    "source": "propublica",
-   "count": 5,
+   "count": 6,
    "via": "google-news"
   },
   {
@@ -86,6 +86,486 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-nzylookedlikeupcloseandwhatitsaysaboutai",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "What the dot-com frenzy looked like up close, and what it says about AI",
+   "author": "Todd Bishop",
+   "date": "2026-12-27",
+   "url": "https://www.geekwire.com/2026/what-the-dot-com-frenzy-looked-like-up-close-and-what-it-says-about-ai/",
+   "paras": [
+    "Editor’s note: This mini-series revisits forgotten moments from tech history in Seattle and beyond, and explores their connections to current industry trends. Feedback or ideas for future installments? Email todd@geekwire.com . See sources and notes below.",
+    "What happened: Twenty-seven years ago this week, as the year 1999 drew to a close and the world prepared to celebrate a new millennium, dot-com mania was in full swing.",
+    "Investors poured a record $69 billion into 546 initial public offerings in 1999, The Associated Press reported, and the tech-heavy Nasdaq rose 85.6% for the year. IPO research firm Renaissance Capital found that 73% of the companies that went public that year had no earnings.",
+    "Investors were “rewarding companies losing money,” Renaissance analyst Paul Bard told the San Jose Mercury News.",
+    "Seattle had its own version of every part of the frenzy. The Northwest’s 22 IPOs of 1999 gained 203% as a group. In Washington state, 15 of the 17 companies that went public that year were internet companies, reported John Cook (now GeekWire’s co-founder and publisher) in the Seattle Post-Intelligencer at the time.",
+    "F5 Networks, founded three years earlier to help big websites handle their traffic, went public in June 1999 and finished the year up 1,040%. “Who will be the F5 this year?” Seattle Times columnist Greg Heberlein asked on Jan. 2, 2000.",
+    "The candidates were lined up. Four were already in the IPO pipeline, the P-I reported on Jan. 1, 2000: grocery delivery company HomeGrocer.com, internet ad company Avenue A, digital media company Loudeye and small-business services company Onvia.",
+    "The P-I named five more that might join them: the upstart Starbucks rival Tully’s Coffee, the airline Pro Air, the Federal Way internet provider Freei.Net, Paul Allen’s group-buying site Mercata and the Bellevue health tech company Pointshare.",
+    "Why it mattered: The boom was remaking the regional economy. Venture capital was flowing into Washington state at record levels, the P-I wrote in its look ahead to 2000, and $100 million funds were forming in Seattle “to try and find the next Amazon or InfoSpace.” Some venture capitalists said the boom hadn’t even really begun.",
+    "Office space was so tight, P-I business columnist Bill Virgin joked, that by the time you found some, “a dotcom company doubling in size every 24 hours just grabbed the space, and paid a lot more than you would have.”",
+    "HomeGrocer’s new CEO, Mary Alice Taylor, planned to expand into at least a dozen cities, adding 7,000 employees and 1,000 delivery trucks. In December 1999, a Mill Creek, Wash., woman put a grocery receipt in a time capsule for a future in which “pre-HomeGrocer.com stores with four concrete walls may be a thing of marvel,” the P-I reported.",
+    "Amazon was spreading its bets across the board. By the end of 1999, it owned 28% of HomeGrocer and 48% of Pets.com, the San Francisco online pet store whose sock puppet mascot got its own balloon in the 1999 Macy’s Thanksgiving Day Parade. And in December 1999, Amazon closed a $60 million investment in Kozmo.com, a New York startup whose couriers delivered videos, snacks and books within an hour in Seattle and other cities.",
+    "Ordinary investors got swept up, too. In The Seattle Times’ annual stock-picking contest, published Dec. 26, 1999, 651 readers voted Boeing, Alaska Air, chipmaker Micron Technology, biotech company Icos and software maker Visio out of their 10 favorite Northwest stocks.",
+    "In their place, they voted in online pharmacy drugstore.com, web portal Go2Net, biotech company Immunex, internet services company InfoSpace.com and streaming media company RealNetworks.“What an amazing overhaul,” Heberlein wrote.",
+    "A few people saw trouble ahead. “This honeymoon period is going to end, and it could end in the first quarter,” portfolio manager Linda Killian told the AP.",
+    "What happened next: Killian was right. The Nasdaq peaked about 10 weeks later, on March 10, 2000, at 5,048.62, and finished the year down 39.3%, its worst year on record at the time.",
+    "By Dec. 19, 2000, the Times business section read, “Tech slide deepens; Boeing flies high.” Some analysts said Amazon “might be the only Internet-only merchant to survive.” Boeing, meanwhile, was “more and more the top dog among blue-chip stocks.”",
+    "The final 2000 tally: Boeing rose 59%, the second-best stock in the Dow. InfoSpace, which agreed that year to buy Go2Net in a stock deal valued at about $4 billion, fell 83%. Amazon fell 80%, and F5 fell 92%. Onvia fell from a high of $78 a share in March to 84 cents.",
+    "The readers who dumped Boeing from their picks weren’t the only ones who guessed wrong. Of 20 local stocks picked for the Times by five professional money managers, only four ended 2000 higher. One of the managers, Mike Kunath, “punctuated every negative result with a ‘wow.’”",
+    "Many of the names on those IPO lists didn’t make it much further. Pets.com went public in February 2000 and shut down that November . Mercata pulled its IPO in January 2001 and shut down four weeks later. HomeGrocer sold to online grocer Webvan in 2000, and Webvan went bankrupt the following July.",
+    "Others lasted longer. InfoSpace faced investor lawsuits and a Seattle Times investigation , renamed itself Blucora in 2012 and sold the InfoSpace search business for $45 million in 2016. Drugstore.com held out until 2011, when it sold for $409 million to Walgreens, which shut it down in 2016.",
+    "Avenue A became part of a larger digital marketing company, aQuantive, which sold to Microsoft for $6.3 billion in 2007. Five years later, Microsoft took a $6.2 billion write-down , mostly related to the acquisition.",
+    "In hindsight: The boom’s believers were right that the internet would remake the economy. They were wrong about which companies would do it, and how fast.",
+    "Many of the companies had no profits, and their stock prices rested on hopes for future growth. The Federal Reserve raised interest rates six times starting in June 1999 to slow the economy.",
+    "As growth cooled in 2000, tech companies including Microsoft warned that profits would fall short, and investors sold. “Tech was hugely overvalued,” Jim Weiss, chief investment officer at State Street Research, said in a Seattle Times report in December 2000.",
+    "Amazon survived the crash and became one of the most valuable companies in the world. Most of the other companies from those IPO lists are long gone, remembered now mainly as dot-com trivia.",
+    "Relevance today: The AI boom is putting investors to the same test, effectively asking which of today’s high flyers are the Amazons, and which are the Pets.coms.",
+    "The dot-com boom offers several fundamental lessons that could apply to the AI era:",
+    "As in 1999, the IPO market set a record in 2026. Companies raised $230.3 billion in U.S. IPOs this year, according to Renaissance Capital , the same firm that tracked the 1999 frenzy. (Yes, unlike many of the companies it tracked back then, Renaissance is still around.) The total is more than double what IPOs raised in 1999, before adjusting for inflation.",
+    "But the money is far more concentrated this time around. In 1999, Renaissance counted 486 U.S. IPOs, most of them young companies with no profits. In 2026, there were 125 U.S. IPOs, and about 80% of the money went to just three of them: Anthropic, SpaceX and South Korean memory chipmaker SK hynix.",
+    "Seattle’s tech giants are again backing the companies at the center of the boom, and this time they’re betting on both sides. In 1999, Amazon put its money into HomeGrocer, Pets.com and Kozmo.",
+    "Today, Amazon and Microsoft have each invested in both of the leading AI labs. Microsoft, OpenAI’s longtime partner, committed up to $5 billion to Anthropic in late 2025. Amazon, an Anthropic investor since 2023, agreed to invest $50 billion in OpenAI in February.",
+    "Much of that money will come back to them, at least if everything goes according to plan. Anthropic has committed to spend at least $110 billion on Amazon’s cloud and at least $47.2 billion on Microsoft’s, according to its IPO prospectus . The giants are investors, suppliers and customers all at once.",
+    "Investors have already shown some nervousness. Anthropic’s record $81.3 billion IPO priced at $83 a share in November, and the stock opened at $111.50. Within four trading days, it fell below its IPO price amid a broader selloff in AI stocks, before recovering later that month.",
+    "Anthropic wasn’t alone. Just over half of 2026’s IPOs that raised $100 million or more were trading below their offer prices in mid-December, Renaissance Capital said in its year-end review . As AI sentiment soured late in the year, many companies, including OpenAI, pushed their IPO plans into 2027, the review noted, much as Mercata pulled its IPO in January 2001.",
+    "As for the Seattle Times’ question at the start of 2000, about who would be the next F5: The answer was F5. Its stock lost 92% that year, but the company survived. This year, F5 marked its 30th anniversary by ringing the Nasdaq opening bell. It’s now worth about $25 billion, more than 10 times its value at the end of 1999.",
+    "F5 is betting on the new boom, too. Part of its growth these days comes from selling the technological picks and shovels of AI, helping companies run and secure AI applications .",
+    "Seattle, of course, knows a thing or two about outfitting a gold rush. But we’ll save the Klondike for another installment.",
+    "Associated Press : Dec. 30, 1999, “New stock issues raise record $69 billion as investors bet on Internet” (Noelle Knox)",
+    "New York Times : Dec. 30, 1999, “Nasdaq Ends Day Above 4,000 Points for the First Time” (Floyd Norris), A1"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/dot-com-boom-headlines-nyt.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-wirecom2026geekwireweeklyroundup20261220",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Week in Review: Most popular stories on GeekWire for the week of Dec. 20, 2026",
+   "author": "GeekWire",
+   "date": "2026-12-27",
+   "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-12-20/",
+   "paras": [
+    "Get caught up on the latest technology and startup news from the past week. Here are the most popular stories on GeekWire for the week of Dec. 20, 2026.",
+    "Sign up to receive these updates every Sunday in your inbox by subscribing to our GeekWire Weekly email newsletter .",
+    "Sana Biotechnology has FDA clearance to start testing a one-time cell therapy for type 1 diabetes in about 12 patients. Two investment firms are putting $100 million into the company, which said in November that it needed new funding to stay in business. Read More … Read More",
+    "Boeing’s XB-47 jet bomber made its first flight from Seattle’s Boeing Field on Dec. 17, 1947, then vanished under a secrecy ban. Its swept wings and podded engines set the basic shape of large jetliners. Read More … Read More",
+    "Cisco has acquired Crimson Ray, which made AI software to help corporate security teams investigate alerts. Co-founder Karim Fanous, a former Microsoft and StrongDM engineering leader, is staying in Seattle with Splunk. Read More … Read More",
+    "Your body uses proteins to tell crystals where to grow when it makes bone. University of Washington researchers used AI to invent proteins that do something similar, and they could someday help repair bones or make parts for electronics. Read More … Read More",
+    "Microsoft is bringing Word, Excel and PowerPoint into its Copilot app and keeping the standalone Office apps, Office chief Sumit Chauhan told Mary Jo Foley. She called new AI-native productivity tools from rivals “toys.” Read More … Read More",
+    "Amazon will supply product recommendations from its Alexa for Shopping assistant to Instinct, a personal AI assistant people use by text. Instinct users still shop and check out on Amazon itself, unlike Meta’s Muse agent, which attempted to shop the site for users until Amazon blocked it in September. Read More … Read More",
+    "UW Medicine and a Seattle venture studio are teaming up to let the health system decide what tech gets built, and to pay it for helping, starting with a tool for coordinating complex rehab cases. Read More … Read More",
+    "Amazon agreed to pay $3.25 million and audit its safety screening after Washington state found illegal levels of lead and cadmium in children’s products on its site. The state bought the products in 2019 and 2021 to check compliance with an earlier agreement. Read More … Read More",
+    "Neev Finance, a five-person Seattle startup, raised $2 million to build a system that follows preset rules to decide when to move money between stocks, T-bills and crypto. It has also licensed its models to another startup, TradeX Markets, and says more licensing deals could follow. Read More … Read More",
+    "Seattle photographer Joshua Trujillo recounts how a Starbucks handout image got caught up in a growing fight over AI-powered editing tools. Adobe now lets users turn those features off. Read More … Read More"
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Steve-Harr-Sana-Biotechnology-2024-1200-200x150.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-m20261227sundaymoviehowlondonbuiltthedlr",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Sunday Movie: How London Built the DLR",
+   "author": "Mike Orr",
+   "date": "2026-12-27",
+   "url": "https://seattletransitblog.com/2026/12/27/sunday-movie-how-london-built-the-dlr/",
+   "paras": [
+    "How London built the Docklands Light Railway. (Wild Moose) An automated light metro based on Vancouver’s Skytrain, back when few people knew those words meant. This is an open thread."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-ideothecongestionindustrialcomplexisreal",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Sunday Video: The Congestion-Industrial Complex Is Real",
+   "author": "Doug Trumm",
+   "date": "2026-12-27",
+   "url": "https://www.theurbanist.org/sunday-video-the-congestion-industrial-complex-is-real/",
+   "paras": [
+    "CityNerd's Ray Delahanty is back with a video taking on the congestion-industrial complex like only a reformed traffic engineer can, dismantling their analyses at the formula assumptions and inputs level. Many of the road congestion delay reports that bounce around grabbing headlines every year amount to junk science, Delahanty argues. By measuring congestion delay from an unreasonable \"free flow\" state, authorities like Texas Department of Transportation and traffic analytics firm Inrix assume illegal speeding is the natural state of roadways and their implied goal as policymakers.",
+    "Even setting the baseline at a highway's posted speed limit may not represent a roadway's optimal state for moving the most commuters, since studies have shown that maximum traffic throughput occurs in the range of 45 to 50 miles per hour. Posted speed limits are often higher than that.",
+    "Delahanty points out these congestion delay studies, beyond being annual click-bait journalism fodder, also are highly effective as pressuring lawmakers to boost funding for highway expansion projects. The effect is to keep our transportation agencies locked into highway sprawl mode, even as maintenance backlogs grow massive and the thousands of lane miles we already have degrade and begin to crumble. Moreover, the distorted return-on-investment picture they create contributes to transportation departments continuing to pay lip service to transit and safe streets investments, rather than truly prioritizing them.",
+    "A fundamental flaw in these congestion delay rankings is that they ignore everyone not in a car. A metropolitan area may be very good at moving people overall, while being mediocre at moving single-occupant cars. In fact, this could be the sign of a highly advanced metropolis, boasting world-class transit, walkability, bike infrastructure, and pedestrianized districts with exceptional quality of life. The delay getting to that destination is worthy of far more of our concern."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Congestion-Complex-is-Real-by-CityNerd-.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-lbreakinsurgesbusinessestokeepcalling911",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Wilson responds to Capitol Hill break-ins, urges businesses to keep calling 911",
+   "author": "Justin Carder",
+   "date": "2026-12-27",
+   "url": "https://www.capitolhillseattle.com/2026/12/wilson-responds-to-capitol-hill-break-ins-urges-businesses-to-keep-calling-911/",
+   "paras": [
+    "Mayor Katie Wilson’s office has responded to concerns over commercial break-ins in Capitol Hill and the Central District, outlining increased police patrols, tighter investigative coordination, and an appeal for business owners to keep calling 911 rather than giving up on reporting. “To the business owners who have experienced repeated break-ins, who have reported crimes, submitted evidence, repaired their windows, and wondered whether anyone was listening: I hear you,” Wilson said in a Christmas Eve statement posted to the mayor’s blog. The response follows CHS reporting on break-ins at Life on Mars on E Pike and Uncle Ike’s at 23rd and Union and an analysis of East Precinct dispatch data showing that while overall burglary calls were down in the first … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-ldorgartsculture20261227pongopoetryanger",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "PONGO POETRY | Anger",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://southseattleemerald.org/arts-culture/2026/12/27/pongo-poetry-anger",
+   "paras": [
+    "The first fight wasn't really a fight. I beat up a guy because he was from a different gang. He curled up in a ball. I felt bad. The staff came in and called a code It seemed normal to me.",
+    "The second fight we were out in the courtyard playing basketball and he was guarding me. He smacked me in the face. I'm not sure if it was on purpose or on accident. I dropped the ball and then he picked it up like nothing happened. I ran up to him and hit him and he turned around and I hit him again and he fell to the ground then I got tackled by the staff. I was mad that he'd hit me. I get mad easily. I could do something about that but not yet. Maybe later.",
+    "I'm not sure what happens when I get mad. Something inside of me gets hella hot, like heat rises up. When that happens, I feel bad and then something happens and I might hit. My anger is part of me, part of my being. If I lost it, I would feel empty, like part of me was gone.",
+    "It all started when I was five grew up around the drugs and alcohol around crash outs, drive-bys and shootouts my mom and dad, they would fight a lot and my mom would watch when he would beat on me",
+    "at eleven I started smoking hung around the wrong crowd at thirteen I got raped and then I started drinking",
+    "I turned fourteen in here but I realized that I didn't want that lifestyle stealing cars, in and out of juvie fighting",
+    "almost got put on but I decided not to I want to live past eighteen my cousin was eighteen got shot in the face I learned about him passing while I was in here",
+    "I'm wondering when I get out how to get out of that lifestyle I want to be a nurse, and do interior design make my family proud",
+    "My past How did I land here? Is this reality? Is this a dream? No, it's real. I tend to call my mom I hear her sob I tend to call my father No answer Maybe he's at his job He never had time My mom always did How could I do this to her? I should've did it to him Maybe I'm sorry Maybe I'm not Words can't explain How my insides feeling about to rot Water doesn't help Sun doesn't help I think I need darkness But when it comes to light Sometimes I still feel fatherless Maybe he cares Maybe he doesn't I know I'm young But accidents don't mean nothing Can't ask for another chance Cause I'm sitting in detention But when I'm free Everybody will listen",
+    "Pongo Poetry Project’s mission is to engage youth in writing poetry to inspire healing and growth. For over 20 years, Pongo has mentored poetry with youth at the Clark Children & Family Justice Center (CCFJC), King County’s juvenile detention facility.",
+    "Many CCFJC residents are youth of color who have endured traumatic experiences in the form of abuse, neglect, and exposure to violence. These incidents have been caused and exacerbated by community disinvestment, systemic racism, and other forms of institutional oppression. In collaboration with CCFJC staff, Pongo poetry writing offers CCFJC youth a vehicle for self-discovery and creative expression that inspires recovery and healing.",
+    "Through this special monthly column in partnership with the South Seattle Emerald, Pongo invites readers to bear witness to the pain, resilience, and creative capacity of youth whose voices and perspectives are too often relegated to the periphery. To learn more about Pongo’s work of inspiring healing and relief among youth coping with mental and emotional turmoil, join its end of year campaign today ."
+   ],
+   "img": "https://media.assettype.com/southseattleemerald/2026-12-18/72ehepnx/Shutterstock-2152488331-by-Benjavisa-Ruangvaree-Art1.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-tleoperahosteditsfirstofficialfurrynight",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "The Seattle Opera Hosted Its First Official Furry Night",
+   "author": "West Smith",
+   "date": "2026-12-27",
+   "url": "https://www.thestranger.com/music/the-seattle-opera-hosted-its-first-official-furry-night/",
+   "paras": [
+    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. Furries are everywhere. That’s the biggest lesson I took away from attending my first furry convention earlier this year. Before that, I think I still […]",
+    "The post The Seattle Opera Hosted Its First Official Furry Night appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Furry-Night-Opera.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-ebolacasesincongotops14000governmentsays",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "author": "The Associated Press",
+   "date": "2026-12-27",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "paras": [
+    "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-ollahmilitarychiefinmajorattackinlebanon",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "author": "The Associated Press",
+   "date": "2026-12-27",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+   "paras": [
+    "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-atriccrisissuicidealzheimersagingmontana",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "author": "Aaron Bolton",
+   "date": "2026-12-27",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+   "paras": [
+    "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+    "(Image credit: Aaron Bolton/Montana Public Radio )"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-7signupforour5dayguidetobuildingstrength",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+   "author": "Life Kit",
+   "date": "2026-12-27",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+   "paras": [
+    "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-0261227gs1160423quizglobalhealthgoodnews",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+   "author": "Fran Kritz",
+   "date": "2026-12-27",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+   "paras": [
+    "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-argeofpickingtheheadofthecopyrightoffice",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "The president is now in charge of picking the head of the Copyright Office",
+   "author": "Andrew Limbong",
+   "date": "2026-12-27",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "paras": [
+    "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ews2026dec28superelninocaliforniaclimate",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+   "author": "Uwa Ede-Osifo in Los Angeles",
+   "date": "2026-12-27",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+   "paras": [
+    "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscape",
+    "A super El Niño has fuelled extreme weather across the American west: monstrous waves that pound coastal areas, and torrential downpour that has shattered rainfall records.",
+    "As the cyclic climate phenomenon approaches peak intensity in early 2027, its initial, adverse effects have come into view. Here are the most dramatic ways the west coast’s landscape has already been reshaped by the El Niño season."
+   ],
+   "img": "https://i.guim.co.uk/img/media/b7377211d467fa87bfad30b787d4d15f0ac77448/712_0_7225_5781/master/7225.jpg?width=140&quality=85&auto=format&fit=max&s=f041f419c49b9e90609c4af5ae8db011",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-rdiancomfood2026dec27topchefspredictions",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Jello, leeks and 9 more food trends set to define 2027, according to top chefs and experts in the US",
+   "author": "Danielle Renwick and Cynthia R Greenlee",
+   "date": "2026-12-27",
+   "url": "https://www.theguardian.com/food/2026/dec/27/top-chefs-predictions",
+   "paras": [
+    "Carla Lalli, Sohla El-Waylly and other star chefs and founders talk Jello, vermouth – and why restaurant menus keep getting smaller",
+    "Download the Guardian’s Feast app , featuring more than 8,000 recipes by dozens of global chefs",
+    "2026 gave us protein sparkling water , the Maldon sea salt scandal , and cyclospora . It also saw food prices reach new heights, and more celebrities selling you GLP-1s.",
+    "What does the new year have in store? We spoke with eight chefs and food founders about the food trends they’re excited about and which ones they hope to retire.",
+    "Feast brings flavors from around the globe to your table, with more than 8,000 recipes spanning dozens of cuisines."
+   ],
+   "img": "https://i.guim.co.uk/img/media/632f51dbc38eca76c6e43e1d9fa7f5216abd27fa/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=492682f7fe20e206cbfb96b058d1aaff",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-6dec27artificialintelligencecanwejustnot",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "author": "Matthew Cantor",
+   "date": "2026-12-27",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "paras": [
+    "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative",
+    "For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it.",
+    "The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spontaneously according to the laws of nature."
+   ],
+   "img": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-onikeptifoundthesecrettoreadingmorebooks",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The resolution I kept: I found the secret to reading more books",
+   "author": "Michael Cragg",
+   "date": "2026-12-27",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books",
+   "paras": [
+    "In 2025, I read 14 books. In 2026, 41. Along the way, I have learned a lot about myself and my tastes – and enjoyed the dopamine hit of exercising my brain",
+    "Last year this very publication accidentally shamed me into changing my life. I’d been asked to write about my hobbies, which in theory is a lovely commission, only I couldn’t think of a single thing other than “staring at my laptop”. Actually, that’s not true, because “staring at my laptop” was typically followed by “moving to the sofa to stare at the same internet but this time on my phone”. It freaked me out. All I seemed to be doing was working or doing small laughs to video compilations of people falling over on Instagram. I was, frankly, getting stupider.",
+    "I knew I needed a change. I didn’t really want to exercise, because I’m lazy, and while I enjoy photography, I’m not paid enough to go to Snappy Snaps each time a film needs developing (yes, I realise digital photography exists, but then so do running machines and you don’t see me yelling that at outdoor joggers). So I kept things indoors."
+   ],
+   "img": "https://i.guim.co.uk/img/media/d853d13e225602630a00b52fcd055b815944eff4/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=f0c76a538fe3e02f932ef38ada142603",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ntisfree2026dec27newyearseveexpectations",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
+   "author": "Dave Schilling",
+   "date": "2026-12-27",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
+   "paras": [
+    "Unrealized hopes and exorbitant costs have made me a New Year’s hater. Then again, it’s a nice chance to wear a suit",
+    "I hate to offer up such terrible news at a moment like this, but it’s time to start prepping for New Year’s Eve.",
+    "More than 300 days have led us here, the most dreadful holiday on the calendar – our annual reminder of just how horribly lonely we actually are."
+   ],
+   "img": "https://i.guim.co.uk/img/media/814d1e808bd3c582e16e334e45d545d14a194563/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=bf9ea2b3bc38f1f5ed7b5e83033edba2",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-2026dec28greenwoodcompostingdeathnewyork",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Natural return: New Yorkers can now choose to be composted after death",
+   "author": "Edward Helmore in New York City",
+   "date": "2026-12-27",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+   "paras": [
+    "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path",
+    "About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”.",
+    "Four years after the practice was legalized by the state of New York, the majestic, neo-gothic, gated, 193-hectare (478-acre) Brooklyn cemetery, resting place to 580,000 people since it was laid in 1838 on rolling hills overlooking New York harbor, announced it was starting what is officially known as “natural organic reduction” earlier this month."
+   ],
+   "img": "https://i.guim.co.uk/img/media/8cbff7f059b7d2cc3230e3e781a930e28a7e59f0/1167_1071_3666_2933/master/3666.jpg?width=140&quality=85&auto=format&fit=max&s=6fc34cd44b7af4f209866bb1c8e2ec19",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescw5yy4l24873oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc3qjjvvqk0zqoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eoscm700qxlwqyloatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm4gg7p8y42yoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Two police motorcyclists seriously injured in M40 crash",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescw2447qzr0vroatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwd00jjkvlgpoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+   "author": "",
+   "date": "2026-12-27",
+   "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e1a/live/0f47d400-01e9-11f2-b488-ff1f5519e1dd.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
   {
    "id": "f-geekwire-ttlesthirdactandmoreoftheyearstopstories",
    "srcKey": "geekwire",
@@ -158,33 +638,6 @@
     "In November, the Trump administration purchased the Tacoma detention center for $453 million , seven times GEO Group’s own valuation. Against the backdrop of repeated state efforts to inspect the facility spanning multiple years, using federal power to shield the facility from state regulators appears a possible motivation for the purchase and exorbitant price."
    ],
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/LD29-2026-three-candidate-campaign-photos.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-earinreviewstandoutvoicescolumnsfrom2026",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "The Year in Review: Standout Voices Columns from 2026",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://southseattleemerald.org/voices/2026/12/26/the-year-in-review-standout-voices-columns-from-2026",
-   "paras": [
-    "2026 was another big year for the Voices section : Our newsletter, The Roundup , was humming and I enjoyed being in your inboxes all year long with the latest news and happenings in the South End. And, as always, our columns and opinion pieces showcased the different voices around our community and allowed so many folks to be heard in the collective conversations regarding our community.",
-    "This year, it feels like the overarching theme of the section revolves around the central questions: who gets heard? Who's overlooked? And ultimately, who makes the decisions that impact South End residents?",
-    "Before I get to highlighting a selection of articles that lean into those themes, I want to say, Thank you. To everyone who read an article, shared an article, submitted an article, made a donation — all of you are what keeps this thing going and I want everyone to know how much I appreciate the support and participation.",
-    "Having our founder, Marcus Harrison Green, spend time as a columnist was truly a highlight of my year. I got to edit my mentor, which was special. Working with Marcus on these stories also allowed for so many deep conversations on tough topics, which bolstered my own understanding, and hopefully that translated to readers as well.",
-    "This story, which came in the days after the tragic shooting at the Bite of Seattle, was a standout this year. It exemplifies a core value that we have at the Emerald , which is providing a South End based perspective on the major events in our city. Here, Marcus examines the disparity of how our city responds to gun violence depending on where it happens. This is the type of story you will only read in the Emerald . This is what makes us special.",
-    "Unsolicited op-eds, written by people who live in our neighborhoods, have always been a staple of the Voices section. And, I’d argue, another thing that makes the Emerald unique. Any of our readers that have a concern, or an issue impacting themselves and their neighbors, can send a pitch.",
-    "In this article, Rainier Beach resident Sara McNally holds Starbucks accountable for the major corporations' short-lived time in her neighborhood. And she doesn’t stop at criticism — she also offers the coffee giant a few suggestions on what they can do moving forward to rectify the situation. This is a great example of a community member using our collective platform to advocate for an issue they have a personal stake in.",
-    "Over the years, Emerald columnist Gennette Cordova has become one of my favorite writers to read. Not only does she have a strong and authoritative voice, and a general fearlessness when tackling tough topics, but she works well in gray areas and parsing the nuance of complex topics.",
-    "I picked these two articles from Gennette because they both approach situations that are deeper than a simple “right” or “wrong.” In the aftermath of the Seattle Center Shooting, when then police chief Shon Barnes announced his resignation, there was an influx of Black leaders calling for him to keep his job. Gennette’s article balanced the understanding of why Black folks feel the responsibility to protect Black people in power, while also acknowledging that a Black police chief is not the fix to anti-Blackness in policing.",
-    "In her reflection on I-638, she acknowledged that voters passed the legislation, which they have the right to do. But our morals don’t exclusively live at the ballot box, and just because a law is passed doesn’t make it humane.",
-    "These articles challenge what we think about representation and the ways we show up for each other. Whether you agree or disagree, they are both thoughtful pieces that are worth revisiting.",
-    "I love this article by Adonis Duckworth. A lot of y’all will know him from running for City Council, or his work in city government (he’s currently a strategic advisor for SDOT), but outside of all of that, he’s just a guy from the South End. Not every article in the Voices section is about criticizing politicians or demanding justice. We also celebrate the beauty of our neighborhood and cheer when our neighborhoods win. Here, Adonis reminisces on his childhood trying to find a place to skateboard and how much it means for the current generation of skaters to have this brand new skatepark in their backyard."
-   ],
-   "img": "https://media.assettype.com/southseattleemerald/2026-11-03/e0j2mh5i/2026.08.25-Rainier-Beach-Skatepark-by-Messiah-Fagerholm-002.jpeg",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -271,305 +724,20 @@
    "annos": null
   },
   {
-   "id": "f-npr-satleast4peopleingazaandothermideastnews",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "author": "The Associated Press",
-   "date": "2026-12-26",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "paras": [
-    "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-s1158451photosphotographyglobalebolanuns",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-   "author": "Marc Silver",
-   "date": "2026-12-26",
-   "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-   "paras": [
-    "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-    "(Image credit: Top from left: Tommy Trenchard for NPR; Viraj Nayar for NPR. Bottom from left: Stuart Tibaweswa for NPR and Tommy Trenchard for NPR.)"
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-yearanotherchatwiththemaninthebigredsuit",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Perspective: Another year, another chat with the man in the big red suit",
-   "author": "Scott Simon",
-   "date": "2026-12-26",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-   "paras": [
-    "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?"
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/640x481+0+0/resize/640x481!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fc0%2Fe5caf691407ebb8294d232a91f88%2Fss-xmas-essay.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-oharamattackkillsdozensofchadiansoldiers",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Boko Haram attack kills dozens of Chadian soldiers",
-   "author": "The Associated Press",
-   "date": "2026-12-26",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-   "paras": [
-    "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-s15860973virginiarainwatercaptureclimate",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "How one family went from auto shop owners to environmental campaigners",
-   "author": "Katherine Hafner",
-   "date": "2026-12-26",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-   "paras": [
-    "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-090358aheadof2028vancenavigatesthevptrap",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Ahead of 2028, Vance navigates the VP trap",
-   "author": "Danielle Kurtzleben",
-   "date": "2026-12-26",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-   "paras": [
-    "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-aythewomengroomedbytheirfemaletherapists",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘She said, your eyes just took my breath away’: the women ‘groomed’ by their female therapists",
-   "author": "Charlotte Lytton",
-   "date": "2026-12-26",
-   "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
-   "paras": [
-    "Record numbers of people are using their services. But with anyone able to call themselves a counsellor, and little oversight, lines are often crossed – with devastating consequences",
-    "All of Carla’s therapy sessions ended the same way: a hug, and the words “this is what safe feels like” whispered in her ear. These small acts would mark the beginning of a relationship in which the professional and personal would become dangerously blurred. Within six months, Carla’s therapist had convinced the then 28-year-old to cut off her own family and call her “Mum” before moving into her home, where Carla (not her real name) began abusing alcohol and drugs, and ultimately attempted to take her own life. Reliving the events of last year now is excruciating, Carla says. “It feels like I’ve left a cult.”",
-    "Record numbers of people are using therapists, with 37% of Britons having sought professional help in their lifetime, according to the British Association for Counselling and Psychotherapy (BACP). Yet, despite being on the frontline of people’s mental distress, practitioners do not have to adhere to any professional standard. Anyone can call themselves a psychotherapist or counsellor – whether they have any qualifications or not. For many, therapy can be a vital resource that helps them to cope with life. But for those who end up being “treated” by dangerous and fraudulent people, it can derail them. Clients report becoming victims of sexual or financial exploitation; having happy marriages broken apart by therapists’ interventions; and being left with lasting psychological damage. For women groomed by female therapists, there can be further confusion, they say, as apparent friendship and maternal “warmth” can disguise the manipulation to come."
-   ],
-   "img": "https://i.guim.co.uk/img/media/31fe0b52efdda88ce81d009e6b4831bfe339f374/797_0_6457_5165/master/6457.jpg?width=140&quality=85&auto=format&fit=max&s=6105324dd46516d188572b03cf9fad5d",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-c26aicrashelninothreatsglobaleconomy2027",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "author": "Heather Stewart Economics editor",
-   "date": "2026-12-26",
-   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "paras": [
-    "The world showed more resilience than expected in 2026, but a range of forces could upset its stability",
-    "The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year."
-   ],
-   "img": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2339eb3c98a3c9050f34e633cd9e39bc",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-omfood2026dec27christmasfestiveleftovers",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘Tastes like a celebration’: our favorite leftover recipes, from extra cheesy enchiladas to zippy cranberry scones",
-   "author": "Pati Jinich, Alexis deBoschnek, Joe Sasto, Ben Mims",
-   "date": "2026-12-26",
-   "url": "https://www.theguardian.com/food/2026/dec/27/christmas-festive-leftovers",
-   "paras": [
-    "Wondering what to do with all that turkey, cranberry sauce and roast veg? Five delicious ways to use them",
-    "Download the Guardian’s Feast app , featuring more than 8,000 recipes by dozens of global chefs",
-    "Who doesn’t love those lazy days between Christmas and new year, when the days feel long and the leftovers abound? If you want to do something more than just heat up last night’s turkey, we’ve got ideas for you. From Mexican legend Pati Jinich’s colorful enchiladas to Alexis deBoschnek’s cranberry scones, these recipes from the Feast archives offer unfussy ways to reimagine festive flavors."
-   ],
-   "img": "https://i.guim.co.uk/img/media/40eda38764c4a03031861bfa82dfc325c3986335/0_2841_10652_8522/master/10652.jpg?width=140&quality=85&auto=format&fit=max&s=7701b50b67961052562d42f5fa4bce90",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-26marriage20yearsdivorceadvicereasonswhy",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help | Philippa Perry",
-   "author": "Philippa Perry",
-   "date": "2026-12-26",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
-   "paras": [
-    "Data shows more divorces are happening at the two-decade mark. Here are some reasons why – and how to tackle them",
-    "According to figures from the Office for National Statistics, the seven-year itch that many marriages face has been overtaken by the 20-year glitch . The data shows that more than a quarter of divorces between opposite-sex couples in England and Wales happen after two decades or more together. The seven-year itch hasn’t disappeared; after that amount of time, it becomes difficult to maintain the charming version of ourselves that we presented during courtship. That may be the first test of a marriage. The 20-year hurdle is less about itches and more about what one partner can sustain. And the question may have shifted from whether you can live with the person you married to whether you can keep living with the marriage you’ve created together.",
-    "Women in heterosexual relationships write to me on my Substack about partners who do their share of housework when asked, but can’t tell you which dentist the children see, when their next appointment is due or whether their school shoes need replacing. Too often, the woman carries the responsibility for remembering, planning, organising and anticipating. Her partner may believe they share the work because he does what she asks. If she complains about the mental load, he tells her to give him a list, adding another responsibility for her. Men write to me because they want to know how to persuade their wives to have sex with them.",
-    "Philippa Perry is on Substack , and her latest book, Shrink Solves Murder, is out now",
-    "Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here ."
-   ],
-   "img": "https://i.guim.co.uk/img/media/55f266126ee38eb3984dcdbe9176784c63e01e67/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=91ee5fd8cda4927c61c686a864a8de6e",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-nepleaseshowerethanhawkewithalltheawards",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
-   "author": "Stuart Heritage",
-   "date": "2026-12-26",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
-   "paras": [
-    "Mushroom trips! Foot fetishes! Season two of this remarkable detective show is full of oddball characters and moments of tender beauty. It deserves to be huge",
-    "There is a very solid argument for calling Sterlin Harjo the most underappreciated showrunner working today. Here is the man who brought us the unbeatable Reservation Dogs , a tender, beautifully observed comedy that critics loved with all their hearts, even though this failed to translate into meaningful viewership or appropriate awards recognition.",
-    "You could also argue that The Lowdown is Harjo’s reaction to all this. Unlike Reservation Dogs, which was specifically about the experiences of young Native Americans living in current-day Oklahoma, this is far more mainstream. More specifically, some of the actors happen to be very famous indeed."
-   ],
-   "img": "https://i.guim.co.uk/img/media/55a1d4189ec85eef845519dacde4a8ab28abe005/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=3f4e603628f23493d5ec63ac6f92384b",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-neheist30000bottlescrimemarchesiantinori",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-   "author": "Angela Giuffrida in Bargino",
-   "date": "2026-12-26",
-   "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-   "paras": [
-    "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art",
-    "In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing. The setting is serene, much like an art gallery. But Renzo Cotarella, the chief executive of Marchesi Antinori, a family-owned business founded in the late 1300s and best known for its prestigious Tignanello and Solaia reds, is feeling anything but.",
-    "More than two months have passed since Antinori was targeted in the biggest wine heist in Italy’s recent history . The theft followed two smaller ones at high-end Italian wineries this summer and underscored that thieves were becoming more daring in their quest to get their hands on a product whose growing value has made it as appealing to criminals as artworks."
-   ],
-   "img": "https://i.guim.co.uk/img/media/db5cf5b9ba32e85cd4611fe5168ebdea9aa4fb7d/222_0_6563_5250/master/6563.jpg?width=140&quality=85&auto=format&fit=max&s=cb63c1be619c5f774a878379c99ef5bb",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescj4ggx43ek5poatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+   "id": "f-kuow-zdoQXE4S1YwY1ZIY3RwNFdOTG93c2pkNmdsQQoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "New power outages sweep through Seattle area following windstorm",
    "author": "",
    "date": "2026-12-26",
-   "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG1TYVUtTmpYUEc2b0tBMTFhUnNVdVFpQVVvbDYwV2VxNC1fTVdERXBmb29ibFcxZ3VkMGhHeDdUb0lNMnJBYVBJMzc4YWhJRGlpd1hIY1Z0ZHlOdUg4TUYxS1dIODVBemcxZ0RMVTZEbjlvaXRROG9CcllzQXNxM2FoMkRyejZrN2dzVzdoQXE4S1YwY1ZIY3RwNFdOTG93c2pkNmdsQQ?oc=5",
    "paras": [
-    "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August."
+    "New power outages sweep through Seattle area following windstorm KUOW"
    ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+   "img": "",
    "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescmq55l7xl5qpoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescm3ee3xqj5l3oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqlyyvv34eydoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc5wyyxdxrv12oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a482/live/9bf43430-012f-11f2-b23c-992667df8a33.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescrz99gl7dpdzoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-   "fetched": true,
-   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -789,35 +957,6 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-ashingtonagovertoxicmetalsinkidsproducts",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Amazon reaches $3.25M settlement with Washington AG over toxic metals in kids’ products",
-   "author": "Todd Bishop",
-   "date": "2026-12-24",
-   "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
-   "paras": [
-    "Amazon will pay $3.25 million to Washington state after investigators found illegal levels of lead and cadmium in children’s products sold on its site, a problem the company had promised to address in a 2019 agreement .",
-    "The settlement, announced Wednesday by Attorney General Nick Brown, stems from products listed by third-party sellers, which the state bought in 2019 and 2021 to monitor compliance with the prior deal. Amazon removed the listings and refunded customers after the state alerted the company to the findings.",
-    "The attorney general’s office says Amazon violated the earlier deal and the state’s consumer protection law. Amazon disputes that, and the settlement includes no admission of wrongdoing.",
-    "As part of the 2019 deal, Amazon agreed to keep requiring lab tests from sellers of children’s school supplies and jewelry, showing that their products met legal limits for lead and cadmium.",
-    "But Amazon’s screening missed most of the products that later failed the state’s tests, according to the new agreement , filed in King County Superior Court. Amazon has since revised the system, and agreed in the settlement to audit it to make sure it’s working.",
-    "Some of the products had lead and cadmium levels as much as 50 times the legal limit, the attorney general’s office said. Lead can cause neurological problems in children, and cadmium can cause cancer.",
-    "“When parents buy a toy or school supplies for their children, they should not have to worry that those products may put their health at risk,” Brown said in a news release .",
-    "Amazon says it requires third-party lab testing for these products before they’re listed on its site, and that the agreement formalizes changes it has already made.",
-    "“Customer safety is a top priority, and we require selling partners to comply with applicable laws and regulations,” an Amazon spokesperson said in a statement, adding that the company has proactive controls in place and continuously monitors its store for unsafe products.",
-    "“When alerted to these products, we acted quickly to remove them, notify customers and enhance our proactive controls,” the spokesperson said.",
-    "The attorney general’s office says a new program would require third-party sellers to use labs Amazon has vetted, either to test their products or to verify existing test results. The agreement anticipates a launch this quarter for children’s jewelry and in the fourth quarter of 2027 for school supplies. It would apply to new listings and to products newly identified as covered.",
-    "Amazon can change or drop the program later, as long as the change is designed to keep its safeguards at least as effective. It will also report to the state each year for three years.",
-    "In return, the attorney general’s office agreed not to sue based solely on individual products that fail a test, provided that Amazon keeps its safeguards in place and meets the other terms.",
-    "Amazon paid $700,000 under the 2019 agreement . The new settlement carries a larger payment but gives the company more time to take products off its site: 10 business days after Amazon receives written notice from the state, up from two."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-letransitblogcom20261224onebusawayupdate",
    "srcKey": "stb",
    "cat": "transit",
@@ -950,23 +1089,6 @@
    "annos": null
   },
   {
-   "id": "f-stranger-rcomfreewillastrologyfreewillastrology29",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Free Will Astrology",
-   "author": "Rob Brezsny",
-   "date": "2026-12-24",
-   "url": "https://www.thestranger.com/free-will-astrology/free-will-astrology-29/",
-   "paras": [
-    "ARIES (March 21-April 19): In the months ahead, you’ll be called on to undertake tasks that demand heroic resourcefulness. To meet them well, you’ll need a rare blend of inspired inventiveness and steady self-command. Can you venture wayyyy beyond conventional thinking while remaining connected to people who feel safer within familiar limits? Can you champion […]",
-    "The post Free Will Astrology appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/06/free-will-astro-scaled.jpg?fit=1024%2C683&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-propublica-4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQwoc5",
    "srcKey": "propublica",
    "cat": "local",
@@ -984,15 +1106,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-Tc1UVVZRGlzTXdwMW5vaEx5eUhGa1ZwU2RfQQoc5",
+   "id": "f-kuow-mMnhWVk1XRTVDc1RPQjJyOGFHcTBINVpBUGhGoc5",
    "srcKey": "kuow",
    "cat": "local",
-   "title": "Is your holiday chocolate actually chocolate? We put the big brands to the test",
+   "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
    "author": "",
    "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHVVbmJ3MVZrWDBKdnBEUzBnc0M0bXZRTGpIRXE3Y3hrWDVSNUtvbDFuOVRDSGstUXJKeHhCNktabjlXNk1HQldFUDRzUjN5U1c2OE15bDFGMlgxa2oxNjdBaWlJMGx3OGY1SmV4emlwV0ZxZWNSXzVHTWVHUlZtUFZ0U0Q0VF92bkNaQm1nbVhZeHpkMFJLZXFaQTc1UVVZRGlzTXdwMW5vaEx5eUhGa1ZwU2RfQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVlYRnk3VUpoNkQ1NE00WHY0MWlMeF9Na0pLLV8wbnR6UlRNWF9mNldkaUpkMGJOS1FSbkQ5X0dWVTJFd2JPQ21PZ01NV0ZzempMaWozTEd1dVp0UGducDB4TUxtYmZuWkh5OHVKRjRrRHpTQXg1OXpFWi1Ecl9CMDI1Wkh6TXJRUm5QcFluVDlLRHRTSzQzN3QxV012UGZkUFo5eWg2eHkwMWREZENCeks0RXFmMnhWVk1XRTVDc1RPQjJyOGFHcTBINVpBUGhG?oc=5",
    "paras": [
-    "Is your holiday chocolate actually chocolate? We put the big brands to the test KUOW"
+    "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1018,31 +1140,20 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-ses81maheadofkeybreastcancertrialresults",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Biotech company LeonaBio swaps CEOs and raises $81M ahead of key breast cancer trial results",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-23",
-   "url": "https://www.geekwire.com/2026/biotech-company-leonabio-swaps-ceos-and-raises-81m-ahead-of-key-breast-cancer-trial-results/",
+   "id": "f-kuow-HOG9Pa3BXZUlHM1lLTnRsZFptMmVNcnRSN1lzoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Washington man pleads guilty of throwing rock at seal in Maui",
+   "author": "",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHBLbHlfeHdNblVBYnNweGFLQzlRUWp5M0JuekZuSVd1X0Vkc3JuX0l6cEREM0dZaTZDWW94cFFCZ2xiUVFMMUwwaUpXeDlFVURINDFSS2JIRGF2SHBqUTVVbjB0MXU0aDNIUnpQNjlnTUdDOWQ2QzZVQzNuLWZMZmNPZFAyMWRHOG9Pa3BXZUlHM1lLTnRsZFptMmVNcnRSN1lz?oc=5",
    "paras": [
-    "Biotech company LeonaBio , formerly known as Athira Pharma, today announced that Dawn Carter Bir is succeeding Mark Litton as CEO, effective immediately.",
-    "The move comes a year after the Bothell, Wash.-based company shifted its primary focus from Alzheimer’s disease to oncology, licensing the breast cancer drug lasofoxifene from Sermonix Pharmaceuticals and raising $90 million from a group of healthcare investment firms.",
-    "In January, it took the name LeonaBio to reflect its new direction. Lasofoxifene is now in Phase 3 testing for metastatic disease.",
-    "In addition to the leadership change, LeonaBio is raising about $81 million, before fees, by selling stock and warrants to a select group of investors. About $28 million is for common stock and about $53 million is for “pre-funded warrants,” which are rights to receive shares later that are already almost entirely paid for. Bir is personally investing $1 million in the deal.",
-    "The company expects that influx of money, plus its existing cash and investments, will support lasofoxifene development through the release of the main trial results and provide runway into 2028.",
-    "The company’s stock, which trades on the Nasdaq under the ticker symbol LONA, was down roughly 10% as of Wednesday morning.",
-    "LeonaBio has nearly finished enrolling patients for its Phase 3 ELAINE-3 trial, which is testing lasofoxifene in people with a type of breast cancer that has spread to other parts of the body. The trial is more than 94% full, and enrollment should wrap up in the first quarter of 2027, the company said.",
-    "Phase 3 is the final major testing stage and provides the key evidence for approval. If results are strong, LeonaBio can seek regulatory clearance and begin sales.",
-    "The company said that on average, patients in the trial are going longer than expected without their cancer worsening, based on pooled data from investigators at study sites. Because of these early results, LeonaBio plans to adjust the trial to keep results on track for the second half of 2027.",
-    "Litton, who has served as CEO for five years, will remain in an advisory role for up to 18 months. Board Chair Kelly Romano thanked him for “assembling a talented team, advancing the clinical pipeline through critical stages of development and helping secure the financial resources necessary to advance the program toward completion.”",
-    "Bir was most recently interim CEO of Geron, a commercial-stage biopharmaceutical company that focuses on blood cancers. She has more than 30 years of experience in the industry.",
-    "“The opportunity to lead an organization with promising late-stage assets, a talented and passionate team, and a clear focus on improving outcomes for patients is incredibly compelling,” Bir said in a statement.",
-    "The company went through some tumultuous years to reach this point."
+    "Washington man pleads guilty of throwing rock at seal in Maui KUOW"
    ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/leona-2.png",
+   "img": "",
    "fetched": true,
-   "fullText": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1238,23 +1349,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-N1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1Uoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjVkcVp6ZlNLb3lBSlNkbDMzcU45XzU3R3FuRDAtQUpGZGwwR0JtMUZsMXN4QXk4SFJHYnN2NEtGTHlOSEZ6cDBUaWNLWDY3VWNidXl4VjU4WksyUmlkT2h5WHhNRU9xeVdERUhETFU2SFQxWnRyOHVhRnF6ME5UVXdXRWhTcE1xX1cySF9vaWk2WFFqd09oN1lwTGFMY3cwMmlmQURzVFN1Uk5hSDFzdkRzN182d1NXUW04U0NwUldrV1U?oc=5",
-   "paras": [
-    "A home for the holidays: Inside Seattle’s newest RV safe lot and tiny home village KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-kuow-RDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1Eoc5",
    "srcKey": "kuow",
    "cat": "local",
@@ -1294,52 +1388,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-nmellotakesthehelmatthesoundtransitboard",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Ryan Mello Takes the Helm at the Sound Transit Board",
-   "author": "Ryan Packer",
-   "date": "2026-12-22",
-   "url": "https://www.theurbanist.org/ryan-mello-takes-the-helm-at-the-sound-transit-board/",
-   "paras": [
-    "Pierce County Executive Ryan Mello will chair the Sound Transit Board of Directors in 2027 and 2028, as the seat of power steering the regional transit authority rotates down to the South Sound. Mello took the reins by unanimous vote last week , wrapping up a tumultuous year that saw the board completely realign its capital plan to respond to a gaping deficit projected through the 2040s, pushing some major projects out while putting others in limbo .",
-    "Mello's turn in the chair is dictated by the Sound Transit board's rules, which stipulate that the chair and two vice-chair positions serve two-year terms, with all three from different counties. The outgoing chair, Snohomish County Executive Dave Somers, will take over as a vice-chair along with King County Executive Girmay Zahilay, the first time in Sound Transit history that countywide elected officials will completely dominate the leadership roles. King County's turn to lead the board comes next in 2029.",
-    "Mello was elected County Executive in 2024 after serving on the Tacoma City Council and the Pierce County Council. He has a reputation as a transit champion, playing a central role in finally getting voters to sign off on a funding increase for Pierce Transit this fall, the first new source of dollars for that agency since 2002.",
-    "\"As Board Chair, I will work closely with our regional partners to continue the incredible momentum we’ve built in the face of major challenges across our three counties,” Mello said in a statement following last Thursday's board meeting. “Sound Transit emerged from the Enterprise Initiative with an unwavering focus on delivering all voter-approved ST3 projects to build a truly regional transit system. This will require even stronger partnerships with local, Tribal, state and federal government partners and federal investments to close funding gaps. The result will be greater regional opportunity and a more connected region.”",
-    "The changes in board leadership come just as the board awards Sound Transit CEO Dow Constantine an \"outstanding\" rating as he approaches two years on the job. Constantine was hired directly from the board itself , resigning as King County Executive following a leadership search that was roundly criticized for a lack of transparency.",
-    "After Sound Transit was able to take a victory lap this summer following successful operations that saw the agency shatter several ridership records during the FIFA World Cup, things have been slightly more uneven. A major disruption following the Apple Cup – blamed on a faulty pantograph – gave the agency's 2026 reliability record a big hit, something that won't be improved by this weekend's lengthy outage during the unexpected winter storm . But Constantine has clearly maintained the full support of the board.",
-    "\"Getting across the lake from Redmond to beyond, back to Seattle, up to Lynnwood, down to Federal Way,\" Redmond Mayor and system expansion committee chair Angela Birney said ahead of the performance award. \"Got through the World Cup, opened stations, did our first infill station. Got through the decisions that we needed to make in order to get things back on track. It was a pretty incredible year, and I feel that the CEO did an excellent job of managing his team in order to get us to where we needed to be by the end of the year.\"",
-    "Mello is only the third Pierce County Executive to ever serve as Sound Transit board chair, and the first in over a decade. Pat McCarthy, currently Washington's state auditor, served in the role from 2012 to 2013, and before that John Ladenburg served as chair from 2004 to 2005. Mello's immediate predecessor, Bruce Dammeier, passed the role and instead allowed University Place Mayor Kent Keel to lead the board from 2020 to 2021.",
-    "While potential delays to the Ballard Link have taken center stage following the May 28 board vote to realign the ST3 plan, Pierce County projects are also taking a hit. A planned extension of the T Line streetcar from Hilltop to Tacoma Community College has been pushed back to 2043, after being initially scheduled to open in 2039. And an extension of the Sounder commuter rail line to DuPont has been put fully on ice, a harsh blow for an area of Pierce County that, on net, voted for the 2016 funding package that got the project moving.",
-    "While Mello has demonstrated that he views those projects as important, all eyes are on the Tacoma Dome Link Extension that will ultimately connect the light rail \"spine\" all the way to the south. Currently scheduled to open in 2035, the project – which will be the first light rail line on an Indian reservation anywhere in the U.S. – has remained the top priority of the entire Pierce Transit delegation on the board.",
-    "2027 will hardly be a quiet year for Sound Transit, though there certainly will be fewer ribbon-cuttings. The board will be asked to affirm preferred station locations for both Everett and Ballard Link, threading the needle between the technical and the political when it comes to project routing. And if all goes according to plan, Sound Transit will be able to wrap up environmental review on Tacoma Dome Link, getting federal approval to head toward construction before the end of the year.",
-    "Somers, who had previously served as chair in 2017 and 2018, will exit the board at the end of next year after Snohomish County's term limits prevent him from seeking another term as Executive. That will be a big change, with the incoming Executive tasked with deciding on who to appoint to the county's other two board seats. Three candidates, including state Senate transportation committee chair Marko Liias (D-21st LD, Edmonds) have already announced campaigns for the seat.",
-    "On Thursday, Constantine awarded Somers an engraved gavel as a parting gift, showering him with words of praise.",
-    "\"You were able to lead the board this year in overcoming an unprecedented financial challenge, and you set us up on a sustainable course for the future,\" Constantine said. \"Overcoming such a challenge would really be nearly impossible for many organizations. They would not have the strength, the character, the vision to be able to see through But you kept this board and the region moving forward, and for that we will be forever grateful.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/IMG_6072.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-landersonsweepasadvocatesdisputeoutreach",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Mayor’s office reports shelter referrals from Cal Anderson sweep as advocates dispute outreach",
-   "author": "Justin Carder",
-   "date": "2026-12-22",
-   "url": "https://www.capitolhillseattle.com/2026/12/mayors-office-reports-shelter-referrals-from-cal-anderson-sweep-as-advocates-dispute-outreach/",
-   "paras": [
-    "Officials say last week’s pre-holiday resumption of sweeps of homeless encampments from Capitol Hill’s Cal Anderson helped connect 24 people camping in the park to shelter. The resumption of the sweeps ended a brief pause over concerns about ongoing displacement of unhoused LGBTQ+ youth and young adults, some of whom, advocates say, are coming to Seattle over repression and anti-transgender policies in other states. Mayor Katie Wilson’s office is reporting that out of the 30 people city outreach workers originally identified as living at the park, 24 accepted referrals to temporary housing or shelter.",
-    "The city’s Human Services Department reportedly arranged 19 of those placements — most of them at Cloverleaf Tiny House Village. The other five were referred to … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-grist-twTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFEoc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1349,57 +1397,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHM2ZVBDRjlmQmg1eGZiYWI1T1JCQmRFNmUtcXNudlpnOW43ZHRYMzZzejR3Sks3NWtraFhvQm01Tm9KMDlqbTlIVnVKUW16eWd1SnphZW5FTnhKTGZuZ1huY0x2MnVaSVYwUkRuVWtwTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFE?oc=5",
    "paras": [
     "António Guterres, the Shakespeare of climate language, is exiting the stage Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-MR21Vbm1aS3ZkRUNPeVNIeFNaZUJuMVlxaWRvoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Carol Smith",
-   "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OUjFEaUU0dFdLLUV2U3Vlc2hTNzNJVFVTVFcwTDB5c2RNRXJyUGNVNnVDN05RRmx0V3JPV0NRdGdRaXlKTHdUSXpoUEJWVjJMR21Vbm1aS3ZkRUNPeVNIeFNaZUJuMVlxaWRv?oc=5",
-   "paras": [
-    "Carol Smith InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-LTm5PczdhSVpweUJMODVvOHlRQnAzSXNvNlBFoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Carol Smith",
-   "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oYnZjS3ZXZGtMdEY2ZlZ4ZmN0QzV3OGo3TC1uNHRKNy1sSzRrb3FPdm1fOUZUa0pxVUl1aFJFWU5jZ1MyOFNIUnRNS3ZDVm9LTm5PczdhSVpweUJMODVvOHlRQnAzSXNvNlBF?oc=5",
-   "paras": [
-    "Carol Smith InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-4Q1FaeFpyVDUwTVhUMWt6Z01uRnpFc3U5SExVoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Carol Smith",
-   "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZXJTNEJhcDhzUW0yZHgyMkhnQU1YWWZyM1lXVzFNSjdWVTE5YVBuU2VYYm9QSnkya3RCdXFXTERySXhfWjRpODRFUVRZYl84Q1FaeFpyVDUwTVhUMWt6Z01uRnpFc3U5SExV?oc=5",
-   "paras": [
-    "Carol Smith InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1516,23 +1513,6 @@
    "annos": null
   },
   {
-   "id": "f-propublica-GU0QxSGdvTDAzbkV1cU1VeUU0UmtGOUhJekpBoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
-   "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNzJfdXJaeEdhTXN2U19KeG43NUlIbFQwMzBDLUZab2lQU00tNFZPQm1va3ZDSGFFdzR0TTFVa0lULVJtRlV2XzJpTnRMZmM3clA2ZW9zdTh5S3YtYURoN0R6ejZuZUNUZTBaeWttY2RXZDlGU0QxSGdvTDAzbkV1cU1VeUU0UmtGOUhJekpB?oc=5",
-   "paras": [
-    "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-propublica-3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaAoc5",
    "srcKey": "propublica",
    "cat": "local",
@@ -1542,6 +1522,23 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
    "paras": [
     "How Trump’s Crypto Company Funneled $366M to Him and His Sons ProPublica"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-propublica-GU0QxSGdvTDAzbkV1cU1VeUU0UmtGOUhJekpBoc5",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+   "author": "",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNzJfdXJaeEdhTXN2U19KeG43NUlIbFQwMzBDLUZab2lQU00tNFZPQm1va3ZDSGFFdzR0TTFVa0lULVJtRlV2XzJpTnRMZmM3clA2ZW9zdTh5S3YtYURoN0R6ejZuZUNUZTBaeWttY2RXZDlGU0QxSGdvTDAzbkV1cU1VeUU0UmtGOUhJekpB?oc=5",
+   "paras": [
+    "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1567,22 +1564,6 @@
     "Historically, IBX had considered light rail technology as its original design included some street running segments similar to Link’s Rainier Valley segment. Now that street running segments have been eliminated, NYU argues that MTA should use light metro technology. As the Ballard extension does not include street running segments either, Sound Transit would also benefit from automated light metro technology even if it means building a separate maintenance facility and keeping the line separate from the existing network."
    ],
    "img": "https://i0.wp.com/ibx.transitcosts.com/wp-content/uploads/2026/12/One-Dimensional-Spectrum-01-1024x705.webp?resize=525%2C361&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-blogcom20261221ballardlinkdeisbrainstorm",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Ballard Link DEIS Brainstorm",
-   "author": "Mike Orr",
-   "date": "2026-12-21",
-   "url": "https://seattletransitblog.com/2026/12/21/ballard-link-deis-brainstorm/",
-   "paras": [
-    "The Ballard Link Draft Environmental Statement (DEIS) has been out for a bit over a week. Our authors haven’t have a chance to come to any conclusions on the 382-page document , so let’s crowdsource it. Do you see anything notable or new in the plan for Ballard, the second downtown tunnel, or on to SODO?"
-   ],
-   "img": "",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1721,32 +1702,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZoc5",
-   "srcKey": "kuow",
+   "id": "f-propublica-dfNE1kaFJjTEQtcE9xRjd4cnVXZldEaXJXX00oc5",
+   "srcKey": "propublica",
    "cat": "local",
-   "title": "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island",
+   "title": "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
    "author": "",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHNkOFdPM3BsWHJWdTdPOGMtSDB0OUEycTNKTHJsVXNyZ1czcmUyWm42ZkFkZ1F3RFl1c0NndldDdEtlQS1EQ1FoX25pd29YLXpQYWFrcEd1NldMRzVmS2FqSHVraXdSMFRSYU80b1R0WjFlaG1VSVExa190VklIVGY4UWhySWt4OUYyYXJ0enY2QzVIdWNFOVBIc2w3aVlwN3VYaTlIdTdlUEtrVHkyOW8xeENIVHVZ?oc=5",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtNldVSTFZbmZyVFB4b3E0MmtWNjhGN1ZCVjhVenMyLVVtdXE3aDRyZjBmMTBaNmpGbUJ4YkdsclVlNTVXY3BfcHFqMHNWc284NXZJdXEtQ3lOOWNITmtzdjdfNE1kaFJjTEQtcE9xRjd4cnVXZldEaXJXX00?oc=5",
    "paras": [
-    "Why Sound Transit is digging a 250-foot hole on Seattle’s Harbor Island KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-NZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9noc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "An Oregon law limiting restraints on incarcerated pregnant women left out county jails. A new bill could change that",
-   "author": "",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEhzSmRaclRjSU16TEs3MnN1Yi1nSjRnb1dvcHZMcENxc1czNTlFSTM5RHpTQy1QWmVPb3k4Z0tNSXh3QjJfNTRyQWhNX1dvS1YzSlRuU1lPdXdFcWQ3OVZDaDlVd3RHeHRvY1BzeExwSC1mZnNaSUo1dHpvVDZVV1FhSnByTlJQNFJNZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9n?oc=5",
-   "paras": [
-    "An Oregon law limiting restraints on incarcerated pregnant women left out county jails. A new bill could change that InvestigateWest"
+    "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort. ProPublica"
    ],
    "img": "",
    "fetched": true,
@@ -1810,23 +1774,6 @@
    "annos": null
   },
   {
-   "id": "f-invw-HJIMVUySHJ6d0pqaldDMHc3SWpINVQyMEJBMAoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Advocates: Oregon must step up farm housing enforcement",
-   "author": "",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFF5eGg4WDBiT2RFQ0o0UXB1OEdzcThZNERScmdDR3hVZHEyVzQ4ZU1qZng2VVhMS0Vjdm9HVWpCNmpvM3Nyazl1RE81RG5xcHRsLUNpTC1oa2RmX0tPQTdQR0hETTRLZ001clhZS19SMnpqZUZseUY3Rmk3aHJIMVUySHJ6d0pqaldDMHc3SWpINVQyMEJBMA?oc=5",
-   "paras": [
-    "Advocates: Oregon must step up farm housing enforcement InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-eater-attleeatercommapsbestnewhappyhourseattle",
    "srcKey": "eater",
    "cat": "food",
@@ -1862,23 +1809,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/Triumph-Valley-Renton.avif?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-DItaXU3eTRVZnQ4Skx6dXhSaWlpeG1UMlNudwoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "In Washington custody cases, evaluators face little oversight",
-   "author": "",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1RCVDVZaktXZU1KX2VzZ2FyR1pVeUpFTjBIOU9jZWxqNmhRMlJROWJqTTMxYXdrX0gzdjgxekZLaFc3TzJBUGN0Q0c4NTFLOXJMb0xIa2haUDRuX0R0c2F1eFZPU0RCZkZPbHAtemRRWGFucE9mWmNUWWo1Qk9jM0FyeG1Rc2NsR25rOUhxdDItaXU3eTRVZnQ4Skx6dXhSaWlpeG1UMlNudw?oc=5",
-   "paras": [
-    "In Washington custody cases, evaluators face little oversight InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
