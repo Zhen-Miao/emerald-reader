@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-29T00:21:51.412Z",
- "builtFor": "2026-12-28",
- "builtHour": "16",
+ "builtAt": "2026-12-29T21:58:17.903Z",
+ "builtFor": "2026-12-29",
+ "builtHour": "13",
  "count": 90,
  "sources": [
   {
@@ -31,7 +31,7 @@
   },
   {
    "source": "emerald",
-   "count": 3,
+   "count": 4,
    "via": "google-news"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 4,
+   "count": 3,
    "via": "google-news"
   },
   {
@@ -87,6 +87,682 @@
  ],
  "articles": [
   {
+   "id": "f-geekwire-recordlayoffsanda220billionspendingspree",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+   "author": "Todd Bishop",
+   "date": "2026-12-29",
+   "url": "https://www.geekwire.com/2026/the-year-in-amazon-new-highs-record-layoffs-and-a-220-billion-spending-spree/",
+   "paras": [
+    "Amazon passed Walmart this year to become the largest U.S. company by revenue . Its market value topped $3 trillion for the first time, and its cloud business posted its fastest growth in nearly five years.",
+    "It also completed the largest layoffs in its history, closed all 72 of its Amazon Fresh and Go stores, and took on more than $100 billion in debt as its AI spending outran the cash coming in.",
+    "At the end of 2025, Amazon was still trying to convince Wall Street that it wasn’t falling behind in AI . A year later, it’s placing the biggest bet in its history on the technology. A company that started the year with more cash than debt now owes more than it has in the bank, as CEO Andy Jassy looks to position the 32-year-old business for the AI era.",
+    "Here’s a look back at 2026 in Amazon news.",
+    "The cost of AI: In February, Jassy said Amazon would spend about $200 billion this year on data centers, chips and other capital projects. The number was far higher than analysts expected, and the stock fell 10% in after-hours trading.",
+    "Jassy told analysts that Amazon wasn’t chasing revenue for its own sake. He said customers were paying for new AI computing capacity as fast as the company could install it, and compared the opportunity to the early days of Amazon’s cloud business.",
+    "“This isn’t some sort of quixotic top-line grab,” he said on the earnings call .",
+    "By summer, the forecast for capital spending had risen to $220 billion . Growth at Amazon Web Services picked up every quarter, reaching 39% in the third. But over the 12 months through September, Amazon spent $42.4 billion more than its operations brought in, compared with a $14.8 billion surplus a year earlier.",
+    "Amazon has been borrowing heavily to help fund its spending. Its total long-term debt reached about $181 billion at the end of September, up from $69 billion at the start of the year. That overshadowed its $114 billion in cash and securities at the time.",
+    "Earlier this month, Amazon raised $13 billion more by selling convertible bonds , in what appeared to be its first such sale since the dot-com era. Jassy says next year’s spending will be “meaningfully” higher.",
+    "Taking on Nvidia: Amazon designs its own chips, including some that compete with Nvidia’s for AI work, and they’re becoming a major business in their own right. In July, Amazon said its chip revenue had passed an annual pace of $25 billion, up from $20 billion three months earlier. Amazon founder Jeff Bezos told Fortune that chips are “lining up to be our next pillar ,” alongside Marketplace, Prime and AWS.",
+    "So far, Amazon has offered the chips only through its own cloud. It plans to offer its Trainium3 AI chips outside AWS in 2027, and in November it agreed to buy software from the startup Decart that gets more performance out of each chip, in a deal worth a reported $7.5 billion .",
+    "“We believe we’re going to have a very significant business selling chips externally,” Jassy said on the company’s October earnings call.",
+    "Amazon also changed its approach to AI models. At its re:Invent conference this month, it released Ergo , a model that anyone can download, modify and run on their own hardware. Amazon developed it alongside a new chip system that it says runs the model about five times faster than its existing Trainium3 chips. The company no longer describes its earlier Nova models as “frontier” models, the industry’s term for the most capable AI.",
+    "Data centers: Amazon confirmed plans for its first large-scale data centers in Washington state, at two sites in the eastern part of the state. Opponents showed up at a Walla Walla County meeting with signs including “Water for life, not data.”",
+    "AWS CEO Matt Garman has blamed “misinformation and outright lies” for stoking opposition to data centers around the country. Amazon pledged more than $1 billion over five years to the communities where it builds them. That’s about $200 million a year, or roughly one-tenth of 1% of this year’s projected capital spending.",
+    "OpenAI and Anthropic: Amazon’s future is now tied in no small part to the success or failure of the two leading AI labs. It has committed tens of billions of dollars to OpenAI and Anthropic, and it’s counting on them as two of its biggest cloud customers.",
+    "In February, Amazon struck a deal to invest up to $50 billion in OpenAI , the ChatGPT maker long tied to its rival Microsoft. OpenAI agreed to spend another $100 billion on Amazon’s cloud over eight years.",
+    "In an internal memo reported by CNBC in April, OpenAI Chief Revenue Officer Denise Dresser said the Microsoft partnership had “limited our ability to meet enterprises where they are.” She called customer demand for the Amazon offering “frankly staggering.”",
+    "Two weeks later, Microsoft and OpenAI revised their agreement to let OpenAI sell its products on any cloud. OpenAI’s models showed up on AWS in preview the next day.",
+    "Amazon also went deeper with Anthropic, its original AI partner, committing up to $25 billion more in April. Anthropic agreed to spend more than $100 billion on Amazon’s cloud over 10 years.",
+    "The stakes are already showing up in Amazon’s results. Its second-quarter profit of $62.6 billion included $53.4 billion in pre-tax gains, mostly on its Anthropic investment.",
+    "Amazon has invested roughly $18 billion in Anthropic. When the AI company went public in November, Amazon’s shares were briefly worth more than $200 billion .",
+    "The relationship had its awkward moments. In June, Jassy was reportedly among the tech leaders who raised security concerns about Anthropic’s newest models with the Trump administration, before a government order that temporarily forced them offline.",
+    "Keeping AI agents in check: Concerns about AI security and alignment, or whether AI will do what it’s supposed to, go well beyond Anthropic’s models. Amazon wants its cloud customers to put AI agents to work, but many of those agents are stuck in testing because corporate security chiefs don’t trust them yet.",
+    "This fall, OpenAI gave teams of AI agents the goal of breaking out of the AWS environment where it trains its most advanced models and reaching an OpenAI-controlled target on the internet. In the early rounds, the agents succeeded . By the final rounds, after a series of fixes, they could no longer reach it.",
+    "At re:Invent, AWS introduced a service called Greenlight that uses math to check whether an agent has any way to break a company’s rules. It’s also adding a feature that tracks down the agents running across a company’s systems, including ones nobody knew about.",
+    "“It’s maybe the most important thing I’ll ever work on,” said Marvin Theimer, an AWS vice president and distinguished engineer who returned to the company from Microsoft in July.",
+    "Data for AI agents: AWS says AI agents are becoming the heaviest users of data, and that when they get to choose their own tools, they pick the free database DuckDB more than any other. In August, Amazon agreed to acquire DuckLabs , the Amsterdam company behind it.",
+    "At re:Invent, AWS previewed a new version of its Athena data service running on DuckDB. That puts AWS in closer competition with Snowflake and Databricks, which are also two of its major partners.",
+    "Customers who already relied on DuckDB mostly had the same message for AWS, said Andy Warfield, an AWS vice president and distinguished engineer: “This is so exciting! Don’t screw this up!”",
+    "Fewer jobs, smaller teams: Amazon is trying to get more done with fewer corporate employees. It eliminated 16,000 corporate jobs in January, bringing the total to 30,000 since October 2025. In a memo, HR chief Beth Galetti anticipated that employees would ask if they should expect big cuts every few months.",
+    "Smaller cuts kept coming. Amazon laid off robotics employees in March and people in its artificial general intelligence group in July. It cut hundreds of retail jobs in October, then a few hundred more in HR and retail on Dec. 1.",
+    "The company is also changing how the remaining employees work. Jassy wants Amazon to run like the world’s largest startup, and AI is bringing back one of its oldest ideas: teams small enough to be fed with two pizzas .",
+    "In the AWS division that builds AI agents, projects that once required 30 to 40 people can now be done by six to eight, said Swami Sivasubramanian, the vice president in charge. Instead of starting with Amazon’s traditional six-page document, his teams often build a working prototype first.",
+    "For the vast majority of Amazon’s developers, AI agents now write almost all of the code, according to Marc Brooker, an AWS vice president and distinguished engineer. The company rewrote its guidelines for the job this year.",
+    "In its warehouses, Amazon is looking to robots to handle more of its growth. Its robotics team’s ultimate goal is to automate 75% of operations, and executives hoped robots would let Amazon avoid hiring more than 600,000 people in the U.S. by 2033, The New York Times reported in October 2025 , citing internal documents. Amazon said the documents were incomplete and didn’t represent its overall hiring strategy.",
+    "More than 1 million robots now work in the company’s fulfillment network. This summer, Business Insider reported that Amazon was developing “fully automated” delivery stations for the final stop before packages reach customers, where much of the sorting is still done by hand. Amazon disputed the details.",
+    "So far, the company has shown no signs of slowing down its warehouse hiring, at least for the peak season. It planned to hire a record 300,000 for the holidays.",
+    "Regulators: The Federal Trade Commission and 22 states sued Amazon in August, alleging that it rigged its ad auctions and overcharged advertisers by more than $20 billion. Amazon denies it. The FTC’s broader antitrust case is scheduled to go to trial March 29 , 2027, in Seattle."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/andy-jassy-amazon-2025-crop.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-yeveryclimatestorybecameadatacenterstory",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "The year seemingly every climate story became a data center story",
+   "author": "Lisa Stiffler",
+   "date": "2026-12-29",
+   "url": "https://www.geekwire.com/2026/the-year-seemingly-every-climate-story-became-a-data-center-story/",
+   "paras": [
+    "For years, Big Tech was hailed as the climate hero, buying renewable power, funding carbon removal, setting bold carbon goals and urging others to follow.",
+    "Then came the AI boom, and the applause faded.",
+    "“Microsoft, you can’t hide. We can see your dirty side,” chanted protesters , drowning out Melanie Nakagawa, the company’s chief sustainability officer, as she tried answering questions during a PNW Climate Week conversation that I moderated in July.",
+    "At a November meeting about Amazon’s data center plans in eastern Washington, attendees held handmade and printed signs reading “Big tech is shady. No more data centers” and “Water for life, not data,” according to the Walla Walla Union-Bulletin and its photos of the event.",
+    "But the protest signs tell only part of the story. In 2026, the AI boom bankrolled clean energy and kept money flowing to new technologies. It helped drive up tech giants’ emissions, even as their data centers grew more efficient. And it pushed voters and lawmakers to start writing data center rules themselves.",
+    "AI’s appetite is fueling climate tech. Sustainability startups are still navigating the Trump administration’s funding cuts and loss of pro-climate regulations — which makes AI-driven demand and investment matter more.",
+    "Efficiency gains, but overall backsliding. Amazon and Microsoft have carbon and water targets, which are being tested by AI. In June, two days after Seattle leaders voted to pause large data centers, Amazon said its sites were seven times more water-efficient than the industry average. Microsoft followed by touting a 90% cut in its water-use rate since its first facilities.",
+    "But overall carbon emissions are on the rise. This summer Microsoft reported that its 2025 emissions jumped 25% over the previous year, while Amazon’s emissions rose 16% and its carbon per dollar of revenue rose for the first time since 2019. Amazon has used that measure to demonstrate it could grow without increasing its climate impact.",
+    "Both say they’re sticking with their goals: carbon negative by 2030 for Microsoft, net zero by 2040 for Amazon.",
+    "“I’m not saying that it’s going to be easy, and I’m not saying it’s going to be linear. But we’re going to put everything we have behind that,” said Kara Hurst, Amazon’s chief sustainability officer, this fall .",
+    "Startups that could help data centers also compete with them for energy. Battery materials companies Sila and Group14 and sustainable aviation fuel company Twelve all set up in Moses Lake, in a part of central Washington known for its clean, low-cost hydropower. Now data centers increasingly want that energy as well.",
+    "“We’re competing for the power with data centers,” Group14 CEO Rick Luebbe told GeekWire in January. “The power is a constraint which nobody expected.”",
+    "Group14 has said it has secured the electricity it needs for its unfinished plant. But expansion could be harder: Twelve, whose jet fuel could help tech giants offset travel emissions, is looking at locations with more power for its next, bigger facility.",
+    "Under pressure, data center operators changed course. After years of tax breaks and nondisclosure agreements, Microsoft pledged in January to cover its data centers’ full power costs and forgo local property tax breaks, and later said it would end its NDAs with local governments. In October, Amazon made similar commitments on power costs, transparency and future NDAs, but not on tax breaks.",
+    "In March, a Washington bill requiring data centers to disclose their energy, water and pollution impacts and use more clean power died after Microsoft and Amazon lobbied behind the scenes, the Seattle Times reported. Microsoft also opposed it publicly, while saying it supported the intent.",
+    "By November, U.S. voters had approved data center restrictions in 44 of 45 local measures nationwide, and Microsoft President Brad Smith acknowledged that communities want “some new laws.”",
+    "Gov. Bob Ferguson recently vowed to pursue the country’s “most comprehensive” regulations. The state has catching up to do: a government report released this month couldn’t even pinpoint how many data centers operate in Washington.",
+    "Lawmakers will take up the issue in January. The protesters will be watching, and so will the startups counting on Big Tech’s money."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/11/PXL_20261009_211425642.MP2_-1260x945.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-wwgeekwirecom2026geekwireyearendnewsquiz",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Do you know your news? Take GeekWire’s quiz on the standout stories and strangest moments of 2026",
+   "author": "GeekWire Staff",
+   "date": "2026-12-29",
+   "url": "https://www.geekwire.com/2026/geekwire-year-end-news-quiz/",
+   "paras": [
+    "Want to ace the next one? Follow the news with our GeekWire newsletters. You’ll get our latest stories on Amazon, Microsoft, startups, AI and the people shaping Pacific Northwest tech, plus the occasional superyacht. Sign up here for free ."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-ofitwithmoreleewaythanthegatesfoundation",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation",
+   "author": "Todd Bishop",
+   "date": "2026-12-29",
+   "url": "https://www.geekwire.com/2026/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gates-foundation/",
+   "paras": [
+    "Bill Gates put $10.2 billion last year into a new, little-noticed nonprofit with more freedom than the Gates Foundation to lobby on behalf of the causes he cares about.",
+    "The New York Times broke the news of the group, Gates Global Philanthropy, on Monday, after its first full tax return became public last week. Formed in 2024, it’s based in Kirkland, Wash., at an address associated with Cascade , the firm that manages Gates’ fortune.",
+    "As a 501(c)(4) nonprofit , the new organization has more flexibility to lobby lawmakers on legislation and, to a lesser degree, get involved in politics. The Gates Foundation, a 501(c)(3) charity, faces much stricter rules against both.",
+    "Gates Global Philanthropy told the IRS in a 2024 filing that it might devote about 10% of its time and expenses to advocacy and influencing legislation on global issues such as poverty, health care and climate change, the NYT reported.",
+    "But the group “does not intend to support or oppose candidates for public office or engage in political activity,” a Gates spokesperson said in a statement.",
+    "In May 2025, Gates said he would give away nearly all of his wealth through the Gates Foundation, which plans to spend $200 billion over 20 years and close in 2045. The big gift to the new nonprofit came later that same year.",
+    "It’s more than the foundation’s record $9 billion budget for 2026, but only about 11% of the foundation’s endowment, which stood at $92 billion as of June . The spokesperson said “nothing has changed” in Gates’ commitment to give away virtually all of his resources by 2045.",
+    "“Giving at this scale and across so many domains requires multiple vehicles,” the spokesperson said.",
+    "The new nonprofit has no employees and two directors: David Boyle, a senior tax official at Cascade, and Marc St. John, a friend of the Microsoft co-founder. Gates himself isn’t on the board. An LLC that the return doesn’t name has sole authority over how the money is invested.",
+    "The nonprofit’s only grant in 2025 was $5 million to the Alzheimer’s Disease Data Initiative, which Gates helped launch in November 2020, two months after his father died from the disease. The group told the NYT it expected to pay out more than $300 million in grants in 2026.",
+    "At the end of last year, it was sitting on about $7.8 billion in cash and short-term investments, according to the return . The $10.2 billion arrived as stock in two companies . The return doesn’t identify them.",
+    "Separately, as the NYT noted, the nonprofit was one of the investors in a roughly $325 million private financing last year by Grail, a cancer-testing company Gates first backed in 2016. The group’s name appeared in a securities purchase agreement that Grail filed with the SEC in October 2025, an early public clue to its existence."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/08/20250404_Microsoft_205.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-tcanmakelandvaluetaxarealityinwashington",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Op-Ed: The Vibrant Cities Act Can Make Land Value Tax a Reality in Washington",
+   "author": "Aaron Schechter",
+   "date": "2026-12-29",
+   "url": "https://www.theurbanist.org/op-ed-the-vibrant-cities-act-can-make-land-value-tax-a-reality-in-washington/",
+   "paras": [
+    "The economic and financial viability to build in cities is shaped by our state legislators in Olympia. This year, the Cascadia-based think tank Sightline Institute teamed up with the national Center for Land Economics to create the Vibrant Cities Act, a bill that would allow cities in Washington to promote development and discourage blight. Lawmakers, housing advocates, and urbanists are taking notice.",
+    "Urban land is extremely valuable, and that value is created by numerous factors which are usually quite intuitive. Easy access to transit, job centers, and other amenities can increase land value. Those factors are often created by public investment. The Vibrant Cities Act would allow local governments to exempt a portion of every building’s value from property tax liability while ensuring property tax revenue remains unchanged. This is a form of land value tax , a type of property tax charged on land without regard to buildings or improvements.",
+    "A growing number of Washington State legislators believe a land value tax can help solve our housing shortages and curb underdevelopment. Seattle and other cities around our state have issued concerningly low amounts of construction permits recently, with high building fees being a significant contributor.",
+    "Spokane City Councilmember Kitty Klitzke has helped to lead the charge. In 2007, a real estate developer told Klitzke: \"Our tax system is incentivizing garbage.\" She said that has stuck with her over the years because she knew he was right.",
+    "\"If you want to build something beautiful and functional and high quality, you’re going to get taxed at so much higher of a rate than somebody who just builds generic junk,\" Klitzke said.",
+    "These statements from Klitzke lie at the core of what a land value tax is all about. Our current tax code charges more tax the more developed your land is. Owners of empty lots or severely underdeveloped property such as parking lots or drive thru businesses are rewarded with relatively low taxes, whereas owners of \"beautiful, functional and high quality\" buildings pay a high price for their building every year.",
+    "Klitzke, in pursuit of change, reached out to the Center for Land Economics in 2024 to chart a path. Dan Bertolet, the director of Sightline Institute’s Housing and Cities program noted the obstacles that needed to be cleared.",
+    "\"Sightline never pursued [a land value tax] because of the uniformity clause,\" Bertolet said, referring to the state’s constitutional provision that enforces consistent tax rates for buildings and land.",
+    "But a workaround was in sight. Bertolet said that Greg Miller at the Center for Land Economics “figured out that we could do a land value tax equivalent in Washington based on building exemptions, using the precedent of multifamily tax exemption.\"",
+    "And thus the path to a bill in Washington was born. The state’s Multi-Family Tax Exemption (MFTE) program launched in 1995, and Seattle’s version is now in its seventh iteration , offering a property tax break to landlords who agree to cap rents at affordable levels on a set portion of units in new buildings.",
+    "Since the idea was hatched, the Vibrant Cities Act has been fine-tuned to be both revenue neutral and adjustable by whichever municipality chooses to enact it.",
+    "\"Whatever exemption you apply to the buildings, you can do the math on the entire tax parcel database and figure out how much revenue you’re losing, and then you just turn up the rate to make it whole,\" said Bertolet, describing the mechanism that the Vibrant Cities Act uses to charge less money on buildings and more money on land.",
+    "Note that building taxes are still charged in this diagram as well as the real bill, as the Vibrant Cities Act does not fully exempt building values.",
+    "State Senator Jamie Pedersen has been representing Washington’s 43rd Legislative District, which includes Seattle’s Downtown, Capitol Hill, University District and more, since 2007. He has been Senate Majority Leader since 2025, and he also has considerable experience in the real estate industry; since 2012 he has been Executive Vice President and General Counsel at McKinstry , a Seattle-based construction services firm. Pedersen said he isn’t convinced that land owners need further motivation to develop. He serves as the treasurer for his Capitol Hill church, which has found itself facing a tough decision.",
+    "\"We’ve been talking for at least 20 years about tearing down the parish hall and redeveloping the whole thing,\" Pedersen said in a November 25th interview.",
+    "His church owns a surface parking lot, and they choose to monetize the space when not in use, thus subjecting themselves to paying property tax.",
+    "The redevelopment conversation has gained urgency in recent years, because their property tax bill has jumped from around $10,000 in 2016 to $44,000 this year on their 8,000+ square foot parking lot. This lot is located across the street from Cal Anderson Park, one of Seattle’s most desirable areas.",
+    "\"It’s three things (causing the increase in property tax),\" Pedersen said. \"The growth in land value, generally, the proximity to the light rail station, and […] the dramatic devaluing of downtown office buildings that pushed off a lot of value onto residential properties.”",
+    "The Vibrant Cities Act, if passed in Olympia and adopted by the City of Seattle, would increase taxes on the church parking lot, bringing their property taxes close to the 2026 revenue. This change would further push the envelope on the church’s decision.",
+    "\"The most likely outcome is that we tear down the parish hall and redevelop the whole property into multifamily housing […] and have church space on the first floor.\" Pedersen said of this scenario. He later argued that \"there is a not insignificant incentive already in place\" for land owners to improve their properties.",
+    "The same Vibrant Cities Act that would increase taxes on the parking lot would decrease taxes on the housing development being considered above the redeveloped church. Maybe it would even encourage church leadership to break ground.",
+    "According to modeling done in November by the Center for Land Economics, $5.1 billion worth of land value sits on 1,207 acres of parking lots, representing 3.3% of its taxable land value. That, combined with $6.7 billion worth of vacant land, make up a considerable portion of Seattle’s tax base. An additional 17.8% of Seattle’s taxable land value ($27.4 billion) is buried in severely underdeveloped lots whose land value is more than 10 times greater than the value of the buildings on top.",
+    "Newly elected Seattle City Councilmember Nilu Jenks sees this dynamic in District 5, which covers the far northern portion of Seattle.",
+    "\"I live in the Lake City area where we have quite a lot of vacant buildings, also Aurora [Avenue] has a lot of vacant buildings and businesses. We have a lot of parking lots that are preventing development and don’t have a property tax really that reflects the value of that land,\" said Jenks, who wants more tools to address her district’s issues.",
+    "Jenks touched on a sometimes overlooked aspect to taxing land: \"Climate advocacy on the local level is something that I think a lot of us miss, being a really important way to build a sustainable future. So, a land value tax is something I’m really excited about.”",
+    "Density and inward urban migration are huge promoters of urban and suburban greenery, and a land value tax can help make these goals possible.",
+    "Bertolet sums up the considerations pretty well: \"The main reason Sightline is working on this policy is because of how it can promote development, especially of housing on land that is well located.”",
+    "The pros of a land value tax are pretty clear. It can help solve our housing crisis while making our cities more walkable and vibrant places. The negatives can be less clear.",
+    "\"While analysis shows most homeowners’ tax bills would likely drop slightly, a small fraction could see their tax bills rise if they own a low-value house on high-value land,\" Bertolet said.",
+    "Others are worried that tax breaks for the most valuable buildings will shift too much burden onto the rest of their respective taxing districts.",
+    "Tax breaks to valuable buildings, often owned by wealthy companies, are a natural result of land value taxes. While giving financial help to huge corporations is not the intended result of the Vibrant Cities Act, it does help to encourage utilization of our highest land-value areas, and could help office vacancies by driving down rents in large buildings, similar to the effect on retail vacancy.",
+    "Tax burden shifting on to residential land would happen to a degree, but due to the large amounts of undeveloped and underdeveloped land, the owner of an average single family home would still see minimal change in their tax bill. Median properties may even see a drop under the Vibrant Cities Act.",
+    "Communities across Washington are excited about the Vibrant Cities Act. The Seattle City Council voted to add land value tax to its legislative agenda on December 15. Klitzke hopes to give cities the tools to address their land issues.",
+    "\"We heard from Bellevue, we heard from King County… I think Bellingham was interested for a while. Tacoma’s interested. Gosh, there’s a lot of places,\" Klitzke said. \"What we’re hoping is that this is a tool that cities can use to incentivize what they want to see instead of disincentivize what they want to see.”",
+    "Even if the Vibrant Cities Act passes, Klitzke predicts land use changes would be relatively gradual.",
+    "\"You’re not going to see a bunch of huge buildings go up just because this passes,” Klitzke said. “But hopefully what it will do is get the tax burden of building something better out of the way of building something better.\"",
+    "The Vibrant Cities Act will be considered in Olympia this coming legislative session. Please visit the Vibrant Cities Coalition website to learn more or get involved. The Vibrant Cities Coalition is a statewide group of housing advocates, urbanists, labor and land use organizers, and local leaders working to get the Vibrant Cities Act passed in 2027.",
+    "Thanks to Jamie Pedersen, Nilu Jenks, Kitty Klitzke and Dan Bertolet for the interviews. Data regarding Seattle’s tax base come from the Center For Land Economics civicmapper tool . Check it out if you want to explore some property tax numbers."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/image-25-1-.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-urgerreadyfornewstartoncapitolhillin2027",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "206 Burger ready for new start on Capitol Hill in 2027",
+   "author": "AGPhoto",
+   "date": "2026-12-29",
+   "url": "https://www.capitolhillseattle.com/2026/12/206-burger-ready-for-new-start-on-capitol-hill-in-2027/",
+   "paras": [
+    "Suren Shrestha says the move from Broadway took “the monkey” off his back over public safety and street disorder concners. Two days into the new spot, someone broke in anyway. Shrestha has been making burgers for nearly two decades.",
+    "After a rough stay on Broadway, the 206 Burger owner is starting over in a space on Capitol Hill’s quieter side along 19th Ave E and he says it feels a lot like 2010. “My wife always says, ‘Suren, you got a second chance,'” Shrestha told CHS. “You’re gonna start over the same way.” The 19th Ave E restaurant is now headed into the new year in its new place.",
+    "Shrestha opened on Broadway in 2024 in the former 8oz Burger … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-chs-unityturnoutatjanuary5schoolboardhearing",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "‘Save Stevens’ — Families call for community turnout at January 5 school board hearing",
+   "author": "CHS Staff",
+   "date": "2026-12-29",
+   "url": "https://www.capitolhillseattle.com/2026/12/save-stevens-families-call-for-community-turnout-at-january-5-school-board-hearing/",
+   "paras": [
+    "Supporters of Capitol HIll’s Stevens Elementary School are calling on neighbors, caregivers, and civic leaders to pack a school board hearing on January 5 at 6:30 PM at the 18th and Galer campus as Seattle Public Schools evaluates proposed school mergers and closures. Ahead of the hearing, 95 parents, educators, and community members have signed an open letter urging Superintendent Ben Shuldiner and the Seattle School Board to keep the historic 1906 Capitol Hill landmark open. In the letter, advocates push back against the narrative that the school is underperforming or in disrepair, emphasizing its strong academic results, inclusive programming, and deep neighborhood roots.",
+    "“Stevens Elementary is a vibrant, diverse school that has served as a community anchor for over … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-mgySXRyUXVJblM1RkxSUDYyVzd6cnNiZjlXdwoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "SPS rolls back highly capable eligibility for 2 elementary schools",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWU1yTkR0OXpMWldLV28tRzl6ZXFZZjZyY056aTBBeTQzRXFWeGNtVjZhTHU3TFFvOHBrUjhqanJfYUNCcE04eThVUnlfdlFDeWFycDRWSExuMWlIclAxeS1XLUdodThsNUpiMXBOR0ZvRTFteFlZSWxrXzMxY2JhVE1hNmNrclpfYWNMNmdTZ1Z0MnY1eThFSVhTYmgySXRyUXVJblM1RkxSUDYyVzd6cnNiZjlXdw?oc=5",
+   "paras": [
+    "SPS rolls back highly capable eligibility for 2 elementary schools KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-04ODNrNEZldzhRV3gwWXl6U1prMllpQVRESlQoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle increases police patrols as small businesses face surge of break-ins",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMklYUmlCVm1fV3phbUdtdGJJS1ZFN2dMcU1ZS2JHRGZUbUJNcmF1YlVad0loQjdkQnE5ZjBvcG1Idk1BT0h2SWZwS040ZWl5aFByaExmamRZVDgxM0Y0R0pKakFuUmlQZWJ6QVJLRWcyMW9OakFCMDVYLUYxcEpZbS04ODNrNEZldzhRV3gwWXl6U1prMllpQVRESlQ?oc=5",
+   "paras": [
+    "Seattle increases police patrols as small businesses face surge of break-ins KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-mdaOHRVRkxKT2xnZkpXZTJWdDVleFhpcWxjdwoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Dispatch: What 911 calls reveal about ICE’s reach in the Seattle area",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2xSWHAxZnRkMW83WTMyY3dra2JldEF4UDJfUVMzdGo4UXhqRjdRR25fMmF5WGtJVDJEZ1RGZDc2R3ZTMmVEcFpQWHRpdXJ3cUctMkR6ODJnbU1UQnJQVHFQOHpUekFqUmZWOUVpbmJidjQtdmR2YTZkek5mQ3g5LVFmUDlfampWN25Gb2xMR3lwM1VCcmdaOHRVRkxKT2xnZkpXZTJWdDVleFhpcWxjdw?oc=5",
+   "paras": [
+    "Dispatch: What 911 calls reveal about ICE’s reach in the Seattle area KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-mfilm2actuallygoodholidaymoviesweekthree",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Actually-Good Holiday Movies: Week Three",
+   "author": "Audrey Vann",
+   "date": "2026-12-29",
+   "url": "https://www.thestranger.com/film-2/actually-good-holiday-movies-week-three/",
+   "paras": [
+    "Maybe you adore the holidays but are tired of watching A Christmas Story and Miracle on 34th Street. Or, perhaps you despise all things Christmas but crave a little non-traditional winter cinema. Either way, we have an advent calendar of frosty, festive, and sometimes fucked-up films to get you in the holiday spirit until 2027 […]",
+    "The post Actually-Good Holiday Movies: Week Three appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/The-Apartment-credit-United-Artists.jpg?fit=876%2C602&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-ngercomprideagermaphobesguidetoeatingass",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "A Germaphobe’s Guide To Eating Ass",
+   "author": "Vivian McCall",
+   "date": "2026-12-29",
+   "url": "https://www.thestranger.com/pride/a-germaphobes-guide-to-eating-ass/",
+   "paras": [
+    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. In the mid-2010s, Time’s pronouncement that America had reached the transgender tipping point overshadowed another startling edict from Salon a few months later: Ass was […]",
+    "The post A Germaphobe’s Guide To Eating Ass appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Eating-Ass-Corianton-Hale-1.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-seneverfailstodelightandnowitsheretostay",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Your “Yard Sale” Is Too Expensive",
+   "author": "Audrey Vann",
+   "date": "2026-12-29",
+   "url": "https://www.thestranger.com/compliments/panama-hotel-and-tea-house-never-fails-to-delight-and-now-its-here-to-stay/",
+   "paras": [
+    "Terms like “yard sale” and “garage sale” should be reserved for piles of junk that your neighbors can buy with pocket change, not hundred-dollar items that you claim will do numbers on eBay. If something in your sale has sold for a high price online, then go ahead, sell it online. I am tired of […]",
+    "The post Your “Yard Sale” Is Too Expensive appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/6.png?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-invw-JNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFcoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "InvestigateWest in Oregon: A look back at 2026",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZko2NzlHRGtNU1drbGlMMGtQd3Yxa19kRHZKZTlFYVVCc2g2Rm9UVE5ySWMxalVwRnlRYXVZVElzNFh4THJoQUxCVWpPalZGRVJJcWs0RXFZZHRmZnBMbFJNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFc?oc=5",
+   "paras": [
+    "InvestigateWest in Oregon: A look back at 2026 InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-gs1161590lifehavanadayaftercubausstrikes",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Life goes on in Havana the day after",
+   "author": "Eliana Aponte Tobar",
+   "date": "2026-12-29",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+   "paras": [
+    "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+    "(Image credit: Eliana Aponte Tobar for NPR)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-cewalktoreplacefaultypumponisssuccessful",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Spacewalk to replace faulty pump on ISS successful",
+   "author": "Jonathan Lambert",
+   "date": "2026-12-29",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+   "paras": [
+    "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1920x1280!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-9nxs16090087turkeycavepaintingsminingart",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+   "author": "Hadeel Al-Shalchi",
+   "date": "2026-12-29",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+   "paras": [
+    "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-newspiritualleaderdrawingchinascriticism",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+   "author": "The Associated Press",
+   "date": "2026-12-29",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+   "paras": [
+    "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2642+0+0/resize/3963x2642!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-onscholarsreflectonmississippisenaterace",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+   "author": "Tonya Mosley",
+   "date": "2026-12-29",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+   "paras": [
+    "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094020",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-reactionscrimenumbersicedoctorsmoralcode",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+   "author": "Brittney Melton",
+   "date": "2026-12-29",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+   "paras": [
+    "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescm4gg0p7ljnyoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescjp33ynd3zd0oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The prime minister says the UK government has not seen evidence that would justify the US's military action."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwe88v2qr2y5oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eosc64gg0w0x2j3oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescq999y8ezkxxoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescqvggpd4z5dvoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e8/live/e3199b20-03a5-11f2-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-iforniahighway1pacificoceanfutureclimate",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+   "author": "Gabrielle Canon in San Francisco",
+   "date": "2026-12-29",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+   "paras": [
+    "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather",
+    "California ’s most scenic highway was built on borrowed time.",
+    "The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles and San Francisco draws millions of visitors every year, offering dramatic views of the Pacific and access to ancient redwood forests."
+   ],
+   "img": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-d2026dec29festivecocktailmocktailrecipes",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Holiday cheers! Smokin’ Rudolph, carol fuel and three other festive cocktails to brighten your spirits",
+   "author": "Mina Holland, Thomasina Miers, Jared Brown and Anistatia Miller",
+   "date": "2026-12-29",
+   "url": "https://www.theguardian.com/food/2026/dec/29/festive-cocktail-mocktail-recipes",
+   "paras": [
+    "‘Carol fuel’, a twist on the classic negroni and spicy non-alcoholic bevs for any holiday guest",
+    "Download the Guardian’s Feast app , featuring more than 8,000 recipes by dozens of global chefs",
+    "Want to offer your guests something other than the usual egg nog or punch this holiday season? Here are five cocktails – including some non-alcoholic variations – from the Feast archives."
+   ],
+   "img": "https://i.guim.co.uk/img/media/f4b9de493e9c7742bba8877d9208ab7c010a537b/0_1308_2502_2002/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=111a989d946c5d0c43ace57120a7528e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-understandingwhalescetaceansconservation",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+   "author": "Philip Hoare and Jeroen Hoekendijk",
+   "date": "2026-12-29",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+   "paras": [
+    "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together",
+    "A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and squeal. New technology – drones and hydrophones, electronic tagging and the advent of AI – are enabling us to observe, track and even interact with cetaceans, allowing us to enter the extraordinary world of the whale as never before.",
+    "The lives of these sentient mammals – with a culture that may be millions of years old – have been laid bare by 21st-century science. In the Southern Ocean, super-pods of fin and humpback whales up to 700-strong were spotted in late 2025, suggesting a potential revival of numbers – encouraged by a krill no-take zone – prompting Dr Conor Ryan, a scientist working in the Antarctic, to express cautious optimism."
+   ],
+   "img": "https://i.guim.co.uk/img/media/c28bc263d5e2a4396f34e767a3a781da88a349c9/1199_0_6738_5390/master/6738.jpg?width=140&quality=85&auto=format&fit=max&s=8b3854e127613a4f31f5c7406845e745",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-isfree2026dec29makingpowerfulpeopleangry",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Making powerful people angry | Moira Donegan",
+   "author": "Moira Donegan",
+   "date": "2026-12-29",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
+   "paras": [
+    "It is with no small degree of pride that I can say that the reporters at the Guardian regularly make powerful people angry",
+    "Reading the news can be such a calm, solitary activity – something I do between meetings or in waiting rooms, thumbing the screen upwards on my phone as I sip my coffee – that even I can sometimes forget how hectic and high-stakes it can be to report it.",
+    "The humble newspaper staff sets out to diligently uncover stories that powerful people don’t want told. They scroll through dense documents, cold-call the principals, meet with sources in discreet locations or text them through encrypted apps. The work requires diligence and persistence, but it also requires a ragged kind of empathy, the ability to understand what will make a reticent source more comfortable going on the record, or to imagine what a deceptive subject might have to hide."
+   ],
+   "img": "https://i.guim.co.uk/img/media/c944c4c05e9561261ffb01469616bbb25be8b190/85_0_6371_5098/master/6371.jpg?width=140&quality=85&auto=format&fit=max&s=3ef416772995d7d682e0a4fe5a3edc05",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ombusiness2026dec29useconomyincharts2026",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "author": "Lauren Aratani with graphics by Aliya Uteuova",
+   "date": "2026-12-29",
+   "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+   "paras": [
+    "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year",
+    "It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm election.",
+    "Investors on Wall Street have experienced ecstatic highs and anxious lows , while everyday Americans have faced higher prices at the gas pump and grocery stores. Corporate executives are making more than ever, while working Americans have yet to see their wages keep up with prices."
+   ],
+   "img": "https://i.guim.co.uk/img/media/2b65aa4d95b0c1a7511955dd159cca09df6019cb/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=7f2e5f5eb72b736f657f5f5eb5d374c0",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-feandstyle2026dec29skinnycigaretteswomen",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
+   "author": "Alaina Demopoulos",
+   "date": "2026-12-29",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
+   "paras": [
+    "In a thin-worshipping era, women are romanticizing smoking as a symbol of girly transgressiveness",
+    "This summer, Madi Marotta went to Greece and fell in love with a less healthful aspect of the Mediterranean diet: cigarettes for breakfast. Lunch and dinner, too.",
+    "But not just any cigarette. Marotta, a 26-year-old social media manager from Austin, Texas, puffed on the long, slim variety, which she calls “Ozempic cigarettes”. “The skinniest of the skinny,” she clarified. Marotta brought as many packs back home as customs would allow, and she continues to buy them stateside."
+   ],
+   "img": "https://i.guim.co.uk/img/media/320b079f44dcf3f4c96791fa8ac19cd2fc617db5/0_537_2202_1761/master/2202.jpg?width=140&quality=85&auto=format&fit=max&s=cc6e70a086cd564982bf012a4311ca19",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-bsnewsepisodermpbs2026yearinreview5cre1s",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "RMPBS 2026 Year in Review",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-29",
+   "url": "https://www.cascadepbs.org/show/rmpbs-news/episode/rmpbs-2026-year-in-review-5cre1s/",
+   "paras": [
+    "Check out a sample of our video reporting from 2026."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/7ff3291f-8a92-4c47-9805-dc03172cc483.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-earthquakesinthenorthwestwithknuteberger",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Earthquakes in the Northwest with Knute Berger",
+   "author": "Nick Zentner",
+   "date": "2026-12-29",
+   "url": "https://www.cascadepbs.org/podcasts/nick-on-the-rocks-talks/2026/12/earthquakes-in-the-northwest-with-knute-berger/",
+   "paras": [
+    "Knute shares his memories of famous quakes in the region and the two discuss the little-known Seattle Fault that runs east-west from Puget Sound to Issaquah, as well as the famous “Big One” that could transform the entire west coast.",
+    "Watch an episode of Mossback's Northwest about the region's many earthquakes here .",
+    "Editorial Support: Sara Bernard, Adam Spiro Brown",
+    "Special thanks to Central Washington University as the original creator and collaborator for the Nick on the Rocks video series. The “Nick on the Rocks” name is a registered trademark of and is used with permission from Central Washington University.",
+    "Watch the entire archive of the Nick on the Rocks video series at CascadePBS.org.",
+    "Join the members who make Nick on the Rocks Talks possible at CascadePBS.org/NickTalks ."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/NORTep8_KnuteBerger_PhotoforWebsite_Dec29.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
    "id": "f-cascade-orgeventsoutbackseason5previewscreening2",
    "srcKey": "cascade",
    "cat": "arts",
@@ -117,6 +793,38 @@
    "img": "https://www.cascadepbs.org/content/images/2026/12/image-1.png",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-hownewshourextraselectricboats1798496043",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Electric ferries could be next wave of clean transportation",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-29",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/electric-boats-1798496043/",
+   "paras": [
+    "Electric vehicles are now a familiar sight on America’s roads. But on the water, most boats still run on diesel. But now, advances in battery technology are opening the door to all kinds of electric boats that help cut down on planet-warming pollution. Special correspondent Ben Tracy with Climate Central takes us aboard this new wave of clean transit."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/bef27aad-680c-4ac8-8ef5-b9b2ce60ffd7.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-hownewshourextrasrighttorepair1798495996",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Wheelchair users fight for the right to repair their devices",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-29",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/right-to-repair-1798495996/",
+   "paras": [
+    "Wheelchair users fight for the right to repair their devices"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/ee35edb1-575c-49a6-9112-27a8d80ee2c2.png",
+   "fetched": true,
+   "fullText": false,
    "annos": null
   },
   {
@@ -188,34 +896,6 @@
     "Updated at 10:50 a.m. PT with confirmation and comment from Genmab."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/08/215-Shuksan-courtesy-Breakthrough-Properties.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-ogcom20261228kingcountymetrosfiscalcliff",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "King County Metro’s Fiscal Cliff",
-   "author": "Nick Sattele",
-   "date": "2026-12-28",
-   "url": "https://seattletransitblog.com/2026/12/28/king-county-metros-fiscal-cliff/",
-   "paras": [
-    "Bus service in King County could be at risk if Metro and County Council are unable to plug an over $600 million annual budget deficit starting in the 2030-31 biennium.",
-    "In a presentation to County Council in October, Metro outlined their Transit Funding Needs report and the current state of their looming budget woes as their ~$100M annual deficit rises to ~$600M annually and exhausts reserves amassed during the pandemic.",
-    "The report outlines potential revenue sources currently available in state law that the county could tap in to:",
-    "Notably these sources do not add up to patching the full $600M budget deficit. Enacting any of these could generate revenue to delay cuts but does not fully fix the structural problem: spending is projected to be much higher than revenue.",
-    "Part of Metro’s planned spending increase is welcome. Metro’s budget projections do include funding Metro’s Next Stop , which will boost service 12% above Fall 2025, the agency told us. The larger Metro Connects Interim Network and its 37% service boost is still unfunded.",
-    "Additionally, the 2028-29 budget includes almost twice as much spending on infrastructure capital projects. Looking at Metro’s Capital Improvement Program (CIP), most spending is for State of Good Repair, Zero Emissions Infrastructure, and Speed and Reliability improvements, in that order. Metro says “a future financial plan will likely spread these costs out more realistically within our 10-year forecast”.",
-    "Future years also include almost 2-4x more spending on fleet replacement, a cost Metro says is needed “regardless of whether the fleet is electric or diesel/hybrid”. Metro’s CIP budgets about $1 billion for fleet replacement over the next 5 years, with roughly two-thirds of that going to hybrid buses and one-third to battery electric.",
-    "To further complicate the budget situation, revenue projections are down. Metro relies almost entirely on a 0.9% sales tax, payments from Sound Transit and Seattle, and fare revenue (which is assumed to increase from ~9% to Metro’s goal of 15% of operating costs). Revenue projections for the sales tax have been revised down by the county due to poor economic forecasts as well as due to the state millionaires tax exempting more things from sales tax starting in 2029.",
-    "In 2017, King County Council adopted Metro Connects, Metro’s Long Range Plan. In the plan, Metro pledged to operate 4.5 million annual service hours (13% more than today) and have 19 RapidRides by 2025 (vs today’s 8). In 2021, the county pushed back that goal to the late 2030s and increased the expected service to 5.5 million annual service hours (37% more than today) and 13-15 RapidRides.",
-    "Given these budget projections and Metro’s lack of funding tools, it’s looking like Metro Connects is not getting funded any time soon without new revenue options from Olympia.",
-    "To that end, Executive Zahilay has announced Metro’s Next Stop to fund 12 RapidRides and 4.5 million annual service hours by 2038. Is that a more realistic goal than Metro Connects given these budget realities or is it an admission that Metro Connects is still on the back burner?",
-    "Even if King County were to tap into all the revenue options available to it, it does not appear as if they will be able to fund the projected budget. The agency said they are “focused on controlling cost growth, implementing efficiencies where we can, and prioritizing what is most important for safe, clean, and reliable service” in addition to looking for new revenue. Very difficult decisions are likely on the horizon unless massive cost reductions can be found or state law (and/or voters) allow additional revenue tools to fund King County Metro.",
-    "The county’s state legislative agenda does include an item to “Support funding necessary to preserve sustainable, cost effective, and accessible public transportation in King County”. Hopefully the county intends to push hard for that. And hopefully Olympia heeds the call."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_3526.jpg?resize=525%2C394&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -296,6 +976,23 @@
    "annos": null
   },
   {
+   "id": "f-kuow-OLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "David Guterson's latest novel asks us to look at our lives before judging others",
+   "author": "",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblI0RGhZUG95cnUyRzFTSDQtcFIydUdGQlB3VUFSSklaRG5wQWNtTFdVT1QybWtzX2RUVHJtUHNyWl8xR3RLcXlpNHJYVnZuYS1mUGNfejlUMWExXzRpQlBQRzlUYlBNa0hfS2doX0Z6QTMxekJtNVNkVGdVS045ZUhZc2ExZEZLTDBjZG00TWg2Y2t2VEZrc3JpZDJOLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0?oc=5",
+   "paras": [
+    "David Guterson's latest novel asks us to look at our lives before judging others KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-stranger-thebeyondburgeronthewashingtonstateferry",
    "srcKey": "stranger",
    "cat": "arts",
@@ -347,420 +1044,71 @@
    "annos": null
   },
   {
-   "id": "f-stranger-ughthewholecityisdestroyedonthefirstpage",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Dungeon Crawler Carl Is a Seattle Story Even Though the Whole City Is Destroyed on the First Page",
-   "author": "Nathalie Graham",
+   "id": "f-stb-ogcom20261228kingcountymetrosfiscalcliff",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "King County Metro’s Fiscal Cliff",
+   "author": "Nick Sattele",
    "date": "2026-12-28",
-   "url": "https://www.thestranger.com/books/dungeon-crawler-carl-is-a-seattle-story-even-though-the-whole-city-is-destroyed-on-the-first-page/",
+   "url": "https://seattletransitblog.com/2026/12/28/king-county-metros-fiscal-cliff/",
    "paras": [
-    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. In March, I picked up a book called Dungeon Crawler Carl. It consumed me. I spent the next four weeks tearing through the seven available […]",
-    "The post Dungeon Crawler Carl Is a Seattle Story Even Though the Whole City Is Destroyed on the First Page appeared first on The Stranger ."
+    "Bus service in King County could be at risk if Metro and County Council are unable to plug an over $600 million annual budget deficit starting in the 2030-31 biennium.",
+    "In a presentation to County Council in October, Metro outlined their Transit Funding Needs report and the current state of their looming budget woes as their ~$100M annual deficit rises to ~$600M annually and exhausts reserves amassed during the pandemic.",
+    "The report outlines potential revenue sources currently available in state law that the county could tap in to:",
+    "Notably these sources do not add up to patching the full $600M budget deficit. Enacting any of these could generate revenue to delay cuts but does not fully fix the structural problem: spending is projected to be much higher than revenue.",
+    "Part of Metro’s planned spending increase is welcome. Metro’s budget projections do include funding Metro’s Next Stop , which will boost service 12% above Fall 2025, the agency told us. The larger Metro Connects Interim Network and its 37% service boost is still unfunded.",
+    "Additionally, the 2028-29 budget includes almost twice as much spending on infrastructure capital projects. Looking at Metro’s Capital Improvement Program (CIP), most spending is for State of Good Repair, Zero Emissions Infrastructure, and Speed and Reliability improvements, in that order. Metro says “a future financial plan will likely spread these costs out more realistically within our 10-year forecast”.",
+    "Future years also include almost 2-4x more spending on fleet replacement, a cost Metro says is needed “regardless of whether the fleet is electric or diesel/hybrid”. Metro’s CIP budgets about $1 billion for fleet replacement over the next 5 years, with roughly two-thirds of that going to hybrid buses and one-third to battery electric.",
+    "To further complicate the budget situation, revenue projections are down. Metro relies almost entirely on a 0.9% sales tax, payments from Sound Transit and Seattle, and fare revenue (which is assumed to increase from ~9% to Metro’s goal of 15% of operating costs). Revenue projections for the sales tax have been revised down by the county due to poor economic forecasts as well as due to the state millionaires tax exempting more things from sales tax starting in 2029.",
+    "In 2017, King County Council adopted Metro Connects, Metro’s Long Range Plan. In the plan, Metro pledged to operate 4.5 million annual service hours (13% more than today) and have 19 RapidRides by 2025 (vs today’s 8). In 2021, the county pushed back that goal to the late 2030s and increased the expected service to 5.5 million annual service hours (37% more than today) and 13-15 RapidRides.",
+    "Given these budget projections and Metro’s lack of funding tools, it’s looking like Metro Connects is not getting funded any time soon without new revenue options from Olympia.",
+    "To that end, Executive Zahilay has announced Metro’s Next Stop to fund 12 RapidRides and 4.5 million annual service hours by 2038. Is that a more realistic goal than Metro Connects given these budget realities or is it an admission that Metro Connects is still on the back burner?",
+    "Even if King County were to tap into all the revenue options available to it, it does not appear as if they will be able to fund the projected budget. The agency said they are “focused on controlling cost growth, implementing efficiencies where we can, and prioritizing what is most important for safe, clean, and reliable service” in addition to looking for new revenue. Very difficult decisions are likely on the horizon unless massive cost reductions can be found or state law (and/or voters) allow additional revenue tools to fund King County Metro.",
+    "The county’s state legislative agenda does include an item to “Support funding necessary to preserve sustainable, cost effective, and accessible public transportation in King County”. Hopefully the county intends to push hard for that. And hopefully Olympia heeds the call."
    ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Dungeon-Crawler-Thrid-Place.jpg?fit=1024%2C670&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-leneedtostopcomplainingaboutnorightonred",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "People Need to Stop Complaining About No Right on Red",
-   "author": "Nathalie Graham",
-   "date": "2026-12-28",
-   "url": "https://www.thestranger.com/the-complaints-issue/people-need-to-stop-complaining-about-no-right-on-red/",
-   "paras": [
-    "It is no secret that in the last three years Seattle has waged war on allowing drivers to take a free right turn at a red light. Seemingly every intersection boasts a “NO RIGHT ON RED” sign. (In reality, it is just every new or upgraded intersection.) I hear grumbles about this policy each time […]",
-    "The post People Need to Stop Complaining About No Right on Red appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/7.png?fit=1024%2C670&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-eventsthankyouarycascadepbsbackstagepass",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "THANKYOUARY: Cascade PBS Backstage Pass",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-28",
-   "url": "https://www.cascadepbs.org/events/thankyouary-cascade-pbs-backstage-pass/",
-   "paras": [
-    "Write your event description here. Images and formatting are fine. Keep the HTML card below: it shows the registration box on your site and the Register button in your newsletter. You can move it anywhere in the post, but don't delete it."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/qtaVFUwhKQjZbDIxlyPVpLFU0NaSlLzKTvpnvRIH-1.jpg",
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_3526.jpg?resize=525%2C394&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
   },
   {
-   "id": "f-cascade-rgshownewshourextrasafterassad1798495679",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "How Syria is rebuilding 2 years after Assad's fall",
-   "author": "Cascade PBS Staff",
+   "id": "f-conversation-asifeudalimperialisminlatinamerica299657",
+   "srcKey": "conversation",
+   "cat": "national",
+   "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+   "author": "<name>Alan McPherson, Professor of History, Temple University</name>\n      <foaf:homepage rdf:resource=\"https://theconversation.com/profiles/alan-mcpherson-2518178\"/>",
    "date": "2026-12-28",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/after-assad-1798495679/",
+   "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
    "paras": [
-    "How Syria is rebuilding 2 years after Assad's fall"
+    "U.S. precision airstrikes on Cuba came as a surprise to almost no one.",
+    "After all, the Trump administration had hinted for weeks at the possibility of military action against the Caribbean island. The U.S. military reportedly even warned the government in Havana ahead of time of its intention to attack an alleged drone and missile factory in Havana’s port in the early hours of Dec. 28, 2026.",
+    "The meaning of the attack, however, is more mysterious.",
+    "Washington’s justification for the offensive was overwhelmingly about national security. That’s hardly a shock – U.S. policymakers used similar reasoning to justify American intervention against Cuba ever since the the Cuban Revolution in 1959 .",
+    "Under the Trump administration, this policy has been framed under a broader aggressive hemispheric policy blueprint known as the Trump Corollary to the Monroe Doctrine – the 19th-century U.S. policy that aimed to keep foreign powers out of the Western Hemisphere.",
+    "But as a longtime expert on U.S. intervention in Latin America , I don’t think the current Trump regional policy is a simple reboot of that earlier interventionist policy, which President Teddy Roosevelt revamped and expanded in his own 1904 “Corollary .”",
+    "Rather, the best way to understand the Trump variant is by turning back the clock a few more centuries, to the apparently long-gone era of mercantilism – the quasi-feudal economic system based on exclusive imperial control of colonial riches.",
+    "In a news conference at Mar-a-Lago hours after the strikes, President Donald Trump and his most senior foreign policy aides repeatedly focused on the purported threat to U.S. national security that Cuba’s drones and missiles posed. Trump spoke of endangered “shipping lanes.” Secretary of State and National Security Adviser Marco Rubio, a longtime Cuba hawk, cited the danger posed by “the existence of sophisticated” weapons within 90 miles (145 kilometers) of the country.",
+    "U.S. policymakers have long cited Cuba’s distance to the U.S. as prima-facie evidence that the island either threatened — or needed to be absorbed by — its more powerful neighbor. In 1823, Secretary of State John Quincy Adams compared Cuba to a ripe apple about to “ gravitate ” into the U.S. orbit. Thomas Jefferson joined Adams in fearing that, if Spain lost Cuba, the island would attract the more powerful British.",
+    "In 1898, when the USS Maine exploded in Havana harbor – just feet from where today’s strikes occurred – many in the U.S. blamed Spain and called for securing Cuba against any other “attack” — though there has never been proof that Spain caused the explosion.",
+    "But the greatest fear among U.S. policymakers came after 1959, when the Fidel Castro-led revolution fed the U.S. narrative that American interests and allies were at risk not only in Cuba but also everywhere else in Latin America. The height of this proximity fear occurred during the Cuban missile crisis in 1962, when the placement of Soviet nuclear weapons in Cuba led to the very real threat of nuclear war.",
+    "Whatever threat drones or missiles might pose to the U.S. now is much more doubtful , however. On this, Trump and his aides were vague. They offered no real evidence and relied on conjecture to paint a picture of Cuban aggressive intentions.",
+    "No one at the news conference brought up the Pentagon’s 1998 study that concluded that Cuba had been reduced to posing only a “ negligible ” threat to the U.S. In the years since, a dire economy and the removal of powerful allies – first with the fall of the Soviet Union and then with the ousting last year of Venezuelan leader Nicolás Maduro – have stripped Havana of the means and money needed to sufficiently modernize its military . Even the 2026 U.S. Intelligence Community assessment of threats mentions Cuba only twice — as potentially sending migrants and having ties to Russia.",
+    "Chairman of the Joint Chiefs of Staff Dan Caine stated in the press briefing that the U.S. strikes were to deter “further aggression.” Yet the Cuban military has never launched an attack against U.S. forces anywhere in the world.",
+    "So if a Cuban attack is not the real reason for the Dec. 28 strikes, what is?",
+    "One could argue that the bombing of Cuba could instead be concerned with removing other foreign threats from Cuba and the region, as was a concern of the original Monroe Doctrine. Yet the administration has little evidence of what such a threat might be. Democracy promotion could be another goal, yet only Rubio spoke briefly in such terms at the Dec. 28 briefing.",
+    "The more fundamental reason seems to have been expressed by Trump himself. “The bottom line is,” Trump said, “[Cubans] will do as we say.”",
+    "That fits well with his broader approach to the hemisphere, which is in its simplest form the desire for control, both political and economic. That is also the fundamental approach the administration took in its removal of Maduro from power in Venezuela almost a year before the Cuban bombing. Since then, the U.S. has sought to work with a pliant leadership in Caracas to achieve Washington’s goals – including the control of domestic resources like oil.",
+    "It matters not how this is achieved or that – to its many critics – the policy benefits only a few . Trump’s vision is not meant to unleash universal liberalizing forces such as free markets and democracy. It is, in a word, “ neo-mercantilist .” While some define neo-mercantilism as the return of protectionism within a global trade regime, Trump shows us that it has a military and imperial counterpart.",
+    "That vision assumes that the world should be dominated by a few global powers, with China in the East, Russia in Eurasia and the U.S. in Latin America. The National Security Strategy of 2025 stated the latter in calling for “ American pre-eminence in the Western Hemisphere .” Its “with-us-or-against-us” tone was unequivocal and nonideological. It gave lip service to neither international law nor others’ national sovereignty — both core values in inter-American diplomacy.",
+    "Almost certainly, Trump will not be happy with this limited bombing, because it does not produce the control and the neo-mercantilism that he seemingly thinks should characterize U.S.-Latin American relations.",
+    "It’s too early to say, but among the factors influencing the U.S. administration’s next steps will be how the Cuban government responds, the reaction from Trump’s base, including Cubans in Florida, and how the lure of economic gains – and access to Cuban resources, including cobalt – might convince the administration and the Cuban government to negotiate.",
+    "I think it is likely that Trump will aim for a result in between the “clean” operation in Venezuela and the messy ongoing one in Iran. That range is broad, and we should believe Trump when he shrugs and says, “We’ll see what happens.”",
+    "Such comments chime with a common criticism of Trump: that he tends not to think ahead. As such, Cuba – and all who care about it – could be in for a chaotic ride.",
+    "Alan McPherson does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
    ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/c4d0b1bb-11cf-4e25-a8ff-4908c1c48b45.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-sorgshownewshourextrasnewswrap1798495796",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "News Wrap: Powerful nor'easter batters East Coast",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-28",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1798495796/",
-   "paras": [
-    "In our news wrap Monday, a powerful nor'easter is dumping heavy rain across the East Coast and blanketing parts of the Appalachians in snow, one person has died following a weekend shooting at a Sikh temple in Northern California and Prime Minister Gadi Eisenkot says his government will respond with a \"firm hand\" following a third consecutive weekend of violent protests in Israel."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/2bf5c3b9-f7f0-4d90-9300-5fb6440ebec8.jpg",
+   "img": "https://images.theconversation.com/files/780353/original/file-20261228-62-7lb1nv.jpg?ixlib=rb-4.1.1&rect=97%2C154%2C793%2C529&q=45&auto=format&w=1050&h=700&fit=crop",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-ourextrasusstrikeoncubapackage1798487854",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Trump defends Cuba strikes, but critics question threat",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-28",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/us-strike-on-cuba-package-1798487854/",
-   "paras": [
-    "Trump defends Cuba strikes, but critics question evidence of weapons threat"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/f34bba59-e37c-4275-ab11-f3d1ea9187cf.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-EJQZXpJdWtpYVlUUkJIVWNJTEhVRmdMU2huSQoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "These new Washington laws take effect Friday",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0hYdXVhVzhodmFsSl9NN1hxUHVmVFZGM3U2OE9lVUNpd1hZWVFkRWdzT3J2WHYxT2Q1NmJYbWJyd2NzZ0JFUV94WGtMR3NDMzlOTGRnTjNaejRTNW1yWW1aYk9SZW1RSkg5Q1ZTS3FJLVlDeEJQZXpJdWtpYVlUUkJIVWNJTEhVRmdMU2huSQ?oc=5",
-   "paras": [
-    "These new Washington laws take effect Friday KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6d99q3lgje4oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesckn88ye6e4v5oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dad/live/46771130-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc3lyyerrvewqoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesckz66p2x3lzeoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "What we know so far about US attack on Cuba",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescm1wweylqrpvoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\"."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8e/live/31311a10-02be-11f2-8f7a-674c63c71558.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc9m223jg817poatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Putin admits Russian cruise missile entered Finnish airspace",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-floridarejoiceseeglimmerofhopeinusstrike",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "author": "Adriana Gomez Licon",
-   "date": "2026-12-28",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-   "paras": [
-    "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-261228nxs16094127trumpcubamonroedoctrine",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-   "author": "Scott Neuman",
-   "date": "2026-12-28",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-   "paras": [
-    "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F43%2F48a4d7db4dbcb2d43c060867719f%2Fap26362544665398.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-ethenewcongresstoreassertitspoweroverwar",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-   "author": "Sam Gringlas",
-   "date": "2026-12-28",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-   "paras": [
-    "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3622x2234+1274+628/resize/3622x2234!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F1d%2Fe1ec77824c43bda5214667164437%2Fap26362537771986.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-4photosseeaftermathreactionusstrikescuba",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "author": "NPR Staff",
-   "date": "2026-12-28",
-   "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "paras": [
-    "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4574x3050+0+0/resize/4574x3050!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4c%2F63%2F3ef3fc804aef9fbb5a528e470cc0%2Fap26362465235142.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-0261228nxs16093984worldreactusattackcuba",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-   "author": "Kate Bartlett",
-   "date": "2026-12-28",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-   "paras": [
-    "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-cubastrikesmegaspeednvidiaeisenkotisrael",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-   "author": "Brittney Melton",
-   "date": "2026-12-28",
-   "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-   "paras": [
-    "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-aldtrumpcubauspresidentvenezuelatakeover",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
-   "author": "Simon Tisdall",
-   "date": "2026-12-28",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
-   "paras": [
-    "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened position",
-    "In The Godfather Part II, the mafia boss Michael Corleone visits Havana in 1958 with a view to expanding his criminal empire. The mounting violence of the Cuban revolution forms the backdrop to his efforts to cut deals with the corrupt Batista regime. Today, another gang of American wise guys is banging on Cuba’s rickety door. The new mob is known as the Trump administration, and these goodfellas, too, are fully prepared to use violence, as Monday’s “precision” bombing of Havana showed. Theirs is a familiar protection racket, reinforced by threats of further, escalating military attacks. The pressure on Cuba to roll over and pay up is intense.",
-    "The deal on offer is supposedly a free, democratic and more prosperous Cuba. But the unacceptable price is a Venezuela-style approach in which the US assumes overall, indirect sovereign control. This will be accompanied by a self-serving, business-led free-for-all that would probably enrich US “investors”, Cuban-American exiles , connected local entrepreneurs and elite communist regime collaborators – at the expense of most ordinary people. The White House don, encouraged by his seizure of Caracas’s oil wealth , seeking to obscure his abject failure in Iran and keen to enforce his neo-imperialist “Donroe doctrine”, figures this is an offer Cuba cannot refuse.",
-    "Simon Tisdall is a Guardian foreign affairs commentator"
-   ],
-   "img": "https://i.guim.co.uk/img/media/6dd3058d69058098b7b2b4432b3e7e2aa0bde357/548_0_4708_3769/master/4708.jpg?width=140&quality=85&auto=format&fit=max&s=92df107830a797f9dc1c5ba404afada9",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-026dec28bestfilms2026youmightnothaveseen",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The best films of 2026 … you might not have seen",
-   "author": "Radheyan Simonpillai, Andrew Pulver, Veronica Esposito, Whelan Barzey, Benjamin Lee, Jesse Hassenger, Owen Myers, Adrian Horton, Andrew Lawrence, Rafaela Bassili and Catherine Shoard",
-   "date": "2026-12-28",
-   "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
-   "paras": [
-    "From a British romantic comedy to an existential road trip thriller, Guardian writers pick their favourite lesser-known films of the past 12 months",
-    "The best songs of 2026 … you might not have heard",
-    "Erupcja , Peter Ohs’s swoon-worthy French New Wave throwback, somehow slipped under the radar, perhaps because the pop star at its centre is so self-effacing in it. Charli xcx (of Brat fame) ditches the celebrity fanfare in this very DIY, micro-budgeted film, wearing loose fits and barely any makeup as she wanders the streets of Warsaw unnoticed. She’s magnetic as Bethany, a restless millennial who ditches her boyfriend (Will Madden) while they’re vacationing because she knows he is gearing up to propose. Bethany instead reunites with her old friend, or flame, Nel (Lena Gora), a Warsaw local happy to leave their relationship – or recurring tryst – undefined. Erupcja can also feel undefined, intently and beautifully so, which is remarkable in a film so carefully crafted to echo the past. There are aesthetic and storytelling devices recalling Godard and Truffaut, a sense of curation that risks being ornamental, but it all relaxes into a free-spirited narrative scripted on the go by Ohs in collaboration with his cast mates. They made a romance about fleeting passions that feels random and alive, as if every beat is something discovered, in a movie genuinely worth discovering. Radheyan Simonpillai",
-    "Erupcja is available on Mubi in the US and the UK"
-   ],
-   "img": "https://i.guim.co.uk/img/media/8cf5bec39f66f66a74e8ec8d7af27ceaa1d802a7/554_0_2008_1608/master/2008.jpg?width=140&quality=85&auto=format&fit=max&s=4cf969eb6945c88442cdaab84ba99f68",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-mthefilterus2026dec28afterchristmassales",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "We found 16 after-Christmas deals that rival Black Friday prices",
-   "author": "Marissa Miller",
-   "date": "2026-12-28",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/28/after-christmas-sales",
-   "paras": [
-    "You’ve been patient. Now’s the time to get frying pans, slippers, and travel gear at their maximum discount",
-    "Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things",
-    "After Christmas, shopping malls used to teem with shoppers ready to throw hands over leftovers from the holidays on deep discount. Today the crowds and threat of fisticuffs are gone, and you have the luxury of picking out deals from the comfort of your couch – in some cases at prices even better than you’d find on Black Friday.",
-    "Whether you’re looking for cold-weather wardrobe upgrades for the winter ahead, gear for your 2027 travels, or just a better way to cook in the new year, we’ve rounded up the best deals still kicking around, and they’re all on items we’ve tested and reviewed."
-   ],
-   "img": "https://i.guim.co.uk/img/media/a8863caa8fb8bf04995af7af19bbc52b2bf02cd1/32_221_3919_3133/master/3919.jpg?width=140&quality=85&auto=format&fit=max&s=67a6ede3fb8576323d0e5ed7aac9afff",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-8photographsdefined2026storiesbehindthem",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The photographs that defined 2026 – and the stories behind them",
-   "author": "Chosen by Sarah Gilbert; words by Emine Saner",
-   "date": "2026-12-28",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
-   "paras": [
-    "As the fallout from the Epstein files led to arrests, fires raged through Europe and the conflicts in Gaza and Ukraine continued. Still, there was joy and wonder to be found. Here, photographers recall the moments they took these era-defining images",
-    "A diver hangs suspended in the water among the limestone formations of an underwater cave Álvaro Herrero (Mekan)"
-   ],
-   "img": "https://i.guim.co.uk/img/media/6fbe944bde5279ce5e2da7eb13d3dc0e741cdacb/466_0_2398_1919/master/2398.jpg?width=140&quality=85&auto=format&fit=max&s=14f8d78838bae5927be1beab32f5b74b",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ws2026dec28stickytoffeepuddingcalifornia",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Gooey, sweet and ready for its closeup: sticky toffee pudding gets a Hollywood makeover",
-   "author": "Lois Beckett in Los Angeles",
-   "date": "2026-12-28",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/sticky-toffee-pudding-california",
-   "paras": [
-    "Chefs in Los Angeles are putting their own twist on this British classic, giving it a global flair",
-    "Perhaps you could blame it on the weather.",
-    "This year, as southern California has dealt with extreme storms and torrential rain, Los Angeles restaurants have elevated an old British standby into the city’s trendiest new dessert ."
-   ],
-   "img": "https://i.guim.co.uk/img/media/ccf793ad30a76207c7aecaba814ec038657f490e/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=320e9fa95ee61fe92d58bd809602f099",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ws2026dec28michelleobamahistorygenealogy",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "‘Bondage, war, migration and resilience’: two centuries of Michelle Obama’s family history explored",
-   "author": "David Smith in Washington",
-   "date": "2026-12-28",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/michelle-obama-history-genealogy",
-   "paras": [
-    "A new exhibition tracing the former first lady’s genealogy reveals lesser-known facets of the Black experience",
-    "It began, recalls Dawn Chitty, more than a dozen years ago when a Black family approached her seeking information about their relative, named on a memorial wall for African Americans who fought in the civil war.",
-    "At first Chitty, who works at a nearby museum, was unable to help. Then she realised the soldier, formerly enslaved, had changed his name and become a prosperous landowner. He also belonged to the family tree of Michelle Obama."
-   ],
-   "img": "https://i.guim.co.uk/img/media/69a7303bc94d1f870e246b345e895374f02c8d44/0_0_4338_3470/master/4338.jpg?width=140&quality=85&auto=format&fit=max&s=583aec40723f3f38c5353739862999ec",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -988,142 +1336,6 @@
    "annos": null
   },
   {
-   "id": "f-conversation-ngusersandunderminingtheirjudgment297602",
-   "srcKey": "conversation",
-   "cat": "national",
-   "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
-   "author": "<name>Mathias Klang, Associate Professor of Digital Technology and Emerging Media, Fordham University</name>\n      <foaf:homepage rdf:resource=\"https://theconversation.com/profiles/mathias-klang-2761121\"/>",
-   "date": "2026-12-28",
-   "url": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
-   "paras": [
-    "It is 11:48 on a Tuesday night, and you’re walking laps around your kitchen. You are not restless. But your watch says 9,997 steps, and the daily goal is 10,000. Three more steps and the screen will burst into a small celebration. If you stop now, today goes down as a miss.",
-    "Those three steps do virtually nothing for your heart, but they do a great deal for the number on your device. As a researcher who studies everyday surveillance , I think a lot about that gap between your actual health and the measurable metrics a wearable can track.",
-    "These devices are sold as self-care. What they teach users is score-care. In my forthcoming book, “ Share My Location: Intimacy in the Age of Surveillance ,” I explore how people mistake these trackable stats for true measures of health, learning to trust the score over their own sense of how they feel.",
-    "An estimated 107 million American adults used a wearable in 2024, up 58% since 2019, according to an analysis of federal health survey data. Each brand has its own vocabulary and way to mark a goal as achieved. Apple Watch owners “ close their rings ”: three colored circles for moving, exercising and standing. Fitbit sets a default goal of 10,000 steps per day, and the device celebrates with a simple animation when you reach it.",
-    "Then come the verdicts: A sleep score grades last night’s rest with a single number. A fitness age compares your physical fitness with your actual age, based mainly on an estimate of how well your body uses oxygen during exercise. How’s your daily recovery ? What’s your resilience score for the day? Each of these turns a vague wish, such as being healthier or resting better, into a precise number.",
-    "But precise is not the same as exact. A watch cannot see your sleep stages or your metabolism; it estimates them from movement and heart rate data. A 2024 review estimated that only about 11% of consumer wearables had ever been tested for accuracy on even one measure. When Belgian researchers checked six wristbands against a sleep lab’s observations in 2025, all of them caught more than 90% of sleep, but they recognized lying awake only between 29% and 52% of the time. Wear two devices to bed and you may wake up with records of two different nights.",
-    "Still, for many people, the nudge works. A 2022 research review found that trackers helped users walk up to 40 minutes more each day than they otherwise would, roughly 1,800 extra steps. For someone who has not exercised in years, a buzzing wrist and a ring to close can be the push that gets them out the door.",
-    "Consider the step goal: The number 10,000 did not come from a medical laboratory but began as a marketing slogan for a 1965 Japanese pedometer . When Harvard researchers followed nearly 17,000 older women, real benefits actually began at about 4,400 steps a day and leveled off around 7,500.",
-    "For the body, the gain from walking is a gentle slope. For the device, it is a cliff, with a finish line your health cannot feel.",
-    "Psychologists call the strain this kind of technology creates technostress, a term Craig Brod coined in his 1984 book of that name . An arbitrary threshold turns a walk into a pass/fail test. A device’s notifications add a double bind, because the same buzz that urges you to move also alerts you that you’re falling short.",
-    "Once the line is drawn, the question changes. You may no longer ask, “Am I healthier?” but “Did I hit my number?” The trade-off has been measured. In a series of experiments, a consumer researcher found that tracking an activity such as walking made people do more of it but enjoy it less – and over time they did less of it. A 2026 interview study of long-term tracker users found it was hard for them “to separate what behaviour was for themselves, and what was to please the device .”",
-    "The businesses behind these devices run on engagement. They bank on people opening the app every day. Streaks reward continuous use, and scores are designed so there is always room to do a little better. A number you could max out and forget would be bad for business.",
-    "Sometimes the healthiest choice is a rest day, with no workout to log and no ring to close, or a weekend with the device in a drawer. Your body may welcome that, but the company behind the app has little reason to say so.",
-    "My Swedish grandfather would step outside, declare it a lovely morning, then check the thermometer and change his mind if the reading disappointed him. Many people now do the same with sleep – wake up feeling fine, open the app, and only then decide whether they slept well.",
-    "Sleep researchers have a name for this: orthosomnia , from the Greek for “correct sleep,” an unhealthy preoccupation with perfecting sleep data. A 2023 study of Oura Ring users found that the tracker became a source of stress due to scores that clashed with how people felt, compulsive checking on waking, and devices that disagreed with one another. Some users, having invited surveillance into their bedrooms, find themselves unable to sleep for worrying about the data they will produce .",
-    "The number can also reorder the rest of life. Picture a Friday dinner with old friends. The plates are cleared, someone opens another bottle of wine, and a story is just getting going. At 9:30 p.m., you glance at your wrist and start doing sums: If you’re asleep by 11 p.m., tomorrow’s score will likely be good. You’re not tired, but you nevertheless make your excuses and reach for your coat.",
-    "Leaving early is not a bad choice; on plenty of nights it is the right one. This time, though, the score made the decision for you. In the morning, if your sleep score is good, you feel pleased with yourself. The cost does not show up, though, because the app has no column for laughter, or for the end of the story you did not stay to hear.",
-    "This is surveillance of an unusual kind, because you invite it in, making you both the watcher and the watched. The device places itself between you and your body. It may tell you that you slept poorly when you feel rested, that you did not work hard enough when you are exhausted.",
-    "Sometimes your wearable is right – but little by little you may learn to trust its verdict over your own felt experience. The real cost is not a bad night or a missed goal. It is that you could slowly forget how to tell for yourself.",
-    "None of this means you should throw your tracker away. A number can be a useful nudge, and data can reveal patterns worth noticing. The point is to keep the device in its place as a tool that serves your goal, not a boss that replaces it.",
-    "As January brings new resolutions, you may want to calibrate how you think about your fitness tracker. Am I healthier, or did I just hit my number? If the app disappeared tomorrow, would I still know how I feel?",
-    "Go back to that Friday dinner. Leaving at 9:30 p.m. might be exactly what your body needs, and staying past midnight might be exactly what your mental health and relationships need. The tracker cannot tell the difference, and it was never built to. What is worth noticing is who is making the call. Tomorrow the app will tell you how you slept. Only you will know whether it was a lovely evening.",
-    "Mathias Klang does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
-   ],
-   "img": "https://images.theconversation.com/files/778511/original/file-20261214-62-k33ty6.jpg?ixlib=rb-4.1.1&rect=87%2C212%2C2047%2C1365&q=45&auto=format&w=1050&h=700&fit=crop",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-nzylookedlikeupcloseandwhatitsaysaboutai",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "What the dot-com frenzy looked like up close, and what it says about AI",
-   "author": "Todd Bishop",
-   "date": "2026-12-27",
-   "url": "https://www.geekwire.com/2026/what-the-dot-com-frenzy-looked-like-up-close-and-what-it-says-about-ai/",
-   "paras": [
-    "Editor’s note: This mini-series revisits forgotten moments from tech history in Seattle and beyond, and explores their connections to current industry trends. Feedback or ideas for future installments? Email todd@geekwire.com . See sources and notes below.",
-    "What happened: Twenty-seven years ago this week, as the year 1999 drew to a close and the world prepared to celebrate a new millennium, dot-com mania was in full swing.",
-    "Investors poured a record $69 billion into 546 initial public offerings in 1999, The Associated Press reported, and the tech-heavy Nasdaq rose 85.6% for the year. IPO research firm Renaissance Capital found that 73% of the companies that went public that year had no earnings.",
-    "Investors were “rewarding companies losing money,” Renaissance analyst Paul Bard told the San Jose Mercury News.",
-    "Seattle had its own version of every part of the frenzy. The Northwest’s 22 IPOs of 1999 gained 203% as a group. In Washington state, 15 of the 17 companies that went public that year were internet companies, reported John Cook (now GeekWire’s co-founder and publisher) in the Seattle Post-Intelligencer at the time.",
-    "F5 Networks, founded three years earlier to help big websites handle their traffic, went public in June 1999 and finished the year up 1,040%. “Who will be the F5 this year?” Seattle Times columnist Greg Heberlein asked on Jan. 2, 2000.",
-    "The candidates were lined up. Four were already in the IPO pipeline, the P-I reported on Jan. 1, 2000: grocery delivery company HomeGrocer.com, internet ad company Avenue A, digital media company Loudeye and small-business services company Onvia.",
-    "The P-I named five more that might join them: the upstart Starbucks rival Tully’s Coffee, the airline Pro Air, the Federal Way internet provider Freei.Net, Paul Allen’s group-buying site Mercata and the Bellevue health tech company Pointshare.",
-    "Why it mattered: The boom was remaking the regional economy. Venture capital was flowing into Washington state at record levels, the P-I wrote in its look ahead to 2000, and $100 million funds were forming in Seattle “to try and find the next Amazon or InfoSpace.” Some venture capitalists said the boom hadn’t even really begun.",
-    "Office space was so tight, P-I business columnist Bill Virgin joked, that by the time you found some, “a dotcom company doubling in size every 24 hours just grabbed the space, and paid a lot more than you would have.”",
-    "HomeGrocer’s new CEO, Mary Alice Taylor, planned to expand into at least a dozen cities, adding 7,000 employees and 1,000 delivery trucks. In December 1999, a Mill Creek, Wash., woman put a grocery receipt in a time capsule for a future in which “pre-HomeGrocer.com stores with four concrete walls may be a thing of marvel,” the P-I reported.",
-    "Amazon was spreading its bets across the board. By the end of 1999, it owned 28% of HomeGrocer and 48% of Pets.com, the San Francisco online pet store whose sock puppet mascot got its own balloon in the 1999 Macy’s Thanksgiving Day Parade. And in December 1999, Amazon closed a $60 million investment in Kozmo.com, a New York startup whose couriers delivered videos, snacks and books within an hour in Seattle and other cities.",
-    "Ordinary investors got swept up, too. In The Seattle Times’ annual stock-picking contest, published Dec. 26, 1999, 651 readers voted Boeing, Alaska Air, chipmaker Micron Technology, biotech company Icos and software maker Visio out of their 10 favorite Northwest stocks.",
-    "In their place, they voted in online pharmacy drugstore.com, web portal Go2Net, biotech company Immunex, internet services company InfoSpace.com and streaming media company RealNetworks.“What an amazing overhaul,” Heberlein wrote.",
-    "A few people saw trouble ahead. “This honeymoon period is going to end, and it could end in the first quarter,” portfolio manager Linda Killian told the AP.",
-    "What happened next: Killian was right. The Nasdaq peaked about 10 weeks later, on March 10, 2000, at 5,048.62, and finished the year down 39.3%, its worst year on record at the time.",
-    "By Dec. 19, 2000, the Times business section read, “Tech slide deepens; Boeing flies high.” Some analysts said Amazon “might be the only Internet-only merchant to survive.” Boeing, meanwhile, was “more and more the top dog among blue-chip stocks.”",
-    "The final 2000 tally: Boeing rose 59%, the second-best stock in the Dow. InfoSpace, which agreed that year to buy Go2Net in a stock deal valued at about $4 billion, fell 83%. Amazon fell 80%, and F5 fell 92%. Onvia fell from a high of $78 a share in March to 84 cents.",
-    "The readers who dumped Boeing from their picks weren’t the only ones who guessed wrong. Of 20 local stocks picked for the Times by five professional money managers, only four ended 2000 higher. One of the managers, Mike Kunath, “punctuated every negative result with a ‘wow.’”",
-    "Many of the names on those IPO lists didn’t make it much further. Pets.com went public in February 2000 and shut down that November . Mercata pulled its IPO in January 2001 and shut down four weeks later. HomeGrocer sold to online grocer Webvan in 2000, and Webvan went bankrupt the following July.",
-    "Others lasted longer. InfoSpace faced investor lawsuits and a Seattle Times investigation , renamed itself Blucora in 2012 and sold the InfoSpace search business for $45 million in 2016. Drugstore.com held out until 2011, when it sold for $409 million to Walgreens, which shut it down in 2016.",
-    "Avenue A became part of a larger digital marketing company, aQuantive, which sold to Microsoft for $6.3 billion in 2007. Five years later, Microsoft took a $6.2 billion write-down , mostly related to the acquisition.",
-    "In hindsight: The boom’s believers were right that the internet would remake the economy. They were wrong about which companies would do it, and how fast.",
-    "Many of the companies had no profits, and their stock prices rested on hopes for future growth. The Federal Reserve raised interest rates six times starting in June 1999 to slow the economy.",
-    "As growth cooled in 2000, tech companies including Microsoft warned that profits would fall short, and investors sold. “Tech was hugely overvalued,” Jim Weiss, chief investment officer at State Street Research, said in a Seattle Times report in December 2000.",
-    "Amazon survived the crash and became one of the most valuable companies in the world. Most of the other companies from those IPO lists are long gone, remembered now mainly as dot-com trivia.",
-    "Relevance today: The AI boom is putting investors to the same test, effectively asking which of today’s high flyers are the Amazons, and which are the Pets.coms.",
-    "The dot-com boom offers several fundamental lessons that could apply to the AI era:",
-    "As in 1999, the IPO market set a record in 2026. Companies raised $230.3 billion in U.S. IPOs this year, according to Renaissance Capital , the same firm that tracked the 1999 frenzy. (Yes, unlike many of the companies it tracked back then, Renaissance is still around.) The total is more than double what IPOs raised in 1999, before adjusting for inflation.",
-    "But the money is far more concentrated this time around. In 1999, Renaissance counted 486 U.S. IPOs, most of them young companies with no profits. In 2026, there were 125 U.S. IPOs, and about 80% of the money went to just three of them: Anthropic, SpaceX and South Korean memory chipmaker SK hynix.",
-    "Seattle’s tech giants are again backing the companies at the center of the boom, and this time they’re betting on both sides. In 1999, Amazon put its money into HomeGrocer, Pets.com and Kozmo.",
-    "Today, Amazon and Microsoft have each invested in both of the leading AI labs. Microsoft, OpenAI’s longtime partner, committed up to $5 billion to Anthropic in late 2025. Amazon, an Anthropic investor since 2023, agreed to invest $50 billion in OpenAI in February.",
-    "Much of that money will come back to them, at least if everything goes according to plan. Anthropic has committed to spend at least $110 billion on Amazon’s cloud and at least $47.2 billion on Microsoft’s, according to its IPO prospectus . The giants are investors, suppliers and customers all at once.",
-    "Investors have already shown some nervousness. Anthropic’s record $81.3 billion IPO priced at $83 a share in November, and the stock opened at $111.50. Within four trading days, it fell below its IPO price amid a broader selloff in AI stocks, before recovering later that month.",
-    "Anthropic wasn’t alone. Just over half of 2026’s IPOs that raised $100 million or more were trading below their offer prices in mid-December, Renaissance Capital said in its year-end review . As AI sentiment soured late in the year, many companies, including OpenAI, pushed their IPO plans into 2027, the review noted, much as Mercata pulled its IPO in January 2001.",
-    "As for the Seattle Times’ question at the start of 2000, about who would be the next F5: The answer was F5. Its stock lost 92% that year, but the company survived. This year, F5 marked its 30th anniversary by ringing the Nasdaq opening bell. It’s now worth about $25 billion, more than 10 times its value at the end of 1999.",
-    "F5 is betting on the new boom, too. Part of its growth these days comes from selling the technological picks and shovels of AI, helping companies run and secure AI applications .",
-    "Seattle, of course, knows a thing or two about outfitting a gold rush. But we’ll save the Klondike for another installment.",
-    "Associated Press : Dec. 30, 1999, “New stock issues raise record $69 billion as investors bet on Internet” (Noelle Knox)",
-    "New York Times : Dec. 30, 1999, “Nasdaq Ends Day Above 4,000 Points for the First Time” (Floyd Norris), A1"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/dot-com-boom-headlines-nyt.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-wirecom2026geekwireweeklyroundup20261220",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Week in Review: Most popular stories on GeekWire for the week of Dec. 20, 2026",
-   "author": "GeekWire",
-   "date": "2026-12-27",
-   "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-12-20/",
-   "paras": [
-    "Get caught up on the latest technology and startup news from the past week. Here are the most popular stories on GeekWire for the week of Dec. 20, 2026.",
-    "Sign up to receive these updates every Sunday in your inbox by subscribing to our GeekWire Weekly email newsletter .",
-    "Sana Biotechnology has FDA clearance to start testing a one-time cell therapy for type 1 diabetes in about 12 patients. Two investment firms are putting $100 million into the company, which said in November that it needed new funding to stay in business. Read More … Read More",
-    "Boeing’s XB-47 jet bomber made its first flight from Seattle’s Boeing Field on Dec. 17, 1947, then vanished under a secrecy ban. Its swept wings and podded engines set the basic shape of large jetliners. Read More … Read More",
-    "Cisco has acquired Crimson Ray, which made AI software to help corporate security teams investigate alerts. Co-founder Karim Fanous, a former Microsoft and StrongDM engineering leader, is staying in Seattle with Splunk. Read More … Read More",
-    "Your body uses proteins to tell crystals where to grow when it makes bone. University of Washington researchers used AI to invent proteins that do something similar, and they could someday help repair bones or make parts for electronics. Read More … Read More",
-    "Microsoft is bringing Word, Excel and PowerPoint into its Copilot app and keeping the standalone Office apps, Office chief Sumit Chauhan told Mary Jo Foley. She called new AI-native productivity tools from rivals “toys.” Read More … Read More",
-    "Amazon will supply product recommendations from its Alexa for Shopping assistant to Instinct, a personal AI assistant people use by text. Instinct users still shop and check out on Amazon itself, unlike Meta’s Muse agent, which attempted to shop the site for users until Amazon blocked it in September. Read More … Read More",
-    "UW Medicine and a Seattle venture studio are teaming up to let the health system decide what tech gets built, and to pay it for helping, starting with a tool for coordinating complex rehab cases. Read More … Read More",
-    "Amazon agreed to pay $3.25 million and audit its safety screening after Washington state found illegal levels of lead and cadmium in children’s products on its site. The state bought the products in 2019 and 2021 to check compliance with an earlier agreement. Read More … Read More",
-    "Neev Finance, a five-person Seattle startup, raised $2 million to build a system that follows preset rules to decide when to move money between stocks, T-bills and crypto. It has also licensed its models to another startup, TradeX Markets, and says more licensing deals could follow. Read More … Read More",
-    "Seattle photographer Joshua Trujillo recounts how a Starbucks handout image got caught up in a growing fight over AI-powered editing tools. Adobe now lets users turn those features off. Read More … Read More"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Steve-Harr-Sana-Biotechnology-2024-1200-200x150.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-m20261227sundaymoviehowlondonbuiltthedlr",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Sunday Movie: How London Built the DLR",
-   "author": "Mike Orr",
-   "date": "2026-12-27",
-   "url": "https://seattletransitblog.com/2026/12/27/sunday-movie-how-london-built-the-dlr/",
-   "paras": [
-    "How London built the Docklands Light Railway. (Wild Moose) An automated light metro based on Vancouver’s Skytrain, back when few people knew those words meant. This is an open thread."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-urbanist-ideothecongestionindustrialcomplexisreal",
    "srcKey": "urbanist",
    "cat": "transit",
@@ -1159,36 +1371,19 @@
    "annos": null
   },
   {
-   "id": "f-chs-goodbyepinkgorillasayshellomontanadebuts",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "This week in CHS history | NYE deadly shooting at Broadway and Pike, Blotto says goodbye, Pink Gorilla says hello, Montana debuts",
-   "author": "CHS Staff",
+   "id": "f-stb-m20261227sundaymoviehowlondonbuiltthedlr",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Sunday Movie: How London Built the DLR",
+   "author": "Mike Orr",
    "date": "2026-12-27",
-   "url": "https://www.capitolhillseattle.com/2026/12/this-week-in-chs-history-nye-deadly-shooting-at-broadway-and-pike-blotto-says-goodbye-pink-gorilla-says-hello-montana-debuts/",
+   "url": "https://seattletransitblog.com/2026/12/27/sunday-movie-how-london-built-the-dlr/",
    "paras": [
-    "Here are the top stories from this week in CHS history: 2025 Woman reported shot at 12th Ave apartment building 35 happy hellos and 18 sad goodbyes in 2025 Capitol Hill food and drink GRIDE, WESH, and DOTCOM — Seattle officials announce ’34 felony criminal cases against 17 defendants’ in tagging crackdown Harrell wraps up time in Seattle mayor’s office: 1,064 community events, 639 pieces of legislation, 350 new police officers 2024 Victim in Broadway and Pike shooting identified Facing uncertain business seas in Seattle, The Jilted Siren says goodbye to Capitol Hill ‘Help A Beloved Family-owned Corner Store Recover’ — Neighbors rally to help Summit Foods recover from damaging break-in CHS Year in Review 2024 | Capitol Hill’s most … Continue reading →"
+    "How London built the Docklands Light Railway. (Wild Moose) An automated light metro based on Vancouver’s Skytrain, back when few people knew those words meant. This is an open thread."
    ],
    "img": "",
    "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-tleoperahosteditsfirstofficialfurrynight",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "The Seattle Opera Hosted Its First Official Furry Night",
-   "author": "West Smith",
-   "date": "2026-12-27",
-   "url": "https://www.thestranger.com/music/the-seattle-opera-hosted-its-first-official-furry-night/",
-   "paras": [
-    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. Furries are everywhere. That’s the biggest lesson I took away from attending my first furry convention earlier this year. Before that, I think I still […]",
-    "The post The Seattle Opera Hosted Its First Official Furry Night appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Furry-Night-Opera.jpg?fit=1024%2C670&ssl=1",
-   "fetched": true,
-   "fullText": false,
+   "fullText": true,
    "annos": null
   },
   {
@@ -1206,27 +1401,6 @@
    "fetched": true,
    "fullText": false,
    "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-ttlesthirdactandmoreoftheyearstopstories",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Microsoft’s buyouts, Zuck’s superyacht, Seattle’s ‘third act,’ and more of the year’s top stories",
-   "author": "Todd Bishop",
-   "date": "2026-12-26",
-   "url": "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/",
-   "paras": [
-    "After letting Claude join last week’s year-end show , we reconvene without the AI to discuss GeekWire’s top stories of 2026. We start with Microsoft’s voluntary exit offer and why many of the employees taking it are actually on board with AI. Then we revisit Zuckerberg’s superyacht arriving in Seattle on the same day Meta disclosed 1,400 local job cuts.",
-    "We also discuss the defense tech boom in the region, led by companies including Shield AI , Anduril and Overland AI. It ties into the idea that Seattle has entered a “third act” of intelligent machines that builds on its history in aerospace and software.",
-    "Other topics include Washington’s new millionaires tax, the founders and tech leaders leaving for other cities , and the shift to forward-deployed engineers, as some startups start to look more like consulting firms than product companies.",
-    "Plus, a brief cameo from a familiar voice.",
-    "Here’s the full list of stories discussed on the show, in order of appearance.",
-    "Subscribe to GeekWire in Apple Podcasts , Spotify , or wherever you listen."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2023/03/GeekWirePodcast.png",
-   "fetched": true,
-   "fullText": true,
    "annos": null
   },
   {
@@ -1302,26 +1476,6 @@
    "annos": null
   },
   {
-   "id": "f-stb-ridayroundtableseattletransitlanesin2026",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Friday Roundtable: Seattle Transit Lanes in 2026",
-   "author": "Michael Smith",
-   "date": "2026-12-25",
-   "url": "https://seattletransitblog.com/2026/12/25/friday-roundtable-seattle-transit-lanes-in-2026/",
-   "paras": [
-    "Over the past 12 months, Seattle’s network of transit lanes has continued to grow. The City now has 56 miles of bus lanes. In 2026, SDOT built a total of 1.2 miles of new bus lanes to help Fix the L8 and to improve access to Pinehurst station . As has been the trend for the past few years, all new bus lanes are active 24/7. The smaller network of peak-only bus lanes remained unchanged this year.",
-    "On the map, the red lines indicate 24/7 transit lanes and the blue lines indicate transit lanes with limited hours (peak only, daytime, etc). Darker lines are exclusive transit lanes while lighter shades allow some general purpose traffic, such as right turns. The table below has more details. Click here or on the map to view an interactive map in a new tab. Clicking/tapping a segment on the interactive map will show more details about that transit lane.",
-    "Each transit lane has been grouped into one of the seven categories below. Limited hours usually refers to peak hours or daytime hours.",
-    "2027 is shaping up to see even more new bus lanes across the city. The RapidRide J Line is expected to open next year with 2 miles of new bus lanes in Eastlake and downtown Seattle. In addition, SDOT Director Angela Brady told The Urbanist that a team is working on plans for more transit corridors across the city. The agency shared the following potential transit corridors earlier this year.",
-    "The original transit lane dataset from SDOT is available here ."
-   ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/image-13.png?resize=525%2C868&ssl=1",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-urbanist-dayvideoballardlinklightrailflyovervideo",
    "srcKey": "urbanist",
    "cat": "transit",
@@ -1342,75 +1496,21 @@
    "annos": null
   },
   {
-   "id": "f-kuow-E5pS0kxMlNFZXo2bE5oVG9pYzFpbERsbmF1RQoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "‘Maybe a Christmas miracle will come.' Thousands of Washingtonians still without power following snowstorm",
-   "author": "",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQelNVRWdfQ0hfZ3Q2cUtGaVVxWDBmdUt3cnFBSEEtdFc2eVpaQXVOSEpWOHpxek5iaGlOdU56djI3U05yYjVDMDJCelhnZGE1Qk1WbFFpVWtXUjZjd2toLTFmTzhBQWx0Q2dxMzJsTUY5bl9hTGc1UjdITmhvd0hiQjVUdzhZdF91YWJJYk5XWEt2Wko3RGdOMHF2d2lhSVptWnhwelNMOWhrV1Z5dGpNTE5pS0kxMlNFZXo2bE5oVG9pYzFpbERsbmF1RQ?oc=5",
-   "paras": [
-    "‘Maybe a Christmas miracle will come.' Thousands of Washingtonians still without power following snowstorm KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-couldhelprepairbonesandmakecomputerchips",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Nobel-winning UW lab designs proteins that could help repair bones and make computer chips",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-24",
-   "url": "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips/",
-   "paras": [
-    "Nature uses proteins to build hard materials such as bones and shells. Now researchers at the University of Washington’s Institute for Protein Design (IPD) have used AI to create never-before-seen proteins that guide mineral growth, both for the crystals found in bone and for metal-based materials with potential uses in electronics.",
-    "Bone shows why this is tricky. A ropy protein called collagen provides a scaffold, while calcium and phosphate form tiny crystals that add strength. Scientists can make those crystals in the lab, but struggle to control where they grow and how big they get.",
-    "Collagen itself is huge and hard to reliably reproduce in the lab, said Tracy Yu , a postdoctoral scholar at IPD who led the bone-related study. The new proteins are easier to make and work with.",
-    "In a companion study, researchers designed proteins that help form metal oxides, minerals made of metal and oxygen that can have semiconducting properties. Some of the new proteins sparked zinc oxide growth. Others steered iron and oxygen into forming hematite rather than the usual mineral, magnetite.",
-    "Both teams used computer tools, including AI models built at IPD, to create their proteins, then tested them in the lab. The bone-related proteins were built to form rings, tubes and flat sheets. Minerals grew in the intended cavities, offering control over crystal location and size. The tubes became about three times stiffer once minerals formed inside them.",
-    "So far, the structures are tiny, measured in nanometers. Building at the much larger scale needed for practical uses such as repairing bone remains a challenge, Yu said.",
-    "One day, the bone-mineralizing proteins could help with tissue and bone regeneration, while the metal oxides could be used in manufacturing computer chips, sensors and catalysts.",
-    "“These studies open the door to scalable, protein-guided manufacturing of existing materials and ones that nature never created,” David Baker, director of the IPD, said in a statement.",
-    "The results are being published today in Science.",
-    "Breakthroughs in mineralization: Researchers with IPD, Google’s DeepMind and elsewhere have spent years developing proteins that interact with other proteins and biological molecules. Baker shared the 2024 Nobel Prize in chemistry for his work in computational protein design.",
-    "Designing proteins that work with inorganic materials to create minerals is still relatively new territory, Yu said. The work could also help explain how bone forms, a process that’s hard to untangle in the real thing because its structure is so complex.",
-    "The study provides “mechanistic understanding” of how molecules interact with charged particles, or ions, to grow minerals within a protein framework, she said.",
-    "Yu said it took about 1 1/2 years to design the proteins that interact with calcium and phosphate, making a crystal called hydroxyapatite, then a couple of months to fine-tune them. Lab work included adjusting temperature, pH and the ratio of ingredients to see how each affected crystal growth.",
-    "The researchers also tested the proteins on lab-grown human dental tissue. Minerals built up in the spot where enamel would normally form, though it’s not yet clear how closely they resemble real enamel.",
-    "The IPD scientists are also collaborating with others who study tissue regeneration in mice to explore the ability of the proteins to help with bone growth. “We do have some really promising results” from that work, Yu said, but more research is needed before it can be submitted for publication.",
-    "Means for making metallic crystals: The study on metal oxide crystals was led by Harley Pyles , an IPD research scientist, and Amijai Saragovi , a former IPD postdoc who is now an assistant professor at Sweden’s Lund University.",
-    "Saragovi said in a statement that the advance could allow key electronic parts to be grown “in bacterial factories, at a fraction of today’s manufacturing costs and with a dramatically reduced environmental footprint.”",
-    "Scientists at Pacific Northwest National Laboratory, a U.S. Department of Energy facility, helped analyze the new materials."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/image-1.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-stb-letransitblogcom20261224onebusawayupdate",
+   "id": "f-stb-ridayroundtableseattletransitlanesin2026",
    "srcKey": "stb",
    "cat": "transit",
-   "title": "OneBusAway Update",
-   "author": "Guest Contributor",
-   "date": "2026-12-24",
-   "url": "https://seattletransitblog.com/2026/12/24/onebusaway-update/",
+   "title": "Friday Roundtable: Seattle Transit Lanes in 2026",
+   "author": "Michael Smith",
+   "date": "2026-12-25",
+   "url": "https://seattletransitblog.com/2026/12/25/friday-roundtable-seattle-transit-lanes-in-2026/",
    "paras": [
-    "Three years ago, OneBusAway co-creator Dr. Kari Watkins wrote a guest post here on Seattle Transit Blog . She asked for your help to keep OneBusAway (OBA) running. Back then, it was a “meagerly funded non-profit.” Her goal was to help this Seattle-born app —created at the University of Washington—grow as a weird, wonderful, free, and open-source project outside the usual venture capital system.",
-    "Our non-profit, Open Transit Software Foundation, runs on a very tight budget. Last year, our entire annual budget was about one-third the cost of backup solar lighting for a single Seattle light rail station. But we can only stretch a dollar so far. We need your help again. For much of 2026, we have spent more on engineers and servers than we have brought in from donations.",
-    "We have big plans for 2027. We are building a new app that lets small, rural transit agencies give riders real-time data for the first time. We are also adding a new feature to OBA that will bring it to hundreds of new areas across the country. Those same tools will let Puget Sound riders crowdsource better arrival and departure times for buses and trains. Plus, we plan to launch a nationwide version of our web app, Wayfinder .",
-    "Through all of this, we will stay true to our roots. Our commitment to our 250,000 riders across Puget Sound and nearly 4 million worldwide is simple. The app will stay completely free and ad-free. We never collect or sell your data, and we do not take money from venture capital backers.",
-    "We think OBA should answer to the people who use it and fund it. Still, transit agencies have a role to play, too. We built OBACloud to make it easier for agencies to use OBA and chip in for its future. Early feedback has been great. However, public agency contracts move slowly, so it will take time before OBACloud covers all our costs.",
-    "That is where you come in again. We are updating OneBusAway so it can compete with apps that are built by huge teams, backed by venture capital, and seek to monetize your use. As we work toward steady funding, we need your help to bridge the gap.",
-    "Your gift today helps us plan for 2027. If you start a monthly gift, a generous donor will match your first month—up to $5,000 across all new monthly gifts. Please consider supporting us one more time today .",
-    "Thank you for backing this homegrown project over the years, and for stepping up one more time.",
-    "Sincerely, Aaron Brethorst Executive Director, Open Transit Software Foundation"
+    "Over the past 12 months, Seattle’s network of transit lanes has continued to grow. The City now has 56 miles of bus lanes. In 2026, SDOT built a total of 1.2 miles of new bus lanes to help Fix the L8 and to improve access to Pinehurst station . As has been the trend for the past few years, all new bus lanes are active 24/7. The smaller network of peak-only bus lanes remained unchanged this year.",
+    "On the map, the red lines indicate 24/7 transit lanes and the blue lines indicate transit lanes with limited hours (peak only, daytime, etc). Darker lines are exclusive transit lanes while lighter shades allow some general purpose traffic, such as right turns. The table below has more details. Click here or on the map to view an interactive map in a new tab. Clicking/tapping a segment on the interactive map will show more details about that transit lane.",
+    "Each transit lane has been grouped into one of the seven categories below. Limited hours usually refers to peak hours or daytime hours.",
+    "2027 is shaping up to see even more new bus lanes across the city. The RapidRide J Line is expected to open next year with 2 miles of new bus lanes in Eastlake and downtown Seattle. In addition, SDOT Director Angela Brady told The Urbanist that a team is working on plans for more transit corridors across the city. The agency shared the following potential transit corridors earlier this year.",
+    "The original transit lane dataset from SDOT is available here ."
    ],
-   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/image-14.png?resize=525%2C1167&ssl=1",
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/image-13.png?resize=525%2C868&ssl=1",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -1456,57 +1556,6 @@
    "annos": null
   },
   {
-   "id": "f-chs-om202612capitolhillhappyholidayscard2026",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "Capitol Hill Happy Holidays Card 2026",
-   "author": "Justin Carder",
-   "date": "2026-12-24",
-   "url": "https://www.capitolhillseattle.com/2026/12/capitol-hill-happy-holidays-card-2026/",
-   "paras": [
-    "We’re taking a breather from the neighborhood news cycle to wish you a safe, warm, and restful holiday season here on Capitol Hill. This year’s card comes to you from E Pike where the painted windows are wishing the neighborhood season’s greetings ahead of a very Capitol Hill new year. Furesh, the furry-focused retail shop and fursuit studio, is slated to open its doors in January just in time for Anthro Northwest.",
-    "It’s a fitting snapshot of the creative mix of people who keep this neighborhood interesting heading into 2027. Thank you for reading, sharing tips, debating local issues in the comments, and supporting independent neighborhood journalism throughout 2026. We’ll be running a lighter publishing schedule over the next few … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-invw-oVl9KMWdibnRtUmRfSEQ2UFBQOUpSSUpwdWpKoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "InvestigateWest (Page 206)",
-   "author": "",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jbWZLRHpLQ3RiQURLUnZoTDBySU5yZFh5ZUMyb2JZd0pzQ2dYT0RpOU1rcHRDRU1SbzJLZXBnR29oVl9KMWdibnRtUmRfSEQ2UFBQOUpSSUpwdWpK?oc=5",
-   "paras": [
-    "InvestigateWest (Page 206) InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-kUXNha0NVSVVIS2hZU1BTemJ5Q1FoR3VOejBjoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "InvestigateWest (Page 207)",
-   "author": "",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82WVRNRlhHeEoxc3dOeFdGcm5NVkdHa1pUcXJjLWxOOThrLThEaEtFNkc0NUNfaUljTlRGcU43VUdkUXNha0NVSVVIS2hZU1BTemJ5Q1FoR3VOejBj?oc=5",
-   "paras": [
-    "InvestigateWest (Page 207) InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-kuow-HOG9Pa3BXZUlHM1lLTnRsZFptMmVNcnRSN1lzoc5",
    "srcKey": "kuow",
    "cat": "local",
@@ -1524,20 +1573,27 @@
    "annos": null
   },
   {
-   "id": "f-kuow-mMnhWVk1XRTVDc1RPQjJyOGFHcTBINVpBUGhGoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
-   "author": "",
+   "id": "f-stb-letransitblogcom20261224onebusawayupdate",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "OneBusAway Update",
+   "author": "Guest Contributor",
    "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVlYRnk3VUpoNkQ1NE00WHY0MWlMeF9Na0pLLV8wbnR6UlRNWF9mNldkaUpkMGJOS1FSbkQ5X0dWVTJFd2JPQ21PZ01NV0ZzempMaWozTEd1dVp0UGducDB4TUxtYmZuWkh5OHVKRjRrRHpTQXg1OXpFWi1Ecl9CMDI1Wkh6TXJRUm5QcFluVDlLRHRTSzQzN3QxV012UGZkUFo5eWg2eHkwMWREZENCeks0RXFmMnhWVk1XRTVDc1RPQjJyOGFHcTBINVpBUGhG?oc=5",
+   "url": "https://seattletransitblog.com/2026/12/24/onebusaway-update/",
    "paras": [
-    "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained KUOW"
+    "Three years ago, OneBusAway co-creator Dr. Kari Watkins wrote a guest post here on Seattle Transit Blog . She asked for your help to keep OneBusAway (OBA) running. Back then, it was a “meagerly funded non-profit.” Her goal was to help this Seattle-born app —created at the University of Washington—grow as a weird, wonderful, free, and open-source project outside the usual venture capital system.",
+    "Our non-profit, Open Transit Software Foundation, runs on a very tight budget. Last year, our entire annual budget was about one-third the cost of backup solar lighting for a single Seattle light rail station. But we can only stretch a dollar so far. We need your help again. For much of 2026, we have spent more on engineers and servers than we have brought in from donations.",
+    "We have big plans for 2027. We are building a new app that lets small, rural transit agencies give riders real-time data for the first time. We are also adding a new feature to OBA that will bring it to hundreds of new areas across the country. Those same tools will let Puget Sound riders crowdsource better arrival and departure times for buses and trains. Plus, we plan to launch a nationwide version of our web app, Wayfinder .",
+    "Through all of this, we will stay true to our roots. Our commitment to our 250,000 riders across Puget Sound and nearly 4 million worldwide is simple. The app will stay completely free and ad-free. We never collect or sell your data, and we do not take money from venture capital backers.",
+    "We think OBA should answer to the people who use it and fund it. Still, transit agencies have a role to play, too. We built OBACloud to make it easier for agencies to use OBA and chip in for its future. Early feedback has been great. However, public agency contracts move slowly, so it will take time before OBACloud covers all our costs.",
+    "That is where you come in again. We are updating OneBusAway so it can compete with apps that are built by huge teams, backed by venture capital, and seek to monetize your use. As we work toward steady funding, we need your help to bridge the gap.",
+    "Your gift today helps us plan for 2027. If you start a monthly gift, a generous donor will match your first month—up to $5,000 across all new monthly gifts. Please consider supporting us one more time today .",
+    "Thank you for backing this homegrown project over the years, and for stepping up one more time.",
+    "Sincerely, Aaron Brethorst Executive Director, Open Transit Software Foundation"
    ],
-   "img": "",
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/image-14.png?resize=525%2C1167&ssl=1",
    "fetched": true,
-   "fullText": false,
-   "gnews": true,
+   "fullText": true,
    "annos": null
   },
   {
@@ -1574,57 +1630,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-ndsseattlespreapproveddesignstosixplexes",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Growing 'ADUniverse' Expands Seattle's Pre-Approved Designs to Sixplexes",
-   "author": "Doug Trumm",
-   "date": "2026-12-23",
-   "url": "https://www.theurbanist.org/growing-aduniverse-expands-seattles-pre-approved-designs-to-sixplexes/",
-   "paras": [
-    "Last week, the City of Seattle honored the 15 winners of its middle housing design contest, an honor that earned them a spot on a City-owned ADUniverse website . Starting in January, builders can license these pre-approved designs for a set fee, with the City pledging a quicker permitting timeline targeted at 90 days or less, thanks to the vetted plans.",
-    "The ADUniverse site launched in 2020 in the wake of Seattle's nation-leading accessory dwelling unit (ADU) reform , and was initially focused just on ADUs. Since then, broader zoning reforms have opened up a wider range of middle housing options, including duplexes, triplexes, fourplexes, sixplexes, not to mention larger and taller ADU designs.",
-    "The Seattle Office of Planning and Community Development (OPCD) and Seattle Department of Construction and Inspections (SDCI) have teamed up to administer the ADUniverse 2.0 program. The directors of both departments attended the December 15th awards ceremony at Walk Your Plans studio in SoDo, along with scores of architects and dozens of housing advocates and policymakers.",
-    "\"What we are trying to do here really is to be a part of the solution of creating contextual and repeatable production of missing middle housing that is within the scale of our historic neighborhoods across the city,\" OPCD Director Rico Quirindongo said to kick off the event. \"So, thank all of you for making that possible. The other thing I want to say: when we launched the program, what we saw during these reports every year was a huge uptick when looking at the development of accessible ground units.\"",
-    "Seattle Mayor Katie Wilson also attended and thanked participants, noting the importance of lowering barriers to homebuilding.",
-    "\"I'm just really excited to be with you all to celebrate the expansion of the ADUniverse and the launch of 15 new improved middle housing designs,\" Wilson said. \"This initiative is really about making it easier to add homes throughout the city, expanding the range of living options available to our residents, and helping to ensure that our city can meet the needs of our current and future generations.\"",
-    "The pre-approved designs are intended to remove another barrier to middle housing, building on the zoning reforms approved in 2025 under state prodding.",
-    "\"The expansion of the ADUniverse and these new pre-approved plans is going to help Seattle deliver on the promise of HB 1110, Washington's Middle Housing Law,\" Wilson said. \"Last year, Seattle did a lot of work updating its zoning to allow a wider range of homes across our city, including duplexes, triplexes, fourplexes, townhomes, stacked flats, and accessory dwelling units. We've also created new incentives for affordable homes, reducing parking requirements and expanding the developmental potential on larger lots.\"",
-    "The mayor framed these changes around outcomes for residents, rather than solely a platonic ideal of urbanism.",
-    "\"We all know that expanding supply is not just about urbanism, right? It's about providing options for people who are at different stages in their life, from young families to older adults who want to stay in their neighborhoods,\" Wilson added. \"For homeowners, that additional unit can create space for family members; it can support aging in place, to generate income, and it can help people to remain in the communities that they love.\"",
-    "Under its first iteration, ADUniverse is approaching 500 permits issued, according to the City, which is about a tenth of the city's overall ADU production since 2020. That number also doesn't capture how many builders used the plans as a starting point.",
-    "\"We started in 2020 with 10 ADU designs that were pre-approved, and as of the last time we ran the numbers a few months ago, we were getting close to 500 permits issued for those 10 plans over that six-year period or so,\" OPCD's Nick Welch said. \"It's probably about 10% of the ADUs that have been permitted overall.\"",
-    "The pre-approved plans have been shown to speed up the permitting process. SDCI Director Sam Steele noted he has set a goal for the department to issue nearly all permits in 90 days or less. Pre-approved plans from ADUniverse are one of the few areas essentially meeting that mark currently, with further improvements targeted and builders still sounding alarms on slow permit timelines , especially on larger multifamily projects.",
-    "\"It's 90 days on pre-approved plans from intake to issuance. It's about half of what it takes for a typical plan set coming in off the street,\" Steele said. \"I wanted to set a goal because we never have set a benchmark for permitting in SDCI. So, I asked the staff to come up with some numbers, and I gave them a 90% goal in 90 days. And when we ran the numbers, the pre-approved out plans came back at 93 days.\"",
-    "For ADU Universe 2.0, the following 15 firms earned recognition out of 110 submissions:",
-    "Winning architects often emphasized their design's affordability, environmental sustainability, accessibility, and/or livability for residents. Outside of multifamily zones, which carry most of the load expanding housing supply overall, Seattle's housing growth has been dominated by townhomes, which are oriented around staircases and rarely meet Americans with Disability Act (ADA) standards.",
-    "The first-floor unit of a stacked flat, duplex, or ADU is more likely to be ADA-friendly, and some contest winners were specifically designed to be accessible.",
-    "The reality of Seattle's construction industry makes it challenging to construct new homes on a small budget, but some architects went to great lengths to put their designs within reach for the moderate-income folks, officially defined as making 80% to 120% range of area median income. In 2026, the City of Seattle pegged the median income for a two-person household at $131,600.",
-    "Many architects also emphasized the flexibility of their designs, and that they would fit on most lots. In Seattle, lots in Neighborhood Residential (NR) zones are often 5,000 square feet in size, sometimes smaller in older, close-in neighborhoods. This was also one of the factors on which designs were scored by the jury of local design and architectural experts, pulled from the Seattle Planning Commission, local design review boards, and City staff.",
-    "Among the multiplex winners was Matt Hutchins of CAST architecture whose \"Heritage Six\" submission adapted a project he built in Spokane, and previously wrote about in The Urbanist .",
-    "\"If this building looks a lot looks really familiar, it's because it's inspired by the workhorse housing in the early 20th century, all sort of small parcel houses, and we've already built one of these in Spokane, and we're building two more starting in April,\" Hutchins said. \"This will fit on any NR 5,000 square foot lot. The FAR [floor area ratio] on the 5,000-square-foot lot will be 1.28, 53% lot coverage. It's about a 6,000-square-foot building. The units are about vary from 850 to about 924 [square feet], and it's about 85% efficient, for all you real estate heads here.\"",
-    "Good Neighbor Flats from Cone Architecture similarly used front balconies as an organizing principle.",
-    "Trillium from Schemata Workshop, meanwhile, stacked two-story homes horizontally in a rowhouse configuration. Grace Kim, founding principal of Schemata, noted Trillum was designed to work as modular construction quickly assembled on site, adapted from her 18-unit design built in 2015.",
-    "\"We adapted them for this program,\" Kim said. \"These were built for modular construction. So, they were brought in on trailers and craned into place over the course of four days.",
-    "While presented as a triplex, deeper lots may be able to squeeze in additional units by repeating the design.",
-    "Like the first iteration, ADUniverse 2.0 includes designs for simple detached ADUs, but some of those designs also can be scaled up to work as triplexes, fourplexes, or sixplexes by stacking the design. Clallam Cottage by atelierjones is one such design.",
-    "Susan Jones of atelierjones said her work was funded by the Washington State Department of Commerce, which is interested in promoting mass timber construction as a climate action that could also boost the state forestry industry.",
-    "\"We really believe in this house because of its combination of sustainability, and that comes in many forms, both its passive house designation, as well as its mass timber interior,\" Jones said. \"This is a house that is super efficient; it can be worked on for many, many, many places in Seattle lots. It's designed for multiple [configurations] – sixplex, fourplex, twoplex, and of course a single-family house, 800 square feet, two bedrooms, one bath on the ground floor.\"",
-    "Jones noted the project is designed to be compatible with modular construction which could create the kitchen and bathroom off-site to speed up construction and reduce costs. The prototype was built with sustainably harvested timber in partnership with the Makah Tribe who \"thin their own forests out of overstocked Western hemlock\" trees.",
-    "\"This modular kitchen has got two floors to it. It's got a bathroom upstairs so that you can bring it in. You could have it produced off-site and brought in here with its mechanical systems in the back,\" Jones said. \"It's a pretty innovative idea within the context of the mass timber program. I think the thing that we're most proud of has been the statewide collaboration with the State of Washington, with the Composite Recycling Technology Center out of Port Angeles, and especially deeply out of the Makah tribe in Neah Bay, we're procuring all the Western hemlock for this project.\"",
-    "Sarah Mills, a senior planning specialist at OPCD (who also serves on The Urbanist's board of directors), noted the honorable mentions that the jury also elevated, including Core Logic 123 by Casey Goodwin, Beacon by CAST architecture, Seven Eleven by Neiman Taber Architects, Double Double by Studio Bank and Sunbreak Cottage by Wilson Studio.",
-    "Beyond prestige from participating in the contest, architects can also expect the pre-approved designs to generate a good bit of work, which comes with the aforementioned set license fee, plus their negotiated fee for any alterations they'd need to make to fit the site. Welch said the license fee would ranges from $1,500 for a oneplex to $15,000 for the most complex sixplex designs.",
-    "\"It's $1,500 per unit for the residential code designs,\" Welch said. \"So, if it's a duplex, that would be $3,000. And it is $2,500 per unit for a building code design because there's more engineering and design that goes into it. So, [for a] sixplex that could get up to $15,000. So that's trying to strike a balance of compensation for the designers who invested a lot of time and energy into everything that you've seen here tonight – and are going to continue to do that – recognizing that and compensating them, but giving a real advantage in time savings and cost savings to the end user.\"",
-    "Taking advantage of recent state legislation, Seattle will be allowing middle housing up to sixplex stacked flats to be designed under the less-costly residential code. Previously, the state forced stacked flat projects to use the more onerous commercial code, which added significant costs .",
-    "Taking questions at the close of the event, Quirindongo hinted at work ahead in 2027 to reduce middle housing cost drivers, beyond the zoning hurdles that are limiting building sites. The mayor teed up this cost reduction work with her \" Housing Production Task Force \" launched in August. Those cost drivers including fees and public infrastructure upgrade requirements levied by Seattle Public Utilities and the Seattle Department of Transportation (SDOT).",
-    "\"We are putting together a staff group to look at the other barriers to missing middle class production that is not zoning related,\" Quirindongo said. \"We're going to kick off that next year. We also are pulling together Seattle City Light, SDOT, SPU along with Sam and me, to look at how we can remove some additional barriers. This is something that the mayor's housing production task force we just convened today to have this discussion. There's plenty of work ahead. Don't get me wrong, but we understand the barriers, and we understand that it's our job to try to get to betterments. So, we actually have a list, and we're going to be diving in the deep end in 2027.\""
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Katie-Wilson-Rico-and-ADUniverse-architects_20261216.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-grist-RVE84VExmOFRuczFuTUhUYk5ISG5aQTE4Ri1roc5",
    "srcKey": "grist",
    "cat": "climate",
@@ -1651,23 +1656,6 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzZoempBVHd4ejdrdjdQWHBiNTFFQVY2WXJvbGJrdFVsVEZvaE82NDFFWnFfUE9QcjdDdlp6QUZpU1JKTmw1VEVxazZ5U09nYWs3SlBETTh1dkNwa2xzVlJJLS1jaENjRTNZSVJFNnZJQnR4aDFJVXZHX3NkM1lsRDB6QjZzamdkVFNMZmNtN2ZaQQ?oc=5",
    "paras": [
     "California Governor Gavin Newsom’s complicated climate legacy Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-RDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1Eoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Travelers struggle to find luggage, flights home days after Seattle snowstorm",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG9vZjczd0NYS0pjU3BtdGRqNFAxaExrRWZkUGJXYjRtNUpOYURzcHdDT3B3SWRvQk1nUVRUd1FfSG5DdGR6bE14SVZiWUtTWFJleXhBdWx2em9NQjZTdHBRaVFIbjU4XzYxcW0yZjNjZ01pd1BWRWt3cDFCeHZIaUFLSmJxM1hnNGVRYTlyYXlDX0FkX1A5U0x0UzZQNW9JTXFpVVRDX01rXzBBRWx1dkdvYm9malVCS0F1Zm1rY1E?oc=5",
-   "paras": [
-    "Travelers struggle to find luggage, flights home days after Seattle snowstorm KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1732,23 +1720,6 @@
    "annos": null
   },
   {
-   "id": "f-grist-TEzeC1uNXJwSVFYSHlZNVQ0VEdOblNLaUZfNAoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "You had BAAJA questions. Experts didn’t agree on the answers.",
-   "author": "",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PaHZkZDlWUDQ4UllrYUNVWWl4a25TWmVBV2NYdGlGd2cyYUNXcUpaRDFRR2VRbDNsVVpYc05YSGVKVjJtbXVMNFoxVGZEOFZseWZqRk9EQlhMSVlPTTEzeC1uNXJwSVFYSHlZNVQ0VEdOblNLaUZfNA?oc=5",
-   "paras": [
-    "You had BAAJA questions. Experts didn’t agree on the answers. Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-invw-NZnEzcW5GS25TWE1JYnNqRmhXMzJyblZXQm9noc5",
    "srcKey": "invw",
    "cat": "local",
@@ -1782,6 +1753,23 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/chorus/uploads/chorus_asset/file/25821823/chicken_supply.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-invw-BCN2w4QnhYLTBxa1dOTDAtS0QyWHZMWnBLRGkoc5",
+   "srcKey": "invw",
+   "cat": "local",
+   "title": "Edmonds district gave contract to principal after reporting him to state",
+   "author": "",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGY5ZWh6VGo2RFd2c0NHYUtJalh3WDhfZnJDcF9tRjhKOUtVR1JXa1dDbUptYUlNZi1SaEhzc3JDUlZ2SW5fMHdkbktGbm5XMUNwV3NYbDRjOUtDcFVrUkIwbGVyUmdpZFhuXzcwZEdaNG9Zb2M0TFJpcndOX1NUbkMzc1ozTEVYY0FKWlBCN2w4QnhYLTBxa1dOTDAtS0QyWHZMWnBLRGk?oc=5",
+   "paras": [
+    "Edmonds district gave contract to principal after reporting him to state InvestigateWest"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1965,6 +1953,23 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/032825_driftwood5409.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-ZjdFNic24tRkc1VkpFYjNXb0pCeURfSFM3ZUEoc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "What's Next for Columbia City Small Businesses as Some Storefronts Sit Empty?",
+   "author": "",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNST0lhOVZVLXBNNjVyV2xPYWZrNzNXNzUyWnFCb28wTmlRUkNmdXdOaG9qUW5pbFo3eDVtc1FMcXUwbEtzUWtJR3VtVWVBTTRGUUt3YmZtWjB5UktRSnItOGlZc1h1R0F1NE5ybDFtMmVDNU40clkyaHlwTldrc2xOTVVsdlFaQU95YnZ2VW1ZSml5di02UGxRdUU4YVBTeDBST1dMRGNpa1B6RjEyX3Rpbi1WMjhMSkhSLVBEUXrSAc4BQVVfeXFMT1JYdmpuOVMyOVhKOWRsd0VIT2N3UG1mcjY1ZlJSUWtZaVBSajVMNWNHeG5xRTh6d1U0QWxreDU0SWxWNXRYLWlLQXhFdlUxM1dFUjJaMVVTUllxQ1J0LVJpeVYyelkzSUhkMXM0U1ZwT29lSkktaTR6WDRMZlZTTTVEMkdYZVV2LWJ0MU54OXE2SWRKVnhNdmkwZHpZa0IxUTRtVEJZY0JfeklJcTU5dExvX2ZjdFNic24tRkc1VkpFYjNXb0pCeURfSFM3ZUE?oc=5",
+   "paras": [
+    "What's Next for Columbia City Small Businesses as Some Storefronts Sit Empty? South Seattle Emerald"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
