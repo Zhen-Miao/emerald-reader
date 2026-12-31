@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-30T23:44:32.860Z",
- "builtFor": "2026-12-30",
- "builtHour": "15",
- "count": 89,
+ "builtAt": "2026-12-31T21:39:11.770Z",
+ "builtFor": "2026-12-31",
+ "builtHour": "13",
+ "count": 80,
  "sources": [
   {
    "source": "bbc",
@@ -31,7 +31,7 @@
   },
   {
    "source": "emerald",
-   "count": 3,
+   "count": 2,
    "via": "google-news"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "source": "grist",
-   "count": 3,
+   "count": 0,
    "via": "google-news"
   },
   {
@@ -66,8 +66,8 @@
   },
   {
    "source": "propublica",
-   "count": 6,
-   "via": "google-news"
+   "count": 1,
+   "via": "feed"
   },
   {
    "source": "stb",
@@ -86,6 +86,703 @@
   }
  ],
  "articles": [
+  {
+   "id": "f-geekwire-temptoverbettingbanimposes120000adayfine",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
+   "author": "Todd Bishop",
+   "date": "2026-12-31",
+   "url": "https://www.geekwire.com/2026/seattle-judge-holds-kalshi-in-contempt-over-betting-ban-imposes-120000-a-day-fine/",
+   "paras": [
+    "A judge in Seattle has found Kalshi in contempt of court, fining the prediction market $120,000 a day for letting people in Washington state keep betting on sports and elections through outside brokers in violation of his prior order.",
+    "It’s the first time a prediction market has been held in contempt for violating a court order enforcing state gambling laws, according to Washington Attorney General Nick Brown.",
+    "Kalshi said in a previous court filing that it was complying with the judge’s August order by blocking Washington users from the banned bets on its own site and app. It said the 14 brokers that offer its contracts are independent, federally registered firms that it doesn’t own or control, and that it can’t see who or where their customers are.",
+    "Kalshi plans to appeal, said Yaakov Roth, the company’s general counsel, in a Reuters interview . He said Kalshi has told its brokers since the contempt ruling not to route orders from Washington through its platform.",
+    "“We always comply with court orders, and would never intentionally defy a court order,” Roth said in a statement the company sent to GeekWire. “We understood the injunction to apply to us and our customers, and not to restrict independent third parties we don’t control.”",
+    "King County Superior Court Judge John McHale rejected Kalshi’s argument about the brokers in the contempt ruling , signed Dec. 23. He pointed to the company’s own rulebook, which he said lets it demand customer location information from brokers, put their customers’ accounts on hold and set conditions on their access to its exchange.",
+    "Kalshi is “using its brokers as intermediaries to continue doing specifically what the Order prohibits: providing illegal gambling in Washington,” McHale wrote.",
+    "At least three of the brokers already restrict the bets in several states, he wrote. The only step Kalshi had taken to stop them in Washington was to send the brokers a copy of his Aug. 12 order, according to the judge’s ruling.",
+    "The August order was a preliminary injunction, which applies while the case is being decided. It bars Kalshi from offering bets in Washington on sports, elections, politics, entertainment, culture, tech and science, and “mentions,” which are wagers on whether public figures will say specific words.",
+    "Markets on commodities, climate, economics and finance are still allowed.",
+    "The contempt ruling enforces that order. It doesn’t decide the underlying lawsuit, which was filed in March by Brown, alleging that Kalshi violates the state’s gambling and consumer protection laws.",
+    "“A court’s orders aren’t meant to be partially followed, but honored fully,” Brown said Thursday in a news release announcing the contempt ruling .",
+    "Under the contempt ruling, the daily fine is retroactive to Nov. 5. That puts it at more than $6.8 million as of Thursday, by our math. McHale wrote that it can be cut in half if Kalshi shows by Jan. 19 that it’s complying.",
+    "The judge also imposed a one-time $125,000 civil penalty, the maximum for violating an injunction under the state’s Consumer Protection Act, and said Brown’s office is entitled to reimbursement of its legal costs.",
+    "The case is part of a national fight over who gets to regulate prediction markets, the federal government or the states. Kalshi has argued from the start that it answers to federal regulators, not the states. The company is regulated by the Commodity Futures Trading Commission, and contends the CFTC has exclusive jurisdiction over its exchange.",
+    "McHale rejected that argument in granting the injunction in July and again in his August order. Federal appeals courts are divided: the Third Circuit sided with Kalshi, and three others have sided with states.",
+    "The question could be headed to the U.S. Supreme Court. The justices are scheduled to consider Jan. 8 whether to hear New Jersey’s appeal of its loss to Kalshi. A new CFTC rule clearing the way for many sports bets on federally regulated prediction markets is set to take effect Feb. 8, and 24 states have sued to block it.",
+    "In the Washington state case, Kalshi has also argued that the state gave a competitor more lenient treatment by temporarily agreeing not to enforce its gambling laws against Crypto.com’s exchange. In September, McHale denied a Kalshi request to reconsider the injunction based on that argument.",
+    "In fighting the contempt motion, Kalshi said that if the state wants to stop the broker bets, it should go after the brokers. Instead, the company said, the state hadn’t sued any of them, and had temporarily agreed, through Dec. 8, not to take action against the most prominent one, the stock-trading app Robinhood .",
+    "McHale saw it differently. He ordered Kalshi to meet with the state’s lawyers by Jan. 12 to discuss how it will stop the bets coming through its brokers."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/kalshi-washington-state-illustration.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-orizesstarcloud88000datacentersatellites",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+   "author": "Alan Boyle",
+   "date": "2026-12-31",
+   "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+   "paras": [
+    "The Federal Communications Commission has given its go-ahead for Redmond, Wash.-based Starcloud to send up to 88,000 satellites into orbit for its AI data-processing constellation.",
+    "Today’s announcement follows last month’s authorization for SpaceX to create a constellation of up to a million orbital data centers for its Starmind network.",
+    "“As 2026 draws to a close, the FCC’s Space Bureau adds another win to the impressive list of accomplishments it has secured over the past two years alone,” FCC Chairman Brendan Carr said in a news release . “By authorizing a second set of data centers in space, we act today to advance America’s leadership in space and super intelligence.”",
+    "Solar-powered orbital data centers are designed to get around some of the concerns associated with terrestrial data centers, including power availability, land use and water consumption for cooling. The concept faces technical challenges, however, such as cooling hardware in the vacuum of space.",
+    "Concerns have also been raised about orbital traffic management for so many satellites, and about the impact on astronomical observations. Last month, the American Astronomical Society said it was “disheartened and dismayed” by the approval of SpaceX’s constellation.",
+    "The FCC said that in the process of considering Starcloud’s application, it denied “a number of petitions which asked the commission to impose environmental conditions that are not authorized under the FCC’s rules.”",
+    "In a post on X , Starcloud CEO Philip Johnston told Carr he was “incredibly grateful for all the work you and your team have done to get this moving so quickly.”",
+    "“A thriving orbital economy is a huge win for America and the world!” Johnston wrote.",
+    "Starcloud’s first satellite was launched in November 2025 and used an Nvidia H100 chip to train a large language model in space for the first time. It also ran a pre-trained AI model from Google. The mission demonstrated that orbital AI data processing is feasible.",
+    "The company’s second demonstration satellite, Starcloud-2, is due for launch in January on a SpaceX Falcon 9 rideshare mission. Starcloud-2 is expected to be at least 10 times as powerful as Starcloud-1, Johnston said in a Y Combinator video .",
+    "Starcloud’s large-scale constellation would use next-generation Starcloud-3 satellites and offer more than 20 gigawatts of computing power. Those satellites would weigh about 2,500 kilograms (5,500 pounds) — five times the mass of Starcloud-2 satellites.",
+    "The FCC’s order calls on Starcloud to begin deployment and operation of its constellation by Dec. 30, 2033, and to complete deployment by Dec. 30, 2040. The company says it’s targeting 2028 for the first Starcloud-3 launch aboard SpaceX’s Starship, which is currently still in development.",
+    "Starcloud says it has raised $450 million in capital since its founding in 2024, including a $250 million funding round announced in August . The company plans to produce Starcloud-3 spacecraft at a new manufacturing facility in Woodinville, Wash., near its Redmond HQ.",
+    "In a related development, SpaceX is seeking FCC approval for a 605-satellite constellation called Lunarlink , which aims to provide connectivity on the surface of the moon and in cislunar space."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/261231-starcloud3-1260x709.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-arushofearlyexitsandsomebignameshutdowns",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "The year in startups: Billions for rockets and AI, a rush of early exits and some big-name shutdowns",
+   "author": "Todd Bishop",
+   "date": "2026-12-31",
+   "url": "https://www.geekwire.com/2026/the-year-in-startups-billions-for-rockets-and-ai-a-rush-of-early-exits-and-some-big-name-shutdowns/",
+   "paras": [
+    "Five years ago, investors were pouring money into Seattle-area startups that made e-bikes, social games, sales software and pizza robots. This year, the biggest checks went to companies working on rockets, fusion power and software for AI agents.",
+    "The past year will be remembered for the emergence of space, fusion and defense companies as leaders of a startup scene long dominated by software. But it was also marked by growing concern about the region’s competitiveness, and where the next big companies will start.",
+    "Here’s a look back at 2026 in startup news.",
+    "Big money, few companies: Seattle-area startups raised $3.5 billion in venture funding in the third quarter, the most in at least a decade, according to PitchBook and the National Venture Capital Association.",
+    "About three-quarters of the money went to five companies: Temporal , which makes software for developers; fusion company Helion ; and three space companies, Stoke Space, Starcloud and Hubble Network . Stoke, a rocket maker in Kent, raised about $1 billion in a round that has since grown to nearly $1.13 billion .",
+    "Even with the record quarter, the region had fewer venture deals this year: 250 through September, down from 280 in the same stretch of 2025.",
+    "Temporal was the biggest standout. Investors valued the Bellevue company at $5 billion in February and $12.55 billion in September , and it took over the No. 1 spot on the GeekWire 200, our ranking of Pacific Northwest startups .",
+    "Its software lets long, complicated jobs pick up where they left off when something fails, a common problem for AI agents that run for hours or days. OpenAI, Nvidia and Netflix are customers.",
+    "When GeekWire first wrote about Temporal in 2020, it had 15 employees and no paying customers. By this September, it had 570 employees and more than 4,300 paying customers. “We’ve been hacking away at this problem for 20-plus years now,” co-founder and CEO Samar Abbas said .",
+    "But overall, the region’s AI startups aren’t raising money on the scale of some of their peers in Silicon Valley.",
+    "As of now, the venture totals run through September, so they don’t include Blue Origin, the 26-year-old space company founded by Jeff Bezos. It took outside money for the first time in December, raising more than $10 billion . That’s more than all of the region’s venture deals in the first nine months of the year combined.",
+    "Shutdowns and a bankruptcy: Rec Room and Rad Power Bikes both raised big rounds in 2021, when venture money was easier to get, and couldn’t turn them into lasting businesses.",
+    "Rec Room, the social gaming company, was valued at $3.5 billion that December. It shut down its platform in June, saying its costs always ended up overwhelming its revenue.",
+    "Rad Power Bikes raised more than $300 million in 2021 and was once valued at $1.65 billion . Its assets were sold in bankruptcy for about $13.3 million to Florida-based Life EV, which is keeping the brand going.",
+    "Picnic, the robot pizza startup , raised about $50 million and got its machines into stadiums and universities before shutting down in May , unable to pay its debts. Former CEO Clayton Wood said it was “caught in the squeeze” after the free-money era ended.",
+    "Lee Kindell, owner of Seattle’s Moto Pizza , was left holding a $250,000 “robot aquarium,” his term for the idle Picnic machines in his restaurant. “I was so pissed I started my own robot company,” he said, referring to Motobotics, which is working on its own pizza-making machines.",
+    "The most-read story on GeekWire this year (overall, not just about startups) was about Pallet, an Everett company that built small shelters for people without homes. It shut down in September after nine years, citing changes in the needs, funding and politics around homelessness.",
+    "Rec Room and Rad sold to consumers, as did VR game studio Polyarc, which closed in September . Seattle doesn’t produce consumer companies the way it once did, said Dan Levitan, co-founder of Maveron, the venture firm that backed Zulily and Trupanion. Maveron said in December that it won’t raise another fund after 28 years.",
+    "“Seattle used to be the ‘it’ spot for consumer innovation,” Levitan said. “And sadly, that stopped.”",
+    "Consumer startups haven’t disappeared from Seattle. Tin Can, which makes a screenless landline phone for kids, had sold hundreds of thousands of them by April. That month, Jimmy Kimmel suggested in his monologue that someone get one for President Trump.",
+    "“Jimmy Kimmel organically dropping Tin Can in his monologue like it’s a product that everybody is obviously familiar with,” CEO Chet Kittleson wrote on LinkedIn. “What a week!”",
+    "Rosie, which sends caregivers into homes for childcare and housework, announced $7 million in funding in October. CEO Mitra Raman and COO Karthika Shankar, who both came from Amazon, started out doing the work themselves, watching kids and folding laundry in customers’ homes.",
+    "Familiar founders, new startups: Dan Lewis, whose Seattle trucking startup Convoy was valued at $3.8 billion before it shut down in 2023, left Microsoft and started Marlowe with Kutta Srinivasan, another former Microsoft executive.",
+    "Marlowe builds and operates computing systems for running AI models, using chips from companies other than Nvidia. It raised $277 million at a valuation of $1.15 billion.",
+    "Glenn Kelman, who stepped down as Redfin’s CEO in January, co-founded Sojourn , a Seattle health care startup, with Dr. Connie Chen, a former Lyra Health executive. They plan to combine a software company, a group of doctors and nurses, and an insurance company.",
+    "Former GitHub CEO Thomas Dohmke, who is based in Bellevue, raised $60 million for his startup, Entire, in February. In October, he launched a rival to GitHub , designed for teams whose AI agents write code faster than people can review it.",
+    "Hardware and defense: Six of the top 10 companies on the fall GeekWire 200 build machines: fusion reactors, rockets, drones, radar, military vehicles and weed-zapping robots.",
+    "San Diego-based Shield AI chose Des Moines, Wash., to build its X-BAT, an AI-piloted fighter jet , and said it expects to have 4,000 workers in the region by the early 2030s. Five weeks later, it agreed to buy Echodyne , a Kirkland radar maker backed by Bill Gates, for up to $5.3 billion.",
+    "Overland AI , a University of Washington spinout that makes self-driving military vehicles, announced $360 million in funding in December. Oregon’s Agility Robotics became the first publicly traded U.S. company devoted solely to humanoid robots .",
+    "Brinc, a Seattle company that makes drones for police and fire departments to send out on 911 calls, raised $125 million in a round led by Motorola Solutions. It picked a former fish cannery on the Lake Washington Ship Canal for its new headquarters and factory.",
+    "A lot of this is still unproven. Stoke hasn’t reached orbit, and its first launch is scheduled for early 2027. Helion, valued at $15.5 billion, has a deal to supply Microsoft with fusion power by 2028, but its timeline is uncertain . Agility co-founder Jonathan Hurst said machines will be able to do all of the physical work that people can do, but not “next year or five years from now.”",
+    "Portal Space Systems of Bothell got its first free-flying spacecraft into orbit in October. In December, the company said the desk-sized vehicle had completed its first maneuver , using its thrusters to change orbit.",
+    "Biotech: In July, Eli Lilly bought Curevo , a Bothell company developing a shingles vaccine, for up to $1.5 billion. The goal is a vaccine with milder side effects, to persuade more people to get it.",
+    "Seattle’s BrainChild Bio raised $116 million to test a treatment for a rare brain tumor that mostly affects children ages 5 to 10. It uses a patient’s own immune cells, building on technology developed at Seattle Children’s. The median survival for children with the disease is about 11 months.",
+    "Sold early: AI startups kept getting bought before they had much time to grow.",
+    "Suplari has now been acquired twice. Microsoft bought the Seattle startup in 2021 and later spun it back out to its founders, who sold it to Docusign in November.",
+    "These deals can pay off for founders and investors, but they leave the region with fewer independent companies that could become its next big employers.",
+    "Highspot had much longer to grow. The Seattle sales software company, founded in 2011, was valued at $3.5 billion in 2022 and held the No. 1 spot on the GeekWire 200 before it agreed in February to merge with Seismic , a San Diego rival.",
+    "The deal closed in August , and the combined company goes by Seismic. Its CEO, Rob Tarkoff, declined to say whether the merger valued Highspot above or below that $3.5 billion.",
+    "Smaller teams: AI is also changing how many people it takes to run a startup. As of April, more than a third of the companies on the GeekWire 200 had fewer employees than a year earlier. Amperity, one of Seattle’s best-known software startups, cut jobs in June , citing its use of AI."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/startups-2026-composite.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-nsitwonkpitchforsnohomishcountyexecutive",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Marko Liias Makes Transit Wonk Pitch for Snohomish County Executive",
+   "author": "Doug Trumm",
+   "date": "2026-12-31",
+   "url": "https://www.theurbanist.org/marko-liias-makes-transit-wonk-pitch-for-snohomish-county-executive/",
+   "paras": [
+    "In November, State Senator Marko Liias threw his hat in the ring to become Snohomish County Executive. Snohomish County has term limits barring officials from holding more than three consecutive terms and Executive Dave Somers, in office since 2016, is termed out.",
+    "The sitting county executive has joined a long list of officials who have endorsed Liias , who also works for Somers as a communications manager when he's not in Olympia during the legislative session. An Edmonds resident, Liias has represented the 21st Legislative District since 2008, appointed to fill a vacancy created by the resignation of Rep. Brian Sullivan. Just 27 years old at the time, Liias made the jump to the state Senate six years later following the resignation of Senator Paull Shin.",
+    "In an interview with The Urbanist , Liias said he is deeply invested in the Snohomish County community, where he was born and raised.",
+    "\"I was born in Edmonds and grew up in South Everett, went to school here and have watched the community grow and change, and have had the opportunity to represent Snohomish County in the legislature for almost 20 years,\" Liias said. \"So, feels like with that history, that background, a lot of care for the community, the opportunity to help sort of guide the next steps of growth for the county, and help families that are struggling with affordability, help create jobs, just like the ones that helped build Snohomish County.\"",
+    "The race has quickly grown crowded, with Snohomish County Councilmembers Jared Mead and Megan Dunn also declared for the position. Republican Snohomish County Councilmember Nate Nehring has not officially jumped in the race, but is rumored to be exploring a run. Liias has centered his pitch around experience.",
+    "\"I feel like I've got experience and a record of results that I can point to as people think about what they would like in the executive,\" Liias said.",
+    "While a crowded field, Liias appears the frontrunner given the endorsements and strong early fundraising. On December 14, his campaign noted that \"no candidate for Executive has ever raised more than $311,000 for an entire cycle, and Marko has already raised more than that amount in just 23 days.\"",
+    "This is not Liias's first attempt to try and make the jump out of the legislature into a full-time elected office: in 2016, he ran for State Treasurer and in 2020 made a bid to become Lieutenant Governor. Both of those races fell short.",
+    "Since late 2021 , Liias has held an influential position as Senate Transportation Committee Chair, which puts him in a key bargaining position for state transportation budgets, along with his House counterpart: Representative Jake Fey (D-Tacoma, 27th LD).",
+    "That elevated position has also led to criticism from urbanist circles, as lawmakers have continued to prop up highway expansion megaprojects across the state. On the other hand, under Liias' watch, the state has also ramped up investment in transit and implemented a \"Complete Streets Mandate\" on state road work, boosting funding for safe streets for all users – including people walking, rolling, and biking who long went ignored by the bulk of state investments.",
+    "\"Chair Fey and I were the ones that created the transit support grants and really got the state directly contributing to transit operations,\" Liias said. \"In exchange for those transit support grants, that's why our systems are fare-free for youth. So, definitely my track record is pushing for more statewide investment in transit systems because it's not just an urban or suburban thing. The transit support grants have seen ridership booms in our smaller systems in smaller communities and rural parts of the state as well.\"",
+    "In line with a campaign theme of affordability and housing abundance, Liias has made faster permitting for builders part of his platform.",
+    "\"Snohomish County, like a lot of jurisdictions, has had staff turnover and just processes that haven't been completely integrated across time,\" Liias said. \"I think it takes too long to get a building permit. In the data that the county collects and makes public, you know, it's like months and months... In my announcement, I said I want to set a goal of a 90-day turnaround on permits that create housing or jobs, so that we can get units built more quickly.\"",
+    "Liias is a big proponent of transit-oriented development (TOD), and backed statewide TOD bills at the legislature. He pointed to House Bill 1590, which passed in 2020, providing county councils the power to raise sales tax by 0.1% to fund for affordable housing, as an example of a tool that could be leveraged to build mixed-income housing in the county.",
+    "\"Obviously, transportation costs are one of the top three drive cost drivers for families. And in Snohomish County, for a long time, you've had to have a car to get everywhere,\" Liias said. \"With light rail arriving, it really gives us the opportunity to build that kind of dense transit-oriented development that can help families that don't want a car navigate the community in other ways.\"",
+    "Like Somers before him, Liias has stressed that extending light rail to Everett is his top transit priority. The 1 Line reached Lynnwood in 2024, and Sound Transit is pledging to complete an extension to Southwest Everett Industrial Center in 2037, with downtown Everett tabbed for 2041.",
+    "\"The most important contribution we can make locally is to make sure that we're seamlessly working with Sound Transit to get the Everett Link extension permitted and under construction as quickly as possible,\" Liias said. \"Inflation is really what's eating us alive across infrastructure, and so the quicker we can get them under construction, the better that that's going to help manage costs.\"",
+    "Like the executives of King and Pierce counties, Snohomish County's top official is legally guaranteed a seat on the Sound Transit Board of Directors, which comes with the ability to appoint the rest of the county's delegation from the ranks of local elected officials. Liias vowed to be thoughtful about appointing officials to the board who really use transit and are bought into a transit-centered vision of the region.",
+    "\"As county executive, obviously, I would have the opportunity to appoint board members, and you know, I'm really looking for folks that have transit experience, that use the system, that understand the value of transit in our community,\" Liias said. \"We have a lot of bedroom communities, and that's part of why transportation has been an issue that I've focused on so much because it is just so defining to a lot of folks, especially in my district... Folks spend a lot of their time on this infrastructure. So, making sure that there's more options, making sure that it's safe, making sure that works for folks, has been a huge priority. And I want to bring that same approach to the board, right? Like folks who are on the Sound Transit board should regularly use the service and should sort of be invested in creating density and transit-oriented communities.\"",
+    "With seats apportioned by population within Sound Transit's taxing district, Snohomish County has three seats on the board, counting the executive; King County has 10 seats, and Pierce County has four. The final 18th seat is held by the secretary of the Washington State Department of Transportation.",
+    "Despite leading the smallest delegation of the three counties, Somers has still been able to wield significant power on the body, serving as board chair in a pivotal period the culminated in the \"Enterprise Initiative\" overhaul of the financial plan this spring. Somers just passed the reins to Pierce County Executive Ryan Mello this month.",
+    "With the three county executives typically trading off board chair duties every two years, the next Snohomish County Executive's turn to lead the board would be scheduled to come up toward the end of their first term. Based on his comments, Liias would take a similar approach to Somers, putting the regional light rail spine first – although he also hinted at a few ways their styles might differ.",
+    "Liias pledged greater transparency and openness with the public and local media.",
+    "\"The county executives have a unique opportunity to shape who's at that table, and then also shape how the board functions and how we make decisions to be more clear and transparent to the public about what we're doing and why,\" Liias said.",
+    "Liias is a proponent of routing light rail to Paine Field and the Southwest Everett Industrial Center that surrounds it. This follows in the footsteps of Somers, who has staunchly backed this alignment during his tenure, in the name of serving Boeing's sprawling plane factory and the Paine Field regional airport , which County leaders are hoping will grow into a highly trafficked secondary airport for the region.",
+    "\"If we're going to grow Paine Field into the future, making sure that it's connected to high-quality transit is going to be really critical. Like the last thing we want is more pressure on the highway and the the road system into the airport, especially because there's Boeing's major manufacturing there,\" Liias said. \"And while Boeing doesn't have a great track record on alternative commuting pathways, I think bringing transit to the factory – especially as we see a new generation of younger workers moving into aerospace manufacturing that you know have been able to ride the bus for free when they were kids and want to think transit first – it's trying to bring a paradigm shift to how we bring employees to the largest employment sector here in the county.\"",
+    "Liias said his principle would be to deliver on the Sound Transit 3 (ST3) plan approved by voters in 2016, rather than reneging on promises. While this view makes him less likely to reconsider the Paine Field alignment, it also makes him less less likely to give up on delivering light rail to Ballard .",
+    "\"Sound Transit 3 did pass in Snohomish County,\" Liias said. \"So, I do think when we make promises to voters to deliver things, especially with the frustration that Sound Transit's experienced in the last few years, I think we've got to be clear and meet those expectations. So up here, Snohomish County voters are expecting it to happen. I think there's some good reasons why: it's good for commute trips and also for airport capacity in the region to make this connection. So, I'm going to continue to advocate that we deliver the plan that we put in front of voters.\"",
+    "While touting his work to expand state investment in transit, Liias said he would keep pushing state lawmakers to go further. Depending on the scale, greater state investment could be a life preserver for at-risk portions of the overbudget ST3 package, but the state senator also pointed to boosting bus frequencies and implementing bus rapid transit (BRT) projects as a statewide priority.",
+    "\"I definitely think that the state should be investing more, especially now that we're going to see light rail as a component of the I-5 bridge [in Clark County],\" Liias said. \"There's movement towards higher capacity transit in Spokane, like I do think in the future the state will have a role in expanding BRT, light rail, all of the modes, so that more people can access them. And I certainly would be a voice for that. Having navigated the transportation budget in Olympia, [I] certainly have done my part, but also would look forward to partnering with state leaders in the future to continue this path towards more, more choices, more access.\"",
+    "Another high-priority project for Liias is resurrecting the U.S. 2 trestle bridge project, which was a victim of post-pandemic budget cuts . A key artery connecting Everett to its eastern suburbs, Highway 2 is a bottleneck prone to severe congestion. On paper, the proposed replacement is a highway expansion project, but Liias stressed the importance of bus lanes to improve transit options and of seismic improvements to reinforce the bridge against the region's next big earthquake.",
+    "\"I've been leading the charge to find construction funding for the U.S. 2 trestle replacement, that seismically vulnerable structure that crosses the Snohomish River into Everett,\" Liias said. \"And my goal is to make BRT high-capacity transit a central component of that, so that folks have that frequent, fast service available to them. So that as they're thinking about how to commute, it's not a bus that comes once every half hour or a bus that's stuck in traffic along with the cars, but that the transit option is faster, more frequent, more accessible, and convenient. And I think when we put transit on equal footing with driving yourself, people choose transit. It's when it takes you two or three times as long, or it's multiple transfers and it's really hard and complicated, that's when people opt out of transit.\"",
+    "While Liias has Somers' endorsement, he didn't frame himself as a carbon copy.",
+    "\"I appreciated [during] our launch event, Dave himself said we share core values, and that's how I think about my friendship and partnership with Dave over time,\" Liias said. \"It's environmental stewardship, a commitment to social justice and inclusion across the county, a strong, strong commitment to working people and organized labor and working with them to help grow the labor movement and the middle class... Dave and I are aligned on core values. You know, he comes from the rural parts of Monroe, and I come from you know some of the densest parts of the county. I live in downtown Edmonds, so I think we like look at issues differently, but we share that sort of same set of core values. So my priorities will be different. Not that there's a criticism of his priorities, but I'm just a different person looking at these challenges from a different angle.\"",
+    "In his endorsement statement, Somers stressed that Liias has the policy chops and broad relationships across stakeholders to be effective.",
+    "“As I head into my final year as County Executive, I’ve thought a lot about who I want to see carry this work forward. I’m endorsing Marko because I know he is the right person for the job,\" Somers said. \"Marko is one of the sharpest, smartest, and most effective policy minds out there. He’s a product of Snohomish County, having grown up in south Everett, and has the relationships, know-how, and instincts to be an effective and impactful County Executive.”",
+    "The next executive will take over at a challenging moment, with the county budget strained and a ballot measure sponsored by megamillionaire Brian Heywood throwing a wrench in potential efforts to raise new revenue. Raising taxes will require a 4/5 vote of the Snohomish County Council, which is a high bar in on a body with two Republicans on it. Liias wasn't surprised voters approved the measure, and said he understood it.",
+    "\"Snohomish County voters, partly because there's more affordable housing here and this is where people are like maybe starting their careers and building their way into the middle class, I think are generally more price sensitive,\" Liias said. \"And then obviously you add on the inflation and all the tariffs and all the challenges the last two or three years, and Snohomish County residents are just incredibly cost-burdened about even really good important things like our public infrastructure. I think families are just struggling to like make their basic ends meet, and so it's like you're choosing between groceries or childcare and funding for some public infrastructure, like that's a really hard choice for families to make. So I do think [we should find] ways to be more efficient in how we deliver services, and then being more explicit and clear when we need additional resources.\"",
+    "At 45 years old, Liias is a millennial, which he noted colors his perspective, giving him a deep sense of urgency to tackle issues around affordability. For millennial and zoomer generations, economic security is increasingly hard to come by.",
+    "\"I think the kinds of threats and pressures that my generation felt, whether it's the student loan crisis or the crippling cost of childcare or the idea that a home will never be affordable, like these are really baked into my DNA,\" Liias said. \"And so the urgency around affordability, like it's not a talking point. I've I paid off my last student loan when I was 41 or 42, and I've struggled to find a place that I could afford to buy. And then once my relationship ended, we had to sell it because neither of us could keep a house on our own. We needed dual incomes. I've lived how challenging things are right now, and I think it just brings a different kind of urgency, a different kind of focus on where where we need to go now.\""
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/markos-liias-campaign-shot-ml-home-25-crop.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-torsonapropagandatouramidthegazagenocide",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Israel Invited These Four Washington State Legislators on a Propaganda Tour Amid the Gaza Genocide",
+   "author": "Hunter Pauli",
+   "date": "2026-12-31",
+   "url": "https://www.thestranger.com/news/israel-invited-these-four-washington-state-legislators-on-a-propaganda-tour-amid-the-gaza-genocide/",
+   "paras": [
+    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. Four Washington legislators who went on a 2025 tour of Israel paid for by the Israeli foreign ministry last September amid the Gaza genocide have […]",
+    "The post Israel Invited These Four Washington State Legislators on a Propaganda Tour Amid the Gaza Genocide appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/WA-Legislators-go-to-Israel.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-rcomcomplaintsseattleisstillbadatdriving",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Seattle Is Still Bad at Driving",
+   "author": "By The Stranger's Drive Better Board",
+   "date": "2026-12-31",
+   "url": "https://www.thestranger.com/complaints/seattle-is-still-bad-at-driving/",
+   "paras": [
+    "We mentioned this last year, and by golly, we need to go over it again. Seattle drivers are psychopathically passive. We don’t entirely understand why, but we’re here to help. Yes, driving can be scary and is inherently dangerous, but if you’re behind the wheel, you need to be proactive and alert to your surroundings. […]",
+    "The post Seattle Is Still Bad at Driving appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/3.png?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-rcomfreewillastrologyfreewillastrology30",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Free Will Astrology",
+   "author": "Rob Brezsny",
+   "date": "2026-12-31",
+   "url": "https://www.thestranger.com/free-will-astrology/free-will-astrology-30/",
+   "paras": [
+    "ARIES (March 21-April 19): The world’s largest aspens don’t grow as solitary trees. Entire groves may be one organism, connected underground by a vast, shared root system. Let’s make this a prime metaphor for you in 2027, Aries. I believe that success will emerge as you recognize the invisible connections linking you with allies, teachers, […]",
+    "The post Free Will Astrology appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/06/free-will-astro-scaled.jpg?fit=1024%2C683&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-pswwwthestrangercomianonymousianonymous9",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "I, Anonymous",
+   "author": "Anonymous",
+   "date": "2026-12-31",
+   "url": "https://www.thestranger.com/i-anonymous/i-anonymous-9/",
+   "paras": [
+    "To the people I yelled at for riding bikes on the sidewalk at Volunteer Park: I am sorry. I should not have yelled at you. I should have yelled at the biker who had, not even 30 seconds earlier, flown by me like Luke Skywalker on the speeder bike from Return of the Jedi. I, […]",
+    "The post I, Anonymous appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/ANON121926-02.jpg?fit=1024%2C1024&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-al202612melissaclarkaveryparticularbagel",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Melissa Clark: A Very Particular Bagel",
+   "author": "Rachel Belle",
+   "date": "2026-12-31",
+   "url": "https://www.cascadepbs.org/podcasts/your-last-meal/2026/12/melissa-clark-a-very-particular-bagel/",
+   "paras": [
+    "Prolific writer Melissa Clark has developed hundreds of recipes for The New York Times over the 20 years she's worked there, and she just released her 46th (!) cookbook, The Big Book of Dinner !",
+    "Melissa and host Rachel Belle talk about:",
+    "Ever dreamed of getting a cookbook deal? One of the cookbook industry's best known literary agents, Sally Ekus , joins the show to talk about how it's done! Follow her Substack newsletter to get all of her publishing tips."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/melissa_clark.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-showwhropubliclensepisodecarmelitajxzcwr",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Carmelita",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-31",
+   "url": "https://www.cascadepbs.org/show/whro-public-lens/episode/carmelita-jxzcwr/",
+   "paras": [
+    "In summer 1969, teenage sweethearts Calvin and Poppy buy a beat-up 1956 Chevy Bel Air and grow closer as they restore it together. In 2016, Poppy finds the car once again. Carmelita was co-directed by Christy Stevens and Jake Brinn. The team included executive producer and cinematographer Professor David Mallin, producer Steven Crocker and production designers Ben Burton and Brandon Chin-Yee."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/58d988b2-4b37-4bb4-b8ab-050bb6641b47.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-nstitutionissodifficulttoamend1798674982",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Why the Constitution is so difficult to amend",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-31",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/why-the-constitution-is-so-difficult-to-amend-1798674982/",
+   "paras": [
+    "Why the Constitution is so difficult to amend and how that shapes America"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/f72b9452-44b2-4b66-a1d7-f83f040317a5.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-newshourextrascaliforniastorms1798658438",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "What makes this week's storms in California so dangerous",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-31",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/california-storms-1798658438/",
+   "paras": [
+    "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see 16 inches of rain by Saturday. William Brangham spoke with Matthew Cappucci, senior meteorologist at MyRadar."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/f1d3f2d6-06f0-4c39-bb51-4d69da905cf5.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-sorgshownewshourextrasnewswrap1798669843",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "News Wrap: Ukraine, Russia swap prisoners ahead of ceasefire",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-31",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1798669843/",
+   "paras": [
+    "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/db5e13b5-db69-4c60-96e1-9c34e3fad757.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-er302026pbsnewshourfullepisode1798606801",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "December 30, 2026 - PBS News Hour full episode",
+   "author": "Cascade PBS Staff",
+   "date": "2026-12-31",
+   "url": "https://www.cascadepbs.org/show/newshour/episode/december-30-2026-pbs-news-hour-full-episode-1798606801/",
+   "paras": [
+    "December 30, 2026 - PBS News Hour full episode"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2026/12/3015b5fd-0f39-4ba6-97cf-59327b6b66be.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-wwwnprorg20261231nxs160857502026yearinai",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "2026 was the year that AI became impossible to ignore",
+   "author": "John Ruwitch",
+   "date": "2026-12-31",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+   "paras": [
+    "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-gs1126659greecewoodenboatbuildingfishing",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+   "author": "Demetrios Ioannou",
+   "date": "2026-12-31",
+   "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+   "paras": [
+    "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+    "(Image credit: Demetrios Ioannou for NPR)"
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-aliforniastormjeffreyepsteingooglehacker",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+   "author": "Brittney Melton",
+   "date": "2026-12-31",
+   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+   "paras": [
+    "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-a65peoplekilledavalanchehimalayankashmir",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "author": "The Associated Press",
+   "date": "2026-12-31",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "paras": [
+    "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-tinytweakstohelpyougetbackintoanoldhobby",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "4 tiny tweaks to help you get back into an old hobby",
+   "author": "Malaka Gharib",
+   "date": "2026-12-31",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+   "paras": [
+    "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2F2a%2Faa443b794241adbd6a860f6cf730%2F05-lk-tryagain-extra-3000x2000.png",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-88781fakevinwhiteheadjazzremembrance2026",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+   "author": "Kevin Whitehead",
+   "date": "2026-12-31",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+   "paras": [
+    "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088781",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-propublica-rticlefaithhealingchilddeathsoregonidaho",
+   "srcKey": "propublica",
+   "cat": "local",
+   "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
+   "author": "Audrey Dutton",
+   "date": "2026-12-31",
+   "url": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
+   "paras": [
+    "Dead grass crunches underfoot, wind chimes clink and jangle, and the scent of a nearby mint farm wafts across this hilltop graveyard where so many children are buried. I’ve walked the rows of headstones in rural Idaho’s Peaceful Valley Cemetery many times, documenting the fatal effects of the state’s faith-healing laws .",
+    "Each visit to the cemetery, which belongs to the Followers of Christ faith-healing sect, brings a new revelation. I’ll see an infant’s grave that wasn’t there before. Or I’ll learn from names etched on the back of a headstone that a couple who’d already lost three children had, more recently, lost a fourth. Or I’ll spot a baby-sized mound of dirt marked with nothing but fabric flowers.",
+    "One question hangs over the grounds every time: How could a parent choose to watch their child slowly die in their arms?",
+    "That question has haunted me for more than a decade as an Idaho journalist, as I learned about deaths within the Followers of Christ and the many failed attempts to require lifesaving medical care for children in the sect. It nagged at me as I read coroner reports, watched body-camera footage, scoured parents’ social media accounts, interviewed former Followers and queried experts in child loss.",
+    "The growing number of graves at Peaceful Valley made little sense. Most everyone who interacted with Followers, including former members, described them as loving parents who want what’s best for their kids, not callous people who don’t care whether their children suffer. During my reporting for this year’s series “By Faith Alone,” I tried to square the apparent contradiction.",
+    "I didn’t find an answer in Idaho. I found it in a retired district attorney’s living room in a suburb of Portland, Oregon.",
+    "While I was making visits to the Followers of Christ cemetery in Idaho, a journalist in Portland had been visiting Carus Cemetery, a resting place used by an Oregon City branch of the same faith-healing sect.",
+    "Noelle Crombie of The Oregonian immersed herself in the Followers’ world as she worked on a story about one family’s journey out of the church and into the world outside. They’re now raising a girl whose life was saved after law enforcement officers demanded the baby’s biological parents take her to the hospital for medical care. Unlike in neighboring Idaho, parents in Oregon can be prosecuted for not providing their children with lifesaving treatment.",
+    "What Crombie saw in that graveyard was very different from what I was seeing in Idaho. Unlike in Idaho’s Peaceful Valley, the headstones revealed a shift in the past 20 years.",
+    "Followers of Christ churches for more than a century have taught that medical care is a sin, a lapse in faith that puts man above God. Parents who sought a doctor’s help risked being shunned by the congregation and estranged from their families.",
+    "For decades, both Idaho and Oregon shielded faith-healing parents from civil or criminal consequences when their children died for lack of medical care. Parents who weren’t part of a faith-healing religion could lose custody or be jailed for medical neglect, but parents who belonged to the Followers and similar religions were exempt. They could bury child after child.",
+    "News coverage of children dying in the Oregon City, Oregon, congregation during the late 1990s moved state lawmakers to act. They heard arguments for parental rights and religious freedom but decided in the end that those rights don’t cancel out a child’s welfare. So Oregon let prosecutors criminally charge all parents whose children died preventable deaths, even those who believed treatment ran counter to their religion.",
+    "The change did not eliminate child deaths among the Followers, but such deaths became the exception.",
+    "Since an Oregon jury first convicted a faith-healing parent in 2009, the number of new child burials in Carus Cemetery has averaged out to one every six years. Before that, the average since the 1960s was a death every one to two years.",
+    "That was a stark contrast with what continues to happen in Idaho, where the law has not changed. Children are interred nearly every year in Idaho’s Peaceful Valley Cemetery: four in 2025 alone. At least 15 children from Followers families have died of treatable conditions since 2015 , according to experts who reviewed death records for ProPublica.",
+    "The turning point for Oregon came after John Foote took office as the elected Clackamas County district attorney in 2001.",
+    "The county is home to the state’s largest Followers congregation, which gathers twice a week in a plain beige building in Oregon City.",
+    "When Foote started on the job, he’d thought it only fair to put the church on notice, he told me, given that Followers parents hadn’t faced prosecution before. He sent deputy DAs to meet with church elders, who listened and nodded as the attorneys told them the law was different now and Foote’s office intended to enforce it.",
+    "Several years passed, until one child — then another and another — died in the Oregon City congregation. Foote and his deputies made the decision to take the cases to trial. Juries convicted parents in three deaths that occurred from 2008 to 2009 and in the 2010 case of an untreated, massive growth covering a toddler’s left eye. (In one death, the jury acquitted the mother but convicted the father.) The sentences included jail or prison. Judges now also had the ability to compel medical care for a parent’s other children, including any born during the parents’ sentences and probation.",
+    "Still, Foote was frustrated. The prosecutor’s goal wasn’t to punish parents. He wanted to keep children from dying in the first place.",
+    "Marshall Phillips was raised in the Followers of Christ, which forbids medical care. When his son fell gravely ill, he took him to the hospital. That choice set him on a yearslong journey, one that would eventually lead him away from the only life he’d ever known.",
+    "Foote got his hands on a church directory. He sent letters to every household.",
+    "“We know that you care deeply about your children and your faith. We understand that the tradition of not using medical care to help your children goes back a long time in the history of your Church,” Foote wrote in the April 2010 letters. “But we also believe you want to do the right thing and that you want to protect your children from illness and death whenever possible.”",
+    "Phone calls started coming in to Foote’s office. The parents weren’t calling to protest. They wanted to know whether they’d face charges if they didn’t take their sick child to the doctor.",
+    "“We were providing the cover for them to make a decision to protect their child. They could blame us,” Foote realized. “No good parent wants to watch their child die. Nobody does. And they weren’t any different.”",
+    "The Followers don’t readily talk about their faith with outsiders. When I reached out to parents and church midwives for stories in this series, none of them wanted to talk, and few responded at all.",
+    "But in Oregon, Foote and other law enforcement officers in Clackamas County gained rare insights over the years into how the Followers thought and how they were reacting to the new law.",
+    "One such window opened after the death of a 16-year-old boy in a Followers family in 2008.",
+    "Jim Band was an Oregon City detective tasked with investigating the death, which was caused by a treatable urinary tract blockage. When he got a chance to interview the parents, Band took the opportunity to ask: What did they fear would happen if they’d taken him to the doctor?",
+    "“People won’t talk to you for a while,” he remembers the boy’s father saying. “They’ll stop taking your calls.”",
+    "The driving concern wasn’t risk of damnation. It was the threat of losing the congregation that made up their world.",
+    "“That was sort of the beginning moment for me of realizing that this is groupthink,” he said.",
+    "(The father couldn’t be reached for comment on Band’s recollection.)",
+    "While Band was investigating the boy’s death, another revelation emerged. A member of the church quietly approached Band and offered to give him information about life on the inside.",
+    "The two met in secret, away from Oregon City. What Band learned from the informant surprised him. Parents had begun to “broadcast” to fellow congregants their plans to visit the doctor, Band said, framing medical care as forced compliance rather than a clandestine lapse in faith.",
+    "Band’s sense of what the parents were communicating was this: “Dammit, we don’t want to, but, you know, those damn authorities.’”",
+    "Nathan Kangas, an unofficial elder in one of Idaho’s four Followers of Christ churches, told me this year that if Idaho’s law changed, some church members might take their children to the doctor — but only because they’d fear prosecution, not because they’ve been looking for an excuse to do it all along. Kangas also predicted that most Followers would disregard the law, “because if you decide then to start to obey man instead of God, how is that going to please God?”",
+    "But former members of congregations in Idaho have described for me the lengths to which some parents go to get themselves and their kids medical care without their church community finding out: a doctor’s appointment tacked onto an out-of-town trip, for example.",
+    "Medical liens, court records and obituaries meanwhile confirm that many Idaho members of the Followers of Christ sect do get medical care for themselves as adults. Since the 1950s, not a decade has gone by without multiple adults in the church leaving behind a paper trail of their own healthcare, I have found.",
+    "People in Idaho have tried to make the kind of change Oregon did two decades ago. Child advocates, former members of the Followers of Christ, a sheriff whose deputies respond to children’s death scenes, a former Idaho attorney general, and the state’s child death review team all have pushed to roll back Idaho’s permissive faith-healing laws since the early 2010s."
+   ],
+   "img": "https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-3x2_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1149",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-patagoniakristompkinsdougnationalparksai",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "author": "Adam Popescu in Patagonia, Chile",
+   "date": "2026-12-31",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "paras": [
+    "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape",
+    "The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, wincing from a recent motorcycle accident. Now he cannot stop beaming as he points out a volcano and repeats with gallows humour over the Cessna 206 ’s radio: “How many times, Kris?”",
+    "“Too many,” replies Kris Tompkins, the 76-year-old American woman sitting a row behind him."
+   ],
+   "img": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-filterus2026dec31readersfavoriteproducts",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The 10 things our readers bought most in 2026 - from German knives to a butt cushion",
+   "author": "Lauren Gould",
+   "date": "2026-12-31",
+   "url": "https://www.theguardian.com/thefilter-us/2026/dec/31/readers-favorite-products",
+   "paras": [
+    "Our editors have recommended thousands of products. These are the 10 most popular of all time",
+    "Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things",
+    "Is the shopping cart a window into the soul? Probably not. But as self-proclaimed product geeks, we still wanted to know which of our thousands of recommendations our readers love most.",
+    "Would it be the techy self-heating mug beloved by Filter commissioning editor Karen Yuan? Or would the adjustable pillow we called “perfect” come out on top? Below, we consulted the purchasing data we have access to, revealing our readers’ 10 favorite products of all time."
+   ],
+   "img": "https://i.guim.co.uk/img/media/09352993c257847b1b7d9513f4c3a3401721370e/0_0_2319_1856/master/2319.jpg?width=140&quality=85&auto=format&fit=max&s=112242f91f7b13e23762067f101c7671",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-aranteeofahappyendingbutimhereforthesnow",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
+   "author": "Rebecca Shaw",
+   "date": "2026-12-31",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
+   "paras": [
+    "I watch the genre because I like detective shows, yes. But a larger part of the reason is the scenery",
+    "Get our weekend culture and lifestyle email",
+    "After some years of only occasionally dipping my toes in, I recently took the full plunge into the icy waters of Scandi noir. You’re probably already aware (especially if you have some knowledge of words) but Scandi noir refers to crime shows that come out of Scandinavia.",
+    "From there I swam further, a television nomad, shivering my way into Nordic noir, which is neither a fancy perfume nor quite the same as Scandi noir, in that it encompasses even more northern European settings. (A fun rule to learn to impress people at parties is that all Scandi noir can be considered Nordic noir but not all Nordic noir is Scandi noir.)"
+   ],
+   "img": "https://i.guim.co.uk/img/media/3a3f65fce720615431a009039cf828fe461892e5/394_0_3937_3150/master/3937.jpg?width=140&quality=85&auto=format&fit=max&s=f62c14c340f9242436bfeac95a86c454",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-iancomusnews2026dec31blackbearcalifornia",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Black bears are everywhere in California. Can we all live together?",
+   "author": "Gabrielle Canon",
+   "date": "2026-12-31",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/black-bear-california",
+   "paras": [
+    "There’s a surprising history behind how the bears arrived in southern California. Now human encounters are on the rise",
+    "The bear delicately lifted the heavy cover and plunged his face into a Los Angeles-area hot tub almost as if he knew exactly what he was doing. Perhaps, he did.",
+    "A tracking collar strapped snuggly around his neck, visible in the cellphone footage taken by a resident of the southern California suburb on a crisp sunny afternoon in early December, was a telltale sign that the five-year-old male had interacted with human environments before."
+   ],
+   "img": "https://i.guim.co.uk/img/media/75103e90b75b24a4dc43bfef5835212ff5c9f07f/159_383_1481_1185/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=c8910acbdc088492ef126ba1142100f8",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-e2026dec31theguardianusbestillustrations",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Guardian US’s best illustration of 2026",
+   "author": "Guardian US design team",
+   "date": "2026-12-31",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/31/the-guardian-us-best-illustrations",
+   "paras": [
+    "From a Maga-lib meet-cute to the end of the world, the Guardian US design team shares its favorite illustration commissions of 2026",
+    "To share your work please send portfolios to illustration.portfolios@theguardian.com",
+    "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle"
+   ],
+   "img": "https://i.guim.co.uk/img/media/b50420954335a73562037a3432a2d2d2bce4207c/125_0_2250_1800/master/2250.jpg?width=140&quality=85&auto=format&fit=max&s=84d7a0a57e4fbe1da0d0a08d9ad9072b",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-worstussportsmedia2026yearinreviewawards",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "The best, worst and weirdest of American sports in 2026",
+   "author": "Ella Brockway, Gabriel Baumgaertner, Claire de Lune, Beau Dure, Lee Escobedo, Bryan Armen Graham, Andrew Lawrence, David Lengel, Nicholas Levine, Jeff Rueter, Leon Sonkin and Karim Zidan",
+   "date": "2026-12-31",
+   "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+   "paras": [
+    "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sports",
+    "For every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. With the more conventional end-of-year honors largely accounted for, we’ve taken a somewhat broader view, recognizing everything from cathartic comebacks, improbable love stories and acts of sporting decency to petty feuds, craven profiteering and spectacular lapses in judgment. Here are our yearbook superlatives for the best, worst and weirdest of the past 12 months."
+   ],
+   "img": "https://i.guim.co.uk/img/media/d5ca60613e2a5a32247e588a6c0fdc240d64ffaf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61c7fb45c49cf8abf4b86eff3673fad3",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescwlyy8dexke3oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "author": "",
+   "date": "2026-12-31",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eoscqe882jrwwweoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "'This is no way to live': Cubans call for change after US strikes",
+   "author": "",
+   "date": "2026-12-31",
+   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Cubans in Havana tell the BBC about what change they wish to see in their country."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc5wyy0elmz9yoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Child killer Mary Bell has died",
+   "author": "",
+   "date": "2026-12-31",
+   "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc39ww88kpjproatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "author": "",
+   "date": "2026-12-31",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescrvgg8jelg1xoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "author": "",
+   "date": "2026-12-31",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescr622xg3x9z9oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "author": "",
+   "date": "2026-12-31",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
   {
    "id": "f-geekwire-ndpoliticalclashesandbuyoutsforthousands",
    "srcKey": "geekwire",
@@ -198,132 +895,6 @@
    "annos": null
   },
   {
-   "id": "f-geekwire-msnapchatsettlementoveryouthsafetyclaims",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Washington state to receive $9.6M in $337M Snapchat settlement over youth safety claims",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-30",
-   "url": "https://www.geekwire.com/2026/washington-state-to-receive-9-6m-in-337m-snapchat-settlement-over-youth-safety-claims/",
-   "paras": [
-    "Washington state will receive about $9.6 million as part of a $337 million multistate settlement with Snap , resolving allegations that the company designed Snapchat to hook young users and misled the public about the app’s dangers.",
-    "Under the agreement, announced Wednesday by Attorney General Nick Brown and 37 other attorneys general, teens ages 13 to 17 will have a default limit of 90 minutes a day on Snapchat, not counting messaging. Feeds will be blocked by default from midnight to 6 a.m., and loosening the restrictions will take a supervising parent’s approval.",
-    "Teens’ chats will be kept for at least seven days unless they or a parent change the setting, and either can turn off Snapstreaks. Snap must also build a tool that blurs potential nudity in teens’ messages.",
-    "Most of the changes, including the time limits, must be in place by Aug. 1, 2027. Snap has until February 2028 for the chat retention and Snapstreaks requirements, and until August 2028 for nudity blurring.",
-    "“Snapchat’s disregard for safety has exposed teens to unwanted sexual contact from strangers, connected them with drug dealers, and hijacked their attention with addictive features,” Brown said in a news release.",
-    "“This agreement with Snap builds on our previous settlement with Meta and shows we will keep fighting to make sure the social media industry puts our children’s health and well-being ahead of the companies’ own profits,” Brown added.",
-    "The deal comes four months after Meta agreed to a $17.1 billion multistate settlement over claims that it designed Facebook and Instagram with addictive features that harmed youth mental health. Washington’s share of that agreement is at least $237 million and could reach nearly $339 million over the next decade.",
-    "The Snap deal alone doesn’t trigger the additional money, according to the Attorney General’s Office. TikTok and YouTube would have to agree to similar terms, platform changes, and payments.",
-    "Many of the Snapchat requirements mirror those Meta accepted, including overnight blocks, school-hour notification limits, hidden “like” counts, restrictions on beauty filters, and an independent auditor for five years. Meta’s deal set a two-hour combined daily limit for Instagram and Facebook.",
-    "The Snap agreement also puts pressure on two other major platforms. If TikTok and YouTube adopt comparable terms, the daily limit on each platform would drop to 60 minutes for 10 years, according to the Attorney General’s Office.",
-    "The investigation by the states found that Snapchat’s disappearing messages, and the ease with which young people can be connected to bad actors, made the app a hub for unsafe and illegal conduct. The attorneys general also raised concerns about Snapchat recommending strangers to teens as “friends” and lacking technology to detect and blur potential nudity in messages.",
-    "Washington’s complaint alleges that Snapchat’s sign-up screen pre-fills a birth date that makes new users 18, contributing to teens being misclassified as adults. It also cites a 2025 report from the nonprofit Thorn in which 37% of young people who had experienced sextortion said the threat occurred on Snapchat, more than on any other platform.",
-    "The settlement also resolves allegations that Snap failed to respond appropriately when law enforcement sought information about crimes against children. The company agreed to improve its cooperation with investigators and provide more information and context when responding to those requests. Snap said it will respond to non-urgent subpoenas within 10 days, and to court orders and warrants within 14.",
-    "“Today’s agreement introduces stronger protections for teens and more control for parents,” Snap general counsel Zachary Briers said in a news release . He said the company will continue working with additional states to extend the protections nationwide.",
-    "Snap put its total payment at about $350 million, a figure that includes a separate agreement with Nevada, and said it could reach about $500 million if all remaining states and territories join.",
-    "In a regulatory filing , the company said the settlement is not an admission of liability or wrongdoing.",
-    "Washington filed its complaint and a proposed consent decree Wednesday in King County Superior Court. The state won’t receive its first payment, about $1.18 million, until a judge signs off. The Attorney General’s Office said it expects that to happen “in due course.”",
-    "Washington’s $9.6 million will be paid over eight years. The agreement lets the attorney general spend it on any lawful purpose. It suggests uses such as youth crisis lines, mental health programs, after-school activities, and phone-free school zones, and also allows it to cover legal costs. Mike Faulk, deputy communications director for the Attorney General’s Office, said leadership is still discussing how to use the funds.",
-    "The agreement adds to a string of settlements for Snap this year. The company has resolved four personal injury cases over social media addiction claims, starting with one in January, along with a Kentucky school district’s lawsuit in May, The New York Times reported . It still faces thousands of personal injury cases in Los Angeles, and Florida, Kansas, Louisiana, and Utah have sued separately and are not part of Wednesday’s deal.",
-    "Snap, based in Santa Monica, Calif., has had a Seattle engineering center since 2015. In March, it acquired assets from Seattle-based Rec Room as the social gaming company announced it was shutting down. Two weeks later, Snap cut 95 jobs across its offices in Bellevue, Seattle, and Vancouver, Wash., as part of a restructuring that eliminated about 1,000 positions companywide."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/snapchat.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-peryachtsandappsbuiltbyjustabouteveryone",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Geeking out in Seattle: The year of Jimothy, superyachts and apps built by just about everyone",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-30",
-   "url": "https://www.geekwire.com/2026/geeking-out-in-seattle-the-year-of-jimothy-superyachts-and-apps-built-by-just-about-everyone/",
-   "paras": [
-    "A short-spined raccoon became a viral star, a tech billionaire’s 387-foot superyacht drew gawkers to Lake Union, and AI helped everyone from fifth graders to a 77-year-old build the apps they wanted. It was a good year to be a geek in Seattle.",
-    "Not everyone was looking for more screen time. For every new app, there seemed to be someone leaving tech to pour coffee or juggle soccer balls for a living.",
-    "That mix is what GeekWire’s Geek Life section is all about: the hobbies, side projects, sports, movies and occasional wild animals that make life around here more interesting. Here’s a look back at some of our favorites from 2026.",
-    "Jimothy mania: Seattle’s favorite raccoon inspired tattoos, songs, a Mariners mascot and an 8-bit video game . He also did some good: A painting of Jimothy set off a chain of corporate matching gifts, led by Amazon, that raised more than $270,000 for the Ballard Food Bank.",
-    "Yacht watching: Mark Zuckerberg’s $300 million Launchpad moored on Lake Union in May, and its $100 million support vessel, Wingman , docked across town. A month later, Zen , a $200 million yacht reportedly owned by a Chinese billionaire, slipped through the Ballard Locks.",
-    "Ferry tales: Architect Gino Palileo’s first job in Seattle was at an ice cream shop at the ferry terminal. Years later, he turned his love of the boats into detailed 3D-printed models of Washington’s Olympic-class ferries.",
-    "Swipe left on apps: Friends of Amazon engineer Reid Miller skipped Tinder and Hinge and papered Ballard with “DATE OUR FRIEND” flyers that pointed to DateReid.com . A Reddit post about the flyers brought in at least 13 applications in a day.",
-    "Class project: Students at a Redmond elementary school used GitHub Spark to create a Braille 3D Generator , which turns text into printable, tactile models. Their teacher, who runs Microsoft’s AI for Good Lab, didn’t know the tool could do that. “When I saw the output, I was like, ‘wow,'” Juan Lavista Ferres said.",
-    "Brotherly love: Scott Toney can’t code, but he’s using Claude to finish Hobbyful , an app his late brother Marc dreamed up to help people make friends through shared hobbies. It launches Feb. 24, on what would have been Marc’s 32nd birthday.",
-    "Snow job: Microsoft designer Jeremy Sanford didn’t fully trust ski resorts’ snow numbers, so he made Pow Pow , an app that gives blunt reports on more than 200 resorts. A 5 on its “Pow Rating” means call in sick.",
-    "Meet Fred: Retired software founder Bill Wrenn wanted a better way to comment on the food at his Bellevue senior living community. His answer was Fred , an app that more than 110 residents now use to check menus and look up neighbors. “There’s a significant number that call me Fred,” Wrenn said.",
-    "Taking it offline: Krystal Graylin left Microsoft and Lucy Kong left EY to open Offline Coffee Co. on Capitol Hill, though neither had worked professionally as a barista. “I cried five or more times the first week we were open, because I was so stressed but also I was so happy to see all the people in here,” Graylin said.",
-    "Off leash: Tableau vet Eric Howard now exercises dogs for a living, riding a Onewheel while they sprint alongside. His business, Dog Tired , has logged about 5,000 runs and 17,000 miles. “I show up and I’m like the Beatles,” he said.",
-    "Having a ball: Cory Black got his start at 14, when his dad offered him $100 to juggle a soccer ball 100 times with his feet. The former Facebook engineer went on to tour with a circus, and this year he won bronze at the International Jugglers’ Association Championships .",
-    "Glow up: Agnes Kim sensed layoffs coming at Xbox, so she spent nights and weekends creating ViaJiin , a Korean skincare startup. She announced it on LinkedIn two days after losing her job in July.",
-    "Bonding over Bond: Robert Pattinson is the new 007 , and Jeff Bezos said he was “heavily involved” in the casting. My mom, a longtime Bond fan, wasn’t consulted. “No way … not sexy enough for me,” she texted.",
-    "Hail yes: After a string of duds, Amazon MGM Studios got its best opening weekend ever with “Project Hail Mary.” The sci-fi epic starring Ryan Gosling pulled in $80.6 million.",
-    "Sign of trouble: An Oregon theater promoted the “Melania” documentary with a marquee that read, “To defeat your enemy, you must know them.” The manager said Amazon was upset enough to pull the film .",
-    "AI drama: Nicolas Cage said he probably won’t work with Amazon again after refusing to sign an AI waiver for “Spider-Noir.” The studio also dropped “Artificial,” a nearly finished film about OpenAI CEO Sam Altman, months after Amazon announced a $50 billion investment in the company.",
-    "Out of this world: A KEXP video of Angine de Poitrine , a Canadian duo in polka-dot costumes and long-nosed masks, had topped 6.7 million views by early April. “First time I’ve been proud to be human in weeks,” one commenter wrote.",
-    "Make it Monet: “The only Claude you need is Monet,” read one of the Seattle Art Museum billboards that poked fun at tech ads and urged people to look up from their screens.",
-    "Brain waves: AI artist Refik Anadol used the Allen Institute’s map of a speck of mouse brain to create “Living Connectome,” a digital painting that redraws itself each time researchers correct the map. “When an artwork learns from us, who is shaping whom?” he asked.",
-    "Good grief: A Starbucks photo of Snoopy mugs was real, but it got flagged as AI anyway. The culprit, according to a Starbucks photographer, was AI-powered editing tools in Adobe software. The company has since announced a setting to turn off generative AI in Photoshop and Lightroom.",
-    "New owners: Bill Gates wasn’t interested and rumors about Mark Zuckerberg and Tim Cook were quickly shot down. The Seahawks ultimately went to the family of Silicon Valley investor Vinod Khosla, with Seattle tech vet and longtime season ticket holder Sunny Gupta among the co-owners. “I’m the 12th man,” Gupta said.",
-    "My losing bid: Before the sale, Seahawks fan Abel Charrow vibe coded a tongue-in-cheek site asking fans to pitch in on a $12 billion offer. I signed up for a share , which put me on the hook for about $79 million. I never had to pay up.",
-    "Shake it up: Ahead of January’s playoff game against the 49ers, the Pacific Northwest Seismic Network wired Lumen Field with six seismometers to record how much the crowd could move the earth.",
-    "Spin doctor: HBO’s “Hard Knocks” geeked out on quarterback Sam Darnold’s spin rate , which it clocked at 639, compared with a league average of 570. Darnold said throwing a tight spiral is something he’s always been “kind of a geek about.”",
-    "Garage band: AWS developer advocate Darko Mesaros can’t fit a car in his Maple Valley garage because it’s packed with vintage computers . He owns more than 100 and has wired a 1984 teletype to an AI coding agent. “It’s a hobby, but it’s also a problem,” he said.",
-    "House of cards: Tim Clothier’s collection of about 7 million trading cards once partially blocked his living room view of Mount Rainier. He and Matt Lubbers co-founded Gradient , a Renton startup whose robots can process up to 100,000 cards a day.",
-    "Chip mystery: Bellevue electronics recycler Tyler Rivers saved a trove of rare aerospace hardware from the shredder, including an experimental 1977 microprocessor, then set out to learn where it came from.",
-    "Train of thought: After Amazon laid him off, engineer Michael Benedict turned a birthday gift for his transit-loving wife into Seattle Transit Live , a $219 circuit board map that tracks trains, ferries and more in real time."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/geek-life-2026-composite.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-wwgeekwirecom2026anthropicaipiracypayout",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending",
-   "author": "Alan Boyle",
-   "date": "2026-12-30",
-   "url": "https://www.geekwire.com/2026/anthropic-ai-piracy-payout/",
-   "paras": [
-    "Is a check from Anthropic just recompense for having my longest literary work stolen and used for training artificial intelligence? Or is it a mere trifle for a $2 trillion AI titan?",
-    "Either way, I’ve cashed the check: The $1,101.78 payment represents most of my share of a $1.5 billion settlement that penalized Anthropic for using a purloined database of books to train its Claude chatbot. Among the 482,460 works covered by last year’s class-action settlement was “The Case for Pluto,” my 2009 book about Pluto and the planethood debate.",
-    "I’m not the only one cashing checks: More than 130,000 claims have been filed in the case , covering nearly 450,000 books. Two rounds of payments have been sent out by Seattle-based JND Legal Administration , which administers the claims process.",
-    "Nancy Kress, a Seattle-based science-fiction author, has more than a dozen novels on the Anthropic piracy list — and she has already received payments for most of them. I asked her how she felt about the compensation she’s getting.",
-    "“I have two minds about this,” she told me. “In one sense, it’s found money. In another sense, I really don’t think that Anthropic — which is a billions-of-dollars company — paid us enough. But I think the lawyers who are handling the claims probably got the best deal they could. I’m neither happy with it or unhappy with it. It’s just sort of a fact of life.”",
-    "The legal saga behind the payments was years in the making. It all started around 2008 when Russian scientists created a shadow database of pirated works known as Library Genesis, or LibGen. Other shadow libraries followed, including Pirate Library Mirror and Books3 .",
-    "When AI companies began developing large language models to process written text, they needed terabytes of text for training — and they looked for inexpensive ways to get that raw material. Shadow libraries served as a readily available but legally shady source.",
-    "In 2024, a trio of authors filed a class-action suit against Anthropic, alleging that hundreds of thousands of copyrighted works were being used illegally for AI training. The lawsuit didn’t register with me when it was filed, but I took note when The Atlantic published the results of an investigation into AI copyright piracy in March 2025. When I found “The Case for Pluto” in The Atlantic’s database of LibGen titles , I saw it as a badge of honor — but nothing more.",
-    "It dawned on me that there might be something more when a settlement was reached that summer. JND opened up an online portal for filing claims in October 2025, and I rushed to get “The Case for Pluto” on the list.",
-    "In my haste, I missed the fact that the book’s publisher, John Wiley & Sons, had sold its rights to my book and about 1,500 other titles back in 2013. It took a couple of months to track down who exactly held the rights. Once I figured out that it was Tennessee-based Turner Publishing, I asked the company about the process for splitting the $3,000 settlement payment.",
-    "“Turner will handle filing all claims, so there is no additional work you will need to do here,” the company’s chief financial officer told me in an email. As a journalist, I didn’t take her word for it. I went ahead and filed a second claim, this time with Turner as the publisher.",
-    "I settled on the default 50-50 split as the easiest course: $1,500 for me, and $1,500 for Turner Publishing. I asked JND’s administrators to consolidate everything into one claim, but it wasn’t that easy. The duplicate claim haunted me for months. It didn’t help that the online portal didn’t immediately update my claims with revisions — a bug that bothered Kress as well.",
-    "Kress said she called the portal’s administrators six times to straighten out her claims. During one phone call, she told a staff member that the software wasn’t up to snuff. “She said, ‘It’s not. It’s not good software,'” Kress recalled. “That, I think, was a source of a lot of frustration for a lot of people.”",
-    "Fortunately, Turner Publishing agreed with me on the 50-50 split. But because of my duplicate claim, JND’s software determined that Alan Boyle was fighting with Alan Boyle over the distribution of the proceeds. As a result, I missed the cutoff for the first round of payments.",
-    "Finally, this October, I found a way to delete the duplicate — and the payment went through for a mass mailing that was sent out during the week of Dec. 14.",
-    "The check showed up in my mailbox last week, like an early Christmas present.",
-    "Although my bank account is now richer by $1,101.78, the bigger story surrounding AI copyright still has a lot of plot threads hanging loose. The check I received is only a little more than 70% of the $1,500 I’m due. The rest is to be paid out after Anthropic delivers the final installment of funding in the wake of last month’s $81 billion initial public offering .",
-    "Some payments will be held in limbo until authors and publishers sort out disputes over who gets how much money. During one of her phone calls with the fund’s administrators, Kress asked about a case where her audiobook publisher was claiming 100% of the $3,000 at issue. Her contact said a special master would rule on any disputes that couldn’t be resolved by the parties themselves .",
-    "“I said, ‘When will that happen?’ And she said, ‘I have no idea. It will be months from now,'” Kress recalled. “Once again, I pointed out that I didn’t think the software was very good about this. And once again, she agreed with me.”",
-    "The hassle over percentages is one reason why GeekWire contributor Frank Catalano decided against pursuing a claim, even though he’s listed as a co-author of one of the pirated books . At first, the publisher and multiple authors sought shares that totaled 200%.",
-    "“The claims still total 200% now, but wow, I’m suddenly included for 5.55%. How generous,” he told me in an email. “It wasn’t, and still isn’t, worth digging through contracts and copies of the compilations on my shelf to calculate a fair share. … It ain’t worth the effort for what I currently calculate as $166.50.”",
-    "Even though he’s taking a pass, Catalano said it’s important for authors to keep up the fight against AI piracy. “Authors who feel very strongly about the integrity of their words and their work should continue to pursue this type of claim, so they are not treated as just commoditized raw material for AI engines,” he said.",
-    "I share that concern — and so does Nancy Kress. The size of the payment isn’t really the point.",
-    "“I’m happy to have a little Christmas bonus, but it’s a little bit scary to consider how authors are going to be confronting this in the future when things really take hold,” Kress told me. “I don’t think they paid us enough. I really don’t. We were essentially providing free educational materials to these AIs. Having been a teacher at several levels, I know that educational materials are not cheap, and they basically stole them.”",
-    "The Anthropic case is the first of its kind to make its way through the courts, but it won’t be the last. Meta is facing multiple lawsuits relating to alleged AI piracy. OpenAI and Microsoft are in the midst of similar legal battles , including a lawsuit filed by The Seattle Times and Newsday . In September, Justice Department lawyers filed a brief siding with OpenAI and Microsoft, arguing that the courts should take a permissive view of fair-use policy when it comes to AI.",
-    "Even if authors and publishers win fresh rounds of compensatory payments for pirated works, new strategies could get around the current legal barriers. Amazon , Anthropic and Meta have reportedly turned to purchasing tons of books, scanning them for AI training data, and destroying them in the process. Some court rulings suggest such operations might be permitted as fair use .",
-    "Kress told me that the rise of AI authorship would be a “disaster” for flesh-and-blood authors.",
-    "“At the moment, publishers are resisting publishing AI, though some of them are not,” she said. “The AI-written novel is going to be cheaper, and many readers will be satisfied with it. Readers who are interested in formulaic fiction are going to be equally as satisfied with what they get from AI as what they get from real authors.”",
-    "Kress doesn’t think AI-generated books will ever be as good as a thoughtful work written by a skilled author. “But I think the lower end of the market is going to be taken over by AI,” she said. “And when I say ‘lower,’ I don’t necessarily mean in sales. There are some awfully big sales for some formulaic space operas, Harlequin romances, stuff like that.”",
-    "In the years ahead, history books will surely chronicle the rapid spread of AI in culture and the creative arts. For the sake of the species, I just hope they’re written by humans rather than machines."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/261229-pluto-1260x945.jpeg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-etransitblogcom20261230annualroundup2026",
    "srcKey": "stb",
    "cat": "transit",
@@ -342,23 +913,6 @@
    "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/08/500000comments.jpg?resize=444%2C333&ssl=1",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-view2026capitolhillsmostimportantstories",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "CHS Year in Review 2026 | Capitol Hill’s most important stories",
-   "author": "CHS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.capitolhillseattle.com/2026/12/chs-year-in-review-2026-capitol-hills-most-important-stories/",
-   "paras": [
-    "In the same way an unexpectedly long fluorescent-lighted hallway is unsettling, it might just be that 2026 was a liminal year — a transition more than a destination, things undone more than things completed. There are plenty of examples on and around Capitol Hill. But, yes, in glimmers of hope, there were also accomplishments and new directions in the neighborhood.",
-    "Below, here is a look back at a few of those liminal spaces in the year that was on CHS and the most important stories of 2026. ROASTERY REDEVELOPMENT: Few blocks on Capitol Hill captured 2026’s sense of transition quite like the corner of Melrose and Pike. What began as a bustling coffee destination sits squarely in that in-between state: … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -404,6 +958,40 @@
    "annos": null
   },
   {
+   "id": "f-chs-view2026capitolhillsmostimportantstories",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "CHS Year in Review 2026 | Capitol Hill’s most important stories",
+   "author": "CHS Staff",
+   "date": "2026-12-30",
+   "url": "https://www.capitolhillseattle.com/2026/12/chs-year-in-review-2026-capitol-hills-most-important-stories/",
+   "paras": [
+    "In the same way an unexpectedly long fluorescent-lighted hallway is unsettling, it might just be that 2026 was a liminal year — a transition more than a destination, things undone more than things completed. There are plenty of examples on and around Capitol Hill. But, yes, in glimmers of hope, there were also accomplishments and new directions in the neighborhood.",
+    "Below, here is a look back at a few of those liminal spaces in the year that was on CHS and the most important stories of 2026. ROASTERY REDEVELOPMENT: Few blocks on Capitol Hill captured 2026’s sense of transition quite like the corner of Melrose and Pike. What began as a bustling coffee destination sits squarely in that in-between state: … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-chs-pitolhillwasreplicabbguninvestigatorssay",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "Weapon in fatal police shooting on Capitol Hill was replica BB gun, investigators say",
+   "author": "Justin Carder",
+   "date": "2026-12-30",
+   "url": "https://www.capitolhillseattle.com/2026/12/weapon-in-fatal-police-shooting-on-capitol-hill-was-replica-bb-gun-investigators-say/",
+   "paras": [
+    "Investigators say the man Seattle Police Department officers shot and killed inside a Capitol Hill apartment building was holding a CO2-powered BB gun modeled after a Glock semi-automatic handgun. The Independent Force Investigation Team, a team of 14 King County law enforcement agencies that excludes Seattle Police says the replica weapon was recovered at the scene after the December 15th shooting. Investigators continue to collect evidence, conduct interviews, and review body-worn camera footage.",
+    "The two SPD officers who opened fire are on paid administrative leave pending the outcome of the investigation. The investigation team says it is making weekly updates in the case. The fatal shooting took place inside Aspen Terrace at 1717 Belmont Avenue, a low-income, 89-studio re-entry facility … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
    "id": "f-stranger-ghtvintageisthemostmagicalstoreinseattle",
    "srcKey": "stranger",
    "cat": "arts",
@@ -438,433 +1026,20 @@
    "annos": null
   },
   {
-   "id": "f-stranger-ttpswwwthestrangercommusictourdetriomphe",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Tour de Triomphe",
-   "author": "Words and Photos by Zookraught",
+   "id": "f-kuow-UFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle staff delivered safety to South Park during king tides, locals say",
+   "author": "",
    "date": "2026-12-30",
-   "url": "https://www.thestranger.com/music/tour-de-triomphe/",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUMzN2FCN3dDMHdOTnhuSmUxUXc0NmdlLVF2UEZoNE9fSlRDYXlyNWgzMXhuRXJWbzlPUHE4SFBiM2NEQkxodmowYUhrMGtKYU5ieUxOY1NPbjVQd1hzRXoxcDg3RUtNbFVuZFVWZ0F5Tk9WTmdkQnY0UTVvd1BVNjZjUlF6THQxM3VXM0J2ZU1EVHZ2aFMtNUFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQ?oc=5",
    "paras": [
-    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. Zookraught is one of the most exciting bands in Seattle. With every show, they pull more people aboard the Zooktrain, luring curious onlookers in with […]",
-    "The post Tour de Triomphe appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Zookraught.jpg?fit=1024%2C670&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-comthecomplimentsissueraincityfitforever",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Rain City Fit Forever",
-   "author": "David Quantic",
-   "date": "2026-12-30",
-   "url": "https://www.thestranger.com/the-compliments-issue/rain-city-fit-forever/",
-   "paras": [
-    "Imagine the movie Backrooms but instead of an M.C. Escher-inspired retail space, it’s an average-looking storefront on Capitol Hill that features a labyrinth of lofts and open spaces with exercise machines and weights from the island of misfit gym equipment. Occasional cat decals and pride flags adorn the walls. Ever wonder where the old Rancho […]",
-    "The post Rain City Fit Forever appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Rain-City-Fit2-copy.jpg?fit=1024%2C705&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-coastalunitepisodethebullkilledherhiq0ow",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "The Bull Killed Her",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.cascadepbs.org/show/coastal-unit/episode/the-bull-killed-her-hiq0ow/",
-   "paras": [
-    "With Victor on an extended vacation, Iris finds herself paired with the charming Jim."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/418d917e-c41e-446a-a948-6d9e5cd4382e.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-sorgshowflicksepisodekillingcastrohw7lma",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Killing Castro",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.cascadepbs.org/show/flicks/episode/killing-castro-hw7lma/",
-   "paras": [
-    "Producer 50 Cent & Diego Boneta as Castro talk about the Cuban leader’s 1960 visit to Harlem."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/3ef41fe2-ae56-471e-a62b-09c0762b5760.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-willhappenifmexicocitykeepssinkingnh1l2m",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "What Will Happen if Mexico City Keeps Sinking?",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.cascadepbs.org/show/overview/episode/what-will-happen-if-mexico-city-keeps-sinking-nh1l2m/",
-   "paras": [
-    "Mexico City is built atop an ancient lake, and the city is literally drinking its foundations dry"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/13541319-4051-49c3-be35-537c3c87e652.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-loutandstakesofusstrikesoncuba1798586395",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba-1798586395/",
-   "paras": [
-    "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the Western Hemisphere during the Obama administration. Bustamante is an associate professor of history and chair in Cuban and Cuban-American Studies at the University of Miami."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/35a57b4a-f51a-411c-87b6-7c1cc00c2d12.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-newshourextrasaplacetocallhome1798573153",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Inside the community that gives adults with autism a home",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/a-place-to-call-home-1798573153/",
-   "paras": [
-    "A question that faces many families that have children with autism is how to find a place to live when these children become adults. In 2016, special correspondent John Donvan reported on one mother's plan to answer that question for her child and others like him. He went back to see what became of that vision, and found what a meaningful, supported life can look like for people with autism."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/fdf22faf-45d1-47c0-9fe8-28f2b8cbfbaa.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-rgshownewshourextrasparadiso171798583516",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "‘Paradiso 17’ explores Palestinian displacement and exile",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-30",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/paradiso-17-1798583516/",
-   "paras": [
-    "The winner of this year’s National Book Award for Fiction tells the story of a Palestinian man’s life of exile and displacement as he moves around the globe, never able to return to the land where he was born. For author Hannah Lillith Assadi, it’s deeply personal. She discussed \"Paradiso 17\" with Jeffrey Brown for our arts and culture series, CANVAS."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/58736a25-cf65-4ab2-ba4d-e8c38387a50d.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-230nxs16096529epsteinnewmexicozorroranch",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "author": "Ava Berger",
-   "date": "2026-12-30",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "paras": [
-    "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-6153californiarainfloodingextremeweather",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "California will ring in the New Year with heavy rain and snow",
-   "author": "Scott Neuman",
-   "date": "2026-12-30",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-   "paras": [
-    "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-prorg20261230gs1160759iraqmarshesdrought",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "author": "Jane Arraf",
-   "date": "2026-12-30",
-   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "paras": [
-    "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-oglespowerfulaicodefedssearchforattacker",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-   "author": "Luke Garrett",
-   "date": "2026-12-30",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-   "paras": [
-    "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-    "(Image credit: Kin Cheung/AP Photo/Kin Cheung)"
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-0nxs1609545027waystochangeyourlifein2027",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "27 ways to change your life in 2027",
-   "author": "Malaka Gharib",
-   "date": "2026-12-30",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-   "paras": [
-    "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5333x3000+0+0/resize/5333x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F91%2F0a%2F9ec3dfef41708d36c85be792b172%2Fdiptych-16x9-5333x3000.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-nationalcapitalplanningcommissionmeeting",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "author": "Brittney Melton",
-   "date": "2026-12-30",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "paras": [
-    "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
+    "Seattle staff delivered safety to South Park during king tides, locals say KUOW"
    ],
    "img": "",
    "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescqx22g7npx1goatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png",
-   "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc6qxx0z7x84xoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Mums who pushed for online safety changes get New Year Honours",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e0/live/ce4c2f80-0479-11f2-83aa-1be806eb3ef7.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesckz66dxqwvqyoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eosc6233085kvjpoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc5y448l1mv9koatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc5744kppl7l8oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-ec30occultmagicnewagespiritualityculture",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Tarot, witchcraft, a vampire ball: how occult religion took over the US",
-   "author": "J Oliver Conroy",
-   "date": "2026-12-30",
-   "url": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
-   "paras": [
-    "As more Americans buck traditional religion, they’re finding ‘re-enchantment’ in alternative spirituality",
-    "There are now more pagans in the United States than Presbyterians. There are three times as many shops selling occult, magic and new age merchandise than there are Christian bookstores. And the number of adults in the US who “definitely” believe in vampires may outnumber the number of Jews, Mormons, Muslims and Jehovah’s Witnesses combined.",
-    "Those are among the startling facts that open a new book about occult and alternative religion in the US. As a sociologist who lives an “academic, relatively mainstream” life, Christian Smith told me, many of the subcultures he encountered while researching the book could seem unusual: witchcraft, crystal healing, neopaganism."
-   ],
-   "img": "https://i.guim.co.uk/img/media/5085d284749fdbefd421f6ee2bf8c7e82521988a/0_11_1942_1554/master/1942.jpg?width=140&quality=85&auto=format&fit=max&s=fa3b4e332545be633dc3905049688391",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-uardiancomfood2026dec30foodsluckynewyear",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Eat this for luck: readers tell us the best foods to start the new year with a bang",
-   "author": "Cynthia R Greenlee",
-   "date": "2026-12-30",
-   "url": "https://www.theguardian.com/food/2026/dec/30/foods-lucky-new-year",
-   "paras": [
-    "Readers from all over answered our call about foods that bring prosperity, many being nods to cultural traditions",
-    "Download Feast , with more than 8,000 global recipes from Guardian chefs including Yotam Ottolenghi and Meera Sodha",
-    "For New Year’s Eve, Mehmet Öztan plans to crack open a pomegranate. That’s a nod to a tradition in Turkey , where the seed saver and farmer grew up, and other countries such as Greece .",
-    "The Montclair, New Jersey, resident remembered living in Ankara and going “outside [at midnight] to throw the pomegranate on the ground, on the concrete”, smashing it. Its juice-filled seeds (or arils) would spill forth, and the more – and messier – the better. More blessings would be headed your way. “This symbolizes wealth, abundance and maybe even fertility,” said Öztan, who started the Two Seeds in a Pod company specializing in Turkish seed varieties."
-   ],
-   "img": "https://i.guim.co.uk/img/media/52fa76074e921f0ae60f7d28163c4236c367cbd3/420_0_4200_3360/master/4200.jpg?width=140&quality=85&auto=format&fit=max&s=be6f45a93df3f7603b0d2943a56b4704",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-guardiancomtechnology2026dec30aiwrap2026",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-   "author": "Blake Montgomery US tech editor",
-   "date": "2026-12-30",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-   "paras": [
-    "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely",
-    "The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century; dramatically changed entire professions; carried out autonomous cyber-attacks that brought digital infrastructure to its knees; and even replicated themselves . AI today would baffle even a time traveler from January.",
-    "At the same time, the year saw incredibly stupid behavior that threatened an industry in which hundreds of billions of dollars have been invested and on which the US stock market heavily depends. Some of what 2026 witnessed in the AI field would give credence to the weak pun of even human beings’ intelligence becoming artificial in the current day and age. It’s a young industry populated by people who wield stunning genius and basic ignorance with equal confidence. People are still trying things out and making mistakes, some of them huge."
-   ],
-   "img": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-stunmissablebooksshowsfilmsmusicandgames",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The best of the best: 2026’s most unmissable books, shows, films, music and games",
-   "author": "Steph Harmon",
-   "date": "2026-12-30",
-   "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games",
-   "paras": [
-    "If you couldn’t keep up with new releases – and have been overwhelmed by all the year-end lists – here’s a wrap of the Guardian’s favourites to keep you occupied over the holidays"
-   ],
-   "img": "https://i.guim.co.uk/img/media/1b134dfddd82a255bd0b40aad70157efaab1af2d/0_664_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=6fa329969b5f2abb37e4f13785141484",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-entisfree2026dec3060minutesviewershipcbs",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
-   "author": "Margaret Sullivan",
-   "date": "2026-12-30",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
-   "paras": [
-    "For a true recovery to happen with 60 Minutes, and CBS News more broadly, the network brass would need to come to terms with what has happened",
-    "You would think that anyone who buys a television network would like to see its ratings rise and its reputation for integrity remain intact.",
-    "But since the tumultuous ownership and management changes at CBS News, the opposite has happened."
-   ],
-   "img": "https://i.guim.co.uk/img/media/39cbf85a11e9905d1e95863af13538f389763ded/412_0_4101_3283/master/4101.jpg?width=140&quality=85&auto=format&fit=max&s=cad77a688e47dfbb83df130607dcc2cd",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-disasterseasonblamejerryjonesdakprescott",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
-   "author": "Doug Farrar",
-   "date": "2026-12-30",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
-   "paras": [
-    "The franchise known as America’s Team has just five wins and shows few signs of a turnaround. Dak Prescott isn’t the problem, but their chief decision-maker certainly is",
-    "The Dallas Cowboys are enduring one of the most disappointing seasons in their history – a history that goes back to 1960. Nobody in America wants the franchise’s “America’s Team” nickname to stick, because nobody in America wants to be associated with an entity that has won just five games this season and has quite possibly the NFL’s worst defense. America has enough problems right now, thank you very much.",
-    "In any event, the Cowboys are stuck in another horrid morass, and it’s time to assess responsibility. Because we’re pretty sure responsibility will not be properly assessed within the organization. Here are five possible factors, and the level of blame involved."
-   ],
-   "img": "https://i.guim.co.uk/img/media/9d3c7d3b4bb92573e115c71351815364ee24ccfa/874_0_5665_4534/master/5665.jpg?width=140&quality=85&auto=format&fit=max&s=6753c41165f812767f7c2eaf7f7e5802",
-   "fetched": true,
-   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1019,58 +1194,6 @@
    "annos": null
   },
   {
-   "id": "f-kuow-UFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle staff delivered safety to South Park during king tides, locals say",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUMzN2FCN3dDMHdOTnhuSmUxUXc0NmdlLVF2UEZoNE9fSlRDYXlyNWgzMXhuRXJWbzlPUHE4SFBiM2NEQkxodmowYUhrMGtKYU5ieUxOY1NPbjVQd1hzRXoxcDg3RUtNbFVuZFVWZ0F5Tk9WTmdkQnY0UTVvd1BVNjZjUlF6THQxM3VXM0J2ZU1EVHZ2aFMtNUFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQ?oc=5",
-   "paras": [
-    "Seattle staff delivered safety to South Park during king tides, locals say KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-urgerreadyfornewstartoncapitolhillin2027",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "206 Burger ready for new start on Capitol Hill in 2027",
-   "author": "AGPhoto",
-   "date": "2026-12-29",
-   "url": "https://www.capitolhillseattle.com/2026/12/206-burger-ready-for-new-start-on-capitol-hill-in-2027/",
-   "paras": [
-    "Suren Shrestha says the move from Broadway took “the monkey” off his back over public safety and street disorder concners. Two days into the new spot, someone broke in anyway. Shrestha has been making burgers for nearly two decades.",
-    "After a rough stay on Broadway, the 206 Burger owner is starting over in a space on Capitol Hill’s quieter side along 19th Ave E and he says it feels a lot like 2010. “My wife always says, ‘Suren, you got a second chance,'” Shrestha told CHS. “You’re gonna start over the same way.” The 19th Ave E restaurant is now headed into the new year in its new place.",
-    "Shrestha opened on Broadway in 2024 in the former 8oz Burger … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-unityturnoutatjanuary5schoolboardhearing",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "‘Save Stevens’ — Families call for community turnout at January 5 school board hearing",
-   "author": "CHS Staff",
-   "date": "2026-12-29",
-   "url": "https://www.capitolhillseattle.com/2026/12/save-stevens-families-call-for-community-turnout-at-january-5-school-board-hearing/",
-   "paras": [
-    "Supporters of Capitol HIll’s Stevens Elementary School are calling on neighbors, caregivers, and civic leaders to pack a school board hearing on January 5 at 6:30 PM at the 18th and Galer campus as Seattle Public Schools evaluates proposed school mergers and closures. Ahead of the hearing, 95 parents, educators, and community members have signed an open letter urging Superintendent Ben Shuldiner and the Seattle School Board to keep the historic 1906 Capitol Hill landmark open. In the letter, advocates push back against the narrative that the school is underperforming or in disrepair, emphasizing its strong academic results, inclusive programming, and deep neighborhood roots.",
-    "“Stevens Elementary is a vibrant, diverse school that has served as a community anchor for over … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-urbanist-tcanmakelandvaluetaxarealityinwashington",
    "srcKey": "urbanist",
    "cat": "transit",
@@ -1124,66 +1247,50 @@
    "annos": null
   },
   {
-   "id": "f-stranger-seneverfailstodelightandnowitsheretostay",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Panama Hotel and Tea House Never Fails to Delight—And Now It’s Here to Stay",
-   "author": "Julianne Bell",
-   "date": "2026-12-29",
-   "url": "https://www.thestranger.com/compliments/panama-hotel-and-tea-house-never-fails-to-delight-and-now-its-here-to-stay/",
-   "paras": [
-    "The Panama Hotel and Tea House is an enduring haven tucked away in Chinatown–International District, and I am so grateful that its status as a National Historic Landmark, National Treasure, and City Landmark means it’s here to stay. Designed by architect Sabro Ozasa and built in 1910, the hotel served as a linchpin of Seattle’s […]",
-    "The post Panama Hotel and Tea House Never Fails to Delight—And Now It’s Here to Stay appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/panama-hotel-1-photoby-Billie-Winter-copy-scaled.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-mfilm2actuallygoodholidaymoviesweekthree",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Actually-Good Holiday Movies: Week Three",
-   "author": "Audrey Vann",
-   "date": "2026-12-29",
-   "url": "https://www.thestranger.com/film-2/actually-good-holiday-movies-week-three/",
-   "paras": [
-    "Maybe you adore the holidays but are tired of watching A Christmas Story and Miracle on 34th Street. Or, perhaps you despise all things Christmas but crave a little non-traditional winter cinema. Either way, we have an advent calendar of frosty, festive, and sometimes fucked-up films to get you in the holiday spirit until 2027 […]",
-    "The post Actually-Good Holiday Movies: Week Three appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/The-Apartment-credit-United-Artists.jpg?fit=876%2C602&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-invw-JNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFcoc5",
-   "srcKey": "invw",
+   "id": "f-chs-urgerreadyfornewstartoncapitolhillin2027",
+   "srcKey": "chs",
    "cat": "local",
-   "title": "InvestigateWest in Oregon: A look back at 2026",
-   "author": "",
+   "title": "206 Burger ready for new start on Capitol Hill in 2027",
+   "author": "AGPhoto",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZko2NzlHRGtNU1drbGlMMGtQd3Yxa19kRHZKZTlFYVVCc2g2Rm9UVE5ySWMxalVwRnlRYXVZVElzNFh4THJoQUxCVWpPalZGRVJJcWs0RXFZZHRmZnBMbFJNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFc?oc=5",
+   "url": "https://www.capitolhillseattle.com/2026/12/206-burger-ready-for-new-start-on-capitol-hill-in-2027/",
    "paras": [
-    "InvestigateWest in Oregon: A look back at 2026 InvestigateWest"
+    "Suren Shrestha says the move from Broadway took “the monkey” off his back over public safety and street disorder concners. Two days into the new spot, someone broke in anyway. Shrestha has been making burgers for nearly two decades.",
+    "After a rough stay on Broadway, the 206 Burger owner is starting over in a space on Capitol Hill’s quieter side along 19th Ave E and he says it feels a lot like 2010. “My wife always says, ‘Suren, you got a second chance,'” Shrestha told CHS. “You’re gonna start over the same way.” The 19th Ave E restaurant is now headed into the new year in its new place.",
+    "Shrestha opened on Broadway in 2024 in the former 8oz Burger … Continue reading →"
    ],
    "img": "",
    "fetched": true,
    "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
-   "id": "f-propublica-NZU1Q4MWZ0dTNRakVwWV90UjlPaE0wZkpLLWMoc5",
-   "srcKey": "propublica",
+   "id": "f-chs-unityturnoutatjanuary5schoolboardhearing",
+   "srcKey": "chs",
    "cat": "local",
-   "title": "10 Stories Behind Our Journalism This Year",
+   "title": "‘Save Stevens’ — Families call for community turnout at January 5 school board hearing",
+   "author": "CHS Staff",
+   "date": "2026-12-29",
+   "url": "https://www.capitolhillseattle.com/2026/12/save-stevens-families-call-for-community-turnout-at-january-5-school-board-hearing/",
+   "paras": [
+    "Supporters of Capitol HIll’s Stevens Elementary School are calling on neighbors, caregivers, and civic leaders to pack a school board hearing on January 5 at 6:30 PM at the 18th and Galer campus as Seattle Public Schools evaluates proposed school mergers and closures. Ahead of the hearing, 95 parents, educators, and community members have signed an open letter urging Superintendent Ben Shuldiner and the Seattle School Board to keep the historic 1906 Capitol Hill landmark open. In the letter, advocates push back against the narrative that the school is underperforming or in disrepair, emphasizing its strong academic results, inclusive programming, and deep neighborhood roots.",
+    "“Stevens Elementary is a vibrant, diverse school that has served as a community anchor for over … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-WZaczY0LW16S3VWaHZwWll4bTNUSl91U3Bicgoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Washington Supreme Court official rejects bid to allow I-638 to take effect",
    "author": "",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVQtV0ZKdWs4ejdTN3JHWmZraGZCVWdIRDhtMW9nN1hZMEtiQ2hJNjZ2WU5qWVdmc1o2MXRpWGpIUVJUOXhySWhSanFUWEcxd3ExWkU1YUJqYW9xSmpjeXFyMmtsWk00c195SXNZU1Q4MWZ0dTNRakVwWV90UjlPaE0wZkpLLWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlRrTXJmNmlNSDdfN2NjYWdkOXA0NzZiOG43N296c1A1YTNtZVdoTmdpaGk5b1Z1MHhVc3RGaDNFeXB1empZRW5CcVUzZ1YwUHZzTXZnVDhlMjNJZUVZRHY0clFJMDJhNUNyTU9ILVlBRFhFY0lvWFpuOVhRWGJzN1hzeTBZMmtLTHJyZ09Yc2VIU2JiTWZaczY0LW16S3VWaHZwWll4bTNUSl91U3Bicg?oc=5",
    "paras": [
-    "10 Stories Behind Our Journalism This Year ProPublica"
+    "Washington Supreme Court official rejects bid to allow I-638 to take effect KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1209,15 +1316,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-WZaczY0LW16S3VWaHZwWll4bTNUSl91U3Bicgoc5",
+   "id": "f-kuow-mgySXRyUXVJblM1RkxSUDYyVzd6cnNiZjlXdwoc5",
    "srcKey": "kuow",
    "cat": "local",
-   "title": "Washington Supreme Court official rejects bid to allow I-638 to take effect",
+   "title": "SPS rolls back highly capable eligibility for 2 elementary schools",
    "author": "",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlRrTXJmNmlNSDdfN2NjYWdkOXA0NzZiOG43N296c1A1YTNtZVdoTmdpaGk5b1Z1MHhVc3RGaDNFeXB1empZRW5CcVUzZ1YwUHZzTXZnVDhlMjNJZUVZRHY0clFJMDJhNUNyTU9ILVlBRFhFY0lvWFpuOVhRWGJzN1hzeTBZMmtLTHJyZ09Yc2VIU2JiTWZaczY0LW16S3VWaHZwWll4bTNUSl91U3Bicg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWU1yTkR0OXpMWldLV28tRzl6ZXFZZjZyY056aTBBeTQzRXFWeGNtVjZhTHU3TFFvOHBrUjhqanJfYUNCcE04eThVUnlfdlFDeWFycDRWSExuMWlIclAxeS1XLUdodThsNUpiMXBOR0ZvRTFteFlZSWxrXzMxY2JhVE1hNmNrclpfYWNMNmdTZ1Z0MnY1eThFSVhTYmgySXRyUXVJblM1RkxSUDYyVzd6cnNiZjlXdw?oc=5",
    "paras": [
-    "Washington Supreme Court official rejects bid to allow I-638 to take effect KUOW"
+    "SPS rolls back highly capable eligibility for 2 elementary schools KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1226,15 +1333,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-E0tMDJ4MVZiX1FuUV9IRWpqZENuMkYzQkwtdwoc5",
-   "srcKey": "kuow",
+   "id": "f-invw-JNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFcoc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "How the New York Times gets to know the Seattle food scene",
+   "title": "InvestigateWest in Oregon: A look back at 2026",
    "author": "",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzVUb21qczNZZTkxQ3RQRXF5RlpnVXlUUzJjT0QwMXY1SUg0UVBKVENMMjNWWGJvRWtmWVR1QjRqNXR6ZnI5bl84Q2ZmaHJkSncyc0dUT3RhMTRDaERHSC1lQm1GRUtGam12dVRybFVhR0xoUlFpdUhFM3Jhd285ZE0tMDJ4MVZiX1FuUV9IRWpqZENuMkYzQkwtdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZko2NzlHRGtNU1drbGlMMGtQd3Yxa19kRHZKZTlFYVVCc2g2Rm9UVE5ySWMxalVwRnlRYXVZVElzNFh4THJoQUxCVWpPalZGRVJJcWs0RXFZZHRmZnBMbFJNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFc?oc=5",
    "paras": [
-    "How the New York Times gets to know the Seattle food scene KUOW"
+    "InvestigateWest in Oregon: A look back at 2026 InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1268,41 +1375,6 @@
    "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_3526.jpg?resize=525%2C394&ssl=1",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-chs-itolhillinstitutionglosdinerhasnewowners",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "A Capitol Hill institution, Glo’s Diner has new owners",
-   "author": "Justin Carder",
-   "date": "2026-12-28",
-   "url": "https://www.capitolhillseattle.com/2026/12/a-capitol-hill-institution-glos-diner-has-new-owners/",
-   "paras": [
-    "Four years after it relocated from E Olive Way to an expanded new home above Capitol Hill Station and went through a unionization dispute, Capitol Hill diner Glo’s has new ownership. Employees at the 39-year-old Capitol Hill business have been telling customers about the change and records from the Washington State Department of Revenue confirm the details. According to filings from late November, new family ownership is led by managing partner Kyle Reiter.",
-    "While the group is new to Capitol Hill food and drink, the ownership includes family members with ties to Seattle business and civic circles. Reiter has served as vice president of operations at Merrill Gardens, the Seattle-based senior living company while Cody Reiter previously worked as a … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-chs-roncubarallysetforwednesdayoncapitolhill",
-   "srcKey": "chs",
-   "cat": "local",
-   "title": "‘No War on Cuba’ rally set for Wednesday on Capitol Hill",
-   "author": "CHS Staff",
-   "date": "2026-12-28",
-   "url": "https://www.capitolhillseattle.com/2026/12/no-war-on-cuba-rally-set-for-wednesday-on-capitol-hill/",
-   "paras": [
-    "Planned protests this week in Seattle against military action in Cuba will include a demonstration Wednesday at Capitol Hill’s Seattle Central College. The “No War on Cuba” demonstration is planned for the school’s Broadway plaza and is listed by the Party for Socialism and Liberation as part of a nationwide “day of action” calling for an end to the U.S. military escalation.",
-    "The rally is scheduled for Wednesday at 5 PM in the plaza at E Pine and Broadway. This year, U.S. actions against Cuba escalated sharply from decades of embargo and sanctions to an energy blockade, new indictments, and a military build-up at Guantanamo Bay.",
-    "As the final week of 2026 begins, President Donald Trump has ordered military strikes that … Continue reading →"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
    "annos": null
   },
   {
@@ -1343,6 +1415,40 @@
    "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/20261222_124555--1-.jpg",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-chs-itolhillinstitutionglosdinerhasnewowners",
+   "srcKey": "chs",
+   "cat": "local",
+   "title": "A Capitol Hill institution, Glo’s Diner has new owners",
+   "author": "Justin Carder",
+   "date": "2026-12-28",
+   "url": "https://www.capitolhillseattle.com/2026/12/a-capitol-hill-institution-glos-diner-has-new-owners/",
+   "paras": [
+    "Four years after it relocated from E Olive Way to an expanded new home above Capitol Hill Station and went through a unionization dispute, Capitol Hill diner Glo’s has new ownership. Employees at the 39-year-old Capitol Hill business have been telling customers about the change and records from the Washington State Department of Revenue confirm the details. According to filings from late November, new family ownership is led by managing partner Kyle Reiter.",
+    "While the group is new to Capitol Hill food and drink, the ownership includes family members with ties to Seattle business and civic circles. Reiter has served as vice president of operations at Merrill Gardens, the Seattle-based senior living company while Cody Reiter previously worked as a … Continue reading →"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-OLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "David Guterson's latest novel asks us to look at our lives before judging others",
+   "author": "",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblI0RGhZUG95cnUyRzFTSDQtcFIydUdGQlB3VUFSSklaRG5wQWNtTFdVT1QybWtzX2RUVHJtUHNyWl8xR3RLcXlpNHJYVnZuYS1mUGNfejlUMWExXzRpQlBQRzlUYlBNa0hfS2doX0Z6QTMxekJtNVNkVGdVS045ZUhZc2ExZEZLTDBjZG00TWg2Y2t2VEZrc3JpZDJOLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0?oc=5",
+   "paras": [
+    "David Guterson's latest novel asks us to look at our lives before judging others KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   },
   {
@@ -1471,40 +1577,6 @@
    "img": "https://images.theconversation.com/files/780338/original/file-20261228-62-ck1zog.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4574%2C3049&q=45&auto=format&w=1050&h=700&fit=crop",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-xHYlk5MXRnbk9JWW9VaUc3VkxiS095MGlyXzEoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3hEX00xNy1ha21kN2I3STZnSDFpNGZ2UndQMW51SE1ESHNFZkQ2cFZlcndCZXVKWUZWb1hwY1JRb2psRkZJQlVJeTB3U0w4TWRUQnJzaWVCRjdWWTN2Wnk0cmYyRWg5MnY4emYwZkZsSmpsOGxHYlk5MXRnbk9JWW9VaUc3VkxiS095MGlyXzE?oc=5",
-   "paras": [
-    "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-OLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0oc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "David Guterson's latest novel asks us to look at our lives before judging others",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblI0RGhZUG95cnUyRzFTSDQtcFIydUdGQlB3VUFSSklaRG5wQWNtTFdVT1QybWtzX2RUVHJtUHNyWl8xR3RLcXlpNHJYVnZuYS1mUGNfejlUMWExXzRpQlBQRzlUYlBNa0hfS2doX0Z6QTMxekJtNVNkVGdVS045ZUhZc2ExZEZLTDBjZG00TWg2Y2t2VEZrc3JpZDJOLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0?oc=5",
-   "paras": [
-    "David Guterson's latest novel asks us to look at our lives before judging others KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1652,26 +1724,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-dayvideoballardlinklightrailflyovervideo",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Holiday Video: Ballard Link Light Rail Flyover Video",
-   "author": "Doug Trumm",
-   "date": "2026-12-25",
-   "url": "https://www.theurbanist.org/holiday-video-ballard-link-light-rail-flyover-video/",
-   "paras": [
-    "All we want for Christmas is Ballard Link light rail. Sound Transit continues chugging through the environmental review process to make that potentially possible in our lifetimes, with the agency pledging a 2042 opening if all goes well. The Urbanist did a first reactions analysis of the Draft Environmental Impact Statement (DEIS) released earlier this month and of the architectural renderings released shortly thereafter.",
-    "We added the flyover video to the renderings article shortly after publication, when it became available, but the video is definitely worth a second shoutout. It can distill down the hundreds of page of DEIS analysis like little else.",
-    "The agency preferred route is born of political compromise and riders are likely to find highs and lows. Skipping the originally promised hub station in the Chinatown-International District (CID) may be a tough pill to swallow, with the video showing how the alternative transfer connections at Pioneer Square Station would work – worsening the connection for many. Other stations show low potential due to how hemmed in they are by car infrastructure, such as Smith Cove and the Dearborn station that is replacing the former CID hub.",
-    "However, the bottom line is the route rendered here would roughly double the agency's passenger-carrying capacity though Downtown Seattle while finally adding Ballard to the light rail network. The agency projects its full preferred alignment would attract about 206,000 daily riders.",
-    "With the comment period on the DEIS open until February 9, Sound Transit is holding public hearings throughout January , including January 6 at Union Station, January 12 at the National Nordic Museum, and January 19 at 415 Westlake in South Lake Union. There's also a virtual hearing on January 26."
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Ballard-Link-flyover-video-t-Central-Library---Sound-Transit.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-letransitblogcom20261224onebusawayupdate",
    "srcKey": "stb",
    "cat": "transit",
@@ -1696,23 +1748,6 @@
    "annos": null
   },
   {
-   "id": "f-propublica-4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQwoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "The Most Read ProPublica Stories of 2026",
-   "author": "",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vNHV1WnlfTkM1azJZVlhEY2Z2dU9vNTNtaUNVRzRyQTFMdTFRaE9VZHNENHh0M3VZbDBmNVdoRDhsdncwUmJ3Nk0zQUJ6SldMdm9BcmQxXzNWMkQ4MmM5VW14RHNVV3p4M3JFRHJ2Wk9jeU9ZVXQw?oc=5",
-   "paras": [
-    "The Most Read ProPublica Stories of 2026 ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-blogcom20261223midweekroundupsolidground",
    "srcKey": "stb",
    "cat": "transit",
@@ -1726,40 +1761,6 @@
    "img": "",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-RVE84VExmOFRuczFuTUhUYk5ISG5aQTE4Ri1roc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "How this monster El Niño is scrambling the animal kingdom",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdVBxaUo1bmJQdTA5ajNaRnVzZmFYeHoyNW9WSlR1QktJLXZOVVlEZFNob2tua2RXZElJZDF0cXFkekloYVNia0loWXh6M2NkTjdyZXR0WWMtcVNnZWVYZmJoQzlYUjlrY1YzOVNaVnFDUDhVbElfck5SLWhRVE84VExmOFRuczFuTUhUYk5ISG5aQTE4Ri1r?oc=5",
-   "paras": [
-    "How this monster El Niño is scrambling the animal kingdom Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-grist-XZHX3NkM1lsRDB6QjZzamdkVFNMZmNtN2ZaQQoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "California Governor Gavin Newsom’s complicated climate legacy",
-   "author": "",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzZoempBVHd4ejdrdjdQWHBiNTFFQVY2WXJvbGJrdFVsVEZvaE82NDFFWnFfUE9QcjdDdlp6QUZpU1JKTmw1VEVxazZ5U09nYWs3SlBETTh1dkNwa2xzVlJJLS1jaENjRTNZSVJFNnZJQnR4aDFJVXZHX3NkM1lsRDB6QjZzamdkVFNMZmNtN2ZaQQ?oc=5",
-   "paras": [
-    "California Governor Gavin Newsom’s complicated climate legacy Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1780,32 +1781,15 @@
    "annos": null
   },
   {
-   "id": "f-grist-twTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFEoc5",
-   "srcKey": "grist",
-   "cat": "climate",
-   "title": "António Guterres, the Shakespeare of climate language, is exiting the stage",
-   "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHM2ZVBDRjlmQmg1eGZiYWI1T1JCQmRFNmUtcXNudlpnOW43ZHRYMzZzejR3Sks3NWtraFhvQm01Tm9KMDlqbTlIVnVKUW16eWd1SnphZW5FTnhKTGZuZ1huY0x2MnVaSVYwUkRuVWtwTXNvdmhBNUZFTkFQa2x3YTZkMVVzTmxnaFE?oc=5",
-   "paras": [
-    "António Guterres, the Shakespeare of climate language, is exiting the stage Grist"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaAoc5",
-   "srcKey": "propublica",
+   "id": "f-invw-Axd3NFZWEwbWp5UHVKTjZqZ3dzNHRmNmdEMDgoc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
+   "title": "Oregon child welfare agency seeks $5M expansion of foster family services",
    "author": "",
-   "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzR4SlMzUzc2NnFkaGdDTEZaRW84TWVULUpCaDhQd2NpQ0xrREdwLW51alhGaURNM2p0ajBCN2ZLcVl2Wi1CWXFyaGJ1dS1QZVpzZGpVSVdZeEpqbHoxR1N2VXhma0d4cS1iVDg2RFVfXzN2X0VKZnAxd3NFZWEwbWp5UHVKTjZqZ3dzNHRmNmdEMDg?oc=5",
    "paras": [
-    "How Trump’s Crypto Company Funneled $366M to Him and His Sons ProPublica"
+    "Oregon child welfare agency seeks $5M expansion of foster family services InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1883,23 +1867,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/Pizza-By-Ruffin.avif?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-HJIMVUySHJ6d0pqaldDMHc3SWpINVQyMEJBMAoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Advocates: Oregon must step up farm housing enforcement",
-   "author": "",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFF5eGg4WDBiT2RFQ0o0UXB1OEdzcThZNERScmdDR3hVZHEyVzQ4ZU1qZng2VVhMS0Vjdm9HVWpCNmpvM3Nyazl1RE81RG5xcHRsLUNpTC1oa2RmX0tPQTdQR0hETTRLZ001clhZS19SMnpqZUZseUY3Rmk3aHJIMVUySHJ6d0pqaldDMHc3SWpINVQyMEJBMA?oc=5",
-   "paras": [
-    "Advocates: Oregon must step up farm housing enforcement InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -2013,57 +1980,6 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/032825_driftwood5409.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-XBNTjNvN296aVN1MXNYazdlVVVXcE9zWndxSQoc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "Spotted on the D.C. Metro: Trump Staffer Accidentally Reveals Plan for Smithsonian Overhaul",
-   "author": "",
-   "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUzRlV2w4T3lLaDhwbWNNUTNIZ09ENXQxejRtREpfRzM3Z3RWWTF3bHZXRzBBUkJPLXhidjRNWm9NYlZuS3otTkwxYWh0ZG1GT1ZYSV9yUG1GSFNjTWJzZ0lRaDkzYTY3eXBNTjNvN296aVN1MXNYazdlVVVXcE9zWndxSQ?oc=5",
-   "paras": [
-    "Spotted on the D.C. Metro: Trump Staffer Accidentally Reveals Plan for Smithsonian Overhaul ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-propublica-PVmh5cXFwS1NCWWdFVk53bHdpekRUV3JxdTR3oc5",
-   "srcKey": "propublica",
-   "cat": "local",
-   "title": "He Waited Nine Years in Prison for His Lawyer to File a Single Brief. In This State, There’s No Rule Against It.",
-   "author": "",
-   "date": "2026-10-13",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUXBBemtlcHBJbFNuVzIzVmVpdjlwdEN6NTB5LWFZODZZcDFZVnhtaEhIT0JqMXFvTzRpZEluTjJFMU5mWXlKdG56eUh4eWxWWUZ1N3YwS3piUzlMM0V5YWEwYUlqNHFPVmh5cXFwS1NCWWdFVk53bHdpekRUV3JxdTR3?oc=5",
-   "paras": [
-    "He Waited Nine Years in Prison for His Lawyer to File a Single Brief. In This State, There’s No Rule Against It. ProPublica"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-emerald-pybkxxUDhHczhwMW84Vk41VDZpb19TWFB1MGcoc5",
-   "srcKey": "emerald",
-   "cat": "community",
-   "title": "New Skate Park in Rainier Beach Gears Up for Official Opening This Fall",
-   "author": "",
-   "date": "2026-09-02",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTRFZ1ZqMWpCOGpydmFOQUI0SnNxRTFXRldKeDdKaHF6R1Z1LV83Tm1STGxWYUI4R2FWcHY5VGhiTFBhNktBTnBBVkxRX3VkWjEtV3lGTFp4SmxCVDhNNFhnMDk3d05IV2FRNm5RRUJBZ2ZkM2Z0WFNseXp2UDJHUEQ1TElzY3hrM3F3UFVLM2NjYTV2bE15ek5RWkxzcldDSjhDaE1tVFZBeWtjb3BBS09xS1cySy05Vjl2dFhTYmlXQdIBzwFBVV95cUxQZ0hha2M3VzI2b1hTbTZ6VFNaWEtDUEFzVDRieGxoSXRGb2ladnQtV2FPUzdKdUw0NnZHOWlHOUpMSDlHYWJPRk1LYXNINFlfVmJIbVJhal9ydkRKS2Jjekg5REZkTWo0Wl84LUtkQ2Y2VGVGUWdKbXJPR182WGF0TUtpNkFQM0xpZXdobFZ5WkdxZ19xRndEb3B3ZWlQVUl6aHB2R21UVEZZX3VnSHpwZ0ZlNGpybkxxUDhHczhwMW84Vk41VDZpb19TWFB1MGc?oc=5",
-   "paras": [
-    "New Skate Park in Rainier Beach Gears Up for Official Opening This Fall South Seattle Emerald"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   }
  ]
