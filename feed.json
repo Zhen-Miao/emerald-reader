@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-31T21:39:11.770Z",
- "builtFor": "2026-12-31",
+ "builtAt": "2027-01-01T21:53:42.597Z",
+ "builtFor": "2027-01-01",
  "builtHour": "13",
- "count": 80,
+ "count": 81,
  "sources": [
   {
    "source": "bbc",
@@ -31,7 +31,7 @@
   },
   {
    "source": "emerald",
-   "count": 2,
+   "count": 3,
    "via": "google-news"
   },
   {
@@ -87,6 +87,574 @@
  ],
  "articles": [
   {
+   "id": "f-geekwire-ethanhalfthegrowthinusventurefundinginq4",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "Blue Origin’s $10B round drove more than half the growth in U.S. venture funding in Q4",
+   "author": "Todd Bishop",
+   "date": "2027-01-01",
+   "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+   "paras": [
+    "Blue Origin’s $10 billion funding round was the largest venture capital deal in the world in the fourth quarter, and accounted for more than half of the growth in U.S. startup investment from a year earlier, according to new PitchBook data .",
+    "U.S. startups raised $96.9 billion in the quarter, up 22% from the same period in 2025. Without Blue Origin, the increase would have been about 10%.",
+    "For all of 2026, U.S. startups raised a record $618.5 billion, nearly double the 2025 total. AI companies accounted for 80% of the year’s funding. More than 40% of the 2026 total came in the first quarter, when OpenAI, Anthropic and others raised giant rounds.",
+    "Bezos and Blue Origin: The Blue Origin deal was the first outside funding for the Kent, Wash.-based space company, where Amazon founder Jeff Bezos had been the only investor since founding it in 2000. Bezos and the investment firm Coatue led the round, which Blue Origin put at more than $10 billion. The other investors included Nvidia, OpenAI and Amazon, a major Blue Origin customer that had agreed to buy 120 more launches days earlier.",
+    "The deal valued the company at more than $140 billion. In a December report, PitchBook ranked Blue Origin fifth among the world’s most valuable unicorns, private startups worth $1 billion or more. Blue Origin CEO Dave Limp told CNBC , “I think if we do our job right, and I believe we can, that the eventual outcome is to take the company public down the road.”",
+    "The company raised the money after a rough year for its New Glenn rocket, which put a satellite into the wrong orbit in April and exploded on the launch pad during a test in May.",
+    "Blue Origin is aiming to fly again by the end of January. It plans to use the money to launch New Glenn more often and build two satellite networks, including one that would put data centers in orbit .",
+    "Other big rounds: Worldwide, Blue Origin’s round was twice the size of the next-largest deal, $5 billion for London-based AI drug discovery company Isomorphic Labs .",
+    "PitchBook’s ranking of the biggest deals doesn’t include OpenAI, which reportedly raised $11 billion in November as the first part of a round that isn’t finished. AI companies raised 63% of U.S. venture dollars in the fourth quarter, about the same share as a year earlier.",
+    "Other rounds in PitchBook’s global top 20 included $4 billion for data and AI company Databricks , and $3 billion each for AI coding startup Cognition , corporate card company Ramp and AI infrastructure startup Baseten . Ramp made the list twice, having also raised $1.85 billion in October.",
+    "Drone delivery company Zipline and robotics AI startup Physical Intelligence raised $1.5 billion each. In another deal on PitchBook’s list, Taser maker Axon spent about $1.2 billion to increase its stake in drone company Skydio, mostly by buying stock from existing shareholders .",
+    "Money for space: U.S. space companies raised $24.9 billion in 2026, up from $6.8 billion the year before. The total more than doubled even without Blue Origin. PitchBook counted 243 deals, up from 177.",
+    "Stoke Space, a Kent-based rocket company started by former Blue Origin engineers, has raised about $1.13 billion in its latest round. It’s developing a fully reusable rocket and plans its first launch early this year.",
+    "Some of the space funding is going toward data centers in orbit. Starcloud, based in Redmond, raised $250 million in August from investors including Nvidia, and won FCC approval this week to launch up to 88,000 satellites. SpaceX, which raised about $86 billion when it went public in June, has approval for up to 1 million.",
+    "PitchBook’s numbers are preliminary. The full PitchBook-NVCA Venture Monitor report, with state and metro area breakdowns, is due out next week."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2027/01/blue-origin-new-glenn-booster-jacklyn-april-2026.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-geekwire-wwwgeekwirecom2026yearinspacemoonartemis",
+   "srcKey": "geekwire",
+   "cat": "tech",
+   "title": "The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions",
+   "author": "Alan Boyle",
+   "date": "2027-01-01",
+   "url": "https://www.geekwire.com/2026/year-in-space-moon-artemis/",
+   "paras": [
+    "When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline.",
+    "NASA’s Artemis 2 mission , which unfolded over 10 flight days in April, marked the first time in more than 50 years that humans went beyond Earth orbit. It’s no surprise the mission was widely ranked as the year’s top space story.",
+    "It was more surprising to see what didn’t happen on the final frontier during 2026.",
+    "A year ago, Blue Origin CEO Dave Limp said the company was preparing for well more than a dozen launches in 2026. Instead, New Glenn was grounded in May due to a launch pad explosion, with only one liftoff under its belt for the year. Blue Origin had to put off an uncrewed Blue Moon mission to the lunar south pole . And issues with New Glenn and United Launch Alliance’s Vulcan rocket forced Amazon to delay the commercial rollout of its satellite internet service.",
+    "The past year’s unmet expectations show how hard it is to predict the course of rocket science — or, as SpaceX CEO Elon Musk put it back in 2010, “super frickin’ damn hard.” Nevertheless, I have persisted. This is the 30th annual go-round for my “Year in Space” roundup, dating back to 1997 and the splash that NASA’s Mars Pathfinder mission made.",
+    "Without further ado, here are my five top space stories of the past year, plus five developments to look for in the year to come.",
+    "Artemis 2 rounds the moon: April’s flight was the first test of NASA’s Space Launch System rocket and Orion spacecraft with a crew on board. The mission set a new record for farthest-flung human travel and sent back images of Earth and the moon that recalled the glory days of Apollo. Although Artemis 2 came no closer than 4,000 miles to the lunar surface, it blazed a trail for a crewed moon landing that could take place as soon as 2028.",
+    "Starship goes the distance: SpaceX conducted five test flights of its Starship super-rocket in 2026, and the most recent flight marked the first time all the major components of an orbital launch system were recovered for reuse. Getting Starship into full operation will pave the way for an upgraded Starlink network , SpaceX’s Starmind AI data center constellation and NASA’s crewed lunar landings . Ventures such as Redmond, Wash.-based Starcloud are depending on Starship for their own business plans . Eventually, SpaceX aims to send travelers to Mars on a fleet of Starships.",
+    "Roman Space Telescope goes to work: In August, NASA launched its newest space telescope , which was named after Nancy Grace Roman, an astronomer whose work on an earlier space telescope earned her the nickname “Mother of Hubble.” The Roman Space Telescope’s first stunning pictures were released in December . Meanwhile, the Vera C. Rubin Observatory officially began its 10-year Legacy Survey of Space and Time in June, with researchers at the University of Washington playing key roles .",
+    "Seattle startups make their mark in space: Bothell, Wash.-based Portal Space Systems sent its first free-flying Starburst spacecraft into orbit in October to test its systems and demonstrate its ability to maneuver between orbits quickly. Also in October, Tukwila, Wash.-based Starfish Space launched its first full-scale Otter orbital servicing vehicle . Unfortunately, Starfish lost contact with its Otter during the commissioning process due to an error in the vehicle’s fault protection system. The good news is that the company’s Otter Pup 2 prototype is continuing to send imagery from orbit , 18 months after its launch .",
+    "Mission to Alpha Centauri unveiled: If the backers of the Fermi Explorer mission have their way, a future “Year in Space” roundup might well feature a flyby of the Alpha Centauri system. But the year in question would have to be almost 80,000 years from now. The Fermi Explorer team announced plans in September for the privately funded mission , contingent on raising $15 million in contributions.",
+    "Garrett Jameson, the venture’s co-founder and program manager, told me the team has fine-tuned the mission plan . A request for proposals was sent out to spacecraft bus manufacturers in December, with proposals due in February. Liftoff is currently targeted for 2029. “Here’s to the next 80,000 years!” Jameson said in an email.",
+    "Artemis 3 puts landers to the test: NASA revised the schedule for its moon program to turn its Artemis 3 mission into a test of commercial lunar landing systems in low Earth orbit. The crewed flight, set for mid-2027, would put Blue Origin’s Blue Moon Mark 2 lander and SpaceX’s Starship through a series of docking demonstrations. Assuming that Blue Origin’s New Glenn rocket and SpaceX’s Starship are ready in time, the tests will help determine which lander is selected for the Artemis program’s first crewed moon landing.",
+    "New Glenn returns to flight: Blue Origin is gearing up for the first New Glenn liftoff since May’s launch-pad explosion. The mission, expected in early 2027, will send Blue Origin’s Raven space mobility platform (previously known as Blue Ring) into orbit for a series of maneuvers. Raven-1 will carry optical sensor systems for Scout Space and Optimum Technologies .",
+    "Robotic moon missions march onward: New Glenn’s return to flight will open the way for Blue Origin to launch its first robotic Blue Moon Mark 1 lander to the moon , carrying a NASA camera system that’s designed to record how the lander’s engine blasts disturb the landing site. In late 2027, another Blue Moon lander is tasked with delivering NASA’s VIPER rover to the moon . Meanwhile, Seattle-based Interlune plans to have an imaging system sent to the moon aboard Voyager Technologies’ Griffin lander in early 2027, marking the first space mission in Interlune’s campaign to seek out and extract lunar helium-3.",
+    "Amazon Leo opens for business: Due to a series of rocket setbacks, Amazon’s satellite internet service didn’t meet its goals for 2026, but Amazon Leo seems likely to start offering commercial service in early 2027. Just in the past month, Amazon reserved 120 additional New Glenn launches and added Relativity Space to its list of launch providers . It also announced a nearly $2 billion plan to expand Amazon Leo’s facilities in the Seattle area.",
+    "Stoke gets to space: Powered in part by a funding round amounting to more than $1 billion , Kent, Wash.-based Stoke Space plans to launch its first Nova Pathfinder rocket from Florida in early 2027. The fully reusable rocket is due to send an autonomous spacecraft into orbit for AstroForge, an asteroid mining company.",
+    "If the past 30 years are any guide, not all of the space missions listed for 2027 will work out according to plan. But there’s at least one space event that’s a sure thing: August’s total solar eclipse , which will offer the longest stretch of totality since 2009.",
+    "The total phase will be visible along a track running from the North Atlantic to the Indian Ocean, crossing southern Spain and North Africa in the process. Although the eclipse can’t be seen in the skies over the U.S., there’s certain to be lots of coverage online. For more about the solar eclipse and 2027’s other skywatching highlights, check out Astronomy.com’s free guide to the night sky ."
+   ],
+   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/04/artemis-earthset-1260x663.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stb-m20270101fridayroundtableorcawrapped2026",
+   "srcKey": "stb",
+   "cat": "transit",
+   "title": "Friday Roundtable: ORCA Wrapped 2026",
+   "author": "Michael Smith",
+   "date": "2027-01-01",
+   "url": "https://seattletransitblog.com/2027/01/01/friday-roundtable-orca-wrapped-2026/",
+   "paras": [
+    "Happy New Year! Before diving into 2027, let’s take one final look at 2026. This past year was incredible for transit in Puget Sound. The Crosslake Connection , r ecord-breaking ridership during the World Cup, fixing the L8 , and near-universal support for improving transit across the region are just a few highlights.",
+    "ORCA has shared their end-of-year summary, ORCA Wrapped , for 2026. Transit riders recorded 87.3 million boardings, 11 million more than last year . The number of ORCA cards used remained at 1.3 million, likely due do some passengers opting to use the new Tap to Pay support .",
+    "The stations with the most ORCA taps differ from the stations with the most boardings. Westlake remained the busiest station for both ORCA taps and boardings in 2026. Capitol Hill had the second most ORCA taps and boardings. Lynnwood City Center snagged the third-most ORCA card readings, but was the 13th busiest station by boardings. Symphony and University of Washington stations were 4th and 5th in terms of ORCA taps, but were 6th and 7th by boardings, respectively. These discrepancies are likely due to passengers at some stations (such as SeaTac/Airport) preferring to use Tap to Pay or paper tickets.",
+    "ORCA offers individualized Wrapped reports on an opt-in basis. Card holders can opt-in on the ORCA website to receive their report within a few weeks. Unfortunately, ORCA cards provided by employers or schools are not eligible for ORCA Wrapped.",
+    "In 2026, I learned about the full extent of the ORCA network by traveling on every mode in one day . We are fortunate to be able to travel on buses, trains, boats, and streetcars without worrying about transfers or having the correct fare type.",
+    "Quick note: In 2027, the Friday Roundtable series will be changing. I am stepping back and the rest of the Seattle Transit Blog contributors have offered to continue the series. The transition will take a few weeks so we may miss a few Friday Roundtable installments in early 2027. I will still be writing for the Blog, but cannot maintain the weekly cadence needed for Friday Roundtable articles. If you would like to write an article for the Blog, please reach out . Thank you for a great 2026!"
+   ],
+   "img": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/02/IMG_2670.jpg?resize=525%2C779&ssl=1",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-urbanist-ghtoverseattleshistoricpreservationrules",
+   "srcKey": "urbanist",
+   "cat": "transit",
+   "title": "Eastlake Office Building at Center of Fight Over Seattle's Historic Preservation Rules",
+   "author": "Ryan Packer",
+   "date": "2027-01-01",
+   "url": "https://www.theurbanist.org/eastlake-office-building-at-center-of-fight-over-seattles-historic-preservation-rules/",
+   "paras": [
+    "A suit advancing through King County Superior Court is putting Seattle's regulations around historic properties to the test, after recent changes in state law added new guardrails around local landmark designation. Focused on one 1956 office building in Eastlake, the case could have wider-ranging impacts on dozens of other properties across the city.",
+    "The owners of 1264 Eastlake Avenue E, known as the Steinhart Theriault & Anderson Office Building, are challenging their property's status as a city landmark, despite a 2022 vote of the Seattle Landmarks Board to designate the property. They argue that because the Seattle City Council has not yet approved a Controls and Incentives ordinance for the property, the process is still outstanding. And under a 2025 change in state law, written consent from the property owner is required to designate any property younger than 125 years old as a landmark.",
+    "House Bill 1576 , which was explicitly approved to rein in the use of historic preservation frameworks to block development, didn't apply retroactively. But if the property owners in this case are able to convince a court that properties without approved Controls and Incentives aren't actually landmarks, that opens the door to a requirement for owner consent for dozens of Seattle properties, including numerous Seattle Public Schools buildings, the buildings on the former Talaris site , and the Showbox at the Market.",
+    "\"[T]he Board’s position that the Building has been 'designated; as a landmark has created a cloud of uncertainty, which adversely impacts Plaintiff’s right to market the Property for potential financing, leasing, and sale,\" the initial September filing from the 1264 Properties, LLC, the Eastlake property owners, stated. \"This, in turn, thwarts the development of the significant number of residential units allowed under the Property’s zoning, at a time when the City is experiencing a critical housing shortage.\"",
+    "The Steinhart Theriault & Anderson Office Building was constructed as an architect's office for that specific firm, and is currently home to the model firm SMG. In granting the landmark designation in 2022, the board cited three separate criteria as established in city preservation laws, including \"distinctive visible characteristics of an architectural style\" and it status as a \"easily identifiable visual feature of its neighborhood.\"",
+    "\"The design of 1264 Eastlake transformed orthodox Modernism, the principles of which are typically cited as simplicity, a minimalist aesthetic, strict functionalism, and structural expression. Modern buildings following these principals would dominate their place and context with a universal design, created from the inside out to express a functional concept rather than a difficult whole,\" the official report on designation states. \"In contrast, the Northwest Modern design of the Steinhart Theriault & Anderson office responds to the specifics of its neighborhood, topography, placement, orientation, and outlook as well as internal needs of the original occupants. The resulting building is a strikingly visible addition to its neighborhood, and a unique and highly visible example of mid-century Northwest Modern design.\"",
+    "The City of Seattle is taking the position that any properties that receive an initial designation vote by the Landmarks Board should be considered landmarks at that point, and are therefore not covered by HB 1576 even if Controls and Incentives are still not yet approved.",
+    "\"The effect of the Board’s landmark designation, including the landmark’s Report on Designation and picture being uploaded and listed on [the Department of Neighborhoods] Landmarks List, is that the property is subject to landmark protections that restrict the use, alteration or demolition of the Landmark, prior to the start of the controls and incentives process and long before any Council involvement,\" Seattle Historic Preservation Officer Sarah Sodt wrote in a filing made in early December.",
+    "Many of Seattle's historic preservation advocacy groups have mobilized in support of the city's position, recognizing the potential precedent that could get set here. Historic Seattle, a group that earlier this year referred to safety-related changes to the historic elements at Gas Works Park as \"Seattle's East Wing,\" has intervened in the case, along with the Washington Trust for Historic Preservation.",
+    "\"Litigation over the legal effect of the Eastlake building’s landmark designation could affect the future of historic preservation in Seattle,\" Historic Seattle wrote in a December blog post about the issue. \"The result? Landmark designation status could be taken away which could open the door to demolition or inappropriate alterations.\"",
+    "Also intervening is Save the Market Entrance, an advocacy group focused on preserving the Hahn building, located across from Pike Place Market and currently home to the Green Tortoise Hostel. Docomomo US-WEWA, which submitted the landmark application for 1264 Eastlake as an advocate for \"Documentation and Conservation of buildings, sites, landscapes and neighborhoods of the Modern Movement\" is another intervenor.",
+    "\"The buildings at stake are irreplaceable. The Steinhart Theriault & Anderson building is arguably one of the most important historic landmarks in the entire City of Seattle as an outstanding and unique example of Northwest Modern design,\" all four intervenors wrote in a joint filing last month. \"The Hahn Building has framed the entrance to the Pike Place Market since 1897 and is one of the last single-room-occupancy hotels in downtown Seattle. The Lake Court Apartments are a century-old lakefront courtyard community designed by three of Seattle’s most important architects. The Showbox's rare Streamline Moderne interior has hosted generations of live music that has shaped Seattle for more than eighty years.\"",
+    "The Showbox might be the most famous property that could end up impacted by the ruling in this case. After a public campaign against potential redevelopment of the property in 2018, the Seattle City Council voted to expand the boundaries of the Pike Place Market Historical District to temporarily cover the Showbox, an action that was later voided as an illegal spot zone . In 2019, the building was unanimously declared a landmark by the Landmarks Preservation Board, but no Controls or Incentives have been placed on the property.",
+    "HB 1576's landslide approval at the legislature – the bill only received two votes in opposition across both the House and Senate – is an acknowledgement of the increasing awareness of the trade-offs that come from historic preservation laws, both in terms of added process and the barriers they impose on potential improvements to public or private property.",
+    "It's not just housing where those trade-offs have made themselves apparent. A city-level proposal from Councilmember Alexis Mercedes Rinck that would give Seattle's traffic engineer the ability to bypass the approval process for safety-related changes to streets inside historic districts like Pioneer Square and Pike Place is drawing fire from many of the same groups involved in this fight. A final vote is scheduled for mid-January.",
+    "In its filing in support of the city, the four preservation groups express their support for affordable housing and paint preservation and redevelopment as not being in conflict.",
+    "\"The Preservation Intervenors support and promote affordable housing efforts. Historic Seattle has saved, renovated, owned, and operated several affordable housing properties that were designated as landmarks for over 35 years,\" the filing stated. \"Historic Seattle has formally supported compatible infill, asked the City to account for lost affordable rental units and displacement, and urged the City to survey overlooked communities on the issue.\"",
+    "The groups even make the argument that the size of the Eastlake lot – 5,000 square feet – makes the fight over its redevelopment irrelevant.",
+    "\"The Steinhart Theriault & Anderson Office Building is such a tiny property that, if developed, it would not provide a noticeable or meaningful contribution to housing compared to the overall development potential of the entire City of Seattle,\" the filing said.",
+    "It may be a small lot, but the outcome of the case will likely have an oversized impact on historic preservation rules across Seattle.",
+    "A hearing in the case is scheduled for mid-February, where both sides are asking a judge to rule in their favor without a full trial. If that doesn't happen, the case could go to trial in October."
+   ],
+   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2027/01/20261231_154612.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-buildamodelofitselfinthepitandletitdecay",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Seattle Should Build a Model of Itself in The Pit and Let It Decay",
+   "author": "Charles Mudede",
+   "date": "2027-01-01",
+   "url": "https://www.thestranger.com/city/seattle-should-build-a-model-of-itself-in-the-pit-and-let-it-decay/",
+   "paras": [
+    "As 2026 comes to a close, The Stranger’s editors are digging into the archives to revisit some of our most memorable stories of the year. See the full collection here. I wrote this in The Stranger nearly 20 years ago: “…Seattle has three buildings by famous contemporary architects: Seattle Art Museum (Robert Venturi), Experience Music […]",
+    "The post Seattle Should Build a Model of Itself in The Pit and Let It Decay appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Seattle-Pit.jpg?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-stranger-entsissueevenmorestuffweloveaboutseattle",
+   "srcKey": "stranger",
+   "cat": "arts",
+   "title": "Even More Stuff We Love About Seattle",
+   "author": "Stranger Staff",
+   "date": "2027-01-01",
+   "url": "https://www.thestranger.com/the-compliments-issue/even-more-stuff-we-love-about-seattle/",
+   "paras": [
+    "It’s so cool that after all these years, Pho Than Bros still gives us a free cream puff at the end of every meal. The view from the Ship Canal Bridge never gets old. The curation of Georgetown Steam Plant has been exceptional this year! (KEEP IT FUNDED!) Businesses that use outdoor string lights literally […]",
+    "The post Even More Stuff We Love About Seattle appeared first on The Stranger ."
+   ],
+   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Untitled-Design-17.png?fit=1024%2C670&ssl=1",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-ng2027january25january31stargazerslu0nb3",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Star Hopping 2027 | January 25 - January 31 | Star Gazers",
+   "author": "Cascade PBS Staff",
+   "date": "2027-01-01",
+   "url": "https://www.cascadepbs.org/show/star-gazers/episode/star-hopping-2027-january-25-january-31-star-gazers-lu0nb3/",
+   "paras": [
+    "Star Gazers STGZ649 January 25-31, 2027 “Your New Hobby: Star Hopping 2027”"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2027/01/fd5a624d-0712-4123-88e4-0d4a632971b9.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-tpartyjanuary18january24stargazersvvlwi4",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Supermoon Planet Party | January 18 - January 24 | Star Gazers",
+   "author": "Cascade PBS Staff",
+   "date": "2027-01-01",
+   "url": "https://www.cascadepbs.org/show/star-gazers/episode/supermoon-planet-party-january-18-january-24-star-gazers-vvlwi4/",
+   "paras": [
+    "\"Star Gazers STGZ648 January 18-24, 2027 “Supermoon Planet Party Jan 2027” \""
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2027/01/da1707a4-67eb-4f2e-ac57-78f13bde1a2e.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-onslegsjanuary4january10stargazersynnqtv",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "What’s Between Orion’s Legs?! | January 4 - January 10 | Star Gazers",
+   "author": "Cascade PBS Staff",
+   "date": "2027-01-01",
+   "url": "https://www.cascadepbs.org/show/star-gazers/episode/whats-between-orions-legs-january-4-january-10-star-gazers-ynnqtv/",
+   "paras": [
+    "Star Gazers STGZ646 January 4-10, 2027 “What’s Between Orion’s Legs?!”"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2027/01/8f72addf-578c-4b33-91bf-c5493dd749eb.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-saturnjanuary11january17stargazerselcgpe",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Pegasus, The Moon and Golden Saturn | January 11 - January 17 | Star Gazers",
+   "author": "Cascade PBS Staff",
+   "date": "2027-01-01",
+   "url": "https://www.cascadepbs.org/show/star-gazers/episode/pegasus-the-moon-and-golden-saturn-january-11-january-17-star-gazers-elcgpe/",
+   "paras": [
+    "Star Gazers STGZ647 January 11-17, 2027 “Pegasus, The Moon and Golden Saturn”"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2027/01/7242645a-997c-4f94-bc21-ebc51eb94e0a.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-shownewshourextrasyearinphotos1798748143",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "Photojournalists on the iconic images of 2026",
+   "author": "Cascade PBS Staff",
+   "date": "2027-01-01",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/year-in-photos-1798748143/",
+   "paras": [
+    "The iconic images of 2026 – and the photojournalists who captured them"
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2027/01/8c22b8fd-18db-4d33-b4db-9828037207a2.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-cascade-wshourextrasfabricatedfindings1798757598",
+   "srcKey": "cascade",
+   "cat": "arts",
+   "title": "The growing problem of fabricated scientific research",
+   "author": "Cascade PBS Staff",
+   "date": "2027-01-01",
+   "url": "https://www.cascadepbs.org/show/newshour/extras/fabricated-findings-1798757598/",
+   "paras": [
+    "In 2026, thousands of scientific papers were pulled after investigations found fabricated data. A report from the National Academies of Sciences noted that, according to one analysis, approximately 6% of publications are likely fake, and 15% have “suspicious origins.” William Brangham spoke with Brian Nosek, a University of Virginia professor and executive director of the Center for Open Science."
+   ],
+   "img": "https://www.cascadepbs.org/content/images/2027/01/926af3a0-eb12-40d2-8ca3-17dc77a5d68a.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-xs16098696newyearsstormbatterscalifornia",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+   "author": "The Associated Press",
+   "date": "2027-01-01",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+   "paras": [
+    "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8000x5333+0+0/resize/8000x5333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-backattheyearthatupendedthekennedycenter",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "author": "Anastasia Tsioulcas",
+   "date": "2027-01-01",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+   "paras": [
+    "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F08%2F00bfe40e4ca08f5337c31df60263%2Fgettyimages-2295498297.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-potomacparkcanadatariffsworldchanges2027",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "author": "Brittney Melton",
+   "date": "2027-01-01",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "paras": [
+    "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "(Image credit: Tasos Katopodis/Getty Images)"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-prorg20270101gs1162028popenewyearmessage",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "author": "The Associated Press",
+   "date": "2027-01-01",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+   "paras": [
+    "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
+   ],
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5107x3405+0+0/resize/5107x3405!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2Fc5%2Fce4c363e4d3c83afc1f3c9c653f0%2Fap27001356556472.jpg",
+   "fetched": true,
+   "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-npr-ningpanelapprovestrumpsdcgolfcourseplans",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "author": "Rachel Treisman",
+   "date": "2027-01-01",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+   "paras": [
+    "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097410",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-npr-rorg20270101nxs16087782newyearnewchapter",
+   "srcKey": "npr",
+   "cat": "national",
+   "title": "New year, new chapter",
+   "author": "Dan Collison",
+   "date": "2027-01-01",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+   "paras": [
+    "On this New Year's Day, StoryCorps presents two stories about beginnings."
+   ],
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6087782",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc9vgg7l80jjdoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmlyy8yv9z7yoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-eosc6pww7z5782koatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Inside the Havana shipyard targeted by US strikes",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lesc94ggked2rzjoatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescv4gg681zw37oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-bbc-lescmx22q790zl6oatmediumRSSatcampaignrss",
+   "srcKey": "bbc",
+   "cat": "national",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "paras": [
+    "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+   ],
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ynginteractive2027jan01aitermsdefinition",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "author": "Kari Paul",
+   "date": "2027-01-01",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "paras": [
+    "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled",
+    "If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”.",
+    "Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more?"
+   ],
+   "img": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=8043f94f98550b22cc4a3dfeddc45f0b",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-jan01riseofrippedoldermangetfitlaterlife",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "What’s behind the rise of the ROM (ripped older man)?",
+   "author": "Joe Stone",
+   "date": "2027-01-01",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+   "paras": [
+    "From Gordon Ramsay to Jeff Bezos, hench middle-aged men are taking over. What’s driving them – and how can you join their ranks?",
+    "The first thing to know is that you aren’t insane. The creeping sensation that Ben Shephard’s nipples are stalking you around the supermarket? It isn’t paranoia. The dawning realisation that you’re more familiar with the contours of Gordon Ramsay’s hip flexors than with your own mother’s smile? You’re not alone. In the last couple of years, the cover of Men’s Health has featured more middle-aged men than the average Twitter pile-on, including oiled shots of Paddy McGuinness (53), Colman Domingo (56) and the fore-mentioned Shephard (51).",
+    "That’s not all. Everyone from Tony Blair (73) to Jeff Bezos (62) has been demonstrating their fitness journeys online, acquainting us with their belly buttons, whether we like it or not. And it’s not just disgraced politicians and the man once voted “world’s worst boss”. According to various stats, older men are the fastest-growing demographic hitting the gym. First came the Mamil (middle-aged men in Lycra) and we did nothing. Now we’re witnessing the advent of the ROM (ripped older man) – and we are powerless against their march."
+   ],
+   "img": "https://i.guim.co.uk/img/media/73c8dbafb3713f9a175ce83df4ce75010d508bf4/441_542_6044_4838/master/6044.jpg?width=140&quality=85&auto=format&fit=max&s=d74c24056c1e5a0837c9c50874b7b7b6",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-ssjabsaidiagnosticshealthpredictions2027",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+   "author": "Devi Sridhar",
+   "date": "2027-01-01",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+   "paras": [
+    "My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in",
+    "It’s that time of year again when, rather than looking back, I get out my crystal ball to try to predict the biggest health issues for 2027 (with the knowledge that I might be wrong – and that trying to project months ahead is sometimes a futile exercise.) As the saying goes, life is what happens when you’re busy making other plans. But reading the tea leaves, here are five issues on my mind:",
+    "Prof Devi Sridhar is chair of global public health at the University of Edinburgh"
+   ],
+   "img": "https://i.guim.co.uk/img/media/6b3ca1740577485e0ba1f1a1c5ee94603a8df4da/139_0_1668_1334/master/1668.jpg?width=140&quality=85&auto=format&fit=max&s=6ba5be8749fe22edb74fc8ecd78a3b4e",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-wyeartrappedovernightcablecaralbuquerque",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Experience: I spent new year trapped overnight in a cable car",
+   "author": "Amber Santos",
+   "date": "2027-01-01",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
+   "paras": [
+    "A storm raged, people started joking about making wills – and we waited to be rescued",
+    "The Sandia Peak aerial tramway is a pretty famous tourist destination in Albuquerque – a 2.7 mile cable car ride that takes visitors from the edge of the city to the top of the 10,000-ft mountain that rises above it. I’d lived in Albuquerque for 15 years before I took the ride for the first time. I was on my way to a job interview in the mountaintop restaurant and remember looking out from the glass-sided car to take in the beautiful views, thinking, “This is going to be a wild daily commute.”",
+    "By New Year’s Eve 2021, I’d been bartending on Sandia Peak for almost a year. I got on well with the rest of the team and we were looking forward to heading down into town to see in 2022 together. By the time our shift ended, we’d still have an hour left before midnight. The ride down the mountain only took 15 minutes and the bar we had in mind would be open until 4am."
+   ],
+   "img": "https://i.guim.co.uk/img/media/f0908fac00bc5b33d9ddf36feb183112e95e4ba1/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=106a5dec82d52fd8b885fe30ac0dd7d0",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-msport2027jan01boldsportspredictions2027",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+   "author": "Alexander Abnos, Ella Brockway, Tumaini Carayol, Beau Dure, Lee Escobedo, Bryan Armen Graham, Andrew Lawrence, Nicholas Levine, Ewan Murray, Leon Sonkin and Karim Zidan",
+   "date": "2027-01-01",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
+   "paras": [
+    "On the heels of another sports year that was chock full of surprises, Guardian US contributors make their bold predictions for the months to come",
+    "The best, worst and weirdest of American sports in 2026",
+    "Here are our bold predictions for 2027 in sports. Please note the bold (or should that be bold ?) in bold predictions: these are mostly to be taken with a pinch of salt."
+   ],
+   "img": "https://i.guim.co.uk/img/media/b37c4216a5da2ba5d2b0e16578b58d4cbd3a1285/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2e735f5e981cae9cbd21b0bacd356521",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-guardian-earresolutionsthatstickexpertsscientists",
+   "srcKey": "guardian",
+   "cat": "national",
+   "title": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
+   "author": "Nicola Davis Science correspondent",
+   "date": "2027-01-01",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
+   "paras": [
+    "Thinking of ringing the changes this year? Scientists advise on the best approaches",
+    "With 2027 upon us, those hoping to make changes may be considering a new year resolution. We ask the experts how to make such goals – and stick to them."
+   ],
+   "img": "https://i.guim.co.uk/img/media/30740bc72abb85ebdc748c76468225c987313064/330_0_3303_2643/master/3303.jpg?width=140&quality=85&auto=format&fit=max&s=580a3df8ae04a6c33c5e13415bc21c36",
+   "fetched": true,
+   "fullText": false,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-9PX21ZS2tuNEFTYmRVaGl3c3hmNEhVc1E5Z1Yoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Bellingham church calls for release of pastor arrested by ICE",
+   "author": "",
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRkk5Rl8zUm1FX0RJR0pSQlk4MmFUVjlRNDhxT185NWktNnZVUGZnMlBOeE1iZldXTHg2RFFpMVl6VUNtZzFfTUhsUHdSdW92LXhKbzhBLUhOZVNyM1JIdUNucG1ieGNGb081Skt0NzdOX3VJc2ZoYjAyWHUzUEhSTFRORXBFMk8wRlA1al9PX21ZS2tuNEFTYmRVaGl3c3hmNEhVc1E5Z1Y?oc=5",
+   "paras": [
+    "Bellingham church calls for release of pastor arrested by ICE KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-geekwire-temptoverbettingbanimposes120000adayfine",
    "srcKey": "geekwire",
    "cat": "tech",
@@ -141,7 +709,7 @@
     "Starcloud’s first satellite was launched in November 2025 and used an Nvidia H100 chip to train a large language model in space for the first time. It also ran a pre-trained AI model from Google. The mission demonstrated that orbital AI data processing is feasible.",
     "The company’s second demonstration satellite, Starcloud-2, is due for launch in January on a SpaceX Falcon 9 rideshare mission. Starcloud-2 is expected to be at least 10 times as powerful as Starcloud-1, Johnston said in a Y Combinator video .",
     "Starcloud’s large-scale constellation would use next-generation Starcloud-3 satellites and offer more than 20 gigawatts of computing power. Those satellites would weigh about 2,500 kilograms (5,500 pounds) — five times the mass of Starcloud-2 satellites.",
-    "The FCC’s order calls on Starcloud to begin deployment and operation of its constellation by Dec. 30, 2033, and to complete deployment by Dec. 30, 2040. The company says it’s targeting 2028 for the first Starcloud-3 launch aboard SpaceX’s Starship, which is currently still in development.",
+    "The FCC’s order calls on Starcloud to begin deployment and operation of its constellation by Dec. 30, 2033, and to complete deployment by Dec. 30, 2040. The company says it’s targeting 2028 for the first Starcloud-3 launch aboard SpaceX’s Starship, which is currently still in development .",
     "Starcloud says it has raised $450 million in capital since its founding in 2024, including a $250 million funding round announced in August . The company plans to produce Starcloud-3 spacecraft at a new manufacturing facility in Woodinville, Wash., near its Redmond HQ.",
     "In a related development, SpaceX is seeking FCC approval for a 605-satellite constellation called Lunarlink , which aims to provide connectivity on the surface of the moon and in cislunar space."
    ],
@@ -329,201 +897,6 @@
    "annos": null
   },
   {
-   "id": "f-cascade-al202612melissaclarkaveryparticularbagel",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Melissa Clark: A Very Particular Bagel",
-   "author": "Rachel Belle",
-   "date": "2026-12-31",
-   "url": "https://www.cascadepbs.org/podcasts/your-last-meal/2026/12/melissa-clark-a-very-particular-bagel/",
-   "paras": [
-    "Prolific writer Melissa Clark has developed hundreds of recipes for The New York Times over the 20 years she's worked there, and she just released her 46th (!) cookbook, The Big Book of Dinner !",
-    "Melissa and host Rachel Belle talk about:",
-    "Ever dreamed of getting a cookbook deal? One of the cookbook industry's best known literary agents, Sally Ekus , joins the show to talk about how it's done! Follow her Substack newsletter to get all of her publishing tips."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/melissa_clark.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-showwhropubliclensepisodecarmelitajxzcwr",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Carmelita",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-31",
-   "url": "https://www.cascadepbs.org/show/whro-public-lens/episode/carmelita-jxzcwr/",
-   "paras": [
-    "In summer 1969, teenage sweethearts Calvin and Poppy buy a beat-up 1956 Chevy Bel Air and grow closer as they restore it together. In 2016, Poppy finds the car once again. Carmelita was co-directed by Christy Stevens and Jake Brinn. The team included executive producer and cinematographer Professor David Mallin, producer Steven Crocker and production designers Ben Burton and Brandon Chin-Yee."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/58d988b2-4b37-4bb4-b8ab-050bb6641b47.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-nstitutionissodifficulttoamend1798674982",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "Why the Constitution is so difficult to amend",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-31",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/why-the-constitution-is-so-difficult-to-amend-1798674982/",
-   "paras": [
-    "Why the Constitution is so difficult to amend and how that shapes America"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/f72b9452-44b2-4b66-a1d7-f83f040317a5.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-newshourextrascaliforniastorms1798658438",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "What makes this week's storms in California so dangerous",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-31",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/california-storms-1798658438/",
-   "paras": [
-    "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see 16 inches of rain by Saturday. William Brangham spoke with Matthew Cappucci, senior meteorologist at MyRadar."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/f1d3f2d6-06f0-4c39-bb51-4d69da905cf5.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-sorgshownewshourextrasnewswrap1798669843",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "News Wrap: Ukraine, Russia swap prisoners ahead of ceasefire",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-31",
-   "url": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1798669843/",
-   "paras": [
-    "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day."
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/db5e13b5-db69-4c60-96e1-9c34e3fad757.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-cascade-er302026pbsnewshourfullepisode1798606801",
-   "srcKey": "cascade",
-   "cat": "arts",
-   "title": "December 30, 2026 - PBS News Hour full episode",
-   "author": "Cascade PBS Staff",
-   "date": "2026-12-31",
-   "url": "https://www.cascadepbs.org/show/newshour/episode/december-30-2026-pbs-news-hour-full-episode-1798606801/",
-   "paras": [
-    "December 30, 2026 - PBS News Hour full episode"
-   ],
-   "img": "https://www.cascadepbs.org/content/images/2026/12/3015b5fd-0f39-4ba6-97cf-59327b6b66be.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-npr-wwwnprorg20261231nxs160857502026yearinai",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "2026 was the year that AI became impossible to ignore",
-   "author": "John Ruwitch",
-   "date": "2026-12-31",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-   "paras": [
-    "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-gs1126659greecewoodenboatbuildingfishing",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "author": "Demetrios Ioannou",
-   "date": "2026-12-31",
-   "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "paras": [
-    "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-    "(Image credit: Demetrios Ioannou for NPR)"
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-aliforniastormjeffreyepsteingooglehacker",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-   "author": "Brittney Melton",
-   "date": "2026-12-31",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-   "paras": [
-    "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-a65peoplekilledavalanchehimalayankashmir",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-   "author": "The Associated Press",
-   "date": "2026-12-31",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-   "paras": [
-    "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-tinytweakstohelpyougetbackintoanoldhobby",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "4 tiny tweaks to help you get back into an old hobby",
-   "author": "Malaka Gharib",
-   "date": "2026-12-31",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-   "paras": [
-    "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for."
-   ],
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2F2a%2Faa443b794241adbd6a860f6cf730%2F05-lk-tryagain-extra-3000x2000.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-npr-88781fakevinwhiteheadjazzremembrance2026",
-   "srcKey": "npr",
-   "cat": "national",
-   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-   "author": "Kevin Whitehead",
-   "date": "2026-12-31",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-   "paras": [
-    "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther."
-   ],
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088781",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-propublica-rticlefaithhealingchilddeathsoregonidaho",
    "srcKey": "propublica",
    "cat": "local",
@@ -579,211 +952,6 @@
    "annos": null
   },
   {
-   "id": "f-guardian-patagoniakristompkinsdougnationalparksai",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "author": "Adam Popescu in Patagonia, Chile",
-   "date": "2026-12-31",
-   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-   "paras": [
-    "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape",
-    "The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, wincing from a recent motorcycle accident. Now he cannot stop beaming as he points out a volcano and repeats with gallows humour over the Cessna 206 ’s radio: “How many times, Kris?”",
-    "“Too many,” replies Kris Tompkins, the 76-year-old American woman sitting a row behind him."
-   ],
-   "img": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-filterus2026dec31readersfavoriteproducts",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The 10 things our readers bought most in 2026 - from German knives to a butt cushion",
-   "author": "Lauren Gould",
-   "date": "2026-12-31",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/31/readers-favorite-products",
-   "paras": [
-    "Our editors have recommended thousands of products. These are the 10 most popular of all time",
-    "Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things",
-    "Is the shopping cart a window into the soul? Probably not. But as self-proclaimed product geeks, we still wanted to know which of our thousands of recommendations our readers love most.",
-    "Would it be the techy self-heating mug beloved by Filter commissioning editor Karen Yuan? Or would the adjustable pillow we called “perfect” come out on top? Below, we consulted the purchasing data we have access to, revealing our readers’ 10 favorite products of all time."
-   ],
-   "img": "https://i.guim.co.uk/img/media/09352993c257847b1b7d9513f4c3a3401721370e/0_0_2319_1856/master/2319.jpg?width=140&quality=85&auto=format&fit=max&s=112242f91f7b13e23762067f101c7671",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-aranteeofahappyendingbutimhereforthesnow",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
-   "author": "Rebecca Shaw",
-   "date": "2026-12-31",
-   "url": "https://www.theguardian.com/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
-   "paras": [
-    "I watch the genre because I like detective shows, yes. But a larger part of the reason is the scenery",
-    "Get our weekend culture and lifestyle email",
-    "After some years of only occasionally dipping my toes in, I recently took the full plunge into the icy waters of Scandi noir. You’re probably already aware (especially if you have some knowledge of words) but Scandi noir refers to crime shows that come out of Scandinavia.",
-    "From there I swam further, a television nomad, shivering my way into Nordic noir, which is neither a fancy perfume nor quite the same as Scandi noir, in that it encompasses even more northern European settings. (A fun rule to learn to impress people at parties is that all Scandi noir can be considered Nordic noir but not all Nordic noir is Scandi noir.)"
-   ],
-   "img": "https://i.guim.co.uk/img/media/3a3f65fce720615431a009039cf828fe461892e5/394_0_3937_3150/master/3937.jpg?width=140&quality=85&auto=format&fit=max&s=f62c14c340f9242436bfeac95a86c454",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-iancomusnews2026dec31blackbearcalifornia",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Black bears are everywhere in California. Can we all live together?",
-   "author": "Gabrielle Canon",
-   "date": "2026-12-31",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/black-bear-california",
-   "paras": [
-    "There’s a surprising history behind how the bears arrived in southern California. Now human encounters are on the rise",
-    "The bear delicately lifted the heavy cover and plunged his face into a Los Angeles-area hot tub almost as if he knew exactly what he was doing. Perhaps, he did.",
-    "A tracking collar strapped snuggly around his neck, visible in the cellphone footage taken by a resident of the southern California suburb on a crisp sunny afternoon in early December, was a telltale sign that the five-year-old male had interacted with human environments before."
-   ],
-   "img": "https://i.guim.co.uk/img/media/75103e90b75b24a4dc43bfef5835212ff5c9f07f/159_383_1481_1185/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=c8910acbdc088492ef126ba1142100f8",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-e2026dec31theguardianusbestillustrations",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "Guardian US’s best illustration of 2026",
-   "author": "Guardian US design team",
-   "date": "2026-12-31",
-   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/31/the-guardian-us-best-illustrations",
-   "paras": [
-    "From a Maga-lib meet-cute to the end of the world, the Guardian US design team shares its favorite illustration commissions of 2026",
-    "To share your work please send portfolios to illustration.portfolios@theguardian.com",
-    "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle"
-   ],
-   "img": "https://i.guim.co.uk/img/media/b50420954335a73562037a3432a2d2d2bce4207c/125_0_2250_1800/master/2250.jpg?width=140&quality=85&auto=format&fit=max&s=84d7a0a57e4fbe1da0d0a08d9ad9072b",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-guardian-worstussportsmedia2026yearinreviewawards",
-   "srcKey": "guardian",
-   "cat": "national",
-   "title": "The best, worst and weirdest of American sports in 2026",
-   "author": "Ella Brockway, Gabriel Baumgaertner, Claire de Lune, Beau Dure, Lee Escobedo, Bryan Armen Graham, Andrew Lawrence, David Lengel, Nicholas Levine, Jeff Rueter, Leon Sonkin and Karim Zidan",
-   "date": "2026-12-31",
-   "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
-   "paras": [
-    "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sports",
-    "For every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. With the more conventional end-of-year honors largely accounted for, we’ve taken a somewhat broader view, recognizing everything from cathartic comebacks, improbable love stories and acts of sporting decency to petty feuds, craven profiteering and spectacular lapses in judgment. Here are our yearbook superlatives for the best, worst and weirdest of the past 12 months."
-   ],
-   "img": "https://i.guim.co.uk/img/media/d5ca60613e2a5a32247e588a6c0fdc240d64ffaf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61c7fb45c49cf8abf4b86eff3673fad3",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescwlyy8dexke3oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "author": "",
-   "date": "2026-12-31",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-eoscqe882jrwwweoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "author": "",
-   "date": "2026-12-31",
-   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Cubans in Havana tell the BBC about what change they wish to see in their country."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc5wyy0elmz9yoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Child killer Mary Bell has died",
-   "author": "",
-   "date": "2026-12-31",
-   "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lesc39ww88kpjproatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "author": "",
-   "date": "2026-12-31",
-   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescrvgg8jelg1xoatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-   "author": "",
-   "date": "2026-12-31",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-bbc-lescr622xg3x9z9oatmediumRSSatcampaignrss",
-   "srcKey": "bbc",
-   "cat": "national",
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "author": "",
-   "date": "2026-12-31",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "paras": [
-    "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
-   ],
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
    "id": "f-geekwire-ndpoliticalclashesandbuyoutsforthousands",
    "srcKey": "geekwire",
    "cat": "tech",
@@ -834,62 +1002,6 @@
     "In March, Nadella put a former Snap executive, Jacob Andreou, in charge of Copilot for both consumers and businesses. In September, the company unveiled an all-in-one app that combines chat, coding and AI agents. Mico, the animated blob that Microsoft introduced last year to go with Copilot’s voice mode, was mostly retired ."
    ],
    "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/satya-nadella-microsoft-2026-1200.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-isstartupisbuildingazillowforcleanenergy",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "What’s that solar farm worth? This startup is building a Zillow for clean energy",
-   "author": "Lisa Stiffler",
-   "date": "2026-12-30",
-   "url": "https://www.geekwire.com/2026/whats-that-solar-farm-worth-this-startup-is-building-a-zillow-for-clean-energy/",
-   "paras": [
-    "Full southern exposure. Wide-open floor plan. Zero bathrooms.",
-    "The listings on Buckstop ‘s new registry aren’t dream homes. They’re solar installations. The climate tech startup in January will launch its version of Zillow for energy projects, starting with sun-powered facilities of 1 megawatt or more.",
-    "“We’re a valuations company, just like Zillow has really become known for their Zestimate, or Kelley Blue Book has become known for their valuation of vehicles,” said Grayson Shor , co-founder and chief product officer of Buckstop.",
-    "The database includes nearly 30,000 sites, according to Shor, and the company bills it as the world’s most comprehensive source of information on U.S. commercial and utility-scale solar.",
-    "The Buckstop Registry probably won’t inspire late-night scrolling and fantasies of upgraded panels or a roomier lot, but it aims to give facility owners and buyers some practical information.",
-    "It will help owners determine if they’re overinsured or underinsured, whether investing in new equipment will pencil out, and how much their assets are worth for sale or recycling. People generally know what a home cost to build or what they paid for a car, but after a year or five, the value gets murkier. The same goes for solar.",
-    "These assessments are increasingly important for “repowering,” or squeezing more energy out of sites already connected to the grid by installing equipment that produces more electricity.",
-    "“A lot of people are calling it the tsunami of repowering,” Shor said. It’s being driven by the AI boom and data centers’ massive demand for power.",
-    "Buckstop combines public information, including tax filings and U.S. Department of Energy and state data, with its own analysis of what specific pieces of equipment are fetching on the market.",
-    "Potential buyers, lenders and insurers can also use the registry to track projects and find business leads. The data can help calculate decommissioning bonds, which some jurisdictions require so there’s money to dismantle a facility if its owner goes bust.",
-    "The first valuation is free. Buckstop will charge for access to additional records and take a cut when it facilitates deals such as equipment recycling or insurance policies.",
-    "Shor is based in Seattle, while the rest of Buckstop’s roughly 12-person team is dispersed internationally, with headquarters in Washington, D.C. The startup has raised $2 million in pre-seed funding and plans to start raising a seed round in January, Shor said. Its investors include Cox Enterprises, the parent company of Kelley Blue Book.",
-    "Buckstop plans to expand the registry to include “anything with a plug,” Shor said, such as large battery installations, data center equipment and electric vehicle chargers. Part of the motivation for Shor, who also founded the Pacific Northwest Battery Collaborative, is keeping these materials out of landfills.",
-    "“You put a value on something, people start to pay attention,” said Shor. They take care of it in a way that’s “more responsible environmentally and financially.”"
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Buckstop-team-1260x713.png",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-geekwire-attlesmuralssculpturesandtaggedtrashcans",
-   "srcKey": "geekwire",
-   "cat": "tech",
-   "title": "Is it art? UW researchers used AI to map Seattle’s murals, sculptures and tagged trash cans",
-   "author": "Kurt Schlosser",
-   "date": "2026-12-30",
-   "url": "https://www.geekwire.com/2026/is-it-art-uw-researchers-used-ai-to-map-seattles-murals-sculptures-and-tagged-trash-cans/",
-   "paras": [
-    "On a residential street on Seattle’s Capitol Hill, a bright green plastic figure with an orange flag clings to the trunk of a tree. It’s one of those safety signs that people put out to get drivers to slow down for kids.",
-    "Artificial intelligence saw a sculpture. It titled the piece “Green Tree Climber Plush,” said it appears to be “a humanoid or alien character with long limbs” and declared itself 95% confident. For interestingness, it gave the work a 2 out of 5.",
-    "The tree climber is one of the quirkier finds on ArtScape , an interactive map from University of Washington researchers who used AI to scour Google Street View for the city’s murals, mosaics, sculptures and graffiti.",
-    "Users can filter the map by neighborhood, type of art, size and that “interestingness” score, or click on a piece to see a photo and description. They can also generate a walking tour by picking a starting point and setting a distance or time limit. And if the AI gets one wrong, there’s a thumbs-down button for that.",
-    "ArtScape was created by UW PhD students Lucy Jiang , who studies human centered design and engineering, and Jared Hwang , who studies computer science, with Jon Froehlich, a computer science professor who directs the university’s Makeability Lab . They ran nearly 50,000 Street View images of Seattle through an AI model to build the map. Hwang also helped create BikeButler , a bike-routing tool that uses similar technology.",
-    "Street art rarely gets cataloged the way a museum collection does, which makes it hard to explore, especially for people who are blind or have low vision. So the AI also writes a description of each piece that can be read aloud by a screen reader.",
-    "The team tested the tool with 12 people, including artists, urban planners and blind and low-vision users, and the resulting paper earned an honorable mention at a user interface technology conference in November. The tree climber came up in the study, too. The researchers acknowledge that it’s a safety sign, but one artist was willing to hear the AI out.",
-    "“It’s almost an artwork because the AI found it and saw it as an artwork,” the artist said.",
-    "The map has plenty of familiar sights. Searching for “henry” turns up about a dozen pieces that appear to be by Ryan Henry Ward, the prolific Seattle muralist who signs his work with his middle name. They include cartoon fish, a sasquatch, and a moose and a bear sharing a canoe. The Pioneer Square totem pole is there, too, and earned a 5 for interestingness.",
-    "A search of sculptures in Fremont is a good reminder that the neighborhood has never taken itself too seriously. The giant dinosaur topiary scores a 4. So does the statue of beloved Seattle TV clown J.P. Patches and his sidekick Gertrude, which the AI calls “Dancing Figures Bronze Sculpture.” Pink flamingos in a front yard made the cut as well, along with more of those little green safety figures.",
-    "But most of what the AI found won’t be on any postcards. Of the roughly 13,000 pieces on the map, about 70% are graffiti, including hundreds of tags on dumpsters and garbage bins.",
-    "One is titled simply “White Graffiti on Trash Can.” The AI was 95% confident about that one, too. It just wasn’t very interested, giving it a 1."
-   ],
-   "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/artscape.png",
    "fetched": true,
    "fullText": true,
    "annos": null
@@ -966,8 +1078,7 @@
    "date": "2026-12-30",
    "url": "https://www.capitolhillseattle.com/2026/12/chs-year-in-review-2026-capitol-hills-most-important-stories/",
    "paras": [
-    "In the same way an unexpectedly long fluorescent-lighted hallway is unsettling, it might just be that 2026 was a liminal year — a transition more than a destination, things undone more than things completed. There are plenty of examples on and around Capitol Hill. But, yes, in glimmers of hope, there were also accomplishments and new directions in the neighborhood.",
-    "Below, here is a look back at a few of those liminal spaces in the year that was on CHS and the most important stories of 2026. ROASTERY REDEVELOPMENT: Few blocks on Capitol Hill captured 2026’s sense of transition quite like the corner of Melrose and Pike. What began as a bustling coffee destination sits squarely in that in-between state: … Continue reading →"
+    "In the same way an unexpectedly long fluorescent-lighted hallway is unsettling, it might just be that 2026 was a liminal year — a transition ..."
    ],
    "img": "",
    "fetched": true,
@@ -983,63 +1094,11 @@
    "date": "2026-12-30",
    "url": "https://www.capitolhillseattle.com/2026/12/weapon-in-fatal-police-shooting-on-capitol-hill-was-replica-bb-gun-investigators-say/",
    "paras": [
-    "Investigators say the man Seattle Police Department officers shot and killed inside a Capitol Hill apartment building was holding a CO2-powered BB gun modeled after a Glock semi-automatic handgun. The Independent Force Investigation Team, a team of 14 King County law enforcement agencies that excludes Seattle Police says the replica weapon was recovered at the scene after the December 15th shooting. Investigators continue to collect evidence, conduct interviews, and review body-worn camera footage.",
-    "The two SPD officers who opened fire are on paid administrative leave pending the outcome of the investigation. The investigation team says it is making weekly updates in the case. The fatal shooting took place inside Aspen Terrace at 1717 Belmont Avenue, a low-income, 89-studio re-entry facility … Continue reading →"
+    "Investigators say the man Seattle Police Department officers shot and killed inside a Capitol Hill apartment building was holding a CO2-powered BB gun modeled ..."
    ],
    "img": "",
    "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-ghtvintageisthemostmagicalstoreinseattle",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Red Light Vintage Has Impeccable Clothes, Music, and Vibes",
-   "author": "Audrey Vann",
-   "date": "2026-12-30",
-   "url": "https://www.thestranger.com/the-compliments-issue/red-light-vintage-is-the-most-magical-store-in-seattle/",
-   "paras": [
-    "While I deeply miss the old Capitol Hill location and its tattered velvet couches and JFK tapestries, original owner Tacee Webb’s reacquisition of the U-District shop is gradually imbuing it with that same charm (I saw a couch by the fitting rooms the last time I visited!). But regardless of changing furniture, decor, or location, […]",
-    "The post Red Light Vintage Has Impeccable Clothes, Music, and Vibes appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/red-light-vintage-1-photo-by-Billie-Winter-1-copy-scaled.jpg?fit=1024%2C704&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-stranger-compoploserpoploserthe26bestalbumsof2026",
-   "srcKey": "stranger",
-   "cat": "arts",
-   "title": "Pop Loser: The 26 Best Albums of 2026",
-   "author": "Audrey Vann",
-   "date": "2026-12-30",
-   "url": "https://www.thestranger.com/pop-loser/pop-loser-the-26-best-albums-of-2026/",
-   "paras": [
-    "Welcome back to Pop Loser! This year brought us a Heavens to Betsy reunion, a real popstar moment for Tinashe, and a reissue of Anna Domino’s East And West (finally). To ring in the new year, I have compiled the 26 best albums of 2026 in alphabetical order, because how on earth else could I […]",
-    "The post Pop Loser: The 26 Best Albums of 2026 appeared first on The Stranger ."
-   ],
-   "img": "https://i0.wp.com/www.thestranger.com/wp-content/uploads/2026/12/Pop-Loser-26-best-sparkle-1.gif?fit=1024%2C670&ssl=1",
-   "fetched": true,
-   "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-UFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "Seattle staff delivered safety to South Park during king tides, locals say",
-   "author": "",
-   "date": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUMzN2FCN3dDMHdOTnhuSmUxUXc0NmdlLVF2UEZoNE9fSlRDYXlyNWgzMXhuRXJWbzlPUHE4SFBiM2NEQkxodmowYUhrMGtKYU5ieUxOY1NPbjVQd1hzRXoxcDg3RUtNbFVuZFVWZ0F5Tk9WTmdkQnY0UTVvd1BVNjZjUlF6THQxM3VXM0J2ZU1EVHZ2aFMtNUFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQ?oc=5",
-   "paras": [
-    "Seattle staff delivered safety to South Park during king tides, locals say KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1194,6 +1253,23 @@
    "annos": null
   },
   {
+   "id": "f-kuow-UFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle staff delivered safety to South Park during king tides, locals say",
+   "author": "",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUMzN2FCN3dDMHdOTnhuSmUxUXc0NmdlLVF2UEZoNE9fSlRDYXlyNWgzMXhuRXJWbzlPUHE4SFBiM2NEQkxodmowYUhrMGtKYU5ieUxOY1NPbjVQd1hzRXoxcDg3RUtNbFVuZFVWZ0F5Tk9WTmdkQnY0UTVvd1BVNjZjUlF6THQxM3VXM0J2ZU1EVHZ2aFMtNUFXNVpCZERINkhoUkYyLWo3a3BRa1N4ZVhiVQ?oc=5",
+   "paras": [
+    "Seattle staff delivered safety to South Park during king tides, locals say KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-urbanist-tcanmakelandvaluetaxarealityinwashington",
    "srcKey": "urbanist",
    "cat": "transit",
@@ -1255,9 +1331,7 @@
    "date": "2026-12-29",
    "url": "https://www.capitolhillseattle.com/2026/12/206-burger-ready-for-new-start-on-capitol-hill-in-2027/",
    "paras": [
-    "Suren Shrestha says the move from Broadway took “the monkey” off his back over public safety and street disorder concners. Two days into the new spot, someone broke in anyway. Shrestha has been making burgers for nearly two decades.",
-    "After a rough stay on Broadway, the 206 Burger owner is starting over in a space on Capitol Hill’s quieter side along 19th Ave E and he says it feels a lot like 2010. “My wife always says, ‘Suren, you got a second chance,'” Shrestha told CHS. “You’re gonna start over the same way.” The 19th Ave E restaurant is now headed into the new year in its new place.",
-    "Shrestha opened on Broadway in 2024 in the former 8oz Burger … Continue reading →"
+    "Suren Shrestha says the move from Broadway took “the monkey” off his back over public safety and street disorder concners. Two days into the ..."
    ],
    "img": "",
    "fetched": true,
@@ -1273,8 +1347,7 @@
    "date": "2026-12-29",
    "url": "https://www.capitolhillseattle.com/2026/12/save-stevens-families-call-for-community-turnout-at-january-5-school-board-hearing/",
    "paras": [
-    "Supporters of Capitol HIll’s Stevens Elementary School are calling on neighbors, caregivers, and civic leaders to pack a school board hearing on January 5 at 6:30 PM at the 18th and Galer campus as Seattle Public Schools evaluates proposed school mergers and closures. Ahead of the hearing, 95 parents, educators, and community members have signed an open letter urging Superintendent Ben Shuldiner and the Seattle School Board to keep the historic 1906 Capitol Hill landmark open. In the letter, advocates push back against the narrative that the school is underperforming or in disrepair, emphasizing its strong academic results, inclusive programming, and deep neighborhood roots.",
-    "“Stevens Elementary is a vibrant, diverse school that has served as a community anchor for over … Continue reading →"
+    "Supporters of Capitol HIll’s Stevens Elementary School are calling on neighbors, caregivers, and civic leaders to pack a school board hearing on January 5 ..."
    ],
    "img": "",
    "fetched": true,
@@ -1282,15 +1355,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-WZaczY0LW16S3VWaHZwWll4bTNUSl91U3Bicgoc5",
-   "srcKey": "kuow",
+   "id": "f-invw-OS09KMGJVdHh3eTI0RW9YLWV4NHlha3M5ZS1noc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "Washington Supreme Court official rejects bid to allow I-638 to take effect",
+   "title": "Investigative Reporter: Homelessness and Public Accountability",
    "author": "",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlRrTXJmNmlNSDdfN2NjYWdkOXA0NzZiOG43N296c1A1YTNtZVdoTmdpaGk5b1Z1MHhVc3RGaDNFeXB1empZRW5CcVUzZ1YwUHZzTXZnVDhlMjNJZUVZRHY0clFJMDJhNUNyTU9ILVlBRFhFY0lvWFpuOVhRWGJzN1hzeTBZMmtLTHJyZ09Yc2VIU2JiTWZaczY0LW16S3VWaHZwWll4bTNUSl91U3Bicg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZEtSb04yWEhURUZUSE9IX3hQdHJGamM4ZXhTa2xDNlBsa05SSUFBc3pjSk14ZTliSDNwMk5NQUdHV3dUYnVhRXdTa3UtMUNUYWVlU2ppMmZhX0hEZ3lhSUNBX3hWemQtT1cxbEZNTTk2WmJndGJQaE1ubExLOFlOS09KMGJVdHh3eTI0RW9YLWV4NHlha3M5ZS1n?oc=5",
    "paras": [
-    "Washington Supreme Court official rejects bid to allow I-638 to take effect KUOW"
+    "Investigative Reporter: Homelessness and Public Accountability InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1299,15 +1372,15 @@
    "annos": null
   },
   {
-   "id": "f-kuow-04ODNrNEZldzhRV3gwWXl6U1prMllpQVRESlQoc5",
-   "srcKey": "kuow",
+   "id": "f-invw-JNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFcoc5",
+   "srcKey": "invw",
    "cat": "local",
-   "title": "Seattle increases police patrols as small businesses face surge of break-ins",
+   "title": "InvestigateWest in Oregon: A look back at 2026",
    "author": "",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMklYUmlCVm1fV3phbUdtdGJJS1ZFN2dMcU1ZS2JHRGZUbUJNcmF1YlVad0loQjdkQnE5ZjBvcG1Idk1BT0h2SWZwS040ZWl5aFByaExmamRZVDgxM0Y0R0pKakFuUmlQZWJ6QVJLRWcyMW9OakFCMDVYLUYxcEpZbS04ODNrNEZldzhRV3gwWXl6U1prMllpQVRESlQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZko2NzlHRGtNU1drbGlMMGtQd3Yxa19kRHZKZTlFYVVCc2g2Rm9UVE5ySWMxalVwRnlRYXVZVElzNFh4THJoQUxCVWpPalZGRVJJcWs0RXFZZHRmZnBMbFJNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFc?oc=5",
    "paras": [
-    "Seattle increases police patrols as small businesses face surge of break-ins KUOW"
+    "InvestigateWest in Oregon: A look back at 2026 InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1333,15 +1406,32 @@
    "annos": null
   },
   {
-   "id": "f-invw-JNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFcoc5",
-   "srcKey": "invw",
+   "id": "f-kuow-mdaOHRVRkxKT2xnZkpXZTJWdDVleFhpcWxjdwoc5",
+   "srcKey": "kuow",
    "cat": "local",
-   "title": "InvestigateWest in Oregon: A look back at 2026",
+   "title": "Dispatch: What 911 calls reveal about ICE’s reach in the Seattle area",
    "author": "",
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZko2NzlHRGtNU1drbGlMMGtQd3Yxa19kRHZKZTlFYVVCc2g2Rm9UVE5ySWMxalVwRnlRYXVZVElzNFh4THJoQUxCVWpPalZGRVJJcWs0RXFZZHRmZnBMbFJNWEFOaUo3TW1VVmxHaXM4MGVVTzc0QWlUMFc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2xSWHAxZnRkMW83WTMyY3dra2JldEF4UDJfUVMzdGo4UXhqRjdRR25fMmF5WGtJVDJEZ1RGZDc2R3ZTMmVEcFpQWHRpdXJ3cUctMkR6ODJnbU1UQnJQVHFQOHpUekFqUmZWOUVpbmJidjQtdmR2YTZkek5mQ3g5LVFmUDlfampWN25Gb2xMR3lwM1VCcmdaOHRVRkxKT2xnZkpXZTJWdDVleFhpcWxjdw?oc=5",
    "paras": [
-    "InvestigateWest in Oregon: A look back at 2026 InvestigateWest"
+    "Dispatch: What 911 calls reveal about ICE’s reach in the Seattle area KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
+   "id": "f-kuow-04ODNrNEZldzhRV3gwWXl6U1prMllpQVRESlQoc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "Seattle increases police patrols as small businesses face surge of break-ins",
+   "author": "",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMklYUmlCVm1fV3phbUdtdGJJS1ZFN2dMcU1ZS2JHRGZUbUJNcmF1YlVad0loQjdkQnE5ZjBvcG1Idk1BT0h2SWZwS040ZWl5aFByaExmamRZVDgxM0Y0R0pKakFuUmlQZWJ6QVJLRWcyMW9OakFCMDVYLUYxcEpZbS04ODNrNEZldzhRV3gwWXl6U1prMllpQVRESlQ?oc=5",
+   "paras": [
+    "Seattle increases police patrols as small businesses face surge of break-ins KUOW"
    ],
    "img": "",
    "fetched": true,
@@ -1426,29 +1516,11 @@
    "date": "2026-12-28",
    "url": "https://www.capitolhillseattle.com/2026/12/a-capitol-hill-institution-glos-diner-has-new-owners/",
    "paras": [
-    "Four years after it relocated from E Olive Way to an expanded new home above Capitol Hill Station and went through a unionization dispute, Capitol Hill diner Glo’s has new ownership. Employees at the 39-year-old Capitol Hill business have been telling customers about the change and records from the Washington State Department of Revenue confirm the details. According to filings from late November, new family ownership is led by managing partner Kyle Reiter.",
-    "While the group is new to Capitol Hill food and drink, the ownership includes family members with ties to Seattle business and civic circles. Reiter has served as vice president of operations at Merrill Gardens, the Seattle-based senior living company while Cody Reiter previously worked as a … Continue reading →"
+    "Four years after it relocated from E Olive Way to an expanded new home above Capitol Hill Station and went through a unionization dispute, ..."
    ],
    "img": "",
    "fetched": true,
    "fullText": false,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-OLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0oc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "David Guterson's latest novel asks us to look at our lives before judging others",
-   "author": "",
-   "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblI0RGhZUG95cnUyRzFTSDQtcFIydUdGQlB3VUFSSklaRG5wQWNtTFdVT1QybWtzX2RUVHJtUHNyWl8xR3RLcXlpNHJYVnZuYS1mUGNfejlUMWExXzRpQlBQRzlUYlBNa0hfS2doX0Z6QTMxekJtNVNkVGdVS045ZUhZc2ExZEZLTDBjZG00TWg2Y2t2VEZrc3JpZDJOLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0?oc=5",
-   "paras": [
-    "David Guterson's latest novel asks us to look at our lives before judging others KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
    "annos": null
   },
   {
@@ -1580,6 +1652,23 @@
    "annos": null
   },
   {
+   "id": "f-kuow-OLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0oc5",
+   "srcKey": "kuow",
+   "cat": "local",
+   "title": "David Guterson's latest novel asks us to look at our lives before judging others",
+   "author": "",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblI0RGhZUG95cnUyRzFTSDQtcFIydUdGQlB3VUFSSklaRG5wQWNtTFdVT1QybWtzX2RUVHJtUHNyWl8xR3RLcXlpNHJYVnZuYS1mUGNfejlUMWExXzRpQlBQRzlUYlBNa0hfS2doX0Z6QTMxekJtNVNkVGdVS045ZUhZc2ExZEZLTDBjZG00TWg2Y2t2VEZrc3JpZDJOLVFQOUtvZTZ0Y0p2STdMNXhqOVdqeDctSzI0?oc=5",
+   "paras": [
+    "David Guterson's latest novel asks us to look at our lives before judging others KUOW"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
+   "annos": null
+  },
+  {
    "id": "f-stb-m20261227sundaymoviehowlondonbuiltthedlr",
    "srcKey": "stb",
    "cat": "transit",
@@ -1632,78 +1721,6 @@
    "annos": null
   },
   {
-   "id": "f-urbanist-hiftingld29pledgingactiononaffordability",
-   "srcKey": "urbanist",
-   "cat": "transit",
-   "title": "Progressives Sweep a Shifting LD29, Pledging Action on Affordability",
-   "author": "Carolyn Bick",
-   "date": "2026-12-26",
-   "url": "https://www.theurbanist.org/progressives-sweep-a-shifting-ld29-pledging-action-on-affordability/",
-   "paras": [
-    "The Blue Wave that swept the nation also swept the state of Washington, where Democrats successfully flipped 10 seats for a supermajority in the state House.",
-    "But in some areas of the state, there was another wave within the Blue Wave, as more progressive candidates took seats held previously by more moderate Democrats in both the House and the Senate.",
-    "The 29th Legislative District , which encompasses most of Tacoma and small pockets of other areas, such as Lakewood, Fife, and the Puyallup Tribe of Indians’ reservation, was one such area. Even though all three general election races were between Democrats, it was the more progressive candidates who won out — even if the more moderate Democrat was the incumbent, as was the case in the race for Position 1.",
-    "Outgoing Rep. Sharlett Mena successfully won her bid against fellow Democrat David Anderson for the district’s Senate seat that longtime Sen. Steve Conway has held for 34 years. Voters elected legislative newbies Krista Perez (Pos. 1) and Patrick Stickney (Pos. 2), choosing them over six-year incumbent Rep. Melanie Morgan and Tacoma Deputy Mayor Joe Bushnell respectively. The Urbanist endorsed all three candidates over their opponents.",
-    "All three candidates had distinctly more progressive platforms and solutions to critical issues, such as the affordability crisis, than their general election competitors. At the same time, these promises weren’t just idealistic pies in the sky: each candidate expressed a desire to hit the ground running once in office.",
-    "Stickney, Perez, and Mena each told The Urbanist that they felt it was a blend of their platforms and concrete policy ideas that propelled them to office.",
-    "They also said that, from the outside, and based on the election results alone, the district might suddenly look more progressive. But in reality, each candidate felt that the election results spoke to a more gradual, global shift, as the district became more diverse and as families — all families — became more cost-burdened, and as the federal administration shifted towards more and more extreme immigration policies and actions.",
-    "Mena said that she is excited to step into Conway’s seat. She said that she respects the outgoing senator’s hard work for workers’ rights and for unions, but also sees that it is “time for a change,” especially with the worsening climate crises and the advent of massive data center buildout , and the backlash to their associated environmental and societal costs.",
-    "“This is a really, really difficult time, and we're going to face a really difficult budget that's coming up,” Mena said. “We want things to change, and we want to have a budget that sustains and that isn't overburdening working people. We're going to have to change it one bill at a time, one year at a time, over a long period of time.”",
-    "Mena sees “a willingness for me and from other new members that are coming in to change fundamentally the way that we do budgeting and change fundamentally the way that we do things that are more equitable, inclusive, forward-looking. I'm looking to bring some fresh energy and fresh perspective.”",
-    "Both Perez and Stickney feel similarly. They see their progressive policies as assets that secured their seats in races against known politicians.",
-    "Perez even weathered a post-primary surprise that could have shaken up the race, after she crashed her pickup truck into parked cars, refused a breathalyzer, and was arrested on suspicion of driving under the influence in August. Perez pleaded not guilty to the DUI charges. She continues to decline to discuss the case until the verdict is determined, alluding to advice from her attorney. Statements from her attorney drew flak, after he characterized the DUI arrest as a minor infraction and no big deal.",
-    "“I do wish it wasn't taking so long and I would love to be able to have the opportunity to speak on it as soon as I'm able to,” Perez told The Urbanist . “It's really, really important to me to be transparent and just communicate on the issue whenever I can.”",
-    "Despite garnering fewer votes than Bushnell in the primary, Stickney said that he feels the reason he won the election against the sitting deputy mayor with a demonstrated legislative track record was in part because the primary was chock-full of Democrats. Voters just needed to see who would make it to the general, and make policy-based decisions from there.",
-    "Perez’s campaign raised the fact that Morgan was one of the only Democrats to vote against the millionaires tax this spring, which may have contributed to voters’ openness to cast their ballots against the incumbent. But even more fundamentally, she said, voters seemed surprised to see someone on their doorsteps at all.",
-    "“Quite frankly, it wasn't necessarily what I campaigned on, but that I showed up at the doors to speak with constituents,” Perez said. “I can't tell you how many people said, ‘Oh my goodness, it's so good to see you here!’ Or, ‘Wow, I've never seen somebody on my doorstep.’ So that was really, really interesting as well, and really impacted me a lot, because I heard that so much.”",
-    "Stickney estimated that he personally knocked on 12,000 doors, while volunteers and short-term campaign staff knocked on another 4,000. The main issue at each of those doors?",
-    "“It was affordability, 100%. [The] rising, rising costs of groceries, insurance, utilities, gas — you name it,” he said. “People were worried about how they were going to make ends meet, making sure that there were good job opportunities, making sure they could stay in their home. Those were the things that people were really concerned about that I heard from them.”",
-    "Both Perez and Mena heard the same during their own campaign outreach efforts. Mena said that the affordability crisis facing many of the folks she spoke with on the campaign trail was one of the main reasons they said they would consider voting for her over another candidate. Perez noted that, in her conversations with voters, the issue surfaced again and again, whether they were talking about housing, childcare, or access to workforce opportunities.",
-    "When it comes to affordability issues, Perez said, she approaches them from a workforce and economic development perspective. She hails from a working class family, and is herself an entrepreneur.",
-    "To that end, once in office, she said, she plans to support legislation focusing on wage theft and wage protection alongside the carpenters union, and introduce legislation to create a business inspection bill of rights.",
-    "Legislation around the former issue, HB 2191, failed to pass earlier this year. Introduced by Reps. Julio Cortes (D-Everett, 38th LD) and Edwin Obras (D-SeaTac, 33rd LD), the bill concerns accountability for construction workers’ wages and benefits.",
-    "“I'm making it a priority to pass it this year,” Perez said. “Something unique about the 29th is we are a working-class district and we're heavy and dense with union members, [so] anything that is supportive of working class folks, like being able to earn money and be protected … is not just right up my alley, but it's really in the best interest of the constituents of the 29th.”",
-    "She said that the second piece of legislation, an inspection bill of rights for businesses, is less defined but still important. The legislation would streamline the inspections process for businesses, and lay out a clearly communicated set of regulatory requirements they have to meet. Perez said that she believes this would particularly help small businesses, which are often composed of just one person, a few family members, or a couple people struggling to navigate different state requirements.",
-    "Stickney comes from a low-income family himself, and said that he understands how decisions in Olympia can harm or help families like his. To that end, he said, he is interested in tackling surveillance pricing , which has an impact on the affordability of nearly every consumer item, including groceries.",
-    "Surveillance pricing is the practice of using a person’s personal data and internet behavior to figure out how much they are willing to pay, and adjust prices accordingly. This can lead to higher prices for some customers versus others, as well as driving up prices across the board. Companies including Target, Walmart, JetBlue, and Instacart have faced scrutiny, backlash, and even litigation over alleged surveillance pricing on their online platforms.",
-    "In October, Seattle became the first city in the U.S. to ban the practice . On December 16, New York City became the second.",
-    "Stickney said that Rep. Mary Fosse introduced a bill to ban surveillance pricing and surge pricing on goods throughout the state last session. While that bill died in the Appropriations Committee, Stickney said that he knows it will come up again in the future. When it does, “I really want to do whatever I can to really support [Fosse’s bill], and make sure that we're able to get that over the finish line,” Stickney said.",
-    "Mena is also focused on affordable food access, but she plans to focus on where the food starts: in agricultural spaces. She will be chairing the Senate Agriculture and Natural Resources Committee. She will also be the vice chair of the Labor and Commerce Committee, and will be on the Ways and Means Committee.",
-    "“I can use those tools to really support the agenda of the people of the 29th and bring that really comprehensive perspective, especially in the [agriculture] space, as we grapple with food insecurity in our district and across Western Washington and the state,” Mena said.",
-    "Likewise, she is considering the needs of the workers. Last session, Mena co-sponsored the Collective Bargaining Pathways for Farm Workers, which would grant collective bargaining rights to farmworkers. The National Labor Relations Act excludes agricultural workers from collective bargaining.",
-    "“As the daughter of farmworkers, that's really, really important to me,” Mena said. “I've spent a lot of time meeting with growers, meeting with farm workers, and I think the momentum is there.”",
-    "She does anticipate the bill to have some costs associated with it — “that will be our biggest challenge” — but sees giving agricultural workers bargaining power a non-negotiable in the current political climate.",
-    "Perez noted that her platform seemed to resonate with lifelong Republicans, too.",
-    "“The conversation at the doors was interesting,” Perez said. “Under the current federal administration, [these voters] felt they […] were no longer in alignment with the Republican Party.”",
-    "This seemed to be in large part due to the federal government’s actions, especially those surrounding Immigrations and Customs Enforcement (ICE).",
-    "“In our district, we do have a lot of ICE activity. And our immigrant community has been hit particularly hard in the 29th, because we do have a large immigrant community,” Perez said. “I think that experiences like that also really brought to the surface what's important and the things that we can no longer be silent about. And, as we know, with the current administration, that activity has only increased. So I think there's contributors like that. […] What I heard often and what was part of my conversations was that folks were ready for a change.”",
-    "Stickney wants to be a direct part of that change. Another piece of legislation he is interested in bringing forward has to do with immigration, specifically limits on contracting with private detention companies like The GEO Group.",
-    "Until it sold the facility to the federal government in November, GEO Group ran the Northwest Ice Processing Center in Tacoma. The private detention company faced numerous scandals , ranging from inhumane conditions to wage theft.",
-    "In November, the Trump administration purchased the Tacoma detention center for $453 million , seven times GEO Group’s own valuation. Against the backdrop of repeated state efforts to inspect the facility spanning multiple years, using federal power to shield the facility from state regulators appears a possible motivation for the purchase and exorbitant price."
-   ],
-   "img": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/LD29-2026-three-candidate-campaign-photos.jpg",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
-   "id": "f-kuow-zdoQXE4S1YwY1ZIY3RwNFdOTG93c2pkNmdsQQoc5",
-   "srcKey": "kuow",
-   "cat": "local",
-   "title": "New power outages sweep through Seattle area following windstorm",
-   "author": "",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG1TYVUtTmpYUEc2b0tBMTFhUnNVdVFpQVVvbDYwV2VxNC1fTVdERXBmb29ibFcxZ3VkMGhHeDdUb0lNMnJBYVBJMzc4YWhJRGlpd1hIY1Z0ZHlOdUg4TUYxS1dIODVBemcxZ0RMVTZEbjlvaXRROG9CcllzQXNxM2FoMkRyejZrN2dzVzdoQXE4S1YwY1ZIY3RwNFdOTG93c2pkNmdsQQ?oc=5",
-   "paras": [
-    "New power outages sweep through Seattle area following windstorm KUOW"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
    "id": "f-stb-ridayroundtableseattletransitlanesin2026",
    "srcKey": "stb",
    "cat": "transit",
@@ -1748,22 +1765,6 @@
    "annos": null
   },
   {
-   "id": "f-stb-blogcom20261223midweekroundupsolidground",
-   "srcKey": "stb",
-   "cat": "transit",
-   "title": "Midweek Roundup: solid ground",
-   "author": "Nathan Dickey",
-   "date": "2026-12-23",
-   "url": "https://seattletransitblog.com/2026/12/23/midweek-roundup-solid-ground/",
-   "paras": [
-    "News and commentary headlines from the past week or so."
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": true,
-   "annos": null
-  },
-  {
    "id": "f-invw-2tDR3RtU21iLU5ZcGhIa1JMVlZ1c0E2T0xvMgoc5",
    "srcKey": "invw",
    "cat": "local",
@@ -1773,23 +1774,6 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTT21XWEVGeml0Undvc05PQVN1anhrVHdYTkYzdzNoNlllOENrTzNUa0xvcnM5b0xERnMxUmRhdWd0dlJ4YlJoU2tVNmF1X19yTG4xRXBEazdkYmxla2tDR3RtU21iLU5ZcGhIa1JMVlZ1c0E2T0xvMg?oc=5",
    "paras": [
     "InvestigateWest in Idaho: A look back at 2026 InvestigateWest"
-   ],
-   "img": "",
-   "fetched": true,
-   "fullText": false,
-   "gnews": true,
-   "annos": null
-  },
-  {
-   "id": "f-invw-Axd3NFZWEwbWp5UHVKTjZqZ3dzNHRmNmdEMDgoc5",
-   "srcKey": "invw",
-   "cat": "local",
-   "title": "Oregon child welfare agency seeks $5M expansion of foster family services",
-   "author": "",
-   "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzR4SlMzUzc2NnFkaGdDTEZaRW84TWVULUpCaDhQd2NpQ0xrREdwLW51alhGaURNM2p0ajBCN2ZLcVl2Wi1CWXFyaGJ1dS1QZVpzZGpVSVdZeEpqbHoxR1N2VXhma0d4cS1iVDg2RFVfXzN2X0VKZnAxd3NFZWEwbWp5UHVKTjZqZ3dzNHRmNmdEMDg?oc=5",
-   "paras": [
-    "Oregon child welfare agency seeks $5M expansion of foster family services InvestigateWest"
    ],
    "img": "",
    "fetched": true,
@@ -1980,6 +1964,23 @@
    "img": "https://platform.seattle.eater.com/wp-content/uploads/sites/27/2026/12/032825_driftwood5409.jpeg?quality=90&strip=all&crop=0,0,100,100",
    "fetched": true,
    "fullText": true,
+   "annos": null
+  },
+  {
+   "id": "f-emerald-4M3NneW9rR2tmU0Q1YlJTX3ZudHQ1TFd0Q21Roc5",
+   "srcKey": "emerald",
+   "cat": "community",
+   "title": "Halloween Restoration in Delridge's Pocket Forest Puts Salmon Habitat in Focus",
+   "author": "",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMElWcHB0d3RoUmR1NnZ5Wm1DTzRWTGNyamRvMG1LRXBjaE5JNGpQRlB0VjFuNnc0dzh1SzBTZFZvLXBjckdCbGxhT0xWNlp0Qk9wODFDLWxPZzBXbHIyWWpka1pwWlYxNU5oVlY4ajV6bzFIb0g4aExPTmNfUTVRanh5NkZaVDV5NmFGVHQ0UHdnTGZ1Nm5yOG9UanZxVEF6RVVEUXZrVlc2bThKUVVtS1Z3ZXZXcW1KU04zUXFjT1N0bVRGNEJKT0R30gHXAUFVX3lxTE1aUjhVX1BpSi1fbEE5NE40bElrcDhhRGV0MmNxRWk2RDlsTk4xa3NTUHRmdDh5UkVHV1FCSmlrN1FPYmxkNWZpVzJkV3RKV1N3b0R5S0VfdFpKb0I0bmlkMWcxOG5kMTlHenhTU3FLc0l0QVVtbmFEbVRVQ3Bxc2JFSTVlZERqc3U5ZTNpS1RuU0hnb29SSmNvREVERm1Pa016RzQwQ3M1cExmcFpNbnZfU0NUU1JPT3lsZTA4M3NneW9rR2tmU0Q1YlJTX3ZudHQ1TFd0Q21R?oc=5",
+   "paras": [
+    "Halloween Restoration in Delridge's Pocket Forest Puts Salmon Habitat in Focus South Seattle Emerald"
+   ],
+   "img": "",
+   "fetched": true,
+   "fullText": false,
+   "gnews": true,
    "annos": null
   }
  ]
